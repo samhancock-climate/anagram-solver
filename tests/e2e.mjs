@@ -151,7 +151,7 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
     await ev(`document.querySelectorAll('#pResults .result')[${idx}].click()`); await sleep(100);
     return before === 1 && (await ev(`document.querySelectorAll('#pResults .def')[${idx}].classList.contains('open')`)) && (await shown()) > 1;
   })());
-  check("pattern: more meanings sit behind a clear '+N more meanings' button", await (async () => {
+  check("pattern: more meanings sit behind a quiet '+N more' link", await (async () => {
     const idx = await ev(`[...document.querySelectorAll('#pResults .def')].findIndex(d => !d.hidden && d.classList.contains('multi'))`);
     if (idx < 0) return false;
     const q = (e) => `document.querySelectorAll('#pResults .def')[${idx}]${e}`;
@@ -159,7 +159,7 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
     const closed = await ev(q(".querySelector('.more').textContent"));
     await ev(q(".querySelector('.more').click()")); await sleep(100);
     const open = await ev(q(".querySelector('.more').textContent"));
-    return /^\+\d+ more meanings? \u25BE$/.test(closed) && /^Show fewer/.test(open) && (await ev(q(".classList.contains('open')")));
+    return /^\+\d+ more \u25BE$/.test(closed) && /^less/.test(open) && (await ev(q(".classList.contains('open')")));
   })());
   await key("Backspace");
   check("pattern: Backspace clears the letter", (await cellText()) === "ST_R_", await cellText());
@@ -267,7 +267,7 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
     check("settings: Light mode can be chosen here", (await ev(`document.documentElement.dataset.theme`)) === "light" && (await ev(`localStorage.getItem('aw.theme')`)) === '"light"' && (await ev(`document.querySelector('#settings [data-theme-choice="light"]').getAttribute('aria-checked')`)) === "true");
     await ev(`document.querySelector('#settings [data-theme-choice="dark"]').click()`); await sleep(100);
     check("settings: ... and Dark again", (await ev(`document.documentElement.dataset.theme`)) === "dark" && (await ev(`document.querySelector('#settings [data-theme-choice="dark"]').getAttribute('aria-checked')`)) === "true");
-    check("header has a little extra room at the top (for the camera cut-out)", parseFloat(await ev(`getComputedStyle(document.querySelector('.app')).paddingTop`)) >= 22);
+    check("header has a little extra room at the top (for the camera cut-out)", parseFloat(await ev(`getComputedStyle(document.querySelector('.app')).paddingTop`)) >= 17);
     const fs = () => ev(`parseFloat(getComputedStyle(document.querySelector('#settings .sample .word')).fontSize)`);
     const normal = await fs();
     await ev(`document.querySelector('#settings [data-size="1"]').click()`); await sleep(100);

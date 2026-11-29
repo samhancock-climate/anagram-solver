@@ -48,7 +48,8 @@ function updateMore(box) {
   if (!more) return;
   const extra = box.querySelectorAll(".sense").length - 1;
   const open = box.classList.contains("open");
-  more.textContent = open ? "Show fewer \u25B4" : `+${extra} more ${extra === 1 ? "meaning" : "meanings"} \u25BE`;
+  more.textContent = open ? "less \u25B4" : `+${extra} more \u25BE`;
+  more.setAttribute("aria-label", open ? "Show fewer meanings" : `Show ${extra} more ${extra === 1 ? "meaning" : "meanings"}`);
   more.setAttribute("aria-expanded", String(open));
 }
 

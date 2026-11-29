@@ -1,5 +1,5 @@
 // Bump CACHE when any file changes so installed copies pick up the update.
-const CACHE = "anagram-wheel-v22";
+const CACHE = "anagram-wheel-v23";
 // The word lists and definitions live in their own cache, so a code update does not make everyone download ~40 MB again.
 // tools/bump-cache.mjs data bumps this when public/data changes.
 const DATA_CACHE = "xword-data-v4";
