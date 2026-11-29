@@ -1,12 +1,12 @@
 ---
 name: refresh-phrase-data
-description: Refresh the Cheat feature's word and phrase data (public/data) from SCOWL, Wikipedia pageviews, Wiktionary and GeoNames, or add hand-curated answers. Use when the user asks to update, refresh or rebuild the phrases/word list, add a missing answer to the cheat data, or check how old the data is.
+description: Refresh the shared word list and the phrase list (public/data) from SCOWL, Wiktionary, FrequencyWords, Wikipedia pageviews and GeoNames, or add hand-curated answers. Use when the user asks to update, refresh or rebuild the phrases/word list, add a missing answer to the cheat data, or check how old the data is.
 ---
 
 # Refresh the phrase and word data
 
-The Cheat button searches two generated files, `public/data/words.txt` and `public/data/phrases.txt`
-(plus `meta.json` saying when they were built). They are rebuilt by `tools/refresh-data.sh`. Read
+The app searches generated files: the shared word list `public/data/lex/NN.txt` (one file per word length, used by both
+tabs), `public/data/phrases.txt` (multi-word only) and `meta.json` saying when they were built. They are rebuilt by `tools/refresh-data.sh`. Read
 `tools/README.md` first if you need background on the sources and file formats.
 
 ## Quick case: add a missing answer (no download)
@@ -21,7 +21,8 @@ If the user just wants specific answers to be findable (e.g. "hot dog stand"):
 
 ## Full refresh (downloads ~700 MB per sample day, 2 at a time)
 
-1. **Ask first.** Tell the user it downloads roughly 700 MB x the number of sample days (default 3, so ~2 GB,
+1. **Ask first.** Tell the user it downloads roughly 700 MB x the number of sample days (default 3, so ~2 GB;
+   plus ~6 GB of Wiktionary data the first time, which is then cached trimmed in `~/.cache/a-ragman-solver/kaikki`,
    streamed, only a ~20 MB per-day summary is cached in `~/.cache/a-ragman-solver`) and takes about 4-5 minutes on a normal connection
    (days already in the cache are skipped; `tools/refresh-data.sh 5` averages more days but takes longer). Wait for a yes. Do not run it silently.
 2. Check the working tree is clean enough to review (`git status`). Note `public/data/meta.json` for the old build date.
@@ -47,7 +48,8 @@ If the user just wants specific answers to be findable (e.g. "hot dog stand"):
 ## Rules
 
 - Data licences matter: Wikipedia/Wiktionary titles are CC BY-SA 4.0, GeoNames CC BY 4.0, SCOWL has a notice to keep.
-  Do not add sources without also updating `public/privacy.html`, `NOTICE.md` and `public/data/LICENSE.md`.
+  Do not add sources without also updating `public/privacy.html`, `NOTICE.md`, `public/data/LICENSE.md` and the
+  "Data sources" text in `public/index.html`.
 - Never put API keys, tokens or personal data into the data files or scripts.
 - Keep the app dependency-free; the tools use only Node built-ins, curl, bzcat and unzip.
 - `public/data/*.txt` are generated: change `tools/` and rebuild instead of hand-editing them.

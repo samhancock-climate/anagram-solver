@@ -2,7 +2,7 @@ import {
   MAX_LETTERS, SEP_WIDTH, sanitizeHistory, normalise, extractEnum, parseEnum, formatEnum, layoutBoxes, reshuffle, makeEntry,
   placeTile, tapWheelTile, nextFreeBox, tapBox, toggleLock, clearUnlocked, placeAll, shuffleBoxes, fillAnswer, arrangement,
 } from "./core.js";
-import { enumOf } from "./search.js";
+import { enumOf, describeWord, MAX_WORD_LEN } from "./search.js";
 
 const KEY_HIST = "aw.history.v1";
 const KEY_CUR = "aw.current.v1";
@@ -397,7 +397,7 @@ function renderCheat({ result, error }) {
   if (error) { cheatBody.textContent = error; return; }
   const { phrases, words, combos, truncated } = result;
   resultSection("Phrases & names", phrases, (p) => resultButton(p.text, "(" + p.enum + ")", false, () => chooseAnswer(p.text, p.enum)));
-  resultSection("Words", words, (w) => resultButton(w.w.toUpperCase(), w.tier >= 3 ? "rare" : "", w.tier >= 3, () => chooseAnswer(w.w, "")));
+  resultSection("Words", words, (w) => resultButton(w.w.toUpperCase(), describeWord(w), w.tier >= 3, () => chooseAnswer(w.w, "")));
   resultSection("Word combinations", combos, (c) => resultButton(c.text, "", false, () => chooseAnswer(c.text, enumOf(c.text))));
   if (!phrases.length && !words.length && !combos.length) {
     const hasEnum = cheatQuery().groups;
@@ -456,7 +456,8 @@ function setupServiceWorker() {
     document.addEventListener("visibilitychange", () => { if (!document.hidden) reg.update().catch(() => {}); });
     // Save the word lists for offline use once the app is up and the browser is idle (not during install).
     navigator.serviceWorker.ready.then(() => {
-      const warm = () => ["data/words.txt", "data/phrases.txt"].forEach((u) => fetch(u).catch(() => {}));
+      const lex = Array.from({ length: MAX_WORD_LEN }, (_, i) => `data/lex/${String(i + 1).padStart(2, "0")}.txt`);
+      const warm = () => ["data/phrases.txt", ...lex].forEach((u) => fetch(u).catch(() => {}));
       "requestIdleCallback" in window ? requestIdleCallback(warm, { timeout: 5000 }) : setTimeout(warm, 3000);
     });
   }).catch(() => {});

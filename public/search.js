@@ -1,7 +1,9 @@
 // Offline "cheat" search. Pure logic (no DOM), used by worker.js and by the Node tests.
 //
 // Data (built by tools/build-data.mjs):
-//   words.txt   one "<tier><word>" per line; tier 1 = very common ... 4 = obscure
+//   lex/NN.txt  the shared word list, one file per word length. Each line is "<tier><word>" or "<tier><word>\t<flags>",
+//               best first. Tier 1-4 = English, very common ... obscure; 5-7 = rarer English, well-known names, foreign
+//               words and lesser names. Flags: e f s d = English/French/Spanish/German word, n = proper noun.
 //   phrases.txt one display string per line ("Ice cream", "Isle of Wight"), best-known first
 //
 // We always know the full setup up front (all the letters, usually the word lengths, and any locked
@@ -33,19 +35,48 @@ export function enumOf(display) {
   return out;
 }
 
-export function buildIndex(wordsText, phrasesText) {
-  const byLen = new Map(); // length -> [{w, t}]
-  const bySig = new Map(); // sorted letters -> [{w, t}]
-  for (const line of wordsText.split("\n")) {
+/** Longest word the app deals with (see MAX_LETTERS in core.js); there is one word-list file per length up to this. */
+export const MAX_WORD_LEN = 30;
+
+/** Adds one word-list file's text (any mix of lengths) to the index. Returns the index. */
+export function addWords(index, text) {
+  const lengths = new Set();
+  for (const line of text.split("\n")) {
     if (line.length < 2) continue;
-    const t = line.charCodeAt(0) - 48;
-    const w = line.slice(1);
-    const entry = { w, t };
-    (byLen.get(w.length) || byLen.set(w.length, []).get(w.length)).push(entry);
-    const sig = sortLetters(w);
-    (bySig.get(sig) || bySig.set(sig, []).get(sig)).push(entry);
+    const tab = line.indexOf("\t");
+    const w = tab === -1 ? line.slice(1) : line.slice(1, tab);
+    const entry = { w, t: line.charCodeAt(0) - 48, f: tab === -1 ? "" : line.slice(tab + 1), i: index.seq++ }; // i = rank in its file
+    (index.byLen.get(w.length) || index.byLen.set(w.length, []).get(w.length)).push(entry);
+    lengths.add(w.length);
   }
-  const phraseBySig = new Map(); // sorted letters -> [{text, letters, groups}]
+  for (const len of lengths) index.sigs.delete(len); // the letter-signature map for these lengths is out of date
+  return index;
+}
+
+/** Forgets the words of one length (the worker keeps only a few lengths in memory at once). */
+export function dropWords(index, len) {
+  index.byLen.delete(len);
+  index.sigs.delete(len);
+}
+
+/** sorted letters -> entries, for words of one length. Built the first time it's needed. */
+function sigMap(index, len) {
+  let m = index.sigs.get(len);
+  if (!m) {
+    m = new Map();
+    for (const e of index.byLen.get(len) || []) {
+      const sig = sortLetters(e.w);
+      (m.get(sig) || m.set(sig, []).get(sig)).push(e);
+    }
+    index.sigs.set(len, m);
+  }
+  return m;
+}
+
+export function buildIndex(wordsText, phrasesText) {
+  const index = { byLen: new Map(), sigs: new Map(), seq: 0, phraseBySig: new Map() };
+  addWords(index, wordsText || "");
+  const { phraseBySig } = index; // sorted letters -> [{text, letters, groups}]
   for (const text of phrasesText.split("\n")) {
     if (!text) continue;
     const letters = lettersOnly(text);
@@ -53,7 +84,25 @@ export function buildIndex(wordsText, phrasesText) {
     const sig = sortLetters(letters);
     (phraseBySig.get(sig) || phraseBySig.set(sig, []).get(sig)).push(p); // file order = best first
   }
-  return { byLen, bySig, phraseBySig };
+  return index;
+}
+
+/** Which word lengths solve() will look at for this query, so the caller can load just those files. */
+export function lengthsNeeded(query) {
+  const n = lettersOnly(query.letters).length;
+  const groups = query.groups && query.groups.reduce((a, b) => a + b, 0) === n ? query.groups : null;
+  const lens = new Set(!groups || groups.length === 1 ? [n] : groups);
+  return [...lens].filter((l) => l >= 1 && l <= MAX_WORD_LEN);
+}
+
+const LANG_NAME = { f: "French", s: "Spanish", d: "German" };
+/** The short label shown next to a word in the results: "", "rare", "name", "French" ... */
+export function describeWord({ tier, flags = "" }) {
+  const langs = [...flags].filter((c) => "efsd".includes(c));
+  const english = !flags || langs.includes("e");
+  if (english) return tier >= 3 ? "rare" : "";
+  if (!langs.length) return "name";
+  return langs.map((c) => LANG_NAME[c]).join(" / ");
 }
 
 const sameGroups = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]);
@@ -82,9 +131,9 @@ export function solve(index, query, { maxCombos = 150, maxPhrases = 100, maxWord
 
   // 2. single words
   if (!groups || groups.length === 1) {
-    const hits = (index.bySig.get(sig) || []).filter((e) => matchesLocks(e.w, locks));
-    hits.sort((a, b) => a.t - b.t || a.w.localeCompare(b.w));
-    out.words = hits.slice(0, maxWords).map((e) => ({ w: e.w, tier: e.t }));
+    const hits = (sigMap(index, n).get(sig) || []).filter((e) => matchesLocks(e.w, locks));
+    hits.sort((a, b) => a.t - b.t || a.i - b.i); // tier, then the order the word list gives (most common first)
+    out.words = hits.slice(0, maxWords).map((e) => ({ w: e.w, tier: e.t, flags: e.f }));
     if (hits.length > maxWords) out.truncated = true;
   }
 

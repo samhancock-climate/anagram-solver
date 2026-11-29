@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
-# Rebuilds public/data (word list + phrase list) from public sources. See tools/README.md.
+# Rebuilds public/data (shared word list + phrase list) from public sources. See tools/README.md.
 #   tools/refresh-data.sh [sample-days]      # default 3 days of Wikipedia pageviews from last month (more = smoother ranking)
 # Downloads ~700 MB per sample day, 2 at a time, streamed (only a ~20 MB summary per day is kept, in ~/.cache).
+# The first run also streams ~6 GB of Wiktionary data (tools/fetch-kaikki.sh); the trimmed copies are cached, so later
+# runs skip it. AW_REFETCH_WIKT=1 downloads them again.
 # Needs: curl, bzcat, node, unzip.
 set -euo pipefail
 
@@ -23,6 +25,19 @@ done
 echo "== places (GeoNames)"
 curl -sfL --max-time 180 https://download.geonames.org/export/dump/cities15000.zip -o "$WORK/cities15000.zip"
 unzip -oq "$WORK/cities15000.zip" cities15000.txt -d "$WORK"
+for f in admin1CodesASCII.txt admin2Codes.txt countryInfo.txt; do
+  curl -sfL --max-time 180 "https://download.geonames.org/export/dump/$f" -o "$WORK/$f"
+done
+
+echo "== Wiktionary words (English, French, Spanish, German via kaikki.org; trimmed copies are cached)"
+KAIKKI="${AW_KAIKKI:-$HOME/.cache/a-ragman-solver/kaikki}"
+AW_KAIKKI="$KAIKKI" "$ROOT/tools/fetch-kaikki.sh" ${AW_REFETCH_WIKT:+force}
+ln -sfn "$KAIKKI" "$WORK/kaikki"
+
+echo "== how common words are (FrequencyWords)"
+for l in en fr es de; do
+  curl -sfL --max-time 300 "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/$l/${l}_full.txt" -o "$WORK/freq-$l.txt"
+done
 
 echo "== Wiktionary titles"
 curl -sfL --max-time 600 https://dumps.wikimedia.org/enwiktionary/latest/enwiktionary-latest-all-titles-in-ns0.gz -o "$WORK/enwikt-titles.gz"

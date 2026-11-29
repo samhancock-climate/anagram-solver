@@ -237,6 +237,17 @@ for (let k = 0; k < 40; k++) { await sleep(250); cheatText = await ev(`document.
 const wordsShown = cheatText.split("\n").filter((l) => /^[A-Z]{5}( rare)?$/.test(l.trim()) && l.trim() !== "WORDS");
 check("locked letter constrains cheat results", wordsShown.length > 0 && wordsShown.every((w) => w[0] === firstLetter), firstLetter + ": " + wordsShown.join(","));
 await ev(`document.getElementById('closeCheatBtn').click()`);
+// the shared word list also brings in obscure words, names and French / Spanish / German words, labelled and ranked last
+await submit("arets"); await sleep(100); // a fresh puzzle (no locked letters) with the same letters as TEARS
+await ev(`document.getElementById('cheatBtn').click()`);
+for (let k = 0; k < 40; k++) { await sleep(250); cheatText = await ev(`document.getElementById('cheatBody').innerText`); if (!/Searching/.test(cheatText) && cheatText) break; }
+{
+  const rows = await ev(`[...document.querySelectorAll('#cheatBody .result')].map(b => b.innerText.replace(/\\s+/g, ' ').trim())`);
+  const at = (w) => rows.findIndex((r) => r.startsWith(w + " ") || r === w);
+  check("cheat: everyday words first, then rare, then foreign", at("TEARS") !== -1 && at("TEARS") < at("STARE") && at("STARE") > -1 && at("STARE") < at("RESAT") && at("RESAT") < at("ESTAR"), rows.slice(0, 12).join(" | "));
+  check("cheat: foreign and rare words are labelled", rows.some((r) => /^ESTAR Spanish$/.test(r)) && rows.some((r) => /^RESAT rare$/.test(r)), rows.slice(8, 16).join(" | "));
+}
+await ev(`document.getElementById('closeCheatBtn').click()`);
 await submit("tears"); await sleep(100);
 await submit("listen"); await sleep(100);
 

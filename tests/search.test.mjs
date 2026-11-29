@@ -13,7 +13,7 @@ const phrases = ["Ice cream","Marie Cecca"].join("\n");
 const idx = s.buildIndex(words, phrases);
 
 let r = s.solve(idx, { letters: "TEARS", groups: null, locks: [] });
-assert.deepEqual(r.words.map(w => w.w), ["tears", "aster", "stare", "tares", "serta"]); // tier, then alphabetical
+assert.deepEqual(r.words.map(w => w.w), ["tears", "stare", "aster", "tares", "serta"]); // tier, then the word list's own order
 r = s.solve(idx, { letters: "TEARS", groups: [5], locks: [{ pos: 0, ch: "s" }] });
 assert.deepEqual(r.words.map(w => w.w), ["stare", "serta"]);
 
@@ -33,6 +33,31 @@ r = s.solve(idx, { letters: "tacact", groups: [3, 3], locks: [] });
 assert.ok(!r.combos.some(x => x.text.includes("tac")));
 r = s.solve(idx, { letters: "tacact", groups: [3, 3], locks: [], includeRare: true });
 assert.ok(r.combos.some(x => x.text.includes("tac")));
+
+// word-list lines can carry flags; the index loads one length at a time and can forget a length again
+{
+  const lex = ["1tears", "5teras\tn", "6arest\tfs", "7taser\tsdn"].join("\n");
+  const one = s.buildIndex("", "");
+  s.addWords(one, lex);
+  const hits = s.solve(one, { letters: "tears", groups: null, locks: [] }).words;
+  assert.deepEqual(hits.map((h) => [h.w, h.tier, h.flags]), [["tears", 1, ""], ["teras", 5, "n"], ["arest", 6, "fs"], ["taser", 7, "sdn"]]);
+  s.dropWords(one, 5);
+  assert.deepEqual(s.solve(one, { letters: "tears", groups: null, locks: [] }).words, []);
+  s.addWords(one, "1stare");
+  assert.deepEqual(s.solve(one, { letters: "tears", groups: null, locks: [] }).words.map((h) => h.w), ["stare"]); // sig map rebuilt after a reload
+}
+assert.deepEqual(s.lengthsNeeded({ letters: "tears", groups: null }), [5]);
+assert.deepEqual(s.lengthsNeeded({ letters: "icecream", groups: [3, 5] }), [3, 5]);
+assert.deepEqual(s.lengthsNeeded({ letters: "aabbcc", groups: [2, 2, 2] }), [2]);
+assert.deepEqual(s.lengthsNeeded({ letters: "icecream", groups: [4, 5] }), [8]); // lengths that don't add up are ignored
+assert.deepEqual(s.lengthsNeeded({ letters: "tears", groups: [5] }), [5]);
+assert.equal(s.describeWord({ tier: 1, flags: "" }), "");
+assert.equal(s.describeWord({ tier: 3, flags: "" }), "rare");
+assert.equal(s.describeWord({ tier: 6, flags: "e" }), "rare");
+assert.equal(s.describeWord({ tier: 3, flags: "n" }), "name");
+assert.equal(s.describeWord({ tier: 6, flags: "s" }), "Spanish");
+assert.equal(s.describeWord({ tier: 6, flags: "fsn" }), "French / Spanish");
+assert.equal(s.describeWord({ tier: 1, flags: "efs" }), ""); // an everyday English word that also exists in French needs no label
 
 // fillAnswer
 const e = c.makeEntry("TEARS");

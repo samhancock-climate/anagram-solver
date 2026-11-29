@@ -5,7 +5,7 @@ An offline anagram helper for cryptic crosswords, built as a static PWA: no back
 - Letter wheel with answer boxes you can tap to choose where the next letter goes, on one line when they fit and wrapping by word when they would get small; locks, shuffle, place/return.
 - Word lengths like `3,5` or `3-3,5` (hyphens are shown).
 - History of every anagram you've tried, saved on your device.
-- **Cheat**: offline search for phrases/names, single words and word combinations that fit your letters, word lengths and locked letters.
+- **Cheat**: offline search for phrases/names, single words (including obscure words, well-known names, and French / Spanish / German words, labelled and ranked last) and word combinations that fit your letters, word lengths and locked letters.
 - Works fully offline once loaded (service worker); install it from Safari with Share -> Add to Home Screen.
 
 ## Layout
