@@ -1,6 +1,6 @@
 import {
-  MAX_LETTERS, sanitizeHistory, normalise, extractEnum, parseEnum, formatEnum, breakBefore, reshuffle, makeEntry,
-  placeTile, tapWheelTile, tapBox, toggleLock, clearUnlocked, placeAll, shuffleBoxes, fillAnswer, arrangement,
+  MAX_LETTERS, SEP_WIDTH, sanitizeHistory, normalise, extractEnum, parseEnum, formatEnum, layoutBoxes, reshuffle, makeEntry,
+  placeTile, tapWheelTile, nextFreeBox, tapBox, toggleLock, clearUnlocked, placeAll, shuffleBoxes, fillAnswer, arrangement,
 } from "./core.js";
 import { enumOf } from "./search.js";
 
@@ -25,6 +25,9 @@ const store = {
 // Saved data is untrusted (old, corrupted or hand-edited): validate it so a bad value can never stop the app starting.
 let history = sanitizeHistory(store.get(KEY_HIST, []), MAX_HISTORY);
 let cur = history.find((e) => e.id === store.get(KEY_CUR, null)) || history[0] || null;
+
+// The empty answer box the user has tapped to say "the next letter goes here" (null = none). Not saved.
+let selected = null;
 
 function save() {
   if (cur) {
@@ -78,30 +81,32 @@ function renderWheel() {
 function renderBoxes() {
   els.boxes.textContent = "";
   if (!cur) return;
-  const n = cur.letters.length;
-  const { groups, seps } = parseEnum(els.enum.value, n);
-  const breaks = breakBefore(groups, seps);
-  const GAP = n > 12 ? 2 : 4; // tighter spacing for long answers so tiles stay readable
-  const SEP_W = { " ": 20, "-": 14 }; // width of the word-gap / hyphen element between boxes
-  let extra = 0;
-  breaks.forEach((s) => { extra += SEP_W[s] + GAP; }); // each separator adds its width plus one more flex gap
-  const avail = els.boxes.parentElement.clientWidth;
-  const size = Math.max(10, Math.min(56, Math.floor((avail - GAP * (n - 1) - extra) / n)));
-  els.boxes.style.gap = GAP + "px";
+  // The chosen box only stays chosen while it is still free (it may have been filled by a drag, "Place all", etc.).
+  if (selected !== null && (cur.boxes[selected] !== null || cur.locks[selected])) selected = null;
+  const { groups, seps } = parseEnum(els.enum.value, cur.letters.length);
+  const { size, gap, lines } = layoutBoxes(groups, seps, els.boxes.parentElement.clientWidth);
+  els.boxes.style.setProperty("--gap", gap + "px");
   els.boxes.style.setProperty("--box", size + "px");
-  cur.boxes.forEach((id, i) => {
-    if (breaks.has(i)) {
-      const s = document.createElement("div");
-      s.className = "sep" + (breaks.get(i) === "-" ? " hyphen" : "");
-      s.style.width = SEP_W[breaks.get(i)] + "px";
-      s.setAttribute("aria-hidden", "true");
-      els.boxes.appendChild(s);
-    }
-    const b = document.createElement("div");
-    b.className = "box" + (id !== null ? " filled" : "") + (cur.locks[i] ? " locked" : "");
-    b.dataset.box = i;
-    b.textContent = id === null ? "" : cur.letters[id];
-    els.boxes.appendChild(b);
+  lines.forEach((line) => {
+    const row = document.createElement("div");
+    row.className = "boxline";
+    line.forEach((item) => {
+      if (typeof item !== "number") {
+        const s = document.createElement("div");
+        s.className = "sep" + (item === "-" ? " hyphen" : "");
+        s.style.width = SEP_WIDTH[item] + "px";
+        s.setAttribute("aria-hidden", "true");
+        row.appendChild(s);
+        return;
+      }
+      const id = cur.boxes[item];
+      const b = document.createElement("div");
+      b.className = "box" + (id !== null ? " filled" : "") + (cur.locks[item] ? " locked" : "") + (item === selected ? " selected" : "");
+      b.dataset.box = item;
+      b.textContent = id === null ? "" : cur.letters[id];
+      row.appendChild(b);
+    });
+    els.boxes.appendChild(row);
   });
 }
 
@@ -113,6 +118,7 @@ $("seedClear").addEventListener("click", () => { els.seed.value = ""; syncSeedCl
 
 function loadEntry(entry) {
   cur = entry;
+  selected = null;
   els.seed.value = cur ? cur.letters : "";
   syncSeedClear();
   els.enum.value = cur ? cur.enumStr : "";
@@ -178,8 +184,17 @@ function endGesture(ev, cancelled) {
     const target = boxAt(ev.clientX, ev.clientY);
     if (target) didChange = placeTile(cur, g.id, Number(target.dataset.box));
     else if (g.boxIdx >= 0 && els.wheel.contains(document.elementFromPoint(ev.clientX, ev.clientY))) didChange = tapBox(cur, g.boxIdx); // dragged back to wheel
-  } else if (!g.dragging && !g.handled && !cancelled && g.id !== null) {
-    didChange = g.boxIdx >= 0 ? tapBox(cur, g.boxIdx) : tapWheelTile(cur, g.id);
+  } else if (!g.dragging && !g.handled && !cancelled) {
+    if (g.boxIdx >= 0 && g.id === null) {
+      selected = selected === g.boxIdx ? null : g.boxIdx; // tap an empty box to choose it (again to un-choose)
+    } else if (g.boxIdx >= 0) {
+      didChange = tapBox(cur, g.boxIdx);
+    } else {
+      const placing = !cur.boxes.includes(g.id);
+      didChange = tapWheelTile(cur, g.id, selected ?? -1);
+      // Letter went into the chosen box: move the choice on to the next free one, ready for the next letter.
+      if (didChange && placing && selected !== null) { const next = nextFreeBox(cur, selected); selected = next === -1 ? null : next; }
+    }
   }
   if (didChange) changed(); else render();
 }

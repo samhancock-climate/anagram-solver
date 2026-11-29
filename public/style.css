@@ -81,9 +81,11 @@ h2 { font-size: 1.05rem; margin: 0; flex: 1; }
   border: 2px solid var(--accent); font-weight: 700; box-shadow: var(--shadow);
 }
 
-/* One line, always. Box size is set from JS so n letters fit the width. */
+/* Box size, gap and line breaks are worked out in JS (layoutBoxes): one line while the boxes stay a good size,
+   otherwise whole words wrap onto further lines. */
 .boxes-wrap { width: calc(100% + 12px); margin: 0 -6px; overflow: hidden; } /* use a little of the page gutter */
-.boxes { display: flex; flex-wrap: nowrap; justify-content: center; gap: 4px; padding: 6px 0; }
+.boxes { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 6px 0; }
+.boxline { display: flex; flex-wrap: nowrap; justify-content: center; gap: var(--gap, 4px); }
 .box {
   flex: 0 0 auto; width: var(--box, 44px); height: calc(var(--box, 44px) * 1.15);
   display: grid; place-items: center; border-radius: 8px; border: 2px solid var(--ring);
@@ -92,6 +94,7 @@ h2 { font-size: 1.05rem; margin: 0; flex: 1; }
 }
 .box.filled { border-color: var(--tile-border); }
 .box.locked { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--card)); }
+.box.selected { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--card)); box-shadow: inset 0 0 0 1px var(--accent); }
 .box.locked::after {
   content: ""; position: absolute; bottom: 3px; left: 25%; right: 25%; height: 3px;
   border-radius: 2px; background: var(--accent);

@@ -58,6 +58,74 @@ export function breakBefore(groups, seps = []) {
   return map;
 }
 
+/** Width in px of the word-gap / hyphen element that sits between answer boxes. */
+export const SEP_WIDTH = { " ": 20, "-": 14 };
+
+const BOX_MIN = 10; // never smaller than this
+const BOX_COMFY = 34; // below this on one line (roughly a 10+ letter phrase on an iPhone) we wrap instead
+const BOX_MAX_ONE_LINE = 56;
+const BOX_MAX_WRAPPED = 44; // wrapped answers stay a bit smaller so they don't push the page down
+
+/**
+ * Works out how to lay the answer boxes out in `avail` px.
+ * Everything stays on one line while the boxes would still be a comfortable size. Otherwise, if there is more than
+ * one word, words (never single words) wrap onto as few lines as possible. A hyphen stays at the end of its line;
+ * a word gap at a wrap point just disappears.
+ * Returns { size, gap, lines } where each line is a list of box indexes plus "-" / " " separator markers.
+ */
+export function layoutBoxes(groups, seps, avail) {
+  const n = groups.reduce((a, b) => a + b, 0);
+  const gap = n > 12 ? 2 : 4; // tighter spacing for long answers so tiles stay readable
+  const last = groups.length - 1;
+  const sepAfter = (g) => (seps[g] === "-" ? "-" : " ");
+  // Width of groups gs..ge on one line. A hyphen after ge is part of the line (it is never pushed to the next one).
+  const width = (gs, ge, size) => {
+    let boxes = 0;
+    for (let g = gs; g <= ge; g++) boxes += groups[g];
+    let seen = boxes; // boxes + separators on the line, for the flex gaps between them
+    let w = boxes * size;
+    for (let g = gs; g < ge; g++) { w += SEP_WIDTH[sepAfter(g)]; seen++; }
+    if (ge < last && sepAfter(ge) === "-") { w += SEP_WIDTH["-"]; seen++; }
+    return w + gap * (seen - 1);
+  };
+  // Greedy packing is optimal for fewest lines. null if some single word is too wide at this size.
+  const pack = (size) => {
+    const lines = [];
+    for (let gs = 0; gs <= last; ) {
+      if (width(gs, gs, size) > avail) return null;
+      let ge = gs;
+      while (ge < last && width(gs, ge + 1, size) <= avail) ge++;
+      lines.push([gs, ge]);
+      gs = ge + 1;
+    }
+    return lines;
+  };
+
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  const oneLine = clamp(Math.floor((avail - width(0, last, 0)) / n), BOX_MIN, BOX_MAX_ONE_LINE);
+  let size = oneLine;
+  let spans = [[0, last]];
+  if (last > 0 && oneLine < BOX_COMFY) {
+    const fewest = pack(BOX_COMFY); // the line count we can manage with comfortable boxes (null: a word is too long for that)
+    for (let s = fewest ? BOX_MAX_WRAPPED : BOX_COMFY - 1; s >= BOX_MIN; s--) {
+      const p = pack(s);
+      if (p && (!fewest || p.length === fewest.length)) { size = s; spans = p; break; }
+    }
+  }
+
+  let start = 0;
+  const starts = groups.map((g) => { const s = start; start += g; return s; });
+  const lines = spans.map(([gs, ge]) => {
+    const line = [];
+    for (let g = gs; g <= ge; g++) {
+      for (let k = 0; k < groups[g]; k++) line.push(starts[g] + k);
+      if (g < ge || (g < last && sepAfter(g) === "-")) line.push(sepAfter(g));
+    }
+    return line;
+  });
+  return { size, gap, lines };
+}
+
 export function shuffled(arr, rand = Math.random) {
   const a = arr.slice();
   for (let i = a.length - 1; i > 0; i--) {
@@ -144,8 +212,11 @@ export function placeTile(entry, id, to) {
   return true;
 }
 
-/** Tap on a wheel tile: remove it if placed, else drop it in the first free box. */
-export function tapWheelTile(entry, id) {
+/**
+ * Tap on a wheel tile: remove it if placed, else drop it in box `into` (the one the user picked), or if that
+ * isn't a free box, in the first free one.
+ */
+export function tapWheelTile(entry, id, into = -1) {
   const { boxes, locks } = entry;
   const from = boxes.indexOf(id);
   if (from !== -1) {
@@ -153,10 +224,21 @@ export function tapWheelTile(entry, id) {
     boxes[from] = null;
     return true;
   }
-  const free = boxes.findIndex((b, i) => b === null && !locks[i]);
+  const isFree = (i) => boxes[i] === null && !locks[i];
+  const free = into >= 0 && into < boxes.length && isFree(into) ? into : boxes.findIndex((b, i) => isFree(i));
   if (free === -1) return false;
   boxes[free] = id;
   return true;
+}
+
+/** The next free, unlocked box after `from`, wrapping round to the start. -1 if there isn't one. */
+export function nextFreeBox(entry, from = -1) {
+  const n = entry.boxes.length;
+  for (let k = 1; k <= n; k++) {
+    const i = (((from + k) % n) + n) % n;
+    if (entry.boxes[i] === null && !entry.locks[i]) return i;
+  }
+  return -1;
 }
 
 export function tapBox(entry, i) {

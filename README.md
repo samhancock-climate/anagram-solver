@@ -2,7 +2,7 @@
 
 An offline anagram helper for cryptic crosswords, built as a static PWA: no backend, no dependencies, no build step.
 
-- Letter wheel with answer boxes that always stay on one line; locks, shuffle, place/return.
+- Letter wheel with answer boxes you can tap to choose where the next letter goes, on one line when they fit and wrapping by word when they would get small; locks, shuffle, place/return.
 - Word lengths like `3,5` or `3-3,5` (hyphens are shown).
 - History of every anagram you've tried, saved on your device.
 - **Cheat**: offline search for phrases/names, single words and word combinations that fit your letters, word lengths and locked letters.

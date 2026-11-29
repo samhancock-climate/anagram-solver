@@ -115,6 +115,38 @@ check("centre arrow re-scrambles the wheel", wheelMoved);
 check("centre arrow leaves the boxes alone", (await boxText()) === o2, await boxText());
 check("Shuffle reorders the placed answer", moved && [...o1].sort().join("") === [...o2].sort().join(""), o1 + " -> " + o2);
 await shot("shot-tears");
+// tap an empty box, then a wheel letter: it lands in that box, and the choice moves on to the next free box
+await submit("brine"); await sleep(200);
+{
+  const letterAt = (i) => ev(`document.querySelector('.box[data-box="${i}"]').textContent`);
+  let [x, y] = await center('.box[data-box="2"]'); await tap(x, y);
+  check("tapping an empty box selects it", await ev(`document.querySelector('.box[data-box="2"]').classList.contains('selected')`));
+  [x, y] = await center('.box[data-box="2"]'); await tap(x, y);
+  check("tapping the selected box again un-selects it", !(await ev(`!!document.querySelector('.box.selected')`)));
+  [x, y] = await center('.box[data-box="2"]'); await tap(x, y);
+  const t0 = await ev(`(()=>{const t=document.querySelectorAll('.tile')[0];return {id:t.dataset.tile,ch:t.textContent}})()`);
+  [x, y] = await center('.tile[data-tile="' + t0.id + '"]'); await tap(x, y);
+  check("wheel letter goes into the selected box", (await letterAt(2)) === t0.ch && (await boxText())[0] === "_", await boxText());
+  check("selection moves on to the next free box", await ev(`document.querySelector('.box[data-box="3"]').classList.contains('selected')`));
+  // with box 3 selected, tap an already-placed tile: that still removes it (and leaves the choice alone)
+  [x, y] = await center('.tile[data-tile="' + t0.id + '"]'); await tap(x, y);
+  check("tapping a placed letter still removes it", (await letterAt(2)) === "" && await ev(`document.querySelector('.box[data-box="3"]').classList.contains('selected')`), await boxText());
+  // select the last box, fill it: no free box after it wraps to the first one
+  [x, y] = await center('.box[data-box="4"]'); await tap(x, y);
+  const t1 = await ev(`document.querySelectorAll('.tile:not(.used)')[0].dataset.tile`);
+  [x, y] = await center('.tile[data-tile="' + t1 + '"]'); await tap(x, y);
+  check("selection wraps to the first free box", await ev(`document.querySelector('.box[data-box="0"]').classList.contains('selected')`) && (await letterAt(4)) !== "", await boxText());
+  // dragging a tile onto the selected box fills it, which clears the selection
+  const t2 = await ev(`document.querySelectorAll('.tile:not(.used)')[0].dataset.tile`);
+  const [tx2, ty2] = await center('.tile[data-tile="' + t2 + '"]'); const [bx2, by2] = await center('.box[data-box="0"]'); await drag(tx2, ty2, bx2, by2);
+  check("filling the selected box any other way clears the selection", (await letterAt(0)) !== "" && !(await ev(`!!document.querySelector('.box.selected')`)), await boxText());
+  await ev(`document.getElementById('clearBtn').click()`); await sleep(50);
+  [x, y] = await center('.box[data-box="1"]'); await tap(x, y);
+  await ev(`document.getElementById('placeBtn').click()`); await sleep(50);
+  check("Place all clears the selection", !(await ev(`!!document.querySelector('.box.selected')`)));
+}
+await submit("tears"); await sleep(200); // back to the puzzle the later checks use
+
 
 // 2. enumeration
 await submit("ice cream (3,5)"); await sleep(200);
@@ -136,15 +168,20 @@ check("new seed doesn't inherit old word lengths", await (async () => { await su
 check("history drawer narrower", await (async () => { await ev(`document.getElementById('historyBtn').click()`); await sleep(100); const w = await ev(`document.getElementById('drawer').getBoundingClientRect().width`); await ev(`document.getElementById('closeHistoryBtn').click()`); return w <= 300.5; })());
 await submit("ice cream (3,5)"); await sleep(100);
 
-// 3. single line for long answers at several widths
+// 3. long multi-word answers wrap by word instead of shrinking, at several widths
 for (const w of [375, 320]) {
   await send("Emulation.setDeviceMetricsOverride", { width: w, height: 700, deviceScaleFactor: 2, mobile: true });
-  await submit("the quick brown foxes (3,5,6,3)"); await sleep(300);
-  const info = await ev(`(()=>{const r=[...document.querySelectorAll('.box')].map(b=>b.getBoundingClientRect());return {n:r.length,tops:new Set(r.map(x=>Math.round(x.top))).size,left:Math.min(...r.map(x=>x.left)),right:Math.max(...r.map(x=>x.right)),vw:innerWidth,hscroll:document.documentElement.scrollWidth>innerWidth}})()`);
+  await submit("the quick brown foxes (3,5,5,5)"); await sleep(300);
+  const info = await ev(`(()=>{const r=[...document.querySelectorAll('.box')].map(b=>b.getBoundingClientRect());return {n:r.length,tops:new Set(r.map(x=>Math.round(x.top))).size,size:Math.round(r[0].width),left:Math.min(...r.map(x=>x.left)),right:Math.max(...r.map(x=>x.right)),vw:innerWidth,hscroll:document.documentElement.scrollWidth>innerWidth}})()`);
   const vis = await ev(`(()=>{const w=document.querySelector('.boxes-wrap').getBoundingClientRect();return [...document.querySelectorAll('.box')].every(b=>{const r=b.getBoundingClientRect();return r.left>=w.left-0.5&&r.right<=w.right+0.5})})()`);
   check(`${w}px: no box clipped by its container`, vis);
-  check(`${w}px: ${info.n} boxes on one line, inside viewport`, info.tops === 1 && info.left >= 0 && info.right <= info.vw && !info.hscroll, JSON.stringify(info));
+  check(`${w}px: ${info.n} boxes wrap onto ${info.tops} lines, inside viewport, not tiny`, info.tops >= 2 && info.size >= 34 && info.left >= 0 && info.right <= info.vw && !info.hscroll, JSON.stringify(info));
+  check(`${w}px: words are never split across lines`, await ev(`(()=>{const rows=[...document.querySelectorAll('.boxline')].map(r=>r.querySelectorAll('.box').length);const lens=[3,5,5,5];let i=0,acc=0,ok=true;for(const n of rows){acc+=n;while(i<lens.length&&acc>=lens[i]){acc-=lens[i];i++}if(acc!==0)ok=false}return ok})()`));
 }
+await send("Emulation.setDeviceMetricsOverride", { width: 375, height: 700, deviceScaleFactor: 2, mobile: true });
+await submit("hot dog stand (3-3,5)"); await sleep(300);
+check("hyphenated answer wraps at the word gap: 3-3 stays together, gap dropped", await ev(`(()=>{const rows=[...document.querySelectorAll('.boxline')];return rows.length===2&&rows[0].querySelectorAll('.box').length===6&&rows[0].querySelectorAll('.sep.hyphen').length===1&&rows[1].querySelectorAll('.box').length===5&&rows[1].querySelectorAll('.sep').length===0})()`));
+await shot("shot-wrapped");
 await shot("shot-long");
 // mismatched enumeration
 await ev(`(()=>{const e=document.getElementById('enum');e.value='4,5';e.dispatchEvent(new Event('input'))})()`); await sleep(100);
