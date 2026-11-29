@@ -50,3 +50,38 @@ export function matchPattern(entries, pattern, { cats = null, limit = 100 } = {}
   }
   return { total, counts, items };
 }
+
+// ---------- the three filters: English, Proper nouns, Foreign words ----------
+export const KINDS = ["e", "n", "x"]; // x = foreign (French, Spanish, German)
+
+/** What to search for, as the word list's categories: English, proper nouns, and the three languages behind "foreign". */
+export function catsOf(kinds) {
+  return [...kinds].flatMap((k) => (k === "x" ? ["f", "s", "d"] : [k]));
+}
+
+/** Reads saved filters (including the older five-way form: e n f s d). Anything unusable means "all three on". */
+export function normaliseKinds(saved) {
+  const has = (...c) => Array.isArray(saved) && saved.some((k) => c.includes(k));
+  const out = KINDS.filter((k) => (k === "e" ? has("e") : k === "n" ? has("n") : has("x", "f", "s", "d")));
+  return out.length ? out : KINDS.slice();
+}
+
+// ---------- history of patterns ----------
+/** "ST·RE": a pattern as text, with · for the letters you didn't know. */
+export const patternText = (cells) => cells.map((c) => (c ? c.toUpperCase() : "·")).join("");
+
+/** Validates saved pattern history (it comes from localStorage, so it may be old or damaged). */
+export function sanitizePatternHistory(raw, max = 100) {
+  if (!Array.isArray(raw)) return [];
+  const seen = new Set();
+  const out = [];
+  for (const r of raw) {
+    if (!r || typeof r !== "object" || typeof r.id !== "string" || !r.id || r.id.length > 40 || seen.has(r.id)) continue;
+    if (!Number.isInteger(r.n) || r.n < 3 || r.n > 15) continue;
+    if (!Array.isArray(r.cells) || r.cells.length !== r.n || !r.cells.every((c) => typeof c === "string" && /^[a-z]?$/.test(c)) || !r.cells.some(Boolean)) continue;
+    seen.add(r.id);
+    out.push({ id: r.id, n: r.n, cells: r.cells.slice(), updatedAt: Number.isFinite(r.updatedAt) ? r.updatedAt : 0 });
+    if (out.length >= max) break;
+  }
+  return out;
+}

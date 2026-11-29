@@ -78,27 +78,54 @@ function shortForm(gloss, keepUpTo) {
   const m = /^[^,;:]+ of ([\p{L}'\-]+)$/u.exec(gloss);
   return m && gloss.length > keepUpTo && FORM_WORDS.test(gloss) ? `form of ${m[1]}` : gloss;
 }
-/** Keeps up to 2 English senses (3 in all) per word, but only one very short one per foreign language. */
+// Wiktionary gives an inflected word only as a pointer ("plural of frat"). For everyday words we also quote what the
+// base word means, so "frats" reads "plural of frat — Shortened form of fraternity" rather than just "plural of frat".
+const FORM_OF = /^([^,;:]+) of ([\p{L}'\-]+)\.?$/u;
+const FORM_HINT = /person|singular|plural|tense|participle|subjunctive|indicative|imperative|infinitive|gerund|feminine|masculine|neuter|inflection|genitive|dative|accusative|nominative|comparative|superlative|diminutive|conditional|preterite|present|past|future|\bform\b|spelling|alternative|obsolete|dated|archaic|variant/i;
+const isFormOf = (text) => { const m = FORM_OF.exec(text); return !!m && FORM_HINT.test(m[1]); };
+function withMeaning(def) {
+  const [letter, pos] = def;
+  const m = FORM_OF.exec(def.slice(2));
+  if (!m || !FORM_HINT.test(m[1])) return def;
+  const base = lex.get(keyOf(m[2]));
+  if (!base?.defs) return def;
+  const ok = base.defs.filter((x) => x[0] === letter && !isFormOf(x.slice(2)));
+  // The base word's sense with the same part of speech. A plural may borrow another non-verb sense, but a verb form
+  // must not borrow a noun's meaning ("lemons" as a verb is not "a yellowish citrus fruit").
+  const pick = ok.find((x) => x[1] === pos) || (pos === "v" ? null : ok.find((x) => x[1] !== "v"));
+  if (!pick || pick.slice(2).toLowerCase() === m[2].toLowerCase()) return def; // nothing to add ("plural of nova" + "nova")
+  const how = m[1].replace(/third-person singular simple present indicative/i, "3rd person singular present");
+  return letter + pos + clip(`${how} of ${m[2]} \u2014 ${pick.slice(2)}`, letter === "e" ? 130 : 80);
+}
+/**
+ * English entries are collected first (r.en) and chosen afterwards by finishEnglish(): one sense per part of speech, so a
+ * word that is both a noun and a verb gets both. Foreign words keep one very short sense per language.
+ */
 function addDefinition(r, lang, pos, gloss) {
   const letter = LANG_LETTER[lang];
   const p = POS_LETTER[pos] || "o";
   const glosses = gloss.split(" ; ").filter(Boolean).map((g) => shortForm(g, lang === "en" ? 60 : 32));
   if (!glosses.length) return;
+  if (lang === "en") { (r.en ||= []).push({ p, glosses }); return; }
   r.defs ||= [];
-  if (r.defs.length >= 3) return;
-  const mine = r.defs.filter((d) => d[0] === letter);
-  const dup = (t) => r.defs.some((d) => d.slice(2) === t);
-  if (lang === "en") {
-    if (mine.length >= 2) return;
-    const first = clip(glosses[0], mine.length ? 80 : 110);
-    if (!dup(first)) r.defs.push(letter + p + first);
-    if (!mine.length && glosses[1] && r.defs.length < 3 && pos !== "name") { // a second sense of the same part of speech
-      const second = clip(glosses[1], 80);
-      if (!dup(second)) r.defs.push(letter + p + second);
-    }
-  } else if (!mine.length) {
-    r.defs.push(letter + p + clip(glosses[0], 50));
+  if (r.defs.length < 3 && !r.defs.some((d) => d[0] === letter)) r.defs.push(letter + p + clip(glosses[0], 50));
+}
+/** Picks up to two English senses (3 senses in all, English first). */
+function finishEnglish(r) {
+  const es = r.en;
+  r.en = null;
+  const senses = [];
+  const seen = new Set();
+  for (const e of es) {
+    if (senses.length >= 2 || seen.has(e.p)) continue; // one sense per part of speech
+    seen.add(e.p);
+    senses.push("e" + e.p + clip(e.glosses[0], senses.length ? 80 : 110));
   }
+  if (senses.length === 1 && es[0].glosses[1] && es[0].p !== "p") { // only one part of speech: a second meaning of it
+    const second = "e" + es[0].p + clip(es[0].glosses[1], 80);
+    if (!senses.includes(second)) senses.push(second);
+  }
+  r.defs = [...senses, ...(r.defs || [])].slice(0, 3);
 }
 let wiktEntries = 0;
 for (const lang of ["en", "fr", "es", "de"]) {
@@ -120,6 +147,7 @@ for (const lang of ["en", "fr", "es", "de"]) {
     if (/(^|,)(Places|Towns|Villages|Municipalities|Boroughs|Districts)\b/i.test(cats)) r.bits |= PLACE;
   }
 }
+for (const r of lex.values()) if (r.en) finishEnglish(r);
 console.log("wiktionary entries used:", wiktEntries);
 
 // ---------- 3. word frequency (ranks the rare English and the foreign words) ----------
@@ -324,6 +352,7 @@ for (let len = 1; len <= MAX_LEN; len++) {
   const lines = arr.map((x) => {
     const r = lex.get(x.k);
     let defs = r.defs ? r.defs.slice() : [];
+    if (x.tier <= 5) defs = defs.map(withMeaning); // everyday inflected forms say what the base word means
     // Rare words (tiers 6-7) get one short sense per language: there are a million of them and they are looked at least.
     if (x.tier >= 6) defs = defs.filter((d, i) => defs.findIndex((e) => e[0] === d[0]) === i);
     // What a well-known name is: a Wikipedia type ("1997 film") if it's famous or Wiktionary has nothing, else where it is.

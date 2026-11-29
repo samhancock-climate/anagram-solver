@@ -54,7 +54,7 @@ assert.deepEqual(s.lengthsNeeded({ letters: "tears", groups: [5] }), [5]);
 assert.equal(s.describeWord({ tier: 1, flags: "" }), "");
 assert.equal(s.describeWord({ tier: 3, flags: "" }), "rare");
 assert.equal(s.describeWord({ tier: 6, flags: "e" }), "rare");
-assert.equal(s.describeWord({ tier: 3, flags: "n" }), "name");
+assert.equal(s.describeWord({ tier: 3, flags: "n" }), "proper noun");
 assert.equal(s.describeWord({ tier: 6, flags: "s" }), "Spanish");
 assert.equal(s.describeWord({ tier: 6, flags: "fsn" }), "French / Spanish");
 assert.equal(s.describeWord({ tier: 1, flags: "efs" }), ""); // an everyday English word that also exists in French needs no label
@@ -141,5 +141,27 @@ console.log("search ok");
   s.addWords(idx, "1the\n1and");
   assert.deepEqual(idx.byLen.get(3).map((e) => e.i), [0, 1]);
   assert.deepEqual(s.solve(idx, { letters: "the", groups: null, locks: [] }).words.map((x) => x.i), [0]);
+}
+// filters and history
+{
+  const p = await import("../public/pattern.js");
+  assert.deepEqual(p.catsOf(["e", "n", "x"]), ["e", "n", "f", "s", "d"]);
+  assert.deepEqual(p.catsOf(["x"]), ["f", "s", "d"]);
+  assert.deepEqual(p.catsOf(["n"]), ["n"]);
+  assert.deepEqual(p.normaliseKinds(["e", "n", "f", "s", "d"]), ["e", "n", "x"]); // saved by the earlier five-way filters
+  assert.deepEqual(p.normaliseKinds(["e", "s"]), ["e", "x"]);
+  assert.deepEqual(p.normaliseKinds(["n"]), ["n"]);
+  assert.deepEqual(p.normaliseKinds(["x", "e"]), ["e", "x"]);
+  assert.deepEqual(p.normaliseKinds(undefined), ["e", "n", "x"]);
+  assert.deepEqual(p.normaliseKinds([]), ["e", "n", "x"]);
+  assert.deepEqual(p.normaliseKinds(["zzz"]), ["e", "n", "x"]);
+  assert.equal(p.patternText(["s", "t", "", "r", "e"]), "ST·RE");
+  const good = { id: "a1", n: 5, cells: ["s", "t", "", "r", "e"], updatedAt: 5 };
+  const clean = p.sanitizePatternHistory([good, good, { ...good, id: "b" }, { ...good, id: "c", n: 9 }, { ...good, id: "d", cells: ["", "", "", "", ""] },
+    { ...good, id: "e", cells: ["S", "t", "", "r", "e"] }, { ...good, id: "f", n: 2, cells: ["a", "b"] }, null, 5, { id: 3 }, { ...good, id: "g", updatedAt: "x" }]);
+  assert.deepEqual(clean.map((e) => e.id), ["a1", "b", "g"]); // duplicates, wrong lengths, empty patterns and junk are dropped
+  assert.equal(clean[2].updatedAt, 0);
+  assert.deepEqual(p.sanitizePatternHistory("nope"), []);
+  assert.equal(p.sanitizePatternHistory(Array.from({ length: 10 }, (_, i) => ({ ...good, id: "x" + i })), 4).length, 4);
 }
 console.log("pattern ok");

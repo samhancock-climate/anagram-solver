@@ -3,32 +3,36 @@
 // chosen cell and moves on, Backspace steps back, arrow keys move around. The search itself runs in worker.js.
 import { layoutBoxes, normalise } from "./core.js";
 import { describeWord } from "./search.js";
+import { catsOf, normaliseKinds, patternText, sanitizePatternHistory } from "./pattern.js";
 import { fillDefinitions, toggleDefinition } from "./defs.js";
 
 const KEY = "aw.pattern.v1";
+const KEY_HIST = "aw.pattern.history.v1";
+const MAX_HISTORY = 100;
 const MIN_N = 3;
 const MAX_N = 15;
 const PAGE = 100; // results shown at a time
-const KINDS = [["e", "English"], ["n", "Names"], ["f", "French"], ["s", "Spanish"], ["d", "German"]];
+const CELL_HEIGHT = 52; // every cell is this tall whatever the length, so the page below never jumps
+const CELL_MAX_WIDTH = 46;
 const SENTINEL = "​"; // the hidden input always holds this, so deleting it (Backspace on a soft keyboard) is noticed
 const BLANKS = "?.*_-";
 
-/** store: {get, set}; ask(query) -> Promise<{result} | {error}> (the worker). Returns {show, hide, render}. */
+/** store: {get, set}; ask(query) -> Promise<{result} | {error}> (the worker). Returns {show, hide, render, history}. */
 export function initPatternTab({ store, ask }) {
   const $ = (id) => document.getElementById(id);
   const saved = store.get(KEY, null);
   let n = Number.isInteger(saved?.n) && saved.n >= MIN_N && saved.n <= MAX_N ? saved.n : 5;
   let cells = Array.from({ length: n }, (_, i) => (/^[a-z]$/.test(saved?.cells?.[i]) ? saved.cells[i] : ""));
-  const savedKinds = Array.isArray(saved?.kinds) ? saved.kinds.filter((k) => KINDS.some(([c]) => c === k)) : [];
-  const kinds = new Set(savedKinds.length ? savedKinds : KINDS.map(([c]) => c));
+  const kinds = new Set(normaliseKinds(saved?.kinds)); // e = English, n = proper nouns, x = foreign words
+  let history = sanitizePatternHistory(store.get(KEY_HIST, []), MAX_HISTORY);
+  let curId = history.some((e) => e.id === saved?.curId) ? saved.curId : null; // the history entry being worked on
   let sel = 0; // the cell the next letter goes into
   let limit = PAGE;
   let seq = 0;
   const inp = $("pInput");
-  const lenSel = $("pLenSel");
-  for (let k = MIN_N; k <= MAX_N; k++) lenSel.appendChild(new Option(String(k), String(k)));
+  const lenInp = $("pLenInput");
 
-  const persist = () => store.set(KEY, { n, cells, kinds: [...kinds] });
+  const persist = () => { store.set(KEY, { n, cells, kinds: [...kinds], curId }); store.set(KEY_HIST, history); };
   const visible = () => !$("tab-pattern").hidden;
 
   // ---------- drawing ----------
@@ -36,8 +40,11 @@ export function initPatternTab({ store, ask }) {
     const host = $("pCells");
     host.textContent = "";
     const { size, gap, lines } = layoutBoxes([n], [], host.parentElement.clientWidth);
+    const width = Math.min(size, CELL_MAX_WIDTH);
     host.style.setProperty("--gap", gap + "px");
-    host.style.setProperty("--box", size + "px");
+    host.style.setProperty("--box", width + "px");
+    host.style.setProperty("--cell-h", CELL_HEIGHT + "px");
+    host.style.setProperty("--cell-font", Math.round(Math.min(28, width * 0.75)) + "px");
     lines.forEach((line) => {
       const row = document.createElement("div");
       row.className = "boxline";
@@ -54,7 +61,7 @@ export function initPatternTab({ store, ask }) {
 
   function render() {
     if (!visible()) return; // sizes can only be measured while the tab is showing
-    lenSel.value = String(n);
+    if (document.activeElement !== lenInp) lenInp.value = String(n);
     $("pMinus").disabled = n <= MIN_N;
     $("pPlus").disabled = n >= MAX_N;
     document.querySelectorAll("#pFilters [data-kind]").forEach((b) => b.setAttribute("aria-pressed", String(kinds.has(b.dataset.kind))));
@@ -72,14 +79,14 @@ export function initPatternTab({ store, ask }) {
       const strong = document.createElement("strong");
       strong.textContent = total.toLocaleString();
       count.append(strong, total === 1 ? " word" : " words");
-      const parts = [["common", counts.common], ["names", counts.name], ["other", counts.other]].filter(([, c]) => c > 0);
-      if (parts.length > 1) count.append(" \u00b7 " + parts.map(([label, c]) => `${c.toLocaleString()} ${label}`).join(" \u00b7 "));
+      const parts = [["common", counts.common], ["proper nouns", counts.name], ["other", counts.other]].filter(([, c]) => c > 0);
+      if (parts.length > 1) count.append(" · " + parts.map(([label, c]) => `${c.toLocaleString()} ${label}`).join(" · "));
     }
     const wanted = [];
     items.forEach((it) => {
       const li = document.createElement("li");
       const row = document.createElement("div");
-      row.className = "result static" + (it.tier >= 3 ? " rare" : "");
+      row.className = "result static";
       const top = document.createElement("div");
       top.className = "rtop";
       const word = document.createElement("span");
@@ -116,14 +123,33 @@ export function initPatternTab({ store, ask }) {
       $("pHint").hidden = false;
       return;
     }
-    const res = await ask({ kind: "pattern", pattern: cells.slice(), cats: [...kinds], limit });
+    const res = await ask({ kind: "pattern", pattern: cells.slice(), cats: catsOf(kinds), limit });
     if (mine !== seq) return; // a newer search has been started since
     if (res.error) { $("pResults").textContent = ""; $("pMore").hidden = true; $("pCount").textContent = res.error; return; }
     drawResults(res.result, known);
   }
 
+  // ---------- history ----------
+  /** Keeps the history in step with what's on screen: one entry per puzzle, updated in place as you work on it. */
+  function record() {
+    const entry = history.find((e) => e.id === curId);
+    if (!cells.some(Boolean)) { // everything rubbed out: that puzzle's entry goes too
+      if (entry) history = history.filter((e) => e !== entry);
+      curId = null;
+      return;
+    }
+    const e = entry || { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), n, cells: [], updatedAt: 0 };
+    if (!entry) { history.unshift(e); curId = e.id; }
+    e.n = n;
+    e.cells = cells.slice();
+    e.updatedAt = Date.now();
+    const same = (x) => x.n === n && x.cells.join("") === cells.join("");
+    history = history.filter((x) => x === e || !same(x)).slice(0, MAX_HISTORY); // the same pattern twice is one entry
+  }
+
   function changed({ resetLimit = true } = {}) {
     if (resetLimit) limit = PAGE;
+    record();
     persist();
     render();
     search();
@@ -192,10 +218,23 @@ export function initPatternTab({ store, ask }) {
     sel = Math.min(sel, n - 1);
     changed();
   }
-  lenSel.addEventListener("change", () => setLength(Number(lenSel.value)));
+  // The number between - and + can be typed into: a valid number applies at once, anything else is tidied when you leave it.
+  lenInp.addEventListener("focus", () => lenInp.select());
+  lenInp.addEventListener("input", () => {
+    lenInp.value = lenInp.value.replace(/\D/g, "").slice(0, 2);
+    const v = Number(lenInp.value);
+    if (lenInp.value && v >= MIN_N && v <= MAX_N) setLength(v);
+  });
+  lenInp.addEventListener("blur", () => {
+    const v = Number(lenInp.value);
+    if (lenInp.value) setLength(v); // clamps to 3-15
+    lenInp.value = String(n);
+    render();
+  });
+  lenInp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); lenInp.blur(); } });
   $("pMinus").addEventListener("click", () => setLength(n - 1));
   $("pPlus").addEventListener("click", () => setLength(n + 1));
-  $("pClear").addEventListener("click", () => { cells = cells.map(() => ""); sel = 0; changed(); });
+  $("pClear").addEventListener("click", () => { curId = null; cells = cells.map(() => ""); sel = 0; changed(); }); // what was there stays in the history
   $("pFilters").addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-kind]");
     if (!b) return;
@@ -208,6 +247,18 @@ export function initPatternTab({ store, ask }) {
   return {
     render,
     show() { render(); search(); },
-    hide() { inp.blur(); },
+    hide() { inp.blur(); lenInp.blur(); },
+    /** For the History drawer. */
+    history: {
+      list: () => history.slice().sort((a, b) => b.updatedAt - a.updatedAt).map((e) => ({ id: e.id, text: patternText(e.cells), n: e.n, current: e.id === curId })),
+      load(id) {
+        const e = history.find((x) => x.id === id);
+        if (!e) return;
+        n = e.n; cells = e.cells.slice(); curId = e.id; sel = Math.min(sel, n - 1);
+        changed();
+      },
+      remove(id) { history = history.filter((e) => e.id !== id); if (curId === id) curId = null; persist(); },
+      clear() { history = []; curId = null; persist(); },
+    },
   };
 }

@@ -34,7 +34,11 @@ for await (const line of rl) {
   const cats = new Set();
   for (const s of e.senses || []) {
     if ((s.tags || []).includes("misspelling")) continue;
-    const g = (s.glosses || []).filter(Boolean).at(-1);
+    let g = (s.glosses || []).filter(Boolean).at(-1);
+    // Wiktionary names the base word of an inflected form in a separate field ("form_of"); the gloss alone can be just
+    // "first-person plural present indicative". Say which word it is a form of.
+    const base = s.form_of?.[0]?.word || s.alt_of?.[0]?.word;
+    if (g && base && !g.toLowerCase().includes(base.toLowerCase())) g = `${g} of ${base}`;
     if (g && glosses.length < MAX_SENSES && !glosses.includes(g)) glosses.push(tidy(g));
     if (e.pos === "name") for (const c of s.categories || []) { const name = typeof c === "string" ? c : c.name; if (name && KEEP_CAT.test(name)) cats.add(name.replace(/^en:/, "")); }
   }

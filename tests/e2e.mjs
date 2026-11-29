@@ -102,7 +102,7 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   check("tabs: Anagram is selected and shown by default", (await shown("tab-anagram")) && !(await shown("tab-pattern")) && (await selected("anagram")) && !(await selected("pattern")));
   let [x, y] = await center("#tabBtn-pattern"); await tap(x, y);
   check("tabs: tapping Pattern shows it and hides the wheel", (await shown("tab-pattern")) && !(await shown("tab-anagram")) && (await selected("pattern")));
-  check("tabs: History button belongs to the anagram tab", await ev(`document.getElementById('historyBtn').hidden`));
+  check("tabs: History button is on the Pattern tab too", !(await ev(`document.getElementById('historyBtn').hidden`)));
   check("tabs: the choice is remembered", (await ev(`localStorage.getItem('aw.tab')`)) === '"pattern"');
   await ev(`window.dispatchEvent(new Event('resize'))`); await sleep(100); // resizing while hidden must not break anything
   await ev(`document.getElementById('tabBtn-pattern').focus()`);
@@ -113,7 +113,7 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
 }
 { // Pattern tab: length stepper, cells, native-keyboard typing, live results, filters
   const key = async (k) => { // one key press, as the keyboard would send it
-    const named = { Backspace: [8, "Backspace"], ArrowLeft: [37, "ArrowLeft"], ArrowRight: [39, "ArrowRight"] }[k];
+    const named = { Backspace: [8, "Backspace"], Enter: [13, "Enter"], ArrowLeft: [37, "ArrowLeft"], ArrowRight: [39, "ArrowRight"] }[k];
     const code = named ? named[1] : /^[a-z]$/i.test(k) ? "Key" + k.toUpperCase() : k === " " ? "Space" : "Slash";
     const vk = named ? named[0] : k.length === 1 ? k.toUpperCase().charCodeAt(0) : 0;
     await send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code, windowsVirtualKeyCode: vk, ...(named ? {} : { text: k }) });
@@ -130,7 +130,7 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
 
   await ev(`localStorage.removeItem('aw.pattern.v1')`);
   let [x, y] = await center("#tabBtn-pattern"); await tap(x, y); await sleep(200);
-  check("pattern: starts with 5 empty cells and a hint", (await cellText()) === "_____" && (await ev(`document.getElementById('pLenSel').value`)) === "5" && !(await ev(`document.getElementById('pHint').hidden`)));
+  check("pattern: starts with 5 empty cells and a hint", (await cellText()) === "_____" && (await ev(`document.getElementById('pLenInput').value`)) === "5" && !(await ev(`document.getElementById('pHint').hidden`)));
   await tapCell(0);
   check("pattern: tapping a cell selects it and focuses the keyboard input", (await selectedCell()) === "0" && (await ev(`document.activeElement.id`)) === "pInput");
   await typeText("st?re");
@@ -151,6 +151,16 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
     await ev(`document.querySelectorAll('#pResults .result')[${idx}].click()`); await sleep(100);
     return before === 1 && (await ev(`document.querySelectorAll('#pResults .def')[${idx}].classList.contains('open')`)) && (await shown()) > 1;
   })());
+  check("pattern: more meanings sit behind a clear '+N more meanings' button", await (async () => {
+    const idx = await ev(`[...document.querySelectorAll('#pResults .def')].findIndex(d => !d.hidden && d.classList.contains('multi'))`);
+    if (idx < 0) return false;
+    const q = (e) => `document.querySelectorAll('#pResults .def')[${idx}]${e}`;
+    if (await ev(q(".classList.contains('open')"))) await ev(`document.querySelectorAll('#pResults .result')[${idx}].click()`);
+    const closed = await ev(q(".querySelector('.more').textContent"));
+    await ev(q(".querySelector('.more').click()")); await sleep(100);
+    const open = await ev(q(".querySelector('.more').textContent"));
+    return /^\+\d+ more meanings? \u25BE$/.test(closed) && /^Show fewer/.test(open) && (await ev(q(".classList.contains('open')")));
+  })());
   await key("Backspace");
   check("pattern: Backspace clears the letter", (await cellText()) === "ST_R_", await cellText());
   await key("Backspace");
@@ -161,10 +171,26 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   check("pattern: ... both ways", (await selectedCell()) === "2");
   // stepper
   await ev(`document.getElementById('pPlus').click()`); await sleep(150);
-  check("pattern: + adds a cell and keeps the letters", (await cellText()) === "ST____" && (await ev(`document.getElementById('pLenSel').value`)) === "6", await cellText());
-  await ev(`(()=>{const s=document.getElementById('pLenSel');s.value='9';s.dispatchEvent(new Event('change',{bubbles:true}))})()`); await sleep(150);
-  check("pattern: the dropdown sets the length too", (await cellText()) === "ST_______" && (await ev(`document.getElementById('pLenSel').value`)) === "9", await cellText());
-  check("pattern: the dropdown offers 3 to 15", await ev(`[...document.getElementById('pLenSel').options].map(o => o.value).join(',') === '3,4,5,6,7,8,9,10,11,12,13,14,15'`));
+  check("pattern: + adds a cell and keeps the letters", (await cellText()) === "ST____" && (await ev(`document.getElementById('pLenInput').value`)) === "6", await cellText());
+  { // the number can be typed into
+    const [lx, ly] = await center("#pLenInput"); await tap(lx, ly); await sleep(80);
+    await key("9"); await sleep(150);
+    check("pattern: the length can be typed into", (await cellText()) === "ST_______" && (await ev(`document.getElementById('pLenInput').value`)) === "9" && (await ev(`document.activeElement.id`)) === "pLenInput", await cellText());
+    await key("2"); await key("0"); await key("Enter"); await sleep(150);
+    check("pattern: a number that's too big is tidied to 15 when you finish", (await cellText()).length === 15 && (await ev(`document.getElementById('pLenInput').value`)) === "15", await cellText());
+    await tap(lx, ly); await key("Backspace"); await sleep(100);
+    await key("Enter"); await sleep(150);
+    check("pattern: leaving it empty puts the number back", (await ev(`document.getElementById('pLenInput').value`)) === "15" && (await cellText()).length === 15);
+    await ev(`(()=>{const e=document.getElementById('pLenInput');e.focus();e.value='9';e.dispatchEvent(new Event('input',{bubbles:true}));e.blur()})()`); await sleep(150);
+    check("pattern: and typing 9 gives 9 cells", (await cellText()) === "ST_______", await cellText());
+    // a fixed depth: the cells (and everything below them) stay put whatever the length
+    const geom = () => ev(`(()=>{const c=document.querySelector('#pCells .cell').getBoundingClientRect();return [Math.round(c.height), Math.round(document.getElementById('pCells').getBoundingClientRect().height), Math.round(document.getElementById('pFilters').getBoundingClientRect().top)]})()`);
+    const g9 = await geom();
+    for (const m of [3, 15, 4]) { await ev(`(()=>{const e=document.getElementById('pLenInput');e.focus();e.value='${m}';e.dispatchEvent(new Event('input',{bubbles:true}));e.blur()})()`); await sleep(120); }
+    const g4 = await geom();
+    check("pattern: cells keep the same depth whatever the length (nothing below jumps)", JSON.stringify(g9) === JSON.stringify(g4) && g4[0] === 52, JSON.stringify([g9, g4]));
+    await ev(`(()=>{const e=document.getElementById('pLenInput');e.focus();e.value='9';e.dispatchEvent(new Event('input',{bubbles:true}));e.blur()})()`); await sleep(120);
+  }
   for (let k = 0; k < 6; k++) await ev(`document.getElementById('pMinus').click()`);
   await sleep(150);
   check("pattern: stops at 3 letters", (await cellText()) === "ST_" && await ev(`document.getElementById('pMinus').disabled`), await cellText());
@@ -183,23 +209,71 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   await tapCell(0); await typeText("perro");
   w = await words();
   check("pattern: a Spanish word is found and labelled", w[0] === "PERRO" && (await ev(`document.querySelector('#pResults small').textContent`)) === "Spanish", w.join(","));
+  check("pattern: rare and foreign results are not greyed out", (await ev(`getComputedStyle(document.querySelector('#pResults .result')).opacity`)) === "1");
   { let ok = false; for (let k = 0; k < 40 && !ok; k++) { await sleep(150); ok = await ev(`!document.querySelector('#pResults .def').hidden`); }
     const t = await ev(`document.querySelector('#pResults .def').textContent`);
     check("pattern: a Spanish word's definition says what it is", ok && /Spanish/i.test(t) && /dog/i.test(t), t); }
-  await chip("s");
-  check("pattern: hiding Spanish hides it", /No words fit/.test(await countText()) && (await words()).length === 0, await countText());
-  await chip("s");
+  await chip("x");
+  check("pattern: hiding Foreign words hides it", /No words fit/.test(await countText()) && (await words()).length === 0, await countText());
+  await chip("x");
   check("pattern: ... and turning it back on brings it back", (await words())[0] === "PERRO");
   await ev(`document.getElementById('pPlus').click()`); await sleep(100);
   await ev(`document.getElementById('pClear').click()`); await sleep(100);
   await tapCell(0); await typeText("thames");
   w = await words();
-  check("pattern: a river is found as a name", w.includes("THAMES") && (await ev(`[...document.querySelectorAll('#pResults .result')].find(r => r.textContent.startsWith('THAMES')).querySelector('small')?.textContent`)) === "name", w.join(","));
+  check("pattern: a river is found as a proper noun", w.includes("THAMES") && (await ev(`[...document.querySelectorAll('#pResults .result')].find(r => r.textContent.startsWith('THAMES')).querySelector('small')?.textContent`)) === "proper noun", w.join(","));
   await chip("n");
   check("pattern: hiding names hides it", !(await words()).includes("THAMES"));
   await chip("n");
-  check("pattern: the last filter can't be switched off", await (async () => { for (const k of ["e", "n", "f", "s"]) await chip(k); await chip("d"); const on = await ev(`document.querySelectorAll('#pFilters [aria-pressed="true"]').length`); for (const k of ["e", "n", "f", "s"]) await chip(k); return on === 1; })());
-  check("pattern: the choice is saved", await ev(`(()=>{const s=JSON.parse(localStorage.getItem('aw.pattern.v1'));return s.n===6&&s.cells.join('')==='thames'&&s.kinds.length===5})()`));
+  check("pattern: the last filter can't be switched off", await (async () => { for (const k of ["e", "n"]) await chip(k); await chip("x"); const on = await ev(`document.querySelectorAll('#pFilters [aria-pressed="true"]').length`); for (const k of ["e", "n"]) await chip(k); return on === 1; })());
+  check("pattern: the choice is saved", await ev(`(()=>{const s=JSON.parse(localStorage.getItem('aw.pattern.v1'));return s.n===6&&s.cells.join('')==='thames'&&s.kinds.length===3})()`));
+  { // history of patterns, on this tab's own list
+    await ev(`window.confirm = () => true`);
+    const setLen = async (m) => { await ev(`(()=>{const e=document.getElementById('pLenInput');e.focus();e.value='${m}';e.dispatchEvent(new Event('input',{bubbles:true}));e.blur()})()`); await sleep(120); };
+    const histItems = () => ev(`[...document.querySelectorAll('#historyList .history-letters')].map(e => e.textContent)`);
+    await ev(`document.getElementById('pClear').click()`); await sleep(100);
+    await setLen(4);
+    await tapCell(0); await typeText("ca");
+    await ev(`document.getElementById('pClear').click()`); await sleep(100);
+    await tapCell(0); await typeText("dog");
+    await ev(`document.getElementById('historyBtn').click()`); await sleep(150);
+    let it = await histItems();
+    check("pattern history: patterns you worked on are listed, newest first", it[0] === "DOG\u00b7" && it.includes("CA\u00b7\u00b7") && it.includes("THAMES"), it.join(","));
+    check("pattern history: the drawer shows the pattern tab's history, not the wheel's", !it.includes("TEARS") && !(await ev(`document.getElementById('drawer').hidden`)));
+    await ev(`[...document.querySelectorAll('#historyList .history-main')].find(b => b.textContent.startsWith('CA')).click()`); await sleep(250);
+    check("pattern history: tapping one loads it", (await cellText()) === "CA__" && (await ev(`document.getElementById('pLenInput').value`)) === "4" && await ev(`document.getElementById('drawer').hidden`), await cellText());
+    await tapCell(2); await typeText("t");
+    await ev(`document.getElementById('historyBtn').click()`); await sleep(150);
+    it = await histItems();
+    check("pattern history: carrying on with an entry updates it (no duplicate)", it.includes("CAT\u00b7") && !it.includes("CA\u00b7\u00b7") && it.length === new Set(it).size, it.join(","));
+    const before = it.length;
+    await ev(`document.querySelector('#historyList .history-del').click()`); await sleep(100);
+    check("pattern history: an entry can be deleted", (await histItems()).length === before - 1);
+    await ev(`document.getElementById('clearHistoryBtn').click()`); await sleep(100);
+    check("pattern history: Clear all empties it", (await histItems()).length === 0 && !(await ev(`document.getElementById('historyEmpty').hidden`)));
+    await ev(`document.getElementById('closeHistoryBtn').click()`);
+    [x, y] = await center("#tabBtn-anagram"); await tap(x, y); await sleep(200);
+    await ev(`document.getElementById('historyBtn').click()`); await sleep(150);
+    check("history: the wheel's history is separate and untouched", (await histItems()).includes("TEARS") || (await histItems()).length > 0, (await histItems()).join(","));
+    await ev(`document.getElementById('closeHistoryBtn').click()`);
+    [x, y] = await center("#tabBtn-pattern"); await tap(x, y); await sleep(200);
+    await ev(`delete window.confirm`);
+  }
+  { // settings: size of results
+    await ev(`document.getElementById('settingsBtn').click()`); await sleep(100);
+    check("settings: the drawer opens", !(await ev(`document.getElementById('settings').hidden`)));
+    const fs = () => ev(`parseFloat(getComputedStyle(document.querySelector('#settings .sample .word')).fontSize)`);
+    const normal = await fs();
+    await ev(`document.querySelector('#settings [data-size="1"]').click()`); await sleep(100);
+    const large = await fs();
+    await ev(`document.querySelector('#settings [data-size="2"]').click()`); await sleep(100);
+    const xl = await fs();
+    check("settings: Large and Extra large make results bigger", large > normal * 1.15 && xl > large * 1.1, [normal, large, xl].join(" < "));
+    check("settings: the choice is saved", (await ev(`JSON.parse(localStorage.getItem('aw.settings.v1')).size`)) === 2 && (await ev(`document.querySelector('#settings [data-size="2"]').getAttribute('aria-checked')`)) === "true");
+    await ev(`document.querySelector('#settings [data-size="0"]').click()`);
+    await ev(`document.getElementById('closeSettingsBtn').click()`); await sleep(100);
+    check("settings: the drawer closes", await ev(`document.getElementById('settings').hidden`));
+  }
   // a physical keyboard with nothing focused
   await ev(`document.getElementById('pClear').click()`); await sleep(100);
   await ev(`document.activeElement.blur()`);

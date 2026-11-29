@@ -20,6 +20,7 @@
       <h1>Xword helper</h1>
       <div class="top-actions">
         <button id="historyBtn" class="icon-btn" aria-label="History" title="History">&#x23F2;&#xFE0E;</button>
+        <button id="settingsBtn" class="icon-btn" aria-label="Settings" title="Settings">&#x2699;&#xFE0E;</button>
         <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode" title="Light / dark">&#x25D0;</button>
       </div>
     </header>
@@ -69,7 +70,7 @@
       <div class="len-row">
         <span class="len-label">Letters</span>
         <button id="pMinus" class="icon-btn sm" type="button" aria-label="Fewer letters">&minus;</button>
-        <select id="pLenSel" class="len-select" aria-label="Number of letters"></select>
+        <input id="pLenInput" class="len-input" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="2" autocomplete="off" aria-label="Number of letters (3 to 15)" />
         <button id="pPlus" class="icon-btn sm" type="button" aria-label="More letters">+</button>
         <button id="pClear" class="pill small" type="button">Clear</button>
       </div>
@@ -80,10 +81,8 @@
       </section>
       <div id="pFilters" class="chips" role="group" aria-label="Kinds of word to show">
         <button type="button" class="chip" data-kind="e" aria-pressed="true">English</button>
-        <button type="button" class="chip" data-kind="n" aria-pressed="true">Names</button>
-        <button type="button" class="chip" data-kind="f" aria-pressed="true">French</button>
-        <button type="button" class="chip" data-kind="s" aria-pressed="true">Spanish</button>
-        <button type="button" class="chip" data-kind="d" aria-pressed="true">German</button>
+        <button type="button" class="chip" data-kind="n" aria-pressed="true">Proper nouns</button>
+        <button type="button" class="chip" data-kind="x" aria-pressed="true">Foreign words</button>
       </div>
       <p id="pHint" class="hint">Tap a box and type the letters you know. Space or ? skips a letter. Words that fit appear here, most common first.</p>
       <div id="pCount" class="count-line" aria-live="polite"></div>
@@ -124,6 +123,22 @@
       <p>Obscure words, French, Spanish and German words, and definitions: English Wiktionary (CC BY-SA 4.0) via kaikki.org / wiktextract. How common a word is: FrequencyWords by Hermit Dave (CC BY-SA 4.0).</p>
       <p>Phrases and names: Wikipedia article titles ranked by page views (Wikimedia, CC BY-SA 4.0), Wiktionary entry titles (CC BY-SA 4.0), and GeoNames cities, countries, states and counties (CC BY 4.0, https://www.geonames.org).</p>
     </details>
+  </aside>
+  <aside id="settings" class="drawer" hidden>
+    <div class="drawer-head">
+      <h2>Settings</h2>
+      <button id="closeSettingsBtn" class="icon-btn" aria-label="Close settings">&times;</button>
+    </div>
+    <div class="setting" role="radiogroup" aria-labelledby="sizeLabel">
+      <div id="sizeLabel" class="setting-label">Size of results</div>
+      <div class="seg">
+        <button type="button" class="seg-btn" role="radio" data-size="0" aria-checked="true">Normal</button>
+        <button type="button" class="seg-btn" role="radio" data-size="1" aria-checked="false">Large</button>
+        <button type="button" class="seg-btn" role="radio" data-size="2" aria-checked="false">Extra large</button>
+      </div>
+      <ul class="results sample"><li><div class="result static"><div class="rtop"><span class="word"><span class="known">S</span>TARE</span><small>sample</small></div>
+        <div class="def"><div class="sense"><i class="tag">verb</i>To look steadily and intently at something.</div></div></div></li></ul>
+    </div>
   </aside>
   <div id="scrim" class="scrim" hidden></div>
 

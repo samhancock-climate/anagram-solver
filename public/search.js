@@ -116,12 +116,12 @@ export function lengthsNeeded(query) {
 }
 
 const LANG_NAME = { f: "French", s: "Spanish", d: "German" };
-/** The short label shown next to a word in the results: "", "rare", "name", "French" ... */
+/** The short label shown next to a word in the results: "", "rare", "proper noun", "French" ... */
 export function describeWord({ tier, flags = "" }) {
   const langs = [...flags].filter((c) => "efsd".includes(c));
   const english = !flags || langs.includes("e");
   if (english) return tier >= 3 ? "rare" : "";
-  if (!langs.length) return "name";
+  if (!langs.length) return "proper noun";
   return langs.map((c) => LANG_NAME[c]).join(" / ");
 }
 

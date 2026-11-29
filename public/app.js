@@ -11,6 +11,7 @@ const KEY_HIST = "aw.history.v1";
 const KEY_CUR = "aw.current.v1";
 const KEY_THEME = "aw.theme";
 const KEY_TAB = "aw.tab";
+const KEY_SETTINGS = "aw.settings.v1";
 const MAX_HISTORY = 200;
 
 const $ = (id) => document.getElementById(id);
@@ -289,6 +290,7 @@ applyTheme(store.get(KEY_THEME, "dark") === "light" ? "light" : "dark"); // dark
 // ---------- tabs ----------
 const TABS = ["anagram", "pattern"];
 const pattern = initPatternTab({ store, ask });
+let activeTab = "anagram";
 function showTab(name, { focus = false } = {}) {
   const tab = TABS.includes(name) ? name : "anagram";
   document.querySelectorAll("[data-tab]").forEach((b) => {
@@ -298,7 +300,7 @@ function showTab(name, { focus = false } = {}) {
     if (on && focus) b.focus();
   });
   TABS.forEach((t) => { $("tab-" + t).hidden = t !== tab; });
-  $("historyBtn").hidden = tab !== "anagram"; // history belongs to the anagram tab
+  activeTab = tab; // the History drawer shows this tab's history
   openDrawer(false);
   store.set(KEY_TAB, tab);
   if (tab === "pattern") pattern.show(); else pattern.hide();
@@ -317,6 +319,7 @@ document.querySelector(".tabs").addEventListener("keydown", (ev) => { // arrow k
 function openDrawer(open, which = els.drawer) {
   els.drawer.hidden = true;
   $("cheat").hidden = true;
+  $("settings").hidden = true;
   els.scrim.hidden = !open;
   if (open) which.hidden = false;
 }
@@ -324,13 +327,22 @@ $("historyBtn").addEventListener("click", () => { renderHistory(); openDrawer(tr
 $("closeHistoryBtn").addEventListener("click", () => openDrawer(false));
 els.scrim.addEventListener("click", () => openDrawer(false));
 $("clearHistoryBtn").addEventListener("click", () => {
+  if (activeTab === "pattern") {
+    if (!pattern.history.list().length || !confirm("Delete all pattern history?")) return;
+    pattern.history.clear();
+    renderHistory();
+    return;
+  }
   if (!history.length || !confirm("Delete all history?")) return;
   history = [];
   store.set(KEY_CUR, null);
   loadEntry(null);
 });
 
+/** The History drawer lists the history of whichever tab is showing. */
 function renderHistory() {
+  if (activeTab === "pattern") return renderPatternHistory();
+  els.empty.textContent = "No history yet. Enter some letters.";
   els.list.textContent = "";
   const sorted = history.slice().sort((a, b) => b.updatedAt - a.updatedAt);
   els.empty.hidden = sorted.length > 0;
@@ -355,6 +367,48 @@ function renderHistory() {
     els.list.appendChild(li);
   });
 }
+
+function renderPatternHistory() {
+  els.list.textContent = "";
+  const items = pattern.history.list();
+  els.empty.textContent = "No history yet. Type some letters on the Pattern tab.";
+  els.empty.hidden = items.length > 0;
+  items.forEach((e) => {
+    const li = document.createElement("li");
+    li.className = "history-item" + (e.current ? " current" : "");
+    const main = document.createElement("button");
+    main.className = "history-main";
+    main.innerHTML = '<div class="history-letters"></div><div class="history-arr"></div>';
+    main.firstChild.textContent = e.text;
+    main.lastChild.textContent = e.n + " letters";
+    main.addEventListener("click", () => { pattern.history.load(e.id); openDrawer(false); });
+    const del = document.createElement("button");
+    del.className = "history-del";
+    del.setAttribute("aria-label", "Delete " + e.text);
+    del.textContent = "×";
+    del.addEventListener("click", () => { pattern.history.remove(e.id); renderHistory(); });
+    li.append(main, del);
+    els.list.appendChild(li);
+  });
+}
+
+// ---------- settings ----------
+const RESULT_SCALE = [1, 1.25, 1.5]; // Normal, Large, Extra large
+function applyResultSize(i) {
+  document.documentElement.style.setProperty("--rs", String(RESULT_SCALE[i]));
+  document.querySelectorAll("[data-size]").forEach((b) => b.setAttribute("aria-checked", String(Number(b.dataset.size) === i)));
+}
+{
+  const size = store.get(KEY_SETTINGS, {})?.size;
+  applyResultSize(Number.isInteger(size) && size >= 0 && size < RESULT_SCALE.length ? size : 0);
+}
+document.querySelectorAll("[data-size]").forEach((b) => b.addEventListener("click", () => {
+  const i = Number(b.dataset.size);
+  applyResultSize(i);
+  store.set(KEY_SETTINGS, { size: i });
+}));
+$("settingsBtn").addEventListener("click", () => openDrawer(true, $("settings")));
+$("closeSettingsBtn").addEventListener("click", () => openDrawer(false));
 
 // ---------- cheat: offline word / phrase / combination finder (runs in worker.js) ----------
 const cheatBody = $("cheatBody");

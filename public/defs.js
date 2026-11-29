@@ -33,12 +33,27 @@ export function showDefinition(box, raw, status = "ok") {
     row.appendChild(document.createTextNode(s.text));
     box.appendChild(row);
   });
-  if (senses.length > 1) box.classList.add("multi"); // tapping shows the rest
+  if (senses.length > 1) { // the other meanings stay folded away until the "more" button (or the row) is tapped
+    box.classList.add("multi");
+    const more = el("button", "more");
+    more.type = "button";
+    box.appendChild(more);
+    updateMore(box);
+  }
   box.hidden = false;
 }
 
-/** Tap a definition (or its row) to show all its senses instead of just the first. */
-export function toggleDefinition(box) { if (!box.hidden) box.classList.toggle("open"); }
+function updateMore(box) {
+  const more = box.querySelector(".more");
+  if (!more) return;
+  const extra = box.querySelectorAll(".sense").length - 1;
+  const open = box.classList.contains("open");
+  more.textContent = open ? "Show fewer \u25B4" : `+${extra} more ${extra === 1 ? "meaning" : "meanings"} \u25BE`;
+  more.setAttribute("aria-expanded", String(open));
+}
+
+/** Tap a definition (or its row, or its "more" button) to show all its senses instead of just the first. */
+export function toggleDefinition(box) { if (box.hidden) return; box.classList.toggle("open"); updateMore(box); }
 
 /**
  * Looks up definitions for [{ w, i, box }] (i = the word's line number in its list, from the search results) and fills
