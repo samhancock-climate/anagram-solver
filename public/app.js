@@ -7,6 +7,7 @@ import { enumOf } from "./search.js";
 const KEY_HIST = "aw.history.v1";
 const KEY_CUR = "aw.current.v1";
 const KEY_THEME = "aw.theme";
+const KEY_TAB = "aw.tab";
 const MAX_HISTORY = 200;
 
 const $ = (id) => document.getElementById(id);
@@ -42,6 +43,7 @@ function save() {
 
 // ---------- rendering ----------
 function render() {
+  if ($("tab-anagram").hidden) return; // sizes can only be measured while the tab is showing; showTab() renders on return
   renderWheel();
   renderBoxes();
   renderCount();
@@ -263,6 +265,31 @@ function applyTheme(t) {
 }
 applyTheme(store.get(KEY_THEME, "dark") === "light" ? "light" : "dark"); // dark by default; the toggle remembers your choice
 
+// ---------- tabs ----------
+const TABS = ["anagram", "pattern"];
+function showTab(name, { focus = false } = {}) {
+  const tab = TABS.includes(name) ? name : "anagram";
+  document.querySelectorAll("[data-tab]").forEach((b) => {
+    const on = b.dataset.tab === tab;
+    b.setAttribute("aria-selected", String(on));
+    b.tabIndex = on ? 0 : -1;
+    if (on && focus) b.focus();
+  });
+  TABS.forEach((t) => { $("tab-" + t).hidden = t !== tab; });
+  $("historyBtn").hidden = tab !== "anagram"; // history belongs to the anagram tab
+  openDrawer(false);
+  store.set(KEY_TAB, tab);
+  render();
+}
+document.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
+document.querySelector(".tabs").addEventListener("keydown", (ev) => { // arrow keys move between tabs
+  const step = { ArrowLeft: -1, ArrowRight: 1 }[ev.key];
+  if (!step) return;
+  const i = TABS.findIndex((t) => document.getElementById("tabBtn-" + t).getAttribute("aria-selected") === "true");
+  showTab(TABS[(i + step + TABS.length) % TABS.length], { focus: true });
+  ev.preventDefault();
+});
+
 // ---------- history drawer ----------
 function openDrawer(open, which = els.drawer) {
   els.drawer.hidden = true;
@@ -393,6 +420,7 @@ $("rareToggle").addEventListener("change", runCheat);
 let raf = 0;
 window.addEventListener("resize", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(render); });
 loadEntry(cur);
+showTab(store.get(KEY_TAB, "anagram"));
 navigator.storage?.persist?.().catch(() => {});
 setupServiceWorker();
 

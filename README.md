@@ -1,4 +1,4 @@
-# A RAGMAN Solver
+# Xword helper
 
 An offline anagram helper for cryptic crosswords, built as a static PWA: no backend, no dependencies, no build step.
 

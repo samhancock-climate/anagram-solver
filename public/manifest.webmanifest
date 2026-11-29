@@ -1,7 +1,7 @@
 {
-  "name": "A RAGMAN Solver",
-  "short_name": "A RAGMAN",
-  "description": "Offline anagram wheel for cryptic crosswords",
+  "name": "Xword helper",
+  "short_name": "Xword helper",
+  "description": "Offline anagram wheel and word finder for crosswords",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

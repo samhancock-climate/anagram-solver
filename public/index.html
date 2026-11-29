@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-  <title>A RAGMAN Solver</title>
+  <title>Xword helper</title>
   <meta name="theme-color" content="#0b0d10" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="A RAGMAN" />
+  <meta name="apple-mobile-web-app-title" content="Xword helper" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
@@ -17,13 +17,19 @@
 <body>
   <main class="app">
     <header class="top">
-      <h1>A RAGMAN Solver</h1>
+      <h1>Xword helper</h1>
       <div class="top-actions">
         <button id="historyBtn" class="icon-btn" aria-label="History" title="History">&#x23F2;&#xFE0E;</button>
         <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode" title="Light / dark">&#x25D0;</button>
       </div>
     </header>
 
+    <nav class="tabs" role="tablist" aria-label="Tools">
+      <button id="tabBtn-anagram" class="tab" role="tab" data-tab="anagram" aria-controls="tab-anagram" aria-selected="true">Anagram</button>
+      <button id="tabBtn-pattern" class="tab" role="tab" data-tab="pattern" aria-controls="tab-pattern" aria-selected="false" tabindex="-1">Pattern</button>
+    </nav>
+
+    <div id="tab-anagram" class="tabpanel" role="tabpanel" aria-labelledby="tabBtn-anagram">
     <form id="seedForm" class="seed-row" autocomplete="off">
       <div class="seed-wrap">
         <input id="seed" class="input" type="text" placeholder="Enter letters…" enterkeyhint="go"
@@ -57,6 +63,12 @@
     </div>
     <button id="cheatBtn" class="cheat-btn">Cheat: find answers</button>
     <p id="hint" class="hint">Tap letters to place them, or tap an empty box first to choose where a letter goes. Drag to move or swap. Press and hold a filled box to lock it.</p>
+    </div>
+
+    <div id="tab-pattern" class="tabpanel" role="tabpanel" aria-labelledby="tabBtn-pattern" hidden>
+      <p class="hint">Pattern search is coming soon: pick a length, type the letters you know, and see every word that fits.</p>
+    </div>
+
     <p class="hint"><a href="privacy">Privacy &amp; credits</a></p>
   </main>
 

@@ -94,8 +94,23 @@ await tap(bx, by);
 check("locked box not removed by tap", (await boxText())[4] !== "_");
 
 check("dark by default", (await ev(`document.documentElement.dataset.theme`)) === "dark");
-check("title renamed", (await ev(`document.title + '|' + document.querySelector('h1').textContent`)) === "A RAGMAN Solver|A RAGMAN Solver");
+check("title renamed", (await ev(`document.title + '|' + document.querySelector('h1').textContent`)) === "Xword helper|Xword helper");
 check("count hint shown", (await ev(`document.getElementById('count').textContent`)) === "5 letters");
+{ // tabs: Anagram | Pattern
+  const shown = (id) => ev(`!document.getElementById('${id}').hidden`);
+  const selected = (t) => ev(`document.getElementById('tabBtn-${t}').getAttribute('aria-selected') === 'true'`);
+  check("tabs: Anagram is selected and shown by default", (await shown("tab-anagram")) && !(await shown("tab-pattern")) && (await selected("anagram")) && !(await selected("pattern")));
+  let [x, y] = await center("#tabBtn-pattern"); await tap(x, y);
+  check("tabs: tapping Pattern shows it and hides the wheel", (await shown("tab-pattern")) && !(await shown("tab-anagram")) && (await selected("pattern")));
+  check("tabs: History button belongs to the anagram tab", await ev(`document.getElementById('historyBtn').hidden`));
+  check("tabs: the choice is remembered", (await ev(`localStorage.getItem('aw.tab')`)) === '"pattern"');
+  await ev(`window.dispatchEvent(new Event('resize'))`); await sleep(100); // resizing while hidden must not break anything
+  await ev(`document.getElementById('tabBtn-pattern').focus()`);
+  await send("Input.dispatchKeyEvent", { type: "keyDown", key: "ArrowLeft", code: "ArrowLeft", windowsVirtualKeyCode: 37 }); await sleep(100);
+  check("tabs: arrow keys switch tab", (await selected("anagram")) && (await shown("tab-anagram")));
+  check("tabs: wheel is laid out properly after coming back", await ev(`(()=>{const t=[...document.querySelectorAll('.tile')];return t.length===5&&t.every(e=>e.getBoundingClientRect().width>20)&&!!document.querySelector('.box')})()`));
+  check("tabs: History button is back", !(await ev(`document.getElementById('historyBtn').hidden`)));
+}
 await ev(`document.getElementById('placeBtn').click()`);
 check("Place all fills every box, keeps lock", (await boxText()).indexOf("_") === -1 && await ev(`document.querySelector('.box[data-box="4"]').classList.contains('locked')`), await boxText());
 await ev(`document.getElementById('clearBtn').click()`);

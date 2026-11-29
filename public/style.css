@@ -31,6 +31,15 @@ h2 { font-size: 1.05rem; margin: 0; flex: 1; }
   width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--ring);
   background: var(--card); color: var(--text); font-size: 1.3rem; cursor: pointer;
 }
+.tabs { display: flex; gap: 4px; padding: 4px; border-radius: 14px; background: var(--card); border: 1px solid var(--ring); }
+.tab {
+  flex: 1; height: 40px; border: 0; border-radius: 10px; background: transparent; color: var(--muted);
+  font-size: 1rem; font-weight: 600; cursor: pointer;
+}
+.tab[aria-selected="true"] { background: var(--accent); color: #fff; }
+.tabpanel { display: flex; flex-direction: column; gap: 12px; }
+.tabpanel[hidden] { display: none; }
+.icon-btn[hidden] { display: none; }
 .seed-row { display: flex; gap: 8px; }
 .input {
   flex: 1; min-width: 0; height: 48px; padding: 0 14px; font-size: 18px; /* >=16px stops iOS zoom */
