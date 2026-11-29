@@ -1,15 +1,15 @@
 #bhouzw
 dvform of aufrechterhalten
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of aufrechterhalten
+dvform of aufrechterhalten
 dvform of aufrechterhalten
 daform of aufrührerisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of aufrührerisch
 daform of aufrührerisch
 daform of aufrührerisch
-dastrong/mixed nominative masculine singular…
+daform of aufrührerisch
+daform of aufrührerisch
+daform of aufrührerisch
 daform of aufrührerisch
 dnform of Aufschnittmesser
 dndative plural of Auftragseingang
@@ -17,7 +17,7 @@ dnplural of Augenentzündung
 dndative plural of Augeninnendruck
 dnform of Augeninnendruck
 daform of augenscheinlich
-dastrong/mixed nominative masculine singular
+daform of augenscheinlich
 dnform of Augenschmeichler
 dnform of Augenschmeichler
 dnauction procedure (a method of price…
@@ -26,82 +26,82 @@ dvto differentiate (into)
 dnexpressive function, one of the three…
 daform of ausdruckslos
 daform of ausdruckslos
-dastrong/mixed nominative masculine singular…
+daform of ausdruckslos
 daform of ausdruckslos
 dninterjection
-dastrong/mixed nominative/accusative feminine…
-daform of ausdrucksvoll
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ausdrucksstark
 daform of ausdrucksvoll
 daform of ausdrucksvoll
 daform of ausdrucksvoll
-dastrong/mixed nominative masculine singular…
+daform of ausdrucksvoll
+daform of ausdrucksvoll
+daform of ausdrucksvoll
+daform of ausdrucksvoll
 daform of ausdrucksvoll
 dvform of auseinandergehen
 dvform of auseinandergehen
 dvform of auseinandergehen
-dvsecond-person singular dependent preterite
+dvform of auseinandergehen
 dngenitive of Ausgangszustand
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ausgeschrieben
+daform of ausgeschrieben
 dnkoiné
 daform of auskultatorisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of auskultatorisch
+daform of auskultatorisch
 daform of auskultatorisch
 daform of auslandsdeutsch
-dastrong genitive masculine/neuter singular
+daform of auslandsdeutsch
 dnGerman living abroad (male or unspecified;…
 daform of auslandsdeutsch
 dnforeign purchasing power, purchasing power…
 daform of auslaufsicher
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of auslaufsicher
 daform of auslaufsicher
 daform of auslaufsicher
-dastrong/mixed nominative masculine singular…
+daform of auslaufsicher
+daform of auslaufsicher
+daform of auslaufsicher
 daform of auslaufsicher
 dnleaching agent
 dnfinal obstruent devoicing
 dnexception
 dnexceptionlessness
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of aussagekräftig
+daform of aussagekräftig
 daform of ausschlaggebend
 daform of ausschlaggebend
 daform of ausschließlich
 daform of ausschließlich
 daform of ausschweifend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ausschweifend
 daform of ausschweifend
-dastrong/mixed nominative masculine singular…
+daform of ausschweifend
+daform of ausschweifend
+daform of ausschweifend
 daform of ausschweifend
 dnfemale equivalent of Außenbeauftragter: female…
 dnplural of Außenbordmotor
 daform of außenpolitisch
 daoffsite
-dastrong/mixed nominative/accusative feminine…
+daform of außereuropäisch
 daform of außerkirchlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of außerkirchlich
+daform of außerkirchlich
 daform of außerkirchlich
 daform of außerreichisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of außerreichisch
+daform of außerreichisch
 daform of außerreichisch
 daform of aussichtslos
-dastrong/mixed nominative masculine singular…
+daform of aussichtslos
 daform of aussichtslos
 dnform of Austauschschüler
 dndative plural of Austragungsland
 dnform of Austragungsland
 daform of austrainiert
 daform of austrainiert
-dastrong/mixed nominative masculine singular…
+daform of austrainiert
 daform of austrainiert
 saform of australopitecino
 dnplural of Austrittsarbeit
@@ -123,7 +123,7 @@ svonly used in os autoabasteciereis, second-person…
 svonly used in os autoabastecieseis, second-person…
 svonly used in os autoabastecisteis, second-person…
 svonly used in nos autoadiestrábamos, first-person…
-svgerund
+svgerund of autoadiestrarse
 svonly used in nos autoadiestráramos, first-person…
 svonly used in nos autoadiestráremos, first-person…
 svonly used in os autoadiestraríais, second-person…
@@ -154,7 +154,7 @@ svonly used in te autoadministraste, second-person…
 svonly used in nos ... autoadministremos,…
 svform of autoadministrarse
 svonly used in nos autoalimentábamos, first-person…
-svgerund
+svgerund of autoalimentarse
 svonly used in nos autoalimentáramos, first-person…
 svonly used in nos autoalimentáremos, first-person…
 svonly used in os autoalimentaríais, second-person…
@@ -173,7 +173,7 @@ svonly used in nos autobautizaríamos, first-person…
 svonly used in nos autobloquearíamos, first-person…
 snself-heating
 svonly used in nos autocalificábamos, first-person…
-svgerund
+svgerund of autocalificarse
 svonly used in nos autocalificáramos, first-person…
 svonly used in nos autocalificaremos, first-person…
 svonly used in os autocalificaríais, second-person…
@@ -190,7 +190,7 @@ svform of autocompletar
 svform of autocompletar
 svform of autocompletar
 snplural of autocomprensión
-svgerund
+svgerund of autoconducirse
 svonly used in nos autoconduciríamos, first-person…
 svform of autoconducirse
 snself-configuration
@@ -240,7 +240,7 @@ svonly used in os autodenominasteis, second-person…
 svform of autodenominarse
 snplural of autodeportación
 svonly used in nos autodescartábamos, first-person…
-svgerund
+svgerund of autodescartarse
 svonly used in nos autodescartáramos, first-person…
 svonly used in nos autodescartaremos, first-person…
 svonly used in os autodescartaríais, second-person…
@@ -271,7 +271,7 @@ saplural of autodireccional
 svonly used in nos autodisolveríamos, first-person…
 svform of autodisolverse
 svform of autodisolverse
-svgerund
+svgerund of autodisolverse
 svform of autodisolverse
 svonly used in nos autodisolviéramos, first-person…
 svonly used in nos autodisolviéremos, first-person…
@@ -279,7 +279,7 @@ svonly used in nos autodisolviésemos, first-person…
 svonly used in nos autoeliminaríamos, first-person…
 snplural of autoemprendedor
 svonly used in nos autoensamblábamos, first-person…
-svgerund
+svgerund of autoensamblarse
 svonly used in nos autoensambláramos, first-person…
 svonly used in nos autoensambláremos, first-person…
 svonly used in os autoensamblaríais, second-person…
@@ -296,7 +296,7 @@ faform of autofictionnel
 fvform of autofinancer
 fvform of autofinancer
 svonly used in nos autofinanciábamos, first-person…
-svgerund
+svgerund of autofinanciarse
 svonly used in nos autofinanciáramos, first-person…
 svonly used in nos autofinanciaremos, first-person…
 svonly used in os autofinanciaríais, second-person…
@@ -305,7 +305,7 @@ svonly used in os autofinanciasteis, second-person…
 svform of autofinanciarse
 snself-phosphorilation
 svonly used in nos autogestionábamos, first-person…
-svgerund
+svgerund of autogestionarse
 svonly used in nos autogestionáramos, first-person…
 svonly used in nos autogestionaremos, first-person…
 svonly used in os autogestionaríais, second-person…
@@ -350,17 +350,17 @@ dnplural of Automatisierung
 faplural of automobilistique
 svonly used in nos autoparodiaríamos, first-person…
 daform of autopoietisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of autopoietisch
 daform of autopoietisch
 daform of autopoietisch
-dastrong/mixed nominative masculine singular…
+daform of autopoietisch
+daform of autopoietisch
+daform of autopoietisch
 daform of autopoietisch
 faform of autopollinisant
 svonly used in nos autoprepararíamos, first-person…
 svonly used in nos autopresentábamos, first-person…
-svgerund
+svgerund of autopresentarse
 svonly used in nos autopresentáramos, first-person…
 svonly used in nos autopresentáremos, first-person…
 svonly used in os autopresentaríais, second-person…
@@ -377,11 +377,11 @@ fvform of autoproclamer
 svonly used in os autoproclamasteis, second-person…
 svform of autoproclamarse
 fvform of autoproclamer
-svgerund
+svgerund of autoproducirse
 svonly used in nos autoproduciríamos, first-person…
 svform of autoproducirse
 svonly used in nos autoprogramábamos, first-person…
-svgerund
+svgerund of autoprogramarse
 svonly used in nos autoprogramáramos, first-person…
 svonly used in nos autoprogramáremos, first-person…
 svonly used in os autoprogramaríais, second-person…
@@ -407,7 +407,7 @@ svform of autopromocionarse
 svonly used in nos autopropagaríamos, first-person…
 svform of autopropagarse
 svonly used in nos autoprotegeríamos, first-person…
-svgerund
+svgerund of autoprotegerse
 svonly used in nos autoprotegiéramos, first-person…
 svonly used in nos autoprotegiéremos, first-person…
 svonly used in nos autoprotegiésemos, first-person…
@@ -432,7 +432,7 @@ fvform of autorépliquer
 daauthoritarian
 svform of autorrealizarse
 svonly used in nos autorrealizábamos, first-person…
-svgerund
+svgerund of autorrealizarse
 svonly used in nos autorrealizáramos, first-person…
 svonly used in nos autorrealizáremos, first-person…
 svonly used in os autorrealizaríais, second-person…
@@ -455,7 +455,7 @@ snplural of autorregulación
 svform of autorregularse
 svonly used in nos autorregularíamos, first-person…
 svonly used in nos autorreportábamos, first-person…
-svgerund
+svgerund of autorreportarse
 svonly used in nos autorreportáramos, first-person…
 svonly used in nos autorreportaremos, first-person…
 svonly used in os autorreportaríais, second-person…
@@ -475,7 +475,7 @@ svonly used in os autorreproduzcáis, second-person…
 svform of autorreproducirse
 saplural of autorresponsable
 svonly used in nos autorretratábamos, first-person…
-svgerund
+svgerund of autorretratarse
 svonly used in nos autorretratáramos, first-person…
 svonly used in nos autorretrataremos, first-person…
 svonly used in os autorretrataríais, second-person…
@@ -492,8 +492,8 @@ svform of autotransportado
 svform of autotransportado
 fnself-victimization, victim playing
 daform of auxoheterotroph
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of auxoheterotroph
+daform of auxoheterotroph
 daform of auxoheterotroph
 dnform of Avantgarde-Kunst
 sroverwhelmingly
@@ -510,8 +510,8 @@ saform of bajacaliforniano
 dnform of Bakterienkundler
 daform of bakteriologisch
 daform of bakteriolytisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of bakteriolytisch
+daform of bakteriolytisch
 daform of bakteriolytisch
 saplural of balanoprepucial
 faform of balanopréputial
@@ -520,13 +520,13 @@ dndative plural of Balkonkraftwerk
 dnform of Balkonkraftwerk
 svform of banderillear
 daform of bangladeschisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of bangladeschisch
+daform of bangladeschisch
 daform of bangladeschisch
 dnplural of Banjospielerin
 daform of bankbetrieblich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of bankbetrieblich
+daform of bankbetrieblich
 daform of bankbetrieblich
 dnform of Bantamgewichtler
 dnform of Bantamgewichtler
@@ -553,8 +553,8 @@ dnform of Bauernfrühstück
 dncotton glove
 dabuilding site
 daform of beachtenswert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of beachtenswert
+daform of beachtenswert
 daform of beachtenswert
 dndative plural of Beachvolleyball
 dnbeach volleyball player
@@ -562,122 +562,122 @@ dnform of Beachvolleyball
 dnplural of Bearbeitbarkeit
 dnpreparation time
 dnplural of Beaufsichtigung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of beckmesserisch
+daform of beckmesserisch
 dncommodity
 daform of bedauernswert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bedauernswert
+daform of bedauernswert
 daform of bedauernswert
 daform of bedeutungslos
-dastrong/mixed nominative masculine singular…
-dastrong/mixed nominative/accusative feminine…
+daform of bedeutungslos
+daform of bedeutungslos
 dameaningful
 daform of bedingungslos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of bedingungslos
-dastrong/mixed nominative/accusative feminine…
+daform of bedingungslos
+daform of bedingungslos
+daform of bedingungslos
 daform of beeindruckend
 daform of beeindruckend
 daform of beeinflussbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of beeinflussbar
 daform of beeinflussbar
 daform of beeinflussbar
-dastrong/mixed nominative masculine singular…
 daform of beeinflussbar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+daform of beeinflussbar
+daform of beeinflussbar
+daform of beeinflussbar
+daform of beeinträchtigend
+daform of beeinträchtigt
+dvform of beeinträchtigen
+daform of beeinträchtigt
 dndative plural of Befehlsnotstand
 dnform of Befehlsnotstand
 dncommand economy
 dntransportation ride (by taxi, bus, train etc.)
 dnplural of Begegnungsstätte
 daform of begehrenswert
-dastrong/mixed nominative masculine singular…
+daform of begehrenswert
 daform of begehrenswert
 dnform of Begleitfahrzeug
-dvsecond-person singular preterite
+dvform of beglückwünschen
 dnplural of Begriffsklärung
 daform of begriffsstutzig
 dndative plural of Beharrungskraft
 daform of behavioristisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of behavioristisch
+daform of behavioristisch
 daform of behavioristisch
 dnform of Behindertensport
 dnplural of Behördenchefin
 daform of beispielhaft
-dastrong/mixed nominative masculine singular…
+daform of beispielhaft
 daform of beispielhaft
 daform of beklagenswert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of beklagenswert
-dastrong/mixed nominative/accusative feminine…
-dnnominative/genitive/accusative plural
+daform of beklagenswert
+daform of beklagenswert
+daform of beklagenswert
+dnform of Bekleidungsstück
 dnform of Bekleidungsstück
 dnemployee share, employee stock (an actual share…
 faform of belgo-hollandais
 daform of bellizistisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of bellizistisch
 daform of bellizistisch
 daform of bellizistisch
-dastrong/mixed nominative masculine singular…
+daform of bellizistisch
+daform of bellizistisch
+daform of bellizistisch
 daform of bellizistisch
 daform of bemerkenswert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
-dvsecond-person singular preterite
-daform of benachteiligt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bemerkenswert
+daform of bemerkenswert
+dvform of benachrichtigen
 daform of benachteiligt
 daform of benachteiligt
 daform of benachteiligt
-dastrong/mixed nominative masculine singular…
+daform of benachteiligt
+daform of benachteiligt
+daform of benachteiligt
+daform of benachteiligt
 daform of benachteiligt
 dnBenedictine abbey
 dnBenedictine monk
 dnBenedictine order (religious group)
 daform of beneidenswert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of beneidenswert
-dastrong/mixed nominative/accusative feminine…
+daform of beneidenswert
+daform of beneidenswert
+daform of beneidenswert
 dauser-defined
 dnform of Benutzerhandbuch
 dnform of Benutzerhandbuch
 dnform of Benutzerpasswort
 daform of benzinbetrieben
-dastrong/mixed nominative masculine singular
+daform of benzinbetrieben
 daform of benzinbetrieben
 dnplural of Berechenbarkeit
 dnform of Bergmannssprache
 dnform of Berichterstatter
 dareportable (that must be reported to the…
 daform of bernsteinfarben
-dastrong/mixed nominative masculine singular
 daform of bernsteinfarben
-dvsecond-person singular preterite
+daform of bernsteinfarben
+dvform of berücksichtigen
 dngenitive of Berufsabschluss
 daform of berufsunfähig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of berufsunfähig
 daform of berufsunfähig
 daform of berufsunfähig
-dastrong/mixed nominative masculine singular…
+daform of berufsunfähig
+daform of berufsunfähig
+daform of berufsunfähig
 daform of berufsunfähig
 dainfamous, dubiously famous
 daform of berylliumhaltig
-dastrong genitive masculine/neuter singular
+daform of berylliumhaltig
 daform of berylliumhaltig
 daform of berylliumhaltig
 dnberyllium hydroxide
@@ -688,14 +688,14 @@ dadecidable by administrative act
 dnplural of Beschließerin
 dndescribing word, adjective
 daform of beschusshemmend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of beschusshemmend
+daform of beschusshemmend
 daform of beschusshemmend
 daform of beschwerdenfrei
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of beschwerdenfrei
-dastrong genitive masculine/neuter singular
+daform of beschwerdenfrei
+daform of beschwerdenfrei
+daform of besitzanzeigend
 daform of besitzanzeigend
 fvform of bessemériser
 fvform of bessemériser
@@ -710,41 +710,41 @@ dndative plural of Bestimmungswort
 dndative plural of Besucherbereich
 dnform of Besucherbereich
 daform of betastrahlend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of betastrahlend
 daform of betastrahlend
 daform of betastrahlend
-dastrong/mixed nominative masculine singular…
+daform of betastrahlend
+daform of betastrahlend
+daform of betastrahlend
 daform of betastrahlend
 dnform of Betonzusatzstoff
 dnform of Betonzusatzstoff
 dnassistance, support, care services
 daform of betriebsbedingt
-dastrong genitive masculine/neuter singular
+daform of betriebsbedingt
 daform of betriebsbedingt
 dnoperating condition(s)
 dnplural of Betriebsleitung
 dnfemale equivalent of Betriebsmeister
 dnplural of Betriebswirtin
 daform of betrugsanfällig
-dastrong genitive masculine/neuter singular
+daform of betrugsanfällig
 daform of betrugsanfällig
 daform of betrugsanfällig
 dnplural of Bettendorferin
 dapopulous
-dvsecond-person singular preterite
+dvform of bevollmächtigen
 dnspoliation
 dnplural of Bewerbungsfrist
-dvsecond-person singular preterite
+dvform of bewerkstelligen
 dnform of Bewertungsfaktor
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of bewundernswert
+daform of bewundernswürdig
 daform of beziehungslos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of beziehungslos
-dastrong/mixed nominative/accusative feminine…
+daform of beziehungslos
+daform of beziehungslos
+daform of beziehungslos
 dnform of Bezirksausschuss
 fnplural of bibliotechnicien
 saform of bibliotecológico
@@ -888,10 +888,10 @@ dnform of Blitzlichtpulver
 dnform of Blitzlichtpulver
 dnlightning protection system
 dridiotically
-dastrong/mixed nominative/accusative feminine…
+daform of blutbeschmiert
 dablood pressure-elevating; hypertensive
 dnhypertension, raised blood pressure
-dastrong/mixed nominative/accusative feminine…
+daform of blutdrucksenkend
 dnform of Blutgefäßsystem
 dnform of Blutgefäßsystem
 dnplural of Blutübertragung
@@ -904,19 +904,19 @@ svgerund of bolivianizar combined with nos
 svform of bolivianizar
 daform of bolschewistisch
 daform of bonapartistisch
-dastrong/mixed nominative masculine singular
+daform of bonapartistisch
 daform of bonapartistisch
 daform of bonfortionös
 daform of bonfortionös
-dastrong/mixed nominative masculine singular…
+daform of bonfortionös
 daform of bonfortionös
 dndative plural of Bootsflüchtling
 dnform of Borgholzhausener
 dnform of Borosilikatglas
 dnform of Borosilikatglas
 daform of börsengehandelt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of börsengehandelt
+daform of börsengehandelt
 daform of börsengehandelt
 dnform of Böschungsbereich
 dnform of Böschungsbereich
@@ -926,7 +926,7 @@ fvform of boursouffler
 fvform of boursouffler
 faform of brandebourgeois
 daform of brandenburgisch
-dastrong/mixed nominative masculine singular
+daform of brandenburgisch
 daform of brandgefährlich
 daform of brandgefährlich
 dnplural of Brandstifterin
@@ -941,11 +941,11 @@ dnform of Breitbildschirm
 dnform of Breitmaulnashorn
 dngenitive of Breitmaulnashorn
 daform of breitschulterig
-dastrong genitive masculine/neuter singular
 daform of breitschulterig
 daform of breitschulterig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of breitschulterig
+daform of breitschultrig
+daform of breitschultrig
 dnpyruvic acid
 dnform of Brillantschliff
 fvform of bringuebaler
@@ -962,7 +962,7 @@ dngross profit margin (the percentage of revenue…
 dnplural of Bubenreutherin
 daBukovina German (of or pertaining to the…
 dnform of Buchstabendreher
-dastrong/mixed nominative/accusative feminine…
+daform of buchstabengetreu
 dndative plural of Buchstabensalat
 dngenitive of Buchstabensalat
 dnalphabetical writing system
@@ -976,10 +976,10 @@ dnform of Bundeshauptstadt
 dnform of Bundeskanzleramt
 dnplural of Bundesministerium
 daform of bundespolitisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of bundespolitisch
-dastrong/mixed nominative masculine singular
+daform of bundespolitisch
+daform of bundespolitisch
+daform of bundesrechtlich
 dnplural of Bundesregierung
 dnBundestag canteen
 dadirect to the highest level of a federal state
@@ -996,8 +996,8 @@ dnplural of Burtscheiderin
 dnform of Buschwindröschen
 dnplural of Bütgenbacherin
 daform of byzantinistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of byzantinistisch
+daform of byzantinistisch
 daform of byzantinistisch
 srchivalrously
 svgerund of cablegrafiar combined with las
@@ -1009,12 +1009,12 @@ fncable television
 svform of cachiporrearse
 svonly used in nos cachiporrearíamos, first-person…
 daform of cadmiumhaltig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of cadmiumhaltig
 daform of cadmiumhaltig
 daform of cadmiumhaltig
-dastrong/mixed nominative masculine singular…
+daform of cadmiumhaltig
+daform of cadmiumhaltig
+daform of cadmiumhaltig
 daform of cadmiumhaltig
 dncadmium compound
 saform of calcaneocuboideo
@@ -1155,33 +1155,33 @@ snplural of centroderechista
 faplural of centrosymétrique
 dnform of Chalkogenidglas
 dnform of Chalkogenidglas
-dastrong/mixed nominative/accusative feminine…
+daform of champagnerfarben
 fvform of champignonner
 fvform of champignonner
 fvform of champignonner
 dvform of charakterisieren
 dvform of charakterisieren
-dvsecond-person plural preterite
+dvform of charakterisieren
 dnform of Charakteristikum
 daform of charakterlos
 daform of charakterlos
-dastrong/mixed nominative masculine singular…
+daform of charakterlos
 daform of charakterlos
 dnform of Charakterschwein
 daform of charismatisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of charismatisch
 daform of charismatisch
-dastrong/mixed nominative masculine singular…
+daform of charismatisch
+daform of charismatisch
+daform of charismatisch
 daform of charismatisch
 svform of charlatanear
 fnhunter-gatherer
 faform of châtelleraudais
 faform of châtelperronien
 fnwerebat
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of chauvinistisch
+daform of chauvinistisch
 dnplural of Chefredaktorin
 fnchiropterophilia
 dnChemicals Act (laws (in Germany, Austria and…
@@ -1195,7 +1195,7 @@ svform of chisporrotear
 svform of chisporrotear
 fvform of chloroformer
 fvform of chloroformer
-dvsecond-person singular preterite
+dvform of chloroformieren
 faplural of chloroplatinique
 dnchlorine pentafluoride
 dnplural of Chlorverbindung
@@ -1207,8 +1207,8 @@ fvform of christianiser
 fvform of christianiser
 dvform of christianisieren
 dvform of christianisieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of christianisieren
+dvform of christianisieren
 dnChristianisation / Christianization…
 dnChristogram, especially the chi-rho symbol (☧).
 dachromatographic
@@ -1251,9 +1251,9 @@ svform of cinematografiar
 svform of cinematografiar
 svform of cinematografiar
 svform of cinematografiar
-svfirst-person plural present subjunctive
+svform of cinematografiar
 fvform of cinématographier
-fvfirst-person plural present indicative
+fvform of cinématographier
 fafifty-second
 fapost-1990 spelling of cinquante et unième
 fafifty-eighth
@@ -1530,7 +1530,7 @@ svinfinitive of conceptualizar combined with nos
 svform of conceptualizar
 snplural of concertacionista
 snplural of concesionalidad
-dvsecond-person singular preterite
+dvform of concessionieren
 snplural of concientización
 svgerund of concientizar combined with las
 svgerund of concientizar combined with les
@@ -1621,8 +1621,8 @@ frconservatively
 frconsistorially
 snplural of conspiracionismo
 fnconspiracy theory, conspiracism,…
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of constitucionalizar
+svform of constitucionalizar
 svform of constitucionalizar
 snplural of constituyentista
 snplural of construccionismo
@@ -1716,7 +1716,7 @@ svform of contrabalancear
 svform of contrabalancear
 svform of contrabalancear
 svform of contrabalancear
-svfirst-person plural present subjunctive
+svform of contrabalancear
 svgerund of contrabandear combined with la
 svgerund of contrabandear combined with le
 svgerund of contrabandear combined with lo
@@ -1735,7 +1735,7 @@ fvform of contractualiser
 fvform of contractualiser
 fvform of contractualiser
 fvform of contractualiser
-fvfirst-person plural imperfect indicative
+fvform of contractualiser
 sncounter-declaration
 svform of contrademandar
 svform of contrademandar
@@ -1798,7 +1798,7 @@ svform of contraprogramar
 svform of contraprogramar
 svform of contraprogramar
 svform of contraprogramar
-svfirst-person plural present subjunctive
+svform of contraprogramar
 snplural of contrapropaganda
 snplural of contrapulsación
 svform of contrapuntear
@@ -1831,7 +1831,7 @@ svform of contrargumentar
 svform of contrargumentar
 svform of contrargumentar
 svform of contrargumentar
-svfirst-person plural present subjunctive
+svform of contrargumentar
 sncounter-reference
 snCounter-Reformer
 snplural of contrarrelojista
@@ -1972,7 +1972,7 @@ svform of corresponder
 svform of corresponder
 fvform of correspondre
 svform of corresponsabilizar
-svthird-person singular present indicative
+svform of corresponsabilizar
 svform of corresponsabilizar
 snplural of corruptibilidad
 svform of cortocircuitar

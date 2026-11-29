@@ -40,9 +40,9 @@ fvform of accourcir
 fvform of accourcir
 fvform of accourcir
 fvpresent participle of accourcir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of accourcir
+fvform of accourcir
+fvform of accourcir
 fvform of accourir
 fvform of accoutrer
 fvform of accoutrer
@@ -69,7 +69,7 @@ faplural of accroissable
 fafeminine plural of accroissant
 fvform of accroître
 fvform of accroupir
-fvfirst-person plural present indicative
+fvform of accroupir
 faplural of accueillable
 fvform of accueillir
 fvform of acculturer
@@ -159,7 +159,7 @@ fvform of acétifier
 svthird-person singular imperative of acetificar…
 svthird-person singular imperative of acetificar…
 svthird-person singular imperative of acetificar…
-svfirst-person plural present subjunctive
+svform of acetificar
 svthird-person plural imperative of acetificar…
 svthird-person plural imperative of acetificar…
 svthird-person plural imperative of acetificar…
@@ -173,13 +173,13 @@ safeminine plural of acetoacético
 samasculine plural of acetoacético
 faacetoacetic
 faacetolactic
-dastrong/mixed nominative/accusative feminine…
+daform of acetonämisch
 snplural of acetonitrilo
 fvform of acétyler
 faplural of acétylénique
 fvform of acétyler
 dnplural of Acetylgruppe
-dvsecond-person singular preterite
+dvform of acetylieren
 svform of achaflanar
 svform of achaflanar
 svform of achaflanar
@@ -227,7 +227,7 @@ fvform of acheminer
 fvform of acheminer
 dnfemale equivalent of Achenbacher: female person…
 dnform of Achernerin
-dastrong/mixed nominative/accusative feminine…
+daform of acherontisch
 snplural of achicamiento
 svform of achicharrar
 svform of achicharrar
@@ -239,7 +239,7 @@ svform of achicharrar
 svinfinitive of achicharrar combined with os
 svform of achicharrar
 svform of achicharrar
-svfirst-person plural present subjunctive
+svform of achicharrar
 svonly used in se achicopalaban, third-person…
 svonly used in te achicopalabas, second-person…
 svfeminine plural of achicopalado
@@ -281,25 +281,25 @@ svform of achocolatar
 svform of achocolatar
 svform of achocolatar
 svform of achocolatar
-svfirst-person plural present subjunctive
+svform of achocolatar
 fvform of achopper
 fvform of achopper
 fnachromaticity
 fvform of achromatiser
 fvform of achromatiser
 fvform of achromatiser
-dastrong/mixed nominative/accusative feminine…
+daform of achromatisch
 fvfeminine plural of achromatisé
 fvform of achromatiser
 fvform of achromatiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of achromatiser
+fvform of achromatiser
 daindifferent (as by shrugging)
 dnform of Achselzucken
 dndative plural of Achtelfinale
 dnform of Achtelfinale
 daform of achtenswert
-dastrong genitive masculine/neuter singular
+daform of achtenswert
 daform of achtenswert
 dnform of Achterschiff
 dnform of Achterschiff
@@ -313,9 +313,9 @@ daform of achtstündig
 dngenitive singular of Achtzehneck
 daoctadecagonal
 daeighteen-day, lasting eighteen days
-dastrong/mixed nominative masculine singular
+daform of achtzigfach
 daeighty-year
-dastrong/mixed nominative/accusative feminine…
+daform of achtzigtägig
 svgerund of achuchar combined with las
 svgerund of achuchar combined with les
 svgerund of achuchar combined with los
@@ -368,7 +368,7 @@ fvform of acidifier
 svthird-person singular imperative of acidificar…
 svthird-person singular imperative of acidificar…
 svthird-person singular imperative of acidificar…
-svfirst-person plural present subjunctive
+svform of acidificar
 svthird-person plural imperative of acidificar…
 svthird-person plural imperative of acidificar…
 svthird-person plural imperative of acidificar…
@@ -377,12 +377,12 @@ svthird-person singular imperative of acidificar…
 svthird-person plural imperative of acidificar…
 faplural of acidobasique
 daform of acidophil
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of acidophil
+daform of acidophil
 daform of acidophil
 daform of acidophil
 dasuperlative degree of acidophil
-dastrong/mixed nominative masculine singular…
+daform of acidophil
 daform of acidophil
 svform of acidular
 fvform of aciduler
@@ -396,7 +396,7 @@ svform of acitronar
 svform of acitronar
 svform of acitronar
 dnagronomy
-dastrong/mixed nominative/accusative feminine…
+daform of ackerbaulich
 dnform of Ackerrettich
 snplural of aclaramiento
 svform of aclimatar
@@ -828,7 +828,7 @@ fvform of additionner
 fvform of additionner
 fvform of additionner
 fnplural of additionneur
-fvfirst-person plural imperfect indicative
+fvform of additionner
 fnplural of additivation
 svform of adecentar
 svgerund of adecentar combined with le
@@ -877,7 +877,7 @@ svgerund of adherir combined with las
 svgerund of adherir combined with les
 svgerund of adherir combined with los
 daform of adiabatisch
-dastrong/mixed nominative masculine singular
+daform of adiabatisch
 daform of adiabatisch
 fafeminine plural of adiabénien
 svform of adicionar
@@ -958,8 +958,8 @@ svgerund of adjuntar combined with las
 svgerund of adjuntar combined with los
 svgerund of adjuntar combined with nos
 svform of adjuntar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of adlerartig
+daform of adlerartig
 dnform of Adlerbussard
 dnform of Adlerbussard
 fvform of administrer
@@ -1032,7 +1032,7 @@ svform of adormecer
 svonly used in nos adormilábamos, first-person…
 svform of adormilarse
 svform of adormilarse
-svgerund
+svgerund of adormilarse
 svform of adormilarse
 svonly used in nos adormiláramos, first-person…
 svonly used in nos adormilaremos, first-person…
@@ -1054,7 +1054,7 @@ safeminine plural of adrenalínico
 samasculine plural of adrenalínico
 fvform of adresser
 fvform of adresser
-dvsecond-person singular preterite
+dvform of adressieren
 svform of adscribir
 svform of adscribir
 svform of adscribir
@@ -1068,7 +1068,7 @@ fvform of adsorber
 svform of adsorber
 svform of adsorber
 svform of adsorber
-dvsecond-person singular preterite
+dvform of adsorbieren
 svform of adsorber
 dnplural of Adstringens
 svform of adulterar
@@ -1130,7 +1130,7 @@ svform of aerografiar
 svform of aerografiar
 svform of aerografiar
 svform of aerografiar
-svfirst-person plural present subjunctive
+svform of aerografiar
 faplural of aérolithique
 faplural of aéromantique
 safeminine plural of aeromarítimo
@@ -1184,7 +1184,7 @@ fvform of affadir
 fafeminine plural of affadissant
 fnblandness
 fvform of affaiblir
-fvsecond-person plural imperfect indicative
+fvform of affaiblir
 fvform of affairer
 fvform of affairer
 fvform of affaisser
@@ -1200,28 +1200,28 @@ fnplural of affectataire
 fvform of affectionner
 fvfeminine plural of affectionné
 fvform of affectionner
-fvsecond-person plural imperfect indicative
-dastrong/mixed nominative/accusative feminine…
+fvform of affectionner
+daform of affektiert
 daform of affengeil
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of affengeil
+daform of affengeil
 daform of affengeil
 daform of affengeil
 dasuperlative degree of affengeil
-dastrong/mixed nominative masculine singular…
+daform of affengeil
 daform of affengeil
 dngenitive singular of Affenzirkus
 dnform of Affenzirkus
 fvform of affermer
 fvform of affermer
 fvform of affermir
-fvfirst-person plural imperfect indicative
+fvform of affermir
 fvform of afficher
 fvform of affilier
 fvform of affilier
 fvform of affirmer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of affirmativ
+daform of affirmativ
 fafeminine plural of affirmateur
 fvform of affleurer
 fvform of affleurer
@@ -1292,8 +1292,8 @@ fvform of affruiter
 fvform of affruiter
 fvform of affubler
 fvform of affubler
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of afghanisch
+daform of afghanisch
 svgerund of afianzar combined with las
 svgerund of afianzar combined with les
 svgerund of afianzar combined with los
@@ -1329,7 +1329,7 @@ svform of afiligranar
 svform of afiligranar
 svform of afiligranar
 svform of afiligranar
-svfirst-person plural present subjunctive
+svform of afiligranar
 snplural of afincamiento
 svform of aflamencar
 svform of aflamencar
@@ -1341,7 +1341,7 @@ svinfinitive of aflamencar combined with les
 svinfinitive of aflamencar combined with los
 svinfinitive of aflamencar combined with nos
 svform of aflamencar
-svfirst-person plural present subjunctive
+svform of aflamencar
 snwing sweep
 safeminine plural of afligidísimo
 samasculine plural of afligidísimo
@@ -1372,14 +1372,14 @@ svgerund of afrentar combined with les
 svgerund of afrentar combined with los
 svgerund of afrentar combined with nos
 svform of afrentar
-svfirst-person plural present subjunctive
+svform of africanizar
 fvform of africaniser
 fvform of africaniser
 fvform of africaniser
 fvform of africaniser
 fvform of africaniser
 fvform of africaniser
-fvfirst-person plural imperfect indicative
+fvform of africaniser
 fasuperlative degree of africain: Very or most…
 svform of africanizar
 svform of africanizar
@@ -1415,8 +1415,8 @@ samasculine plural of afrochocoano
 faAfro-Colombian
 snA Cuban artistic and social movement in the…
 daform of afrodeutsch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of afrodeutsch
+daform of afrodeutsch
 daform of afrodeutsch
 safeminine plural of afroespañol
 samasculine plural of afroespañol
@@ -1483,7 +1483,7 @@ fnplural of agenouilloir
 svonly used in nos agermanábamos, first-person…
 svform of agermanarse
 svform of agermanarse
-svgerund
+svgerund of agermanarse
 svform of agermanarse
 svonly used in nos agermanáramos, first-person…
 svonly used in nos agermanaremos, first-person…
@@ -1521,7 +1521,7 @@ fafeminine plural of agglutineux
 fvform of aggraver
 daform of aggressiv
 daform of aggressiv
-dastrong/mixed nominative masculine singular…
+daform of aggressiv
 daform of aggressiv
 svform of agigantar
 svgerund of agigantar combined with la
@@ -1551,7 +1551,7 @@ svinfinitive of agilipollar combined with se
 svform of agilipollar
 svform of agilipollar
 svform of agilipollar
-svfirst-person plural present subjunctive
+svform of agilipollar
 svthird-person plural imperative of agilipollar…
 snplural of agilización
 svgerund of agilizar combined with las
@@ -1564,7 +1564,7 @@ svgerund of agitanar combined with les
 svgerund of agitanar combined with los
 svgerund of agitanar combined with nos
 svform of agitanar
-dastrong/mixed nominative/accusative feminine…
+daform of agitatorisch
 svform of aglomerar
 svgerund of aglomerar combined with la
 svgerund of aglomerar combined with le
@@ -1660,7 +1660,7 @@ safeminine plural of agroalfarero
 samasculine plural of agroalfarero
 saagro-environmental
 saagrobiologic, agrobiological
-dastrong/mixed nominative/accusative feminine…
+daform of agrochemisch
 fnplural of agrochimiste
 saform of agroclimático
 saagroclimatic (relating to agriculture and climate)
@@ -1690,7 +1690,7 @@ svgerund of agudizar combined with nos
 svform of agudizar
 fvform of aguerrir
 fahardenable
-fvfirst-person plural imperfect indicative
+fvform of aguerrir
 fvform of aguicher
 fvform of aguicher
 svform of aguijonear
@@ -1741,20 +1741,20 @@ svinfinitive of aherrumbrar combined with se
 svform of aherrumbrar
 svform of aherrumbrar
 svform of aherrumbrar
-svfirst-person plural present subjunctive
+svform of aherrumbrar
 srearnestly
 svform of ahinojar
 daform of ahistorisch
-dastrong genitive masculine/neuter singular
+daform of ahistorisch
 daform of ahistorisch
 daform of ahistorisch
 dndative plural of Ahnenschein
 dnform of Ahnenschwund
-dastrong/mixed nominative/accusative feminine…
+daform of ahnungslos
 daform of ahnungsvoll
 snplural of ahondamiento
 svonly used in nos ahorcajábamos, first-person…
-svgerund
+svgerund of ahorcajarse
 svonly used in nos ahorcajáramos, first-person…
 svonly used in nos ahorcajáremos, first-person…
 svonly used in os ahorcajaríais, second-person…
@@ -1777,7 +1777,7 @@ svform of ahorquillar
 svform of ahorquillar
 svform of ahorquillar
 svform of ahorquillar
-svfirst-person plural present subjunctive
+svform of ahorquillar
 snfemale equivalent of ahuachapaneco
 saof, from or relating to Ahuachapán (city or…
 frastoundingly, dumbfoundingly
@@ -1802,14 +1802,14 @@ fnplural of aiguilletage
 fvform of aiguilleter
 fvform of aiguilleter
 fvform of aiguilleter
-fvfirst-person plural imperfect indicative
+fvform of aiguilleter
 fvform of aiguillonner
 fvform of aiguillonner
 fvfeminine plural of aiguillonné
 fvform of aiguillonner
 fvform of aiguillonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of aiguillonner
+fvform of aiguillonner
 fvform of aiguiser
 fnpencil sharpener
 fvform of aimanter
@@ -1843,7 +1843,7 @@ svinfinitive of ajusticiar combined with las
 svinfinitive of ajusticiar combined with les
 svinfinitive of ajusticiar combined with nos
 svform of ajusticiar
-dastrong/mixed nominative/accusative feminine…
+daform of akademisch
 daacatalectic
 dnplural of Akkadierin
 dnform of Akkadistin
@@ -1854,42 +1854,42 @@ dvform of akkreditieren
 dvform of akkreditieren
 daaccumulator-powered
 daform of akkumulativ
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of akkumulativ
+daform of akkumulativ
 daform of akkumulativ
 dvform of akkumulieren
 dngenitive of Akkumulieren
 dvform of akkumulieren
-dvsecond-person plural preterite
+dvform of akkumulieren
 dnpayment on account
-dvsecond-person singular preterite
+dvform of akquirieren
 daform of akribisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of akribisch
+daform of akribisch
 daform of akribisch
 daform of akribisch
 dasuperlative degree of akribisch
-dastrong/mixed nominative masculine singular…
+daform of akribisch
 daform of akribisch
 dnform of Aktenzeichen
 dngenitive singular of Aktienindex
 dnplural of Aktienindex
 dnplural of Aktienindex
 dnplural of Aktivierung
-dastrong/mixed nominative/accusative feminine…
+daform of aktivistisch
 dvform of aktualisieren
 dnanalysis of current geologic processes to study…
 dndative plural of Akupunkteur
 dnaccentuation, emphasis
 dvform of akzentuieren
 dastress-timed
-dastrong/mixed nominative/accusative feminine…
 daform of akzeptabel
-dastrong/mixed nominative masculine singular…
+daform of akzeptabel
+daform of akzeptabel
 daform of akzeptabel
 daform of akzidentell
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of akzidentell
+daform of akzidentell
 daform of akzidentell
 svform of alambicar
 svgerund of alambicar combined with la
@@ -1923,26 +1923,26 @@ svgerund of alancear combined with los
 svgerund of alancear combined with nos
 svform of alancear
 fvform of alanguir
-fvfirst-person plural imperfect indicative
+fvform of alanguir
 svform of alardear
 svgerund of alargar combined with indirect object…
 snExtending the life of objects in order to limit…
 daform of alaunhaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of alaunhaltig
+daform of alaunhaltig
 daform of alaunhaltig
 daform of albanesisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of albanesisch
+daform of albanesisch
 daform of albanesisch
 dnplural of Albanierin
 daform of albanisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of albanisch
+daform of albanisch
 daform of albanisch
 daform of albanisch
 dasuperlative degree of albanisch
-dastrong/mixed nominative masculine singular…
+daform of albanisch
 daform of albanisch
 saAlbanian Kosovan
 snplural of albardonería
@@ -1953,7 +1953,7 @@ svgerund of albergar combined with nos
 svform of albergar
 snalbertosaurus
 daform of albinotisch
-dastrong genitive masculine/neuter singular
+daform of albinotisch
 daform of albinotisch
 daform of albinotisch
 svform of alborear

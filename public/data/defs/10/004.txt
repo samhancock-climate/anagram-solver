@@ -171,7 +171,7 @@ enSpeciality.¦enThe concentration of one's efforts upon a particular field of s
 eaLocated beneath the floor.¦enA layer of flooring beneath the main floor surface.
 epA surname.
 eaCapable of being cultivated or farmed.¦facultivable¦sacultivable
-evNon-Oxford British English standard spelling of radicalize — To make radical.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of radicalize — To make radical.¦fvform of radicaliser — to radicalize / radicalise
 eaNot having a border.
 enA site, to be used for housing or commerce, that has been previously used for industry and may be…¦eaBeing a development that has to integrate with legacy systems.
 evpresent participle and gerund of combust — To burn up, to burn away, to consume with fire.
@@ -344,7 +344,7 @@ enAttractiveness; appeal, charisma.¦enAn enticement, inducement or bait.
 eaThat is used to treat cancer.¦saanticancer
 eaDiametrically opposed.¦enAn inhabitant of the antipodes.
 enA game played with a shuttlecock and rackets (properly battledore and shuttlecock); a forerunner of badminton.¦enThe racket used in this game.
-evTo decompose as a result of biological action, especially by microorganisms.¦svfirst/third-person singular present subjunctive
+evTo decompose as a result of biological action, especially by microorganisms.¦svform of biodegradar — to biodegrade
 enA plough-shaped device affixed to the front of a locomotive (or other large vehicle), usually wedge or…¦enAn advertisement at the start of a program.
 evTo remove morale or self-confidence from (someone or some group) to do something.¦evTo remove authority or (official) confidence from (someone or some group) to…
 enplural of dosimeter — A device used to measure a dose of ionizing radiation.
@@ -545,7 +545,7 @@ erBefore birth.
 enA person who makes prophecies or foretells the future; a prophet.
 enplural of quadratic — A quadratic polynomial, function or equation.
 enAn oscilloscope used as the viewing screen of a radar system.
-enA miniature radio carried aloft (e.g. by an uncrewed balloon, an airdrop from a crewed aircraft, or a…¦fvfirst/third-person singular present…
+enA miniature radio carried aloft (e.g. by an uncrewed balloon, an airdrop from a crewed aircraft, or a…¦fvform of radiosonder — to use a radiosonde to make radio soundings
 ev3rd person singular present of reconfirm — To confirm again; to establish more firmly
 evpresent participle and gerund of recross — To cross again.¦enThe motion or position of things that recross; an interweaving.
 evsimple past and past participle of rejigger — To rejig.
@@ -633,7 +633,7 @@ enA historical grouping and racial classification which mainly includes aborigin
 epA female given name from French.¦fpa female given name¦dpa female given name
 epA surname.
 epAn urban area and ward in the borough of Camden, London, known for its array of garden squares and its…
-epfilm
+
 epA guessing game in which one person or team thinks of a famous person and reveals the initial letter of that…
 epA surname from Old English.
 epThe principles and religious practice of the Brahmins, aspects of Hinduism as practiced by the Brahmin caste…
@@ -641,7 +641,7 @@ epThe principles and religious practice of the Brahmins, aspects of Hinduism as 
 
 epEllipsis of Encyclopædia Britannica, long the most prominent English-language general encyclopedia.
 enA uniformed member of the German Nazi Party (NSDAP), especially a storm trooper of the Sturmabteilung.¦enAny member of a fascist party; a neofascist or neo-Nazi.
-epoil platform
+
 dpDeutsche Bundesbank
 
 epA surname
@@ -651,7 +651,7 @@ epThe epithet of John Chrysostom, Dio Chrysostom and several other people, given
 epA surname.¦dpa surname of rare usage
 
 enplural of Confucian — One who follows the teachings of Confucius.
-epsunscreen
+
 epAn English ethnic surname transferred from the nickname for someone with Cornish ancestry.
 epA surname.
 
@@ -688,7 +688,7 @@ epA surname from German.
 eaFrom, or pertaining to, the state of Louisiana in the United States of America.¦enSomeone from, or pertaining to, Louisiana.
 epAn ancient Roman pastoral festival observed in mid-February to avert evil spirits and purify the city.
 enA follower of Mahayana Buddhism.
-epMad Men
+
 epA surname from Polish.
 
 epShort for Manitoulin Island
@@ -701,8 +701,8 @@ dpa surname
 eaOf or pertaining to Minnesota.¦enA native or resident of the state of Minnesota in the United States of America.
 eaFrom, of or pertaining to Missouri.¦enA native or resident of the state of Missouri in the United States of America.
 enA member of a Cree people living around Lake Mistassini.¦epThe language of these people.
-epfilm
-epautomobile
+
+
 epA city in Bear Lake County, Idaho.
 enAlternative form of Mohammedan — Muslim.¦eaAlternative form of Mohammedan — Muslim, Islamic.
 epA transliteration of the Russian surname Му́соргский (Músorgskij).
@@ -1108,7 +1108,7 @@ enA person who disseminates news or rumour¦enA person who propagates plants
 erIn a punitive manner.
 enplural of racialist — A believer or advocate of racialism, the ideology of racial nationalism.
 enplural of rearguard — The rearmost part of a force, especially a detachment of troops that protect the rear of a retreating force.
-evNon-Oxford British English standard spelling of recolonize — To colonize again, especially after decolonization.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of recolonize — To colonize again, especially after decolonization.¦fvform of recoloniser — to recolonize
 ev3rd person singular present of recompose — To compose or construct again.¦fvform of recomposer — to reconstruct, reconstitute
 ev3rd person singular present of reconvert — To convert again, convert back.
 evsimple past and past participle of reinflate — To inflate or fill with air again.
@@ -1692,7 +1692,7 @@ enplural of defenceman — In ice hockey and lacrosse, a player position with a 
 erIn a delusive or deluded manner.
 evAlternative spelling of demonetize — To withdraw the status of legal tender from a coin (etc.) and remove it from circulation.¦fvpast participle of démonétiser — to demonetize
 enplural of demulcent — A soothing medication used to relieve pain in inflamed tissues.
-eaThat denotes or names; designative.¦eaSpecific to the primary meaning of a term.¦dastrong/mixed nominative/accusative feminine…
+eaThat denotes or names; designative.¦eaSpecific to the primary meaning of a term.¦daform of denotativ — denotative
 evTo prevent someone from using a platform to express their opinion.
 evAlternative form of desalinize — To remove the salt from something, especially from seawater.¦fvpast participle of désaliniser — to desalinate
 enplural of describer — A person who describes.

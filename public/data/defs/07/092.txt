@@ -1,13 +1,13 @@
 #ztxr5m
 fvform of triller
 fvfeminine singular of trillé
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of trillar
+fvform of triller
 fvfeminine plural of trimé
 fntrimer
 satrimerous
-fvsecond-person plural imperfect indicative
-dvfirst/third-person singular preterite
+fvform of trimer
+dvform of trimmen
 svfeminine singular of trinado
 svform of trinar
 svsecond-person singular voseo imperative of…
@@ -38,12 +38,12 @@ saplural of triqui
 svform of triscar
 svto leap about
 svform of triscar
-svthird-person singular present indicative
+svform of trisecar
 svform of trisecar
 snplural of trismo
-svfirst/third-person singular present subjunctive
+svform of triscar
 svform of tristear
-svfirst/third-person singular present subjunctive
+svform of tristear
 snplural of tritía
 dngenitive singular of Tritid
 fafeminine singular of tritié
@@ -66,16 +66,16 @@ svform of trolear
 snplural of troleo
 fvform of troller
 dvform of trollen
-fvsecond-person plural present indicative
+fvform of troller
 fvform of tromper
 fvform of tromper
 svform of troncar
 svform of troncar
 fvfeminine plural of trôné
 svform of tronar
-fvsecond-person plural imperfect indicative
+fvform of trôner
 snplural of tronío
-fvfirst-person plural present indicative
+fvform of trôner
 fvform of tronquer
 safeminine singular of tropado
 satroped
@@ -88,13 +88,13 @@ svform of trotar
 svform of trotar
 svform of trotar
 dvpresent participle of tröten
-dvfirst/third-person singular preterite
+dvform of tröten
 fvform of trotter
 fvform of trotter
 fvfeminine singular of trotté
 dvform of trotzen
 fnsynonym of troène
-fvsecond-person plural imperfect indicative
+fvform of trouer
 fvform of trousser
 svform of trovar
 svfeminine singular of trovado
@@ -110,12 +110,12 @@ svform of trozar
 svform of trozar
 fvform of truander
 fnplural of truble
-dastrong/mixed nominative/accusative feminine…
+daform of trüb
 svform of trucar
 svform of trucar
 svform of trucar
 svform of trucar
-fvform of trucider¦svthird-person singular present indicative
+fvform of trucider¦svform of trucidar
 svform of trucidar
 fvform of truculer
 svform of trocar
@@ -127,7 +127,7 @@ svform of trufar
 svform of trufar
 fvform of truffer
 fvform of truffer
-fvsecond-person plural present indicative
+fvform of truffer
 snfemale equivalent of truhan
 sntruism
 svobsolete spelling of trajera
@@ -160,18 +160,18 @@ fvform of tuber¦snplural of tubera
 fvform of tuber
 snplural of tubero
 snplural of tubey
-fvfirst-person plural imperfect indicative
+fvform of tuber
 dnform of Tubus
 safeminine plural of tucano
-dastrong/mixed nominative/accusative feminine…
+daform of tuchen
 snplural of tucura
 saof, from or relating to Tudanca
 snplural of tudel
 saof, from or relating to Tui, Pontevedra
 snfemale equivalent of tudesco
 dvform of tuend
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
+dvform of tuend
+dvform of tuend
 dvform of tuend
 fafeminine singular of tufacé
 famasculine plural of tufacé
@@ -183,8 +183,8 @@ fna fragment or shard of a tile
 fvfeminine plural of tuilé
 fvform of tuiler
 fvform of tuiler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of tuiler
+fvform of tuiler
 dndative plural of Tukan
 safeminine singular of tulenco
 saclumsy when walking; hobbling
@@ -232,25 +232,25 @@ svform of tunear
 svform of tunelar
 svform of tunelar
 svform of tunelar
-svthird-person plural present subjunctive
+svform of tunelar
 fvform of tuner
 fvform of tuner¦safeminine plural of tunero
 fvform of tuner
 samasculine plural of tunero
 snplural of túnico
 snArchidasyphyllum excelsum (syn. Dasyphyllum…
-fvfirst-person plural imperfect indicative
+fvform of tuner
 snfemale equivalent of tunjano
 saof, from or relating to Tunja
-dvsecond-person singular preterite
+dvform of tunen
 dnverb
-svfirst-person plural present subjunctive
+svform of tupir
 dndative plural of Tüpfel
 dngenitive singular of Tüpfel
 dvpresent participle of tupfen
 dvform of tupfen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of tupfen
+dvform of tupfen
 svform of tupir
 sndenseness
 svform of tupir
@@ -289,20 +289,20 @@ saturdine; thrush-like
 snfemale equivalent of túrdulo
 saof or relating to the Turduli
 saTürgesh
-dastrong/mixed nominative/accusative feminine…
+daform of türlos
 fvform of turluter
 dvpresent participle of türmen
 dvform of türmen
-dvsecond-person plural preterite
+dvform of türmen
 svfeminine singular of turnado
 svform of turnar
 svsecond-person singular imperative of turnar…
 svform of turnar
 dvpresent participle of turnen
 dngenitive singular of Turnen
-dvsecond-person plural preterite
+dvform of turnen
 faturpid
-svthird-person singular present indicative
+svform of turquear
 svform of turquear
 saplural of turquí
 saplural of tururú
@@ -322,7 +322,7 @@ svform of tusar
 svform of tusar
 svform of tusar
 dvform of tuschen
-svfirst-person plural present subjunctive
+svform of tusar
 snplural of tushte
 sna children's game where a player snatches…
 fvform of taire
@@ -334,7 +334,7 @@ svform of tutear
 svform of tutear
 svform of tutelar
 svform of tutelar
-dvsecond-person plural preterite
+dvform of tuten
 fvform of tuteurer
 fvpast participle of tuteurer
 fvform of tutoyer
@@ -352,12 +352,12 @@ samasculine plural of tuyero
 fvform of tweeter
 fvform of tweeter
 fvform of tweeter
-svthird-person singular present indicative
+svform of twerkear
 svform of twerkear
 svform of twerkear
 dvform of twerken
 dvform of twerken
-dvfirst/third-person singular preterite
+dvform of twerken
 fvform of twister
 fvform of twister
 fvform of twister
@@ -370,9 +370,9 @@ dndiminutive of Typ
 fnplural of typote
 snplural of uapití
 dnplural of U-Bahn
-svfirst/third-person singular present subjunctive
+svform of uberizar
 fvform of ubériser
-svthird-person singular present indicative
+svform of uberizar
 svform of uberizar
 dvsingular imperative of überladen
 dvform of überlesen
@@ -413,7 +413,7 @@ snalternative form of ucamari
 svform of ulcerar
 fvform of ulcérer
 fvform of ulcérer
-fvsecond-person plural present indicative
+fvform of ulcérer
 snulexite
 daform of ulkig
 dnA female person from Ulm or of Ulm descent.
@@ -428,18 +428,18 @@ fvfeminine plural of ululé
 svform of ulular
 fvform of ululer
 fvform of ululer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ululer
+fvform of ululer
 snCapsicum cardenasii
 dngenitive singular of Umbau
 dvform of umbauen
 snplural of umbela
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of umbralar
+svform of umbralar
 svform of umbralar
 safeminine plural of umbrío
 snUmbundu
-dvfirst-person singular dependent present
+dvform of umdeuten
 dndative of Umfeld
 dvform of umfangen
 dvform of umfangen
@@ -452,23 +452,23 @@ dnagent noun of umgeben
 dvform of umgeben
 dnagent noun of umgehen
 dvform of umgehen
-dvsecond-person plural dependent present
+dvform of umgucken
 dnagent noun of umhauen
 dvform of umkommen
-dvfirst-person singular dependent present
-dvsecond-person plural dependent present
+dvform of umkucken
+dvform of umkucken
 dncircumsphere, circumscribed sphere
 dnplural of Umlage
-dvfirst-person singular dependent present
-dvsecond-person plural dependent present
+dvform of umlernen
+dvform of umlernen
 dvform of umlaufen
 dvform of umlaufen
 dvto blaze about
 dvto misrepresent; to reinterpret in a dishonest…
 fasupporting the views of the UMP
 dnagent noun of umpolen
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of umranden
+dvform of umringen
 dvform of umsehen
 dnneighbour
 dvform of umsehen
@@ -488,7 +488,7 @@ samasculine plural of unario
 dnform of Unband
 dngenitive singular of Unband
 snunbibium
-dastrong/mixed nominative/accusative feminine…
+daform of unbunt
 svform of uncir
 svfeminine plural of uncido
 svform of uncir
@@ -513,11 +513,11 @@ safeminine plural of undoso
 samasculine plural of undoso
 dnvice, lack of virtue
 daundulating, wavy
-dastrong/mixed nominative/accusative feminine…
+daform of unedel
 fnone-two
-dastrong genitive masculine/neuter singular
+daform of unedel
 dacomparative degree of unedel
-dastrong/mixed nominative/accusative feminine…
+daform of uneins
 damodest
 daunforeign
 dngenitive of Unfug
@@ -540,18 +540,18 @@ faunitary
 fvform of unifier
 fvform of unifier
 fvform of unifier
-dastrong/mixed nominative/accusative feminine…
+daform of unikal
 dngenitive singular of Unikat
 snplural of unimoc
 sauniped, unipedal
 fvform of unir
 dnplural of Unisono
 snplural of unista
-dastrong/mixed nominative/accusative feminine…
+daform of unitär
 safeminine singular of unitivo
 saunitive; unifying
 saunivocal
-dastrong/mixed nominative/accusative feminine…
+daform of univok
 dndative plural of Unmut
 dndative singular of Unmuth
 dngenitive singular of Unmuth
@@ -565,13 +565,13 @@ svform of untar
 svform of untar
 svform of untar
 dnform of Untoter
-dastrong/mixed nominative/accusative feminine…
+daform of untrew
 snplural of untura
 snununbium
-dastrong/mixed nominative/accusative feminine…
+daform of unwohl
 dngenitive singular of Unwort
-svfirst-person plural present subjunctive
-dastrong/mixed nominative/accusative feminine…
+svform of uncir
+daform of unzial
 svform of upar
 svform of upar
 svform of upar
@@ -582,7 +582,7 @@ fvform of updater
 fvform of updater
 fvform of updater
 fvfeminine singular of updaté
-fvsecond-person plural present indicative
+fvform of updater
 safeminine singular of urálico
 saUralic
 dnform of Urämie
@@ -591,8 +591,8 @@ snuranyl
 fnuranyl
 dvto waste, squander
 dndative plural of Urbar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of urchig
+daform of urcool
 svform of urdir
 svform of urdir
 svform of urdir
@@ -608,17 +608,17 @@ safeminine plural of ureico
 samasculine plural of ureico
 svform of urgir
 svform of urgir
-svform of urgir¦dvfirst-person singular present
+svform of urgir¦dvform of urgieren
 dvpast participle of urgieren
 svform of urgir
 svform of urgir
 snuridine
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of urig
+daform of urig
 fvfeminine plural of uriné
 faurinous
 faplural of urique
-svfirst-person plural present subjunctive
+svform of urgir
 dnstandard meter (International standard of length)
 dnmicropterigid (Micropterigidae)
 snurolith
@@ -649,8 +649,8 @@ fvform of usiner
 fvpresent participle of usiner
 fvform of usiner
 fafactory, plant
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of usiner
+fvform of usiner
 snplural of uslero
 dashabby, unattractive (e.g. of clothes, furniture)
 svform of ustedear
@@ -701,7 +701,7 @@ svform of vadear
 svform of vadear
 svform of vadear
 svform of vadear
-fvfirst-person plural imperfect indicative
+fvform of vader
 safeminine plural of vadoso
 samasculine plural of vadoso
 dna native or inhabitant of Vaduz, the capital of…
@@ -711,11 +711,11 @@ svform of vagar
 svform of vagar
 svform of vagar
 daform of vage
-dastrong/mixed nominative masculine singular…
+daform of vage
 daform of vage
 snplural of vagido
 daform of vagil
-dastrong genitive masculine/neuter singular
+daform of vagil
 dacomparative degree of vagil
 daform of vagil
 snobsolete spelling of vajilla
@@ -723,16 +723,16 @@ fvform of vagir
 fvform of vagir
 fvform of vagir
 fvform of vagir
-fvfirst/third-person singular present subjunctive
+fvform of vagir
 fvform of vagir
 fnalternative spelling of wagonnet
 fvform of vaguer
 svform of vaguear
-svthird-person plural present subjunctive
+svform of vaguear
 fvfeminine plural of vagué¦svform of vaguear
 fvform of vaguer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vaguer
+fvform of vaguer
 svfeminine plural of vahado
 svsecond-person plural imperative of vahar…
 svmasculine plural of vahado
@@ -791,13 +791,13 @@ fvpresent participle of vamper
 fvfeminine plural of vampé
 fvform of vamper
 fvform of vamper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vamper
+fvform of vamper
 dnvanadate
 dnsynonym of Vanadium
 fvform of vanner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vanner
+fvform of vanner
 fnleaf (of door), panel (of window)
 fnplural of vantail
 svform of vapear
@@ -808,14 +808,14 @@ svform of vapear
 svform of vapear
 svform of vapear
 svform of vapear
-svfirst/third-person singular present subjunctive
+svform of vaporear
 svform of vaporear
 fvform of vapoter
 fvform of vapoter
 fvform of vapoter
 fvfeminine singular of vapoté
 fvmasculine plural of vapoté
-fvsecond-person plural present indicative
+fvform of vapoter
 svto beat, thrash.
 fvfeminine plural of vaqué
 svform of vacar
@@ -847,7 +847,7 @@ svform of varear
 safeminine plural of varego
 snironweed
 svform of variar
-fvsecond-person plural imperfect indicative
+fvform of varier
 davaricose
 safeminine singular of varisco
 snfemale equivalent of vascón
@@ -864,7 +864,7 @@ svthird-person plural imperative of ir combined…
 svthird-person singular imperative of ir combined…
 svthird-person plural imperative of ver combined…
 svthird-person singular imperative of ver combined…
-svfirst-person plural present subjunctive
+svform of vezar
 snplural of vecero
 snplural of vecine
 fvform of vivre
@@ -897,7 +897,7 @@ snplural of vedeja
 svthird-person singular imperative of vedar…
 svthird-person singular imperative of vedar…
 svthird-person singular imperative of vedar…
-svfirst-person plural present subjunctive
+svform of vedar
 svthird-person plural imperative of vedar combined…
 svthird-person plural imperative of vedar combined…
 svthird-person plural imperative of vedar combined…
@@ -912,7 +912,7 @@ fvform of végéter
 fvform of végéter¦svform of vegetar
 fvform of végéter
 fvfeminine singular of végété
-svthird-person plural present subjunctive
+svform of vegetar
 snfemale equivalent of vegueño
 saLas Vegan (of, from or relating to the city of…
 snfemale equivalent of veguero
@@ -922,8 +922,8 @@ fvform of veiner
 fvpresent participle of veiner
 fvform of veiner
 fvform of veiner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of veiner
+fvform of veiner
 svform of vejar
 svform of vejar
 svform of vejar
@@ -940,7 +940,7 @@ svinfinitive of vejar combined with te
 svform of vejar
 svform of vejar
 snplural of vejez
-svfirst-person plural present subjunctive
+svform of vejar
 svsecond-person plural imperative of velar…
 svsecond-person plural imperative of velar…
 svsecond-person plural imperative of velar…
@@ -973,7 +973,7 @@ svform of velicar
 svTo perform a surgical puncture.
 samasculine plural of vélico
 sndiminutive of velo
-fvfirst-person plural imperfect indicative
+fvform of vêler
 favelic¦svform of velicar
 snplural of velís
 safeminine singular of vellido
@@ -985,7 +985,7 @@ fnbike commuting
 fvform of velouter
 dnbicycle lane
 svform of venadear
-svfirst/third-person singular present subjunctive
+svform of venadear
 svform of venadear
 snhunter; huntsman
 fafeminine singular of venant
@@ -1018,10 +1018,10 @@ snplural of vénula
 fnplural of vêprée
 safeminine plural of verado
 samasculine plural of verado
-dvfirst-person singular present
+dvform of veralten
 fnAny of the genus Veratrum of false hellebores
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of verberar
+svform of verberar
 svform of verberar
 dvform of verbiegen
 dvform of verbiegen
@@ -1040,19 +1040,19 @@ fvpast participle of verdoyer
 dvsingular imperative of verdummen
 dvpast participle of verdüsen - atomized
 savillage
-dvfirst-person singular present
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of veredeln
+dvform of veredeln
+dvform of verengen
 dvsingular imperative of verfärben
-dvfirst-person singular present
+dvform of verfemen
 dvsingular imperative of verfilmen
 dvsingular imperative of verformen
 snaugmentative of verga; an exceptionally large…
 fnplural of vergne
 dvsingular imperative of vergucken
 safeminine singular of vergudo
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of verguear
+svform of verguear
 svform of verguear
 dvsingular imperative of verhallen
 dvsingular imperative of verhehlen
@@ -1067,7 +1067,7 @@ dvsingular imperative of verkucken
 dvform of verlesen
 dvform of verlesen
 dvsingular imperative of verlocken
-dvfirst-person singular present
+dvform of verlöten
 dvform of verladen
 dvsingular imperative of vermachen
 dvsingular imperative of vermeinen
@@ -1095,7 +1095,7 @@ svsecond-person singular voseo imperative of…
 svform of versear
 svform of versear
 svform of versear
-svthird-person plural present subjunctive
+svform of versear
 dvsingular imperative of versehren
 dvsingular imperative of verseifen
 snversine
@@ -1104,7 +1104,7 @@ fnmoldboard
 svsecond-person singular voseo imperative of…
 dvsingular imperative of vertilgen
 dvsingular imperative of vertippen
-dvfirst-person singular present
+dvform of vertonen
 dvform of verüben
 dvform of verüben
 dvsingular imperative of verwaisen
@@ -1123,7 +1123,7 @@ fvpresent participle of vesser
 fvfeminine plural of vessé
 fvform of vesser
 fvform of vesser
-fvsecond-person plural imperfect indicative
+fvform of vesser
 svsecond-person singular voseo imperative of…
 svsecond-person singular voseo imperative of…
 svsecond-person singular voseo imperative of…
@@ -1155,7 +1155,7 @@ svthird-person singular imperative of vetar…
 svthird-person plural imperative of vetar combined…
 fvform of vétiller
 fvform of vêtir
-fvfirst-person plural imperfect indicative
+fvform of vêtir
 fvform of vêtir
 fvform of vêtir
 safeminine plural of vetón
@@ -1165,7 +1165,7 @@ fvform of vexer
 fvform of vexer
 snvexillum
 snplural of vexilo
-fvfirst-person plural imperfect indicative
+fvform of vexer
 svobsolete spelling of viendo
 saVeian
 svform of vezar
@@ -1189,14 +1189,14 @@ dacomparative degree of viabel
 snobsolete spelling of viajero
 snjourney from one place to another
 dnplural of Viatikum
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of viborear
+svform of viborear
 svform of viborear
 svfeminine singular of vibrado
 fvfeminine plural of vibré
 svform of vibrar
 dvsingular imperative of vibrieren
-fvsecond-person plural imperfect indicative
+fvform of vibrer
 snvibrissa; whisker
 snviburnum
 savicennial
@@ -1204,7 +1204,7 @@ svform of vichear
 svform of vichear
 svalternative spelling of bichear
 svform of vichear
-svthird-person plural present subjunctive
+svform of vichear
 svform of vichear
 svform of viciar
 fvform of vicier¦svform of viciar
@@ -1215,8 +1215,8 @@ svform of viciar
 svform of viciar
 fvform of vicier
 fvform of vicier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vicier
+fvform of vicier
 svform of victimar
 fnjurisdiction of a vidame
 fvform of vider
@@ -1226,7 +1226,7 @@ famasculine plural of vidien
 svform of vidriar
 svform of vidriar
 svform of vidriar
-svthird-person plural present subjunctive
+svform of vidriar
 svform of vidriar
 snplural of viduño
 dngenitive singular of Viech
@@ -1237,7 +1237,7 @@ fvform of vieller
 fvform of vieller
 fvfeminine singular of viellé
 fvto play the vielle
-fvsecond-person plural present indicative
+fvform of vieller
 svform of ventar
 svform of ventar
 svform of ventar
@@ -1317,20 +1317,20 @@ fvform of viser
 svform of visar
 fvform of viser
 fnviscin
-svfirst-person plural present subjunctive
+svform of visar
 safeminine plural of visivo
 samasculine plural of visivo
 fntoothpickweed (Ammi visnaga, syn. Visnaga…
 sntraining session attended by scouts
-svfirst/third-person singular present subjunctive
+svform of visoriar
 svform of visoriar
 fnplural of visqui
-fvfirst-person plural present indicative
+fvform of visser
 svthird-person singular imperative of vestir…
 svform of vistear
 svform of vistear
 svform of vistear
-svthird-person plural present subjunctive
+svform of vistear
 safeminine singular of vitáceo
 saof or pertaining to plants in the genus Vitis;…
 daform of vital
@@ -1342,7 +1342,7 @@ fvform of vitrer
 fvpresent participle of vitrer
 faof or from Vitrey-sur-Mance
 fvform of vitrer
-fvsecond-person plural imperfect indicative
+fvform of vitrer
 favituline
 svform of vivar
 svform of vivar
@@ -1390,7 +1390,7 @@ dvform of vögeln
 dngenitive singular of Vogel-V
 dvform of vögeln
 fvfeminine plural of vogué
-fvsecond-person plural imperfect indicative
+fvform of voguer
 fafeminine plural of voisé
 dngenitive singular of Vokal
 svform of volar
@@ -1413,7 +1413,7 @@ svform of volitar
 svform of volitar
 svto hover
 svform of volitar
-svthird-person plural present subjunctive
+svform of volitar
 svform of volitar
 favolitive
 fvform of volleyer
@@ -1432,7 +1432,7 @@ dvform of vorliegen
 dvform of vorlesen
 dvform of vorladen
 saplural of voroga
-dvfirst-person singular dependent present
+dvform of vorwagen
 dvform of vorziehen
 foyour (plural) said
 svform of vosear
@@ -1455,13 +1455,13 @@ fvform of vouer
 fnplural of voueur
 fnfemale equivalent of voueur
 fnfighter armed with a voulge or vouge
-fvfirst-person plural imperfect indicative
+fvform of vouer
 fvform of vouter
 fvform of vouter
 fvform of vouter
 fvform of vouter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vouter
+fvform of vouter
 fvform of vouvoyer
 snplural of vóxel
 sapertaining to Vox, a Spanish political party
@@ -1479,7 +1479,7 @@ dncontact person, go-between, undercover agent…
 fvform of vriller
 fvform of vriller
 fvform of vriller
-fvsecond-person plural present indicative
+fvform of vriller
 fnvegan cheese
 fvfeminine singular of vrombi
 snvixen
@@ -1489,10 +1489,10 @@ fnVU meter
 snVU meter
 dvform of wabern
 svalternative form of guachar
-dastrong/mixed nominative/accusative feminine…
+daform of wach
 snfemale equivalent of wachito
 snRefers to who one likes.
-dnnominative/genitive/accusative plural
+dnform of Wackes
 dvform of wackeln
 fnplural of wagage
 fnalternative form of waguine
@@ -1511,22 +1511,22 @@ dngenitive singular of Walhai
 snalternative form of valiato
 snalternative form of gualicho
 dvform of wallen
-dvsecond-person plural preterite
+dvform of wallen
 dvpresent participle of walten
 snplural of walusa
 dngenitive of Walzen
 dvform of wälzen
-dvsecond-person plural preterite
+dvform of wälzen
 dvform of wandeln
 dvform of wandern
 dvform of wenden
 dvform of wanken
-dvsecond-person plural preterite
+dvform of wanken
 saalternative form of wanabi
 dngenitive of Wanst
 dnVarangian
 dndative plural of Waran
-dvsecond-person plural preterite
+dvform of wärmen
 snfemale equivalent of warneño
 saof, from or relating to Warnes
 damaintainable
@@ -1535,8 +1535,8 @@ svform of wasapear
 dvform of waschen
 dvform of wässern
 sowhat the fuck
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of waten
+daform of wattig
 fnalternative form of ouaouaron¦sntoad, bullfrog
 snplural of wazari
 svform of webear
@@ -1546,14 +1546,14 @@ svform of webear
 svform of webear
 svform of webear
 svform of webear
-dvsecond-person singular preterite
+dvform of weben
 daweb-wide, Internet-wide
 dnform of Wechte
 dvpresent participle of wecken
 dngenitive singular of Wecken
 dnbread roll
 dvform of wecken
-dvsecond-person plural preterite
+dvform of wecken
 dvform of wedeln
 daalternative form of vedisch
 dvform of wedeln
@@ -1562,25 +1562,25 @@ dvform of wegkommen
 dvform of wegkommen
 dvform of wegsehen
 dvform of wegsehen
-dastrong/mixed nominative/accusative feminine…
+daform of wegsam
 dvform of wegziehen
 daform of weh
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of weh
+daform of weh
 daform of weh
 dnObsolete spelling of Wehmut which was deprecated…
 fnWehnelt cylinder
-dastrong/mixed nominative/accusative feminine…
+daform of wehrig
 daform of weh
-dastrong/mixed nominative masculine singular…
 daform of weh
-dvsecond-person singular preterite
+daform of weh
+dvform of wehen
 dvto campaign, champion
 dvpresent participle of weiden
 dvform of weigern
 dvpresent participle of weihen
 dvform of weihen
-dvsecond-person plural preterite
+dvform of weilen
 dvalternative form of wimmern (“to whimper”)
 dndative plural of Weisel m
 dngenitive singular of Weisel m
@@ -1590,12 +1590,12 @@ dvform of weißen
 dnlegal sentence, award (chiefly regarding…
 dvpresent participle of weiten
 dvpresent participle of welken
-dastrong/mixed nominative/accusative feminine…
+daform of welk
 dvform of welken
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person plural preterite
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+daform of welk
+dvform of welken
+dvform of wellen
+dvform of wellen
 dnsynonym of Dativ: dative case
 fnfemale equivalent of wendat
 safeminine singular of wéndico
@@ -1605,26 +1605,26 @@ dvform of werben
 dngenitive singular of Werck
 dndative plural of Werder
 dvform of werfen
-dastrong/mixed nominative/accusative feminine…
-dvfirst-person singular present
+daform of wergen
+dvform of werkeln
 dngenitive singular of Werken
 dndative plural of Werker
 dngenitive singular of Werker
 dvform of werkeln
 dndative singular of Wermut
-dastrong/mixed nominative/accusative feminine…
+daform of wert
 dngenitive singular of Werth
 dvpresent participle of wetten
 dvform of wettern
 dvpresent participle of wetzen
-dvsecond-person plural preterite
+dvform of wetzen
 dnplural of W-Frage
 dngenitive singular of Whist
 saplural of wichí
 dvform of wichsen
 dvform of wickeln
 dvform of wiegen
-dvsecond-person plural preterite
+dvform of wiegen
 dvform of wiehern
 drhow
 dvform of weisen
@@ -1639,20 +1639,20 @@ dvform of wildern
 dvpresent participle of wimmen
 dvform of wimmen
 dvform of wimmeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of wimmen
+dvform of wimmen
 dndative plural of Winker
 dvform of winken
-dvsecond-person plural preterite
+dvform of winken
 dngenitive of Wipfel
 dvform of wirken
 dvpresent participle of wirren
 dngenitive of Wirren
-dastrong/mixed nominative/accusative feminine…
+daform of wirr
 dvform of wirren
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+daform of wirr
+dvform of wirren
+daform of wirsch
 dngenitive of Wisch
 dvform of wischen
 dnobsolete spelling of Wismut
@@ -1666,25 +1666,25 @@ dndative singular of Wittum
 dngenitive singular of Wittum
 dvform of witzeln
 dralternative form of woraus
-dvsecond-person singular preterite
-dvfirst-person singular dependent present
+dvform of wogen
+dvform of wohltun
 dvform of wohnen
 dnsaddle blanket
 fnwokeism
 dvpresent participle of wölben
 dvform of wölben
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of wölben
+dvform of wölben
 dvpresent participle of wölken
-dvthird-person plural preterite
+dvform of wölken
 daform of wollen
-dastrong genitive masculine/neuter singular
+daform of wollen
 daform of wollen
 fafeminine plural of wolof
 drnext to what
-dvfirst-person singular present
+dvform of worfeln
 dvto winnow (to separate the heavier and lighter…
-dvthird-person singular present
+dvform of worfeln
 dvform of worfeln
 faWormian
 saWaunana
@@ -1693,7 +1693,7 @@ dvform of wringen
 dvform of wringen
 dvform of wringen
 dvform of wringen
-dvfirst-person singular present
+dvform of wuchern
 dngenitive of Wucher
 dvform of wuchern
 dvform of wachsen
@@ -1702,7 +1702,7 @@ saWuhanese
 dndative plural of Wühler
 dngenitive of Wühler
 dvform of wühlen
-dvsecond-person plural preterite
+dvform of wühlen
 dvform of wundern
 dngenitive singular of Wünsch
 dvform of werben
@@ -1711,26 +1711,26 @@ dvform of würfeln
 daalternative form of würfelig
 dndative plural of Würger
 dvform of würgen
-dvsecond-person plural preterite
+dvform of würgen
 dvform of wurmen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of wurmen
+dvform of wurmen
 dnwurtzite
-dvfirst-person singular present
+dvform of wurzeln
 dngenitive of Würzen
 dvform of würzen
 dvform of wurzeln
-dvsecond-person plural preterite
+dvform of würzen
 dvform of waschen
-dvfirst-person singular present
+dvform of wuscheln
 dafidgety, prurient
 snwüstite
 dngenitive singular of Wüstit
 dnabandoned village (settlement of which there are…
-dvsecond-person plural preterite
+dvform of wüten
 dvpresent participle of wüthen
-dvsecond-person singular present
-dvfirst/third-person singular preterite
+dvform of wüthen
+dvform of wüthen
 snobsolete spelling of jabeque
 snplural of xabon
 snplural of xaminí
@@ -1758,8 +1758,8 @@ samasculine plural of xérico
 faxeric
 fafeminine singular of xéroté
 daform of x-fach
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of x-fach
+daform of x-fach
 daform of x-fach
 daX-shaped
 snplural of xilano
@@ -1785,7 +1785,7 @@ svform of yacer
 snfemale equivalent of yacigio
 saIazyx
 fnyakherd, yak herdsman
-svfirst-person plural present subjunctive
+svform of yacer
 safeminine plural of yagán
 snthe pumpwood tree
 fnplural of yagtan
@@ -1829,7 +1829,7 @@ svform of yapear
 svform of yapear
 svform of yapear
 svform of yapear
-svfirst-person plural present subjunctive
+svform of yapar
 saplural of yapese
 snplural of yarará
 snyardage
@@ -1870,7 +1870,7 @@ svform of yerar
 svform of yerar
 snfemale equivalent of yerbero
 snalternative form of hierbero
-svfirst-person plural present subjunctive
+svform of yerar
 svform of erguir
 svform of yermar
 svfeminine singular of yermado
@@ -1894,8 +1894,8 @@ fafeminine singular of yézidi
 daalternative form of Y-förmig
 snobsolete spelling of iglesia
 fnplural of yiable
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of yinalear
+svform of yinalear
 svform of yinalear
 snplural of yipeta
 svform of yirar
@@ -1913,7 +1913,7 @@ svform of yirar
 svform of yirar
 svform of yirar
 svform of yirar
-svfirst-person plural present subjunctive
+svform of yirar
 snarchaic spelling of infante
 snplural of yobaca
 safeminine plural of yodado
@@ -1923,13 +1923,13 @@ fvpresent participle of yodler
 fvfeminine plural of yodlé
 fvform of yodler
 fvform of yodler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of yodler
+fvform of yodler
 svform of yodurar
 svform of yodurar
 svto iodize
 svform of yodurar
-svthird-person plural present subjunctive
+svform of yodurar
 svform of yodurar
 snplural of yoduro
 fayoga; yogic
@@ -1957,8 +1957,8 @@ fnsynonym of youpin
 fnplural of youvoi
 dvpresent participle of youzen
 dvform of youzen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of youzen
+dvform of youzen
 snplural of yoyega
 fna pretty girl
 dngenitive singular of Yperit
@@ -1974,7 +1974,7 @@ snploughman
 svform of yugular
 svform of yugular
 svform of yugular
-svthird-person plural present subjunctive
+svform of yugular
 svform of yugular
 fnplural of yukhoe
 snyoker
@@ -1986,16 +1986,16 @@ snplural of yuyero
 fnplural of yvraie
 fnplural of zaatar
 snplural of zabeca
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
 svform of zabordar
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
-svfirst-person singular preterite indicative
+svform of zabordar
+svform of zabordar
+svform of zabullir
+svform of zabullir
+svform of zabullir
 sngrassland, pasture
 snplural of zacate
 dvpresent participle of zacken
 dngenitive singular of Zacken
 dvto plow
 dvform of zacken
-dvfirst/third-person plural preterite
+dvform of zacken

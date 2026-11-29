@@ -276,16 +276,16 @@ document.querySelectorAll('[data-action="wheel-shuffle"]').forEach((b) => b.addE
 els.place.addEventListener("click", () => { if (cur && placeAll(cur)) changed(); });
 els.clear.addEventListener("click", () => { if (cur) { clearUnlocked(cur); changed(); } });
 
-$("themeBtn").addEventListener("click", () => {
-  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  applyTheme(next);
-  store.set(KEY_THEME, next);
-});
 function applyTheme(t) {
   document.documentElement.dataset.theme = t;
   document.querySelector('meta[name="theme-color"]').content = t === "dark" ? "#0b0d10" : "#f6f7f8";
+  document.querySelectorAll("[data-theme-choice]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.themeChoice === t)));
 }
-applyTheme(store.get(KEY_THEME, "dark") === "light" ? "light" : "dark"); // dark by default; the toggle remembers your choice
+document.querySelectorAll("[data-theme-choice]").forEach((b) => b.addEventListener("click", () => {
+  applyTheme(b.dataset.themeChoice);
+  store.set(KEY_THEME, b.dataset.themeChoice);
+}));
+applyTheme(store.get(KEY_THEME, "dark") === "light" ? "light" : "dark"); // dark by default; the choice (in Settings) is remembered
 
 // ---------- tabs ----------
 const TABS = ["anagram", "pattern"];

@@ -1,8 +1,8 @@
 #ngo12p
-dvsecond-person singular present
-dvfirst/third-person singular preterite
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+dvform of festen
+dvform of festen
+svform of festonar
+svform of festonar
 svform of festonar
 fvform of fêter
 fvform of fêter
@@ -10,7 +10,7 @@ fvform of fêter
 fvform of féticher
 dvpresent participle of fetzen
 dvform of fetzen
-dvsecond-person plural preterite
+dvform of fetzen
 dngenitive of Feudel
 dvform of feuern
 fvform of feuler
@@ -19,8 +19,8 @@ fvpresent participle of feuler
 fvfeminine plural of feulé
 fvform of feuler
 fvform of feuler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of feuler
+fvform of feuler
 fnplural of feumeu
 dvform of feuern
 fnplural of feurre
@@ -28,8 +28,8 @@ fvform of feutrer
 fvform of feutrer
 fvform of feutrer
 fnplural of févier
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of feyn
+daform of feyn
 svform of fiar
 safeminine singular of fiacoso
 saexcessively lazy
@@ -68,32 +68,32 @@ svform of facer
 svform of facer
 svform of facer
 dvform of ficken
-dvsecond-person plural preterite
+dvform of ficken
 sndiminutive of fideo
 daform of fidel
 snplural of fideuá
 dvform of fiebern
 dnplural of Fieder
 dvform of fiepen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of fiepen
+dvform of fiepen
 dnmarketer
 fvform of fier
 fafeminine singular of fiérot
 famasculine plural of fiérot
 svform of ferrar
 safeminine plural of fierro
-svthird-person plural present subjunctive
 svform of ferrar
-dastrong/mixed nominative/accusative feminine…
+svform of ferrar
+daform of fies
 dnplural of Fietse
-fvfirst-person plural present indicative
 fvform of figer
-fvfirst-person plural imperfect indicative
+fvform of figer
+fvform of figer
 fvform of fignoler
 svform of figurar
 fvform of figurer
-svthird-person singular present indicative
+svform of figurear
 svform of figurear
 svform of fijar
 snplural of fijeza
@@ -117,9 +117,9 @@ snplural of filazo
 svform of fildear
 svform of fildear
 svform of fildear
-svthird-person plural present subjunctive
 svform of fildear
-svfirst-person plural present subjunctive
+svform of fildear
+svform of filar
 svform of filiar
 svfeminine singular of filiado
 svform of filiar
@@ -134,7 +134,7 @@ fvform of filtrer
 dvform of filtern
 dvpresent participle of filzen
 dvform of filzen
-dvsecond-person plural preterite
+dvform of filzen
 dndative plural of Fimmel
 dngenitive singular of Fimmel
 svform of finar
@@ -159,7 +159,7 @@ svform of fincar
 svform of fincar
 svform of fincar
 svform of fincar
-svfirst-person plural present subjunctive
+svform of finar
 svsecond-person singular imperative of fingir…
 svsecond-person singular voseo imperative of…
 svform of finir
@@ -175,7 +175,7 @@ svinfinitive of finir combined with le
 svinfinitive of finir combined with lo
 svform of finir
 daform of finit
-dastrong/mixed nominative/accusative feminine…
+daform of finnig
 svform of fincar
 svfeminine singular of fintado
 svform of fintar
@@ -187,12 +187,12 @@ svform of fintear
 svform of fintear
 svalternative form of fintar
 svform of fintear
-svthird-person plural present subjunctive
+svform of fintear
 svform of fintear
 svform of fintar
 dvsingular imperative of fintieren
 snplural of fiofío
-dastrong/mixed nominative/accusative feminine…
+daform of fipsig
 svform of ficar
 svsecond-person singular voseo imperative of…
 snaugmentative of firma; large gathering of…
@@ -200,18 +200,18 @@ dvform of fischen
 svform of fisgar
 svform of fisgar
 svform of fisgar
-svfirst/third-person singular present subjunctive
+svform of fisionar
 dvto drizzle or flurry: to rain or snow lightly
 fvform of fister
 fvform of fister
 fvpresent participle of fister
 dvpresent participle of fisten
 fvform of fister
-dvfirst/third-person singular preterite
-fvsecond-person plural imperfect indicative
+dvform of fisten
+fvform of fister
 svform of fisurar
 safissural
-svthird-person plural present subjunctive
+svform of fisurar
 svform of fisurar
 snplural of fitasa
 snplural of fitato
@@ -225,10 +225,10 @@ fnplural of fixage
 fvform of fixer
 fvform of fixer
 daform of fix
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of fix
-dastrong/mixed nominative/accusative feminine…
+daform of fix
+daform of fix
+daform of fix
 fnfixism
 fafixist
 fnplural of fixité
@@ -242,10 +242,10 @@ svobsolete spelling of hiciese
 snFlabellum (large fan with long handle).
 snfluviol
 daflat, planar
-dvfirst-person singular present
+dvform of flackern
 dngenitive singular of Fladen
-dvfirst-person singular present
-dvthird-person singular present
+dvform of fladern
+dvform of fladern
 dvform of fladern
 svto burn, to blaze
 fvform of flairer
@@ -263,48 +263,48 @@ svform of flamear
 fvfeminine plural of flamé¦svform of flamear
 fvform of flamer
 sna type of ornamental pinnacle
-fvsecond-person plural imperfect indicative
+fvform of flamer
 fafeminine singular of flammé
 fvto bleed (an animal)
-fvfirst-person plural present indicative
+fvform of flamer
 fvfeminine plural of flâné
-fvsecond-person plural imperfect indicative
+fvform of flâner
 fafeminine plural of flapi
 fvform of flaquer
 fvform of flaquer
 fvform of flaquer
-fvsecond-person plural present indicative
+fvform of flaquer
 dndiminutive of Flasche; especially a baby bottle
 fvform of flasher
 fvform of flasher
 fvform of flasher
-dvfirst/third-person singular preterite
+dvform of flashen
 fvform of flatter
 fvform of flatter
-dastrong/mixed nominative/accusative feminine…
+daform of flau
 dnmop
 dngenitive singular of Flaum
-dastrong/mixed nominative/accusative feminine…
+daform of flau
 snflavin
 snalternative form of flabiol
 snflavone
-dvfirst/third-person plural preterite
+dvform of fläzen
 fawhiny, doleful
 fvform of flécher
 fvform of flécher
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of flechar
+fvform of flécher
 dnsinew, especially of an animal
 dndative plural of Fleet
 snplural of flegma
 fnalternative spelling of phlegmon
 dvform of flehen
 dndative singular of Fleiß
-dvsecond/third-person singular present
+dvform of fleißen
 saphlegmy
 dvto flense
 dvform of flensen
-dvfirst/third-person singular preterite
+dvform of flensen
 svfeminine singular of fletado
 svform of fletar
 svform of fletar
@@ -312,7 +312,7 @@ svform of fletar
 svto transport loads for a fee
 svform of fletar
 snplural of fleteo
-dvfirst-person singular present
+dvform of fleuchen
 dvform of fliegen
 fvform of fleurer
 fvform of fleurer
@@ -321,7 +321,7 @@ svform of flexear
 svform of flexear
 svto flex
 svform of flexear
-svthird-person plural present subjunctive
+svform of flexear
 svform of flexear
 safeminine singular of flexivo
 sainflectional
@@ -335,19 +335,19 @@ fvform of flipper
 fvform of flipper
 fvform of flipper
 dvform of flippen
-dvfirst-person singular present
+dvform of flippern
 fvform of fliquer
 fvform of fliquer
 fvform of fliquer
 fvfeminine singular of fliqué
 dvform of flirren
 dvform of flirren
-dvfirst/third-person singular preterite
+dvform of flirren
 fvform of flirter
 fvform of flirter
 fvform of flirter
-dvfirst/third-person plural preterite
-dvfirst-person singular present
+dvform of fleißen
+dvform of flittern
 dngenitive singular of Flitz
 dvform of flitzen
 fnkind of traditional fishing boat
@@ -355,7 +355,7 @@ dvform of flechten
 fvpast participle of floculer
 snflocculus
 snplural of floema
-dnnominative/genitive/dative/accusative plural
+dnform of Flohmi
 svform of flojear
 svform of florar
 svfeminine singular of florado
@@ -372,21 +372,21 @@ fvform of florir
 dvform of fließen
 svform of flotar
 svform of flotar
-dvsecond-person singular present
-dvfirst/third-person singular preterite
+dvform of flöten
+dvform of flöten
 fvform of flotter
 fvform of flotter
 fvform of flouer
 fvform of flouer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of flouer
+fvform of flouer
 fnplural of flouze
 fnplural of fluage
 dvform of fluchen
 snplural of flueco
 dndiminutive of Flügel
 daform of flügge
-dastrong/mixed nominative masculine singular
+daform of flügge
 daform of flügge
 svform of fluir
 daform of fluid
@@ -399,7 +399,7 @@ svinfinitive of fluir combined with te
 svform of fluir
 svform of fluorar
 svform of fluorar
-svthird-person plural present subjunctive
+svform of fluorar
 dnfluorite
 dvform of fluppen
 fafeminine plural of flûté
@@ -416,7 +416,7 @@ fvform of focusser
 dvform of fodern
 dvpresent participle of fodern
 dvform of fodern
-dvfirst/third-person singular preterite
+dvform of fodern
 salazy, filthy, sloppy (of a person)
 dvform of fodern
 fnrare spelling of fédité
@@ -426,15 +426,15 @@ fvform of foehner
 fvfeminine singular of foehné
 fvto blow-dry (to dry one's hair with a hairdryer)
 fvmasculine plural of foehné
-fvsecond-person plural present indicative
+fvform of foehner
 fvform of foëner
 fvform of foëner
 fvpresent participle of foëner
 fvfeminine plural of foëné
 fvform of foëner
 fvform of foëner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of foëner
+fvform of foëner
 snplural of fogaje
 snhearth, fireplace
 snhearth, fireplace
@@ -442,17 +442,17 @@ dnzander (fish)
 svform of foguear
 svform of foguear
 svform of foguear
-svthird-person plural present subjunctive
+svform of foguear
 svform of foguear
 snplural of fogueo
 dvpresent participle of fohlen
 dvform of fohlen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of fohlen
+dvform of fohlen
 dvpresent participle of föhnen
 dvform of föhnen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of föhnen
+dvform of föhnen
 snfoidite
 fnfairground
 fnsynonym of foiraude
@@ -487,7 +487,7 @@ fvform of follower
 dvform of foltern
 snplural of fondac
 safeminine plural of fondeo
-svthird-person plural present subjunctive
+svform of fondear
 samasculine plural of fondeo
 sninnkeeper
 sndiminutive of fonda
@@ -497,10 +497,10 @@ dndative plural of Fonem
 fnfungite
 safeminine plural of fónico
 samasculine plural of fónico
-dvsecond-person singular preterite
+dvform of fönen
 dvpresent participle of foppen
 dvform of foppen
-dvsecond-person plural preterite
+dvform of foppen
 snfemale equivalent of foquero
 saseal hunting
 saplural of foral
@@ -508,7 +508,7 @@ fvform of forer
 fvform of forer
 snoutsider
 fvform of forer
-svthird-person singular present indicative
+svform of forcejar
 fvform of forcener
 fvfeminine plural of forci
 dvform of fördern
@@ -530,9 +530,9 @@ fnmethane
 fabeautiful
 dnformate
 snsynonym of forminge (phorminx)
-dvfirst-person singular present
+dvform of formiren
 dvpast participle of formiren
-dvsecond-person plural preterite
+dvform of formen
 fnformyl
 snplural of forofa
 snplural of fororo
@@ -554,9 +554,9 @@ svform of fosar
 svform of fosar
 svform of fosar
 svform of fosar
-svfirst-person plural present subjunctive
+svform of fosar
 snplural of foseta
-svfirst/third-person singular present subjunctive
+svform of fosfatar
 snphosphite
 snplural of fosita
 snplural of fotaza
@@ -564,8 +564,8 @@ safeminine plural of fótico
 snplural of fotuto
 dvpresent participle of fotzen
 dvform of fotzen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of fotzen
+dvform of fotzen
 fnplural of fouace
 fnplural of fouane
 fnplural of fouëne
@@ -579,8 +579,8 @@ fvform of fouir
 fvform of fouir
 fvform of fouir
 dvpresent participle of foulen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of foulen
+dvform of foulen
 snfoul tip
 fvfeminine singular of fourbi
 fvform of fourcher
@@ -595,27 +595,27 @@ sapertaining to or related to Vicente Fox,…
 dvform of fragen
 fnplural of fragon
 svform of fraguar
-svthird-person plural present subjunctive
+svform of fraguar
 fnfete, festival (of a locality)
 fvform of fraiser
 fvform of fraiser
 fvform of fraiser
-fvsecond-person plural present indicative
+fvform of fraiser
 fncharcoal dust, cinders
 snplural of frámea
 dvpresent participle of framen
 dvform of framen
-dvfirst/third-person singular preterite
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of framen
+dvform of framen
+dvform of framen
 fvform of franger
 svform of frangir
-fvsecond-person plural present indicative
+fvform of franger
 svform of frangir
 svform of frangir
 svto split, to divide
-svsecond-person singular voseo present indicative
-svthird-person plural present subjunctive
+svform of frangir
+svform of frangir
 svform of franjear
 svform of franjear
 svform of franjear
@@ -628,18 +628,18 @@ fvpresent participle of fraser
 svform of frasear
 svform of frasear
 svform of frasear
-svthird-person plural present subjunctive
+svform of frasear
 svform of frasear
 dvpresent participle of fräsen
 fvform of fraser
 fvform of fraser
 dndative plural of Fräser
 dvform of fräsen
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of fraser
+fvform of fraser
 dvform of fressen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of fräsen
+dvform of fräsen
 dngenitive singular of Fratz
 fvform of frauder
 svto fraud
@@ -652,14 +652,14 @@ fvform of freiner
 fvform of freiner
 fvform of freiner
 fvform of frelater
-dastrong/mixed nominative/accusative feminine…
+daform of frembd
 fvfeminine plural of frémi
 fnash tree plantation
 snbrake, braking (act of braking e.g. a vehicle)
 famasculine plural of frénal
 fvform of frencher
 safeminine singular of frénico
-svthird-person singular present indicative
+svform of frentear
 svform of frentear
 snplural of freón
 svform of fresar
@@ -685,12 +685,12 @@ svform of fretar
 fvfeminine plural of frété
 svform of fretar
 fvform of fréter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-dvsecond-person plural present
+fvform of fréter
+fvform of fréter
+dvform of fretten
 dvpresent participle of freuen
 dvform of freuen
-dvsecond-person plural preterite
+dvform of freuen
 svform of frezar
 svfeminine singular of frezado
 svpast participle of frezar
@@ -699,9 +699,9 @@ svform of frezar
 svform of frezar
 svform of frezar
 svform of frizar
-dvfirst-person singular present
+dvform of frickeln
 fvform of fricoter
-dvfirst-person singular present
+dvform of friemeln
 svform of freír
 dvform of frieren
 fnplural of frifri
@@ -712,7 +712,7 @@ fvform of friper
 fvform of friper
 fvpresent participle of friper
 fvform of friper
-fvsecond-person plural imperfect indicative
+fvform of friper
 svform of frisar
 svform of frisar
 svform of frisar
@@ -728,7 +728,7 @@ dvsingular imperative of fritieren
 fvform of fritter
 fvform of fritter
 fafeminine singular of fritté
-fvsecond-person plural present indicative
+fvform of fritter
 svfeminine singular of frizado
 svform of frizar
 svform of frizar
@@ -738,17 +738,17 @@ svsecond-person singular voseo imperative of…
 fvto cool; to cool off; to cool down
 fvform of froisser
 dvform of frommen
-dvfirst/third-person singular preterite
+dvform of frommen
 fvform of froncer
 fvform of froncer
 fvform of froncer
 fvform of fronder
 fvform of fronder
 fvfeminine singular of frondé
-fvsecond-person plural present indicative
+fvform of fronder
 dvform of frieren
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of frösteln
+dvform of frösteln
 svform of frotar
 svform of frotar
 fvform of frotter
@@ -785,7 +785,7 @@ doalternative form of fünfzig
 svform of fucilar
 svform of fucilar
 svform of fucilar
-svthird-person plural present subjunctive
+svform of fucilar
 fvform of fucker
 fvpresent participle of fucker
 fvform of fucker
@@ -797,12 +797,12 @@ dvalternative form of fudeln
 dvform of fudeln
 dvpresent participle of fudeln
 dvform of fudeln
-dvfirst/third-person singular preterite
+dvform of fudeln
 dvform of fudeln
 faFuegian
 svform of folgar
 svform of folgar
-svfirst/third-person singular present subjunctive
+svform of folgar
 svthird-person plural present indicative of follar…
 svsecond-person singular present indicative of…
 svform of ir
@@ -822,7 +822,7 @@ svform of fufar
 svform of fufar
 svform of fufar
 svform of fufar
-svfirst-person plural present subjunctive
+svform of fufar
 svform of fugar
 svform of fugar
 svinfinitive of fugar combined with la
@@ -834,14 +834,14 @@ svmasculine plural of fugido
 svform of fugir
 svform of fugir
 fvfeminine plural of fugué
-fvsecond-person plural imperfect indicative
+fvform of fuguer
 dvform of fühlen
 daalternative form of fünsch
 fvform of fuiter
 fvfeminine plural of fuité
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-svfirst-person plural present subjunctive
+fvform of fuiter
+fvform of fuiter
+svform of fugir
 safeminine singular of fúlcreo
 safulcrate
 svform of fulgir
@@ -853,7 +853,7 @@ snplural of fúlica
 snplural of fulita
 svform of fulgir
 dnfilling gas
-dvsecond-person plural preterite
+dvform of füllen
 snfulvetta
 fnplural of fumage
 fvform of fumer
@@ -861,7 +861,7 @@ fnplural of fumana
 snAny of the tern of genus Chlidonias
 svform of fumar
 fvform of fumer
-svthird-person singular present indicative
+svform of fumblear
 svform of fumblear
 fnalternative form of femelle (“female; woman;…
 svform of fumigar
@@ -873,7 +873,7 @@ svform of funar
 svfeminine plural of funado
 svmasculine plural of funado
 svsecond-person singular voseo imperative of funar…
-svfirst-person plural present subjunctive
+svform of fuñir
 svgerund of funar
 svform of funar
 svform of funar
@@ -898,9 +898,9 @@ svform of fundar
 svsecond-person singular voseo imperative of…
 svform of fundar
 svform of fundir
-dastrong/mixed nominative/accusative feminine…
+daform of fündig
 svsecond-person singular voseo imperative of…
-svfirst-person plural present subjunctive
+svform of funar
 svgerund of fuñir
 svform of fuñir
 svform of fuñir
@@ -911,7 +911,7 @@ svform of fuñir
 svfeminine singular of fungido
 svpast participle of fungir
 dvsingular imperative of fungieren
-dvthird-person singular present
+dvform of fungiren
 svform of fuñir
 svfeminine plural of fuñido
 svmasculine plural of fuñido
@@ -921,18 +921,18 @@ svform of fuñir
 svform of fuñir
 svform of fuñir
 svform of fungir
-dvfirst-person singular present
+dvform of funkeln
 dvpresent participle of funken
 dvform of funkeln
 dasparkling, scintillating
-svthird-person plural present subjunctive
 svform of funcar
-dastrong/mixed nominative/accusative feminine…
+svform of funcar
+daform of fünsch
 dvpresent participle of funzen
 dvform of funzen
 daalternative form of funzelig
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of funzen
+dvform of funzen
 snplural of furano
 fvform of fureter
 fvform of fureter
@@ -952,13 +952,13 @@ svform of furular
 svform of furular
 sv(not used with people) to work; to function
 svform of furular
-svthird-person plural present subjunctive
+svform of furular
 svform of furular
 dndated form of Vorwitz
 dndative plural of Furzer
 dngenitive of Furzer
 dvform of furzen
-dvsecond-person plural preterite
+dvform of furzen
 snplural of fusado
 fvform of fuser
 fvform of fuser
@@ -968,7 +968,7 @@ fvform of fuseler
 fvform of fuseler
 fvto give the shape of a spindle
 fvmasculine plural of fuselé
-fvsecond-person plural present indicative
+fvform of fuseler
 fvform of fuser
 fvform of fuser
 fvform of fuser
@@ -1015,30 +1015,30 @@ svinfinitive of gafar combined with se
 svform of gafar
 svform of gafar
 snleprosy
-svfirst-person plural present subjunctive
+svform of gafar
 snnonsense
 fvform of gaffer
 fvpresent participle of gaffer
 fvfeminine plural of gaffé
 fvform of gaffer
 dvform of gaffen
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-dvsecond-person plural preterite
+fvform of gaffer
+fvform of gaffer
+dvform of gaffen
 snplural of gafuda
 snplural of gafudo
 safeminine singular of gagauzo
 saGagauz
 fvform of gager
 fvform of gager
-fvfirst-person plural imperfect indicative
+fvform of gager
 svform of gaguear
 svform of gaguear
 svform of gaguear
-svthird-person plural present subjunctive
+svform of gaguear
 svform of gaguear
 dvform of gähnen
-dvsecond-person plural preterite
+dvform of gähnen
 fnguaiacol
 dnGaian, Gaian Green
 saof, from or relating to the city of Vila Nova de…
@@ -1047,13 +1047,13 @@ fvform of gainer
 fvform of gainer
 fvform of gainer
 fnJudas tree
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of gainer
+fvform of gainer
 svform of gaitear
 svform of gaitear
 svto play the bagpipes
 svform of gaitear
-svthird-person plural present subjunctive
+svform of gaitear
 svform of gaitear
 sna sweet treat with a twisted, spiral form,…
 samasculine plural of gajudo
@@ -1082,8 +1082,8 @@ dngenitive singular of Gallat
 svform of gallear
 svform of gallear
 svform of gallear
-svthird-person plural present subjunctive
-dastrong/mixed nominative/accusative feminine…
+svform of gallear
+daform of gallig
 dngenitive singular of Gallit
 snfemale equivalent of gallofo
 snbeggar
@@ -1094,7 +1094,7 @@ svform of galonear
 fvform of galonner
 fvform of galoper
 fvform of galoper
-fvfeminine singular of galopé¦svfirst/third-person singular present subjunctive
+fvfeminine singular of galopé¦svform of galopear
 samasculine plural of gamado
 sntrough
 snobsolete form of camello
@@ -1123,10 +1123,10 @@ svform of gañir
 svform of gañir
 svform of gañir
 svform of gañir
-dvfirst-person singular present
+dvform of gängeln
 dnclipping of Gangklosett; a shared toilet in the…
 dvform of gängeln
-svthird-person singular present indicative
+svform of ganguear
 fnplural of gangui
 svform of gañir
 svfeminine plural of gañido
@@ -1149,8 +1149,8 @@ fvpresent participle of ganser
 fvfeminine plural of gansé
 fvform of ganser
 fvform of ganser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ganser
+fvform of ganser
 fvform of ganter
 fvform of ganter
 fvpresent participle of ganter
@@ -1159,10 +1159,10 @@ fvform of ganter
 dndative plural of Ganter
 dngenitive singular of Ganter
 snfemale equivalent of gantés
-fvsecond-person plural imperfect indicative
+fvform of ganter
 daform of gantz
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gantz
+daform of gantz
 fvform of garer
 snplural of garata
 svform of garbar
@@ -1207,7 +1207,7 @@ svform of garrear
 svform of garrear
 svto unmoor
 svform of garrear
-svthird-person plural present subjunctive
+svform of garrear
 svform of garrear
 svform of garrar
 svform of garrir
@@ -1218,21 +1218,21 @@ svsecond-person singular voseo imperative of…
 sncarob (fruit of the carob tree)
 sncaiman
 sncarob (fruit of the carob tree)
-dvsecond-person singular preterite
+dvform of garen
 fvform of gascher
 fvform of gascher
 fvform of gascher
 fvfeminine singular of gasché
 fvarchaic spelling of gâcher
 fvform of gascher
-fvsecond-person plural present indicative
+fvform of gascher
 svform of gasear
 svform of gasear
 sngasoline
 safeminine plural of gasero
 daform of gasig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gasig
+daform of gasig
 fnGasmoulos¦dnGasmoulos
 snplural of gasofa
 sndiminutive of gasto
@@ -1244,7 +1244,7 @@ svform of gatear
 svform of gatear
 svform of gatear
 fvform of gâter
-fvfirst-person plural imperfect indicative
+fvform of gâter
 dndative plural of Gatter
 safeminine plural of gaucho
 fvform of gauder
@@ -1253,22 +1253,22 @@ fvpresent participle of gauder
 fvfeminine plural of gaudé
 fvform of gauder
 fvform of gauder
-fvsecond-person plural imperfect indicative
+fvform of gauder
 fvform of gaudir
-fvfirst-person plural present indicative
+fvform of gauder
 fvform of gaufrer
 fvform of gaufrer
 fvform of gaufrer
 dncount of a shire or district, local judge
 snobsolete spelling of gavilán
-dvfirst-person singular present
+dvform of gaukeln
 dvform of gaukeln
 fvform of gauler
 fvform of gauler
 fvpresent participle of gauler
 fvform of gauler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of gauler
+fvform of gauler
 fvform of gausser
 fvform of gausser
 fvform of gausser
@@ -1276,7 +1276,7 @@ fvfeminine singular of gaussé
 fvform of gaver
 fvform of gaver
 fnplural of gavial
-fvfirst-person plural imperfect indicative
+fvform of gaver
 svform of gayar
 svform of gayar
 svfeminine plural of gayado
@@ -1292,7 +1292,7 @@ svform of gayar
 svform of gayar
 svform of gayar
 svform of gayar
-svfirst-person plural present subjunctive
+svform of gayar
 snSpanish broom
 dndative plural of Gazäer
 dngenitive singular of Gazäer
@@ -1307,7 +1307,7 @@ fngaseousness
 fvform of gazer
 fvform of gazer
 snplural of gazeta
-fvfirst-person plural imperfect indicative
+fvform of gazer
 saGhaznavid
 fvform of gazonner
 safeminine plural of gazuzo
@@ -1317,7 +1317,7 @@ dngenitive singular of Geäst
 dafess-having
 dvpast participle of bappen
 dnbirther
-dvsecond-person plural subjunctive I
+dvform of gebären
 dvperfect participle of bashen
 dvpast participle of beigen
 dngenitive singular of Gebell
@@ -1336,7 +1336,7 @@ dvform of gedeihen
 dvform of gedeihen
 dvperfect participle of dräuen
 dnform of Geest
-dnnominative/genitive/accusative plural
+dnform of Gefach
 dngenitive singular of Gefach
 dvpast participle of fachen
 dvpast participle of falzen
@@ -1360,10 +1360,10 @@ dvpast participle of harren
 dvpast participle of hellen
 dngenitive singular of Geheul
 dvpast participle of heylen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of gehl
+daform of gehl
 dnform of Gehölz
-dastrong/mixed nominative/accusative feminine…
+daform of gehont
 dngenitive singular of Gehör
 dnform of Gehörn
 dnobsolete form of Gehilfe
@@ -1375,8 +1375,8 @@ fvform of geindre
 dvpast participle of ihrzen
 fvform of geindre
 dvform of geizen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of geizen
+dvform of geizen
 dvpast participle of jähren
 dvpast participle of jappen
 dnobsolete form of Gejauchze
@@ -1385,22 +1385,22 @@ dna boring or inept way of playing football…
 dvpast participle of kieken
 dvpast participle of knixen
 dvpast participle of kiesen
-dastrong/mixed nominative/accusative feminine…
+daform of gekost
 dvpast participle of kremen
 dvpast participle of krosen
 dngenitive singular of Gelage
 fvform of geler
-dastrong/mixed nominative/accusative feminine…
+daform of gelb
 daform of gel
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of gel
+daform of gel
 daform of gel
 dvperfect participle of letzen
 sncoldness, iciness
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of gelieren
+dvform of gelingen
 dvform of gellen
-dvsecond-person plural preterite
+dvform of gellen
 fafeminine singular of gélosé
 daform of gel
 dasuperlative degree of gel
@@ -1419,7 +1419,7 @@ svto geminate
 fvform of géminer¦svform of geminar
 dvperfect participle of minen
 fngeminate (double consonant)
-svthird-person plural present subjunctive
+svform of geminar
 fvto geminate
 svform of geminar
 svsecond-person singular voseo imperative of gemir…
@@ -1435,7 +1435,7 @@ dvform of genesen
 dvform of genesen
 fvform of gêner
 fvform of gêner
-dvfirst-person singular present
+dvform of gendern
 dvto use gender-inclusive or gender-neutral…
 dndative plural of Genfer
 dngenitive singular of Genfer
@@ -1470,25 +1470,25 @@ snnonstandard form of geranio
 sngeranyl
 dvform of gerinnen
 fvform of gérer
-dvfirst-person singular present
+dvform of gerathen
 dvperfect participle of raunen
 dvpast participle of rawben
 fvfeminine plural of gerbé
 dvpresent participle of gerben
 dvform of gerben
-fvfirst-person plural present indicative
-dvsecond-person plural preterite
+fvform of gerber
+dvform of gerben
 fvform of gercer
 fvform of gercer
 fvpresent participle of gercer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of gercer
+fvform of gercer
 dvpast participle of renken
 dvform of gerathen
 dvpast participle of riggen
 fvform of germer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of germer
+fvform of germer
 snsash (especially one used in Basque pelota)
 dvform of geruhen
 dvpast participle of rußen
@@ -1509,7 +1509,7 @@ svform of gestar
 svform of gestar
 svform of gestar
 dndust
-dvstrong genitive masculine/neuter singular
+dvform of getan
 dndative plural of Getter
 faplural of gétule
 dvpast participle of wallen
@@ -1556,23 +1556,23 @@ svinfinitive of gibar combined with te
 svform of gibar
 svform of gibar
 svform of gibar
-dvfirst-person singular present
+dvform of gibbeln
 dvto giggle (to laugh in a silly or hysterical way)
-dvsecond-person plural present
+dvform of gibbeln
 fagibbous
-svfirst-person plural present subjunctive
+svform of gibar
 safeminine plural of giboso
 samasculine plural of giboso
 fvto hunt game
 dnplural of Gicht
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of gicler
+fvform of gicler
 saof or pertaining to André Gide
 dndative plural of Giebel
 dvobsolete spelling of gingst
 dvform of gieren
 dnground elder (Aegopodium podagraria)
-dvsecond-person plural preterite
+dvform of gieren
 snplural of gifiti
 dvto speak angrily and resentfully
 fvform of gigoter
@@ -1581,7 +1581,7 @@ fvform of gigoter
 fvfeminine singular of gigoté
 saof, from or relating to the city of Gijón,…
 dvpresent participle of gilden
-svfirst-person plural present subjunctive
+svform of gemir
 svform of gemir
 svform of gemir
 dndative plural of Gimpel
@@ -1589,7 +1589,7 @@ dngenitive singular of Gimpel
 snplural of gineta
 faweak, bitter, poor (especially of wine)
 sagynoid
-dvfirst-person singular present
+dvform of gipfeln
 dnsynonym of Croissant
 dvform of gipfeln
 fvform of girer
@@ -1602,26 +1602,26 @@ fvform of girer
 fvform of girer
 fnkettlebell (sport)
 snoyster mushroom (common edible mushroom of the…
-fvfirst-person plural imperfect indicative
+fvform of girer
 sngyrobus
 sagyrate
 snplural of girola
 fvform of gîter
-svthird-person singular present indicative
 svform of gitanear
 svform of gitanear
+svform of gitanear
 fvform of gîter
 fvform of gîter
 fvform of gîter
 fvform of gîter
 fvform of gîter
-fvfirst-person plural imperfect indicative
+fvform of gîter
 dnA box in a public place in which people can put…
 fvform of givrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of givrer
+fvform of givrer
 samasculine plural of glabro
-fvsecond-person plural imperfect indicative
+fvform of glacer
 snplural of gladio
 fvform of glaiser
 fvform of glaiser
@@ -1629,42 +1629,42 @@ fvform of glaiser
 fvfeminine singular of glaisé
 fvto clay, spread clay onto
 fnplural of glaise
-fvsecond-person plural present indicative
+fvform of glaiser
 fvform of glander
 fvform of glander
 fvform of glander
 fvfeminine singular of glandé
 fvform of glaner
-fvfirst-person plural present indicative
+fvform of glaner
 fvfeminine plural of glapi
 fvform of glapir
 dnglass eel
 svform of glasear
-svthird-person plural present subjunctive
+svform of glasear
 svform of glasear
 dngenitive singular of Glast
 safeminine plural of glauco
 snA flower of the genus Glaucium.
 daform of glauk
-dastrong/mixed nominative masculine singular
+daform of glauk
 daform of glauk
 dvobsolete spelling of glauben
 dvform of glawben
 dvform of glawben
-dvfirst/third-person singular preterite
+dvform of glawben
 daglacial
-dvfirst-person singular present
+dvform of gleißen
 snglycan
 dvform of gleichen
 dvform of gleichen
-dvfirst-person singular present
+dvform of gliedern
 saglyphic
 dvform of glimmen
 dvform of glimmen
-dvfirst/third-person singular preterite
+dvform of glimmen
 snglyoxal
 fvform of glisser
-dvsecond-person plural preterite
+dvform of gleiten
 saglobose
 daflared, bell-bottomed, bell-like, bell-shaped
 dvform of glimmen
@@ -1686,9 +1686,9 @@ svform of glosar
 dvpresent participle of glosen
 fvform of gloser
 dvform of glosen
-fvsecond-person plural imperfect indicative
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+fvform of gloser
+dvform of glosen
+dvform of glosen
 saglottal
 dvform of glotzen
 fvform of glousser
@@ -1700,7 +1700,7 @@ dvform of glücken
 snplural of gluglú
 dngenitive singular of Glühen
 dvform of glühen
-dvsecond-person plural preterite
+dvform of glühen
 faglumaceous
 snglumelle
 safeminine plural of glúteo
@@ -1717,7 +1717,7 @@ fvmasculine plural of gnoqué
 fvform of gober
 fvform of gober
 fvform of gober
-fvfirst-person plural imperfect indicative
+fvform of gober
 snGodello, a variety of grape from Spain used to…
 fvform of godiller
 snalternative spelling of goethita
@@ -1733,21 +1733,21 @@ svform of golear
 svform of golfear
 svform of golfear
 svform of golfear
-svthird-person plural present subjunctive
+svform of golfear
 svform of golfear
 dvpresent participle of golfen
 fvform of golfer
 fvform of golfer
 dvform of golfen
-fvsecond-person plural imperfect indicative
+fvform of golfer
 snolive ridley sea turtle; Pacific ridley sea…
-dvsecond-person plural preterite
+dvform of golfen
 faGolgi
 snplural of golito
 snplural of goliza
 safeminine singular of golmajo
 sasweet-toothed (fond of sweet, sugary foods)
-svfirst/third-person singular present subjunctive
+svform of golosear
 svform of golosear
 dvform of gelten
 svform of gomar
@@ -1765,47 +1765,47 @@ svform of gomar
 svform of gomar
 svform of gomar
 svform of gomar
-svfirst-person plural present subjunctive
+svform of gomar
 fvform of gominer
 fvform of gominer
-fvsecond-person plural present indicative
+fvform of gominer
 fvform of gommer
 fvform of gommer
 fvform of gommer
 fvform of gommer
-fvsecond-person plural imperfect indicative
+fvform of gommer
 fnbucket containing rubber used by cotton…
-fvfirst-person plural present indicative
+fvform of gommer
 fngummosis
 fnalternative form of gonnelle
 fvform of gonfler
 fvform of gonfler
 dngenitive singular of Gönnen
 dvform of gönnen
-dvsecond-person plural preterite
+dvform of gönnen
 dnindulging
 fvform of googler
 fvform of googler
 fvform of googler
 dvpresent participle of goonen
 dvform of goonen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of goonen
+dvform of goonen
 sareally fat
 snfatness
 fvform of gorger
 fvform of gorger
 fvform of gorger
 fvform of gorger
-fvsecond-person plural imperfect indicative
+fvform of gorger
 snsip, small drink
 fna tadpole, pollywog
 svform of gorjear
-svthird-person plural present subjunctive
+svform of gorjear
 svform of gorjear
 svform of gorrear
 svform of gorrear
-svthird-person plural present subjunctive
+svform of gorrear
 svform of gorrear
 snlump of wool
 faGorzian
@@ -1817,7 +1817,7 @@ svform of gostear
 svform of gostear
 svto ghost, perform an act of ghosting
 svform of gostear
-svthird-person plural present subjunctive
+svform of gostear
 svform of gostear
 svform of gotear
 svform of gotear
@@ -1828,21 +1828,21 @@ fvform of goualer
 fvfeminine singular of goualé
 fvto chant
 fvmasculine plural of goualé
-fvsecond-person plural present indicative
+fvform of goualer
 fvform of gouger
 fvform of gouger
 fvform of gouger
-fvsecond-person plural imperfect indicative
+fvform of gouger
 fnpuddle, pond
 fafeminine singular of goujat
 fvpresent participle of gourer
 fnEuropean beachgrass, marram, marram grass
 fvfeminine plural of gouré
 fvform of gourer
-fvsecond-person plural imperfect indicative
+fvform of gourer
 fnalternative form of grelot (“jingle bell”)
 fvto bridle a horse by putting on a curb chain
-fvfirst-person plural present indicative
+fvform of gourer
 fvform of goutter
 fvform of goutter
 fvform of goutter
@@ -1866,13 +1866,13 @@ svform of gradar
 svform of gradar
 fvform of graduer
 fvform of graduer
-fvsecond-person plural present indicative
+fvform of graduer
 dnform of Grafem
 dngenitive singular of Grafem
 svform of grafiar
 svform of grafiar
 svto chart; to map; to graph
-svthird-person plural present subjunctive
+svform of grafiar
 svform of grafiar
 dnform of Grafit
 dngenitive of Grafit
@@ -1881,14 +1881,14 @@ fvform of grainer
 fvform of grainer
 fvform of grainer
 fvfeminine singular of grainé
-fvsecond-person plural present indicative
+fvform of grainer
 fvform of graisser
 svto caw
 dvpresent participle of grämen
 snscales (for weighing)
 dvform of grämen
 dndative plural of Gramm
-dvsecond-person plural preterite
+dvform of grämen
 svform of granar
 saGranadan
 svform of granar
@@ -1899,7 +1899,7 @@ svform of granear
 svform of granear
 svto grain
 svform of granear
-svthird-person plural present subjunctive
+svform of granear
 svform of granear
 svform of granar
 dnform of Granne
@@ -1912,7 +1912,7 @@ svform of grapar
 svform of grapar
 dngrapheme
 dvform of grasen
-dvsecond-person plural preterite
+dvform of grasen
 svform of gratar
 svfeminine singular of gratado
 svpast participle of gratar
@@ -1920,18 +1920,18 @@ svform of gratar
 svform of gratar
 svform of gratar
 svform of gratar
-dastrong/mixed nominative/accusative feminine…
+daform of grätig
 svform of gratinar
 fvform of gratter
 dnneighborhood, quarter
 dngrey elf
 dvpresent participle of grauen
-dastrong/mixed nominative/accusative feminine…
+daform of grau
 dvform of grauen
 dngenitive singular of Graus
 dvform of grausen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of grauen
+dvform of grauen
 svsecond-person singular voseo imperative of…
 svsecond-person singular voseo imperative of…
 fngraver, burin
@@ -1949,8 +1949,8 @@ fvform of greffer
 dngenitive of Greif
 dvform of greinen
 dvform of greinen
-dvfirst/third-person singular preterite
-fvfirst-person plural imperfect indicative
+dvform of greinen
+fvform of gréer
 snplural of greira
 daform of greis
 fvform of grêler
@@ -1966,13 +1966,13 @@ fvform of grever
 fvpresent participle of grever
 fvfeminine plural of grevé
 fvform of grever
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of grever
+fvform of grever
 dalively, merry
 dnplural of Griebs
 dvform of grienen
 dvform of grienen
-dvfirst/third-person singular preterite
+dvform of grienen
 dnform of Grieß
 fvform of griffer
 fvform of griffer
@@ -1989,13 +1989,13 @@ fvpresent participle of grimer
 fvfeminine plural of grimé
 fvform of grimer
 fvform of grimer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of grimer
+fvform of grimer
 fvform of grimper
 fvform of grimper
 fvform of grincer
 fvform of grincer
 fvform of grincer
 fvfeminine singular of grincé
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of griñotar
+svform of griñotar

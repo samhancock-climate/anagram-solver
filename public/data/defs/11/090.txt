@@ -35,7 +35,7 @@ faathematic (said of a formation in which the…
 daform of athenisch
 daform of ätherisch
 faplural of athermique
-dastrong/mixed nominative/accusative feminine…
+daform of athermisch
 faathetosic
 fnplural of athlétisme
 faathoracic
@@ -94,7 +94,7 @@ svinfinitive of atirantar combined with te
 svform of atirantar
 svform of atirantar
 svform of atirantar
-svfirst-person plural present subjunctive
+svform of atirantar
 svform of atisbar
 svgerund of atisbar combined with la
 svgerund of atisbar combined with le
@@ -203,7 +203,7 @@ svform of atortolar
 svform of atortolar
 svform of atortolar
 svform of atortolar
-svfirst-person plural present subjunctive
+svform of atortolar
 svform of atosigar
 safeminine singular of atosigador
 svform of atosigar
@@ -244,7 +244,7 @@ svinfinitive of atraillar combined with te
 svform of atraillar
 svform of atraillar
 svform of atraillar
-svfirst-person plural present subjunctive
+svform of atraillar
 svform of atraer
 svform of atrancar
 svform of atrancar
@@ -292,7 +292,7 @@ svinfinitive of atribular combined with te
 svform of atribular
 svform of atribular
 svform of atribular
-svfirst-person plural present subjunctive
+svform of atribular
 safeminine plural of atributivo
 svform of atribuir
 svform of atribuir
@@ -364,7 +364,7 @@ fvform of atrophier
 fvform of atrophier
 fvform of atrophier
 fvform of atrophier
-fvfirst-person plural imperfect indicative
+fvform of atrophier
 fvform of attabler
 fvform of attabler
 fvform of attabler
@@ -425,7 +425,7 @@ fvform of attiédir
 fvform of attiédir
 fvform of attiédir
 fvform of attiédir
-fvsecond-person plural present indicative
+fvform of attiédir
 fvform of attenir
 fvform of attenir
 fvform of attenir
@@ -453,7 +453,7 @@ fvform of attoucher
 fvform of attoucher
 fvform of attoucher
 fvform of attoucher
-fvfirst-person plural imperfect indicative
+fvform of attoucher
 fafeminine singular of attracteur
 fafeminine plural of attraiant
 fvform of attraper
@@ -462,7 +462,7 @@ fvform of attribuer
 fvform of attribuer
 fvform of attribuer
 fvform of attribuer
-fvfirst-person plural imperfect indicative
+fvform of attribuer
 fasynonym of attributif
 famasculine plural of attributif
 fvform of attriquer
@@ -471,21 +471,21 @@ fvform of attriquer
 fvform of attriquer
 fvform of attriquer
 fvform of attriquer
-fvfirst-person plural imperfect indicative
+fvform of attriquer
 fvform of attrister
 fvform of attrister
 fvform of attrister
 fvform of attrister
 fvform of attrister
 fvform of attrister
-fvfirst-person plural imperfect indicative
+fvform of attrister
 fvform of attrouper
 fvform of attrouper
 fvform of attrouper
 fvform of attrouper
 fvform of attrouper
 fvform of attrouper
-fvfirst-person plural imperfect indicative
+fvform of attrouper
 svform of atufar
 svform of aturar
 svform of aturdir
@@ -517,7 +517,7 @@ svform of aturullar
 svform of aturullar
 svform of aturullar
 svform of aturullar
-svfirst-person plural present subjunctive
+svform of aturullar
 svgerund of atusar combined with las
 svgerund of atusar combined with les
 svgerund of atusar combined with los
@@ -525,8 +525,8 @@ svgerund of atusar combined with nos
 svform of atusar
 svform of atener
 svform of atener
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of atypisch
+daform of atypisch
 dnplural of Ätzalkali
 dnplural of Ätzlösung
 fafeminine singular of auburnien
@@ -569,16 +569,16 @@ dngenitive singular of Auerbacher
 dndative plural of Auerhuhn
 dndative plural of Auerrind
 dngas mantle
-dvsecond-person singular dependent preterite
+dvform of aufatmen
 daform of aufbauend
 dnagent noun of aufbauschen
 dvform of aufbauschen
 dvform of aufbauschen
-dvfirst/third-person singular dependent preterite
+dvform of aufbauschen
 dvform of aufbessern
 dvpresent participle of aufbessern
 dngenitive of Aufbessern
-dvfirst/third-person singular dependent preterite
+dvform of aufbessern
 dvform of aufbessern
 dnagent noun of aufbewahren; keeper
 dnfemale equivalent of Aufbieter
@@ -586,15 +586,15 @@ dvpresent participle of aufbleiben
 dngenitive of Aufbleiben
 dvpresent participle of aufblicken
 dvform of aufblicken
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
-dvsecond-person singular dependent preterite
+dvform of aufblicken
+dvform of aufblasen
+dvform of aufblühen
 dvform of aufbrechen
 dvpresent participle of aufbranden
 dngenitive of Aufbranden
 dvform of aufbrausen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of aufbrausen
+dvform of aufbrausen
 dngenitive of Aufbrechen
 dvform of aufbrechen
 dvpresent participle of aufbringen
@@ -602,16 +602,16 @@ dngenitive of Aufbringen
 dncapture
 dvpresent participle of aufbrummen
 dvform of aufbrummen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of aufbrummen
+dvform of aufbrummen
+dvform of aufbürden
+dvform of aufbürden
 dvto update
 dvpresent participle of aufdrängen
 dvpresent participle of aufdröseln
 dvpresent participle of auferlegen
 dvform of auferlegen
-dvsecond-person plural dependent preterite
+dvform of auferlegen
 dvform of auferstehen
 dvform of auferstehen
 dvform of auferstehen
@@ -619,44 +619,44 @@ dvto raise, bring up
 dnsafety harness
 dvpresent participle of aufflammen
 dnagent noun of auffordern
-dvsecond-person singular dependent preterite
+dvform of auffüllen
 daform of aufgebaut
 dvform of aufgehend
 daform of aufgelöst
 dndative plural of Aufgesang
 dngenitive singular of Aufgesang
-dastrong/mixed nominative/accusative feminine…
+daform of aufgewogen
 dvpresent participle of aufgreifen
 daform of aufhältig
-dastrong genitive masculine/neuter singular
+daform of aufhältig
 daform of aufhältig
 daresident, having one's current abode
-dvsecond-person singular dependent preterite
+dvform of aufhäufen
 dnplural of Aufhebung
-dvsecond-person singular dependent preterite
+dvform of aufhellen
 dvpresent participle of aufhorchen
 dvform of aufhorchen
-dvsecond-person plural dependent preterite
+dvform of aufhorchen
 dvpresent participle of aufklappen
 dvform of aufklappen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
-dvsecond-person singular dependent preterite
+dvform of aufklappen
+dvform of aufklappen
+dvform of aufklären
+dvform of aufkleben
 dvto pick (at) something in order to open it (with…
 dvpresent participle of aufknöpfen
 dvpresent participle of aufknüpfen
 dvpresent participle of aufkreuzen
 dnagent noun of aufkündigen
 dvform of aufladend
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
+dvform of aufladend
+dvform of aufladend
 dvform of aufladend
 daform of auflandig
-dastrong/mixed nominative masculine singular
+daform of auflandig
 daform of auflandig
 dvform of auflauern
-dvsecond-person plural dependent preterite
+dvform of auflauern
 daobsolete spelling of aufmerksam
 dvform of aufmuntern
 dvform of aufmuntern
@@ -664,23 +664,23 @@ daform of aufmüpfig
 daform of aufmüpfig
 dvsynonym of aufschreiben
 dvform of aufopfern
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
+dvform of aufopfern
+dvform of aufopfern
+dvform of aufpassen
 dvpresent participle of aufplatzen
 dngenitive singular of Aufplatzen
 dngenitive singular of Aufrappeln
-dvstrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of aufräumend
+daform of aufrecht
+daform of aufrecht
 dvpresent participle of aufreißen
 dngenitive singular of Aufreißer
-dvsecond-person singular dependent preterite
-dvsecond-person singular dependent preterite
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of aufrollen
+dvform of aufrücken
+dvform of aufrunden
+dvform of aufrunden
+dvform of aufrüsten
+dvform of aufrüsten
 dvpresent participle of aufsatteln
 dvform of aufschieben
 dngenitive singular of Aufschlag
@@ -690,20 +690,20 @@ dvform of aufschließen
 dvform of aufschlagen
 dngenitive singular of Aufschnitt
 dvform of aufschieben
-dvfirst-person singular dependent present
+dvform of aufschrecken
 dvform of aufschreiben
 dnform of Aufschwung
-dvsecond-person singular dependent preterite
+dvform of aufsetzen
 dvpresent participle of aufspalten
 dngenitive of Aufspalten
-dvsecond-person singular dependent present
+dvform of aufspalten
 dvform of aufsperren
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of aufsperren
+dvform of aufsperren
 dvpresent participle of aufspielen
 dvform of aufspielen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of aufspielen
+dvform of aufspielen
 dvform of aufspringen
 dvform of aufspringen
 dvform of aufspringen
@@ -712,33 +712,33 @@ dngenitive singular of Aufsteiger
 dvform of aufsteigen
 dvpresent participle of aufstellen
 dvform of aufstellen
-dvsecond-person plural dependent preterite
+dvform of aufstellen
 dvform of aufsteigen
 dvpresent participle of aufstocken
 dngenitive singular of Aufstrich
 dvto knit on
 dnfemale equivalent of Aufsucher
-dvsecond-person singular dependent preterite
+dvform of aufsuchen
 dvform of auftauchen
 dvpresent participle of auftreffen
 dvpresent participle of auftreiben
 dvpresent participle of auftrennen
 dvform of aufwachsen
 daform of aufwändig
-dvsecond-person singular dependent preterite
+dvform of aufwenden
 dnwarm-up time
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
+dvform of aufwarten
+dvform of aufwarten
+dvform of aufwecken
 dvpresent participle of aufweichen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of aufwenden
+dvform of aufwenden
 daform of aufwendig
 dvpresent participle of aufwischen
 dvform of aufwachsen
-dastrong/mixed nominative/accusative feminine…
+daform of aufzählbar
 dnfeminine equivalent of Aufzähler
-dvsecond-person singular dependent preterite
+dvform of aufzeigen
 dnwinding shaft
 dvzu-infinitive of aufhäufen
 fvform of auger
@@ -765,7 +765,7 @@ fvform of augmenter
 svform of augmentar
 fvform of augmenter
 dnaugmentative (a noun or word expressing bigness,…
-svfirst-person plural present subjunctive
+svform of augmentar
 dndative plural of Augsburger
 dngenitive singular of Augsburger
 svform of augurar
@@ -788,8 +788,8 @@ fafeminine singular of augustéen
 daAugustan
 fraugustly
 daform of auktorial
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of auktorial
+daform of auktorial
 daform of auktorial
 dna native or inhabitant of Aulendorf
 svgerund of aullar combined with las
@@ -805,8 +805,8 @@ saaugmentative
 fafeminine singular of aurantiacé
 famasculine plural of aurantiacé
 daform of auratisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of auratisch
+daform of auratisch
 daform of auratisch
 svform of aureolar
 fvform of auréoler
@@ -836,11 +836,11 @@ fvform of aurifier
 fvform of aurifier
 fvform of aurifier
 fvform of aurifier
-dvsecond-person singular dependent preterite
+dvform of ausarten
 dvto stipulate, to make something a condition
 dnexploitation
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person plural dependent preterite
+daform of ausbildend
+dvform of ausbilden
 dvpresent participle of ausbleiben
 dvform of ausbleiben
 dvform of ausbleiben
@@ -849,7 +849,7 @@ dvpresent participle of ausbrechen
 dngenitive singular of Ausbrecher
 dvform of ausbrechen
 daform of ausbündig
-dastrong genitive masculine/neuter singular
+daform of ausbündig
 dacomparative degree of ausbündig
 daform of ausbündig
 fafeminine plural of auscitain
@@ -869,14 +869,14 @@ svform of auscultar
 svform of auscultar
 fvform of ausculter
 svform of auscultar
-svfirst-person plural present subjunctive
+svform of auscultar
 fvform of ausculter
-fvfirst-person plural imperfect indicative
+fvform of ausculter
 dvform of ausdenken
-dvsecond-person singular dependent preterite
-dvsecond-person singular dependent preterite
+dvform of ausdehnen
+dvform of ausdocken
 dvform of ausdrucken
-dvsecond-person plural dependent preterite
+dvform of ausdrücken
 svform of ausentar
 svform of ausentar
 svform of ausentar
@@ -894,20 +894,20 @@ dvpresent participle of auserlesen
 dvpresent participle of ausflippen
 dvform of ausforschen
 dvform of ausforschen
-dvfirst/third-person singular dependent preterite
+dvform of ausforschen
 dnfemale equivalent of Ausfrager
-dvsecond-person singular dependent preterite
+dvform of ausfragen
 dvpresent participle of ausfransen
-dvsecond-person singular dependent preterite
+dvform of ausfüllen
 dnplural of Ausgasung
-dastrong/mixed nominative/accusative feminine…
+daform of ausgeatmet
 dvpast participle of ausdauern
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ausgefällt
+daform of ausgegraut
 dvperfect participle of auspfeifen
 dvform of ausgeruht
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ausgespült
+daform of ausgezehrt
 dvpresent participle of ausgießen
 dngenitive of Ausgießen
 dngenitive singular of Ausgleich
@@ -918,49 +918,49 @@ dvpresent participle of aushämmern
 dvform of aushandeln
 dvpresent participle of aushandeln
 dvform of aushandeln
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
+dvform of aushärten
+dvform of aushärten
+dvform of aushecken
 daforeign
 dnfemale equivalent of Aushelfer
-dvsecond-person singular dependent preterite
+dvform of aushalten
 dvform of ausklingen
 dvpresent participle of ausklingen
 dvform of ausklingen
-dvsecond-person plural dependent preterite
+dvform of auskosten
 dvform of auslagern
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvstrong/mixed nominative/accusative feminine…
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of auslagern
+dvform of auslagern
+dvform of auslassend
+dvform of auslasten
+dvform of auslasten
 dvform of ausleiern
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of ausleiern
+dvform of ausleiern
 dvform of ausliefern
 dvpresent participle of ausliefern
 dvform of ausliefern
 dvform of auslassen
 dvform of auslöffeln
 dvpresent participle of auslöffeln
-dvfirst/third-person singular dependent preterite
 dvform of auslöffeln
-dvsecond-person singular dependent preterite
+dvform of auslöffeln
+dvform of ausloggen
 dntriggering factor, trigger, cue
-dvsecond-person singular dependent preterite
+dvform of ausmachen
 dvform of ausmustern
 dvpresent participle of ausmustern
 dvform of ausmustern
-dvfirst/third-person singular dependent preterite
 dvform of ausmustern
-dastrong/mixed nominative/accusative feminine…
-dvstrong/mixed nominative/accusative feminine…
-dvsecond-person singular dependent preterite
+dvform of ausmustern
+daform of ausnahmlos
+dvform of ausnehmend
+dvform of ausnutzen
 dvpresent participle of auspfeifen
 dngenitive singular of Auspfeifen
 dvform of auspfeifen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of auspfeifen
+dvform of auspfeifen
 svform of auspiciar
 svform of auspiciar
 svform of auspiciar
@@ -977,29 +977,29 @@ svinfinitive of auspiciar combined with se
 svinfinitive of auspiciar combined with te
 svform of auspiciar
 svform of auspiciar
-svfirst-person plural present subjunctive
+svform of auspiciar
 dvform of ausplaudern
-dvsecond-person singular dependent preterite
+dvform of ausprägen
 dvpresent participle of auspressen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvstrong/mixed nominative/accusative feminine…
-dvsecond-person singular dependent preterite
-dvfirst-person singular dependent present
+dvform of auspusten
+dvform of auspusten
+dvform of ausraubend
+dvform of ausrauben
+dvform of ausräuchern
 dvform of ausräuchern
 dvpresent participle of ausrechnen
-dvfirst/third-person singular dependent preterite
-dvsecond-person singular dependent preterite
+dvform of ausrechnen
+dvform of ausreden
 dvform of ausreichen
-dvsecond-person plural dependent preterite
+dvform of ausreichen
 dvpresent participle of ausreißen
 dvform of ausreißen
-dvsecond-person singular dependent preterite
+dvform of ausrenken
 dvpresent participle of ausrichten
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
+dvform of ausrotten
+dvform of ausrücken
 dninterjection
-dvsecond-person plural dependent preterite
+dvform of ausrüsten
 daform of aussätzig
 dvpresent participle of außbilden
 dvobsolete spelling of ausbrechen
@@ -1009,32 +1009,32 @@ dngenitive singular of Ausschank
 dnagent noun of ausscheiden (male or of…
 dvform of ausschenken
 dvform of ausschicken
-dvsecond-person plural dependent preterite
+dvform of ausscheiden
 dvform of ausschildern
-dvfirst-person singular dependent present
+dvform of ausschildern
 dvform of ausschlafen
 dngenitive singular of Ausschlag
 dvform of ausschlafen
-dvsecond-person plural dependent preterite
+dvform of ausschlafen
 dvform of ausschließen
 dvform of ausschließen
 dnform of Ausschluss
-dvfirst-person singular dependent present
-dvthird-person singular dependent present
+dvform of ausschwenken
+dvform of ausschwenken
 dvpresent participle of außdehnen
 dnplural of Außenohr
 dngenitive singular of Außenohr
-dvsecond-person singular dependent preterite
+dvform of aussetzen
 dvpast participle of außdehnen
 dnfemale equivalent of Ausspäher
 dvpresent participle of ausspannen
 dngenitive singular of Ausspannen
 dvform of ausspannen
-dvsecond-person plural dependent preterite
+dvform of ausspannen
 dvpresent participle of aussperren
 dvform of aussprechen
 dvform of aussprechen
-dvsecond-person singular dependent preterite
+dvform of ausspülen
 dvpresent participle of ausstatten
 dabearable, tolerable
 dvpresent participle of aussteigen
@@ -1042,7 +1042,7 @@ dvform of aussteigen
 dvpresent participle of ausstellen
 dngenitive singular of Aussteller
 dvform of ausstellen
-dvsecond-person plural dependent preterite
+dvform of ausstellen
 dvpresent participle of aussterben
 dvform of aussterben
 dvform of aussteigen
@@ -1056,7 +1056,7 @@ dnfemale equivalent of Aussucher
 dnobsolete spelling of Auswirkung
 dvform of austarieren
 dvform of austarieren
-dvfirst/third-person singular dependent preterite
+dvform of austarieren
 dnfeminine equivalent of Austeiler
 fafeminine singular of austenien
 frausterely
@@ -1074,28 +1074,28 @@ dvform of austricksen
 dvpresent participle of austrinken
 saAustronesian
 dvpresent participle of auswachsen
-dvsecond-person singular dependent preterite
+dvform of auswählen
 dvform of auswandern
 dvpresent participle of auswandern
 dvform of auswandern
 dvpresent participle of auswaschen
 dvform of auswaschen
 daform of ausweglos
-dastrong/mixed nominative/accusative feminine…
+daform of auswegslos
 dvform of ausweichen
-dvsecond-person singular dependent preterite
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of ausweinen
+dvform of auswerten
+dvform of auswerten
 dnobsolete spelling of Auswirkung
 dvpresent participle of auswringen
 dvform of auswaschen
-dvsecond-person singular dependent preterite
-dvsecond-person singular dependent preterite
+dvform of auszahlen
+dvform of auszucken
 dvzu-infinitive of ausdocken
 dvzu-infinitive of auszucken
 faautarchic
 faplural of autarcique
-dastrong/mixed nominative/accusative feminine…
+daform of autarkisch
 safeminine plural of autárquico
 samasculine plural of autárquico
 fnautecology
@@ -1135,8 +1135,8 @@ fvform of autoanalyser
 svonly used in se autoaplican, third-person plural…
 svonly used in te autoaplicás, second-person…
 svonly used in me autoapliqué, first-person…
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of autoarchivar
+svform of autoarchivar
 snself-archiving
 svonly used in se autoasignan, third-person plural…
 svonly used in se ... autoasignar, syntactic…
@@ -1168,9 +1168,9 @@ svonly used in te ... autoconduce, syntactic…
 svonly used in me autoconduje, first-person…
 svonly used in se autocondujo, third-person…
 svonly used in se autoconfinó, third-person…
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
-svfirst-person singular preterite indicative
+svform of autoconsumir
+svform of autoconsumir
+svform of autoconsumir
 snautoconsumption; self-consumption
 svonly used in te ... autoconvoca, syntactic…
 svonly used in me autoconvoco, first-person…
@@ -1179,9 +1179,9 @@ svonly used in te ... autocorregí, syntactic…
 svonly used in se autocorrija, third-person…
 svonly used in me autocorrijo, first-person…
 snplural of autocracia
-svfirst/third-person singular present subjunctive
+svform of autocratizar
 fnplural of autocratie
-svthird-person singular present indicative
+svform of autocratizar
 svform of autocratizar
 svonly used in se autocremaba, third-person…
 svfeminine singular of autocremado
@@ -1218,8 +1218,8 @@ svform of autodirigir
 svform of autodirigir
 svform of autodirigir
 svto self-direct
-svsecond-person singular voseo present indicative
-svthird-person plural present subjunctive
+svform of autodirigir
+svform of autodirigir
 svform of autodirigir
 svonly used in me autodisolví, first-person…
 fvform of autodissoudre
@@ -1285,7 +1285,7 @@ fvform of autogérer
 fvform of autogérer
 fvform of autogérer
 fvform of autogérer
-fvfirst-person plural imperfect indicative
+fvform of autogérer
 svonly used in te ... autogoberná, syntactic…
 svonly used in me autogoberné, first-person…
 svonly used in se autogobernó, third-person…
@@ -1308,7 +1308,7 @@ svonly used in te autoinmolas, second-person…
 svonly used in se ... autoinmolen, syntactic…
 svonly used in te autoinmoles, second-person…
 snplural of autoironía
-dastrong/mixed nominative/accusative feminine…
+daform of autokephal
 dnplural of Autokratie
 famasculine plural of autolaçant
 faself-cleaning
@@ -1325,12 +1325,12 @@ faautological (of an adjective, describing itself)
 daautological
 daautolytic
 svonly used in se automargine, third-person…
-svthird-person plural present subjunctive
+svform of automatizar
 svform of automatizar
 fvform of automatiser
 fvform of automatiser
 fvform of automatiser
-fvsecond-person plural present indicative
+fvform of automatiser
 svform of automatizar
 svform of automatizar
 svonly used in se automejoran, third-person plural…
@@ -1344,7 +1344,7 @@ fvform of automesurer
 fvfeminine singular of automesuré
 fvto self-measure, self-monitor (one's own blood…
 fvmasculine plural of automesuré
-fvsecond-person plural present indicative
+fvform of automesurer
 snplural of automotel
 fvform of automutiler
 svonly used in se automutilan, third-person plural…
@@ -1355,12 +1355,12 @@ svonly used in se ... automutilen, syntactic…
 svonly used in se ... autonombrar, syntactic…
 svonly used in se ... autonombren, syntactic…
 svonly used in te autonombrés, second-person…
-svthird-person plural present subjunctive
+svform of autonomizar
 fvform of autonomiser
 fvform of autonomiser
 fvform of autonomiser
 fvfeminine singular of autonomisé
-fvsecond-person plural present indicative
+fvform of autonomiser
 fnautonomism
 snseparatism, autonomism
 svform of autonomizar
@@ -1395,7 +1395,7 @@ fvform of autopiloter
 fvform of autopiloter
 fvfeminine singular of autopiloté
 fvto fly (something) solo
-fvsecond-person plural present indicative
+fvform of autopiloter
 snplural of autopiloto
 faself-compacting, self-consolidating
 snplural of autoplagio
@@ -1421,9 +1421,9 @@ fvform of autopsier
 fvform of autopsier
 fvform of autopsier
 fvform of autopsier
-fvfirst-person plural imperfect indicative
+fvform of autopsier
 faplural of autoptique
-svthird-person singular present indicative
+svform of autopublicar
 faself-punitive
 fnautotuning, self-regulation
 svonly used in se autoregulan, third-person plural…
@@ -1465,26 +1465,26 @@ fvform of autotomiser
 fvform of autotomiser
 fvfeminine singular of autotomisé
 fvto autotomize
-fvsecond-person plural present indicative
+fvform of autotomiser
 fafeminine singular of autotracté
 famasculine plural of autotracté
 safeminine singular of autotrófico
 saautotrophic
 daform of autotroph
-dastrong/mixed nominative masculine singular
+daform of autotroph
 fnautotrophy
 snplural of autotutela
 daautotypic
 fnplural of autovaccin
 snplural of autovalor
-dastrong/mixed nominative/accusative feminine…
+daform of autozephal
 fvform of auvergner
 fvform of auvergner
 fafeminine plural of auvergnat
 fvform of auvergner
 fvform of auvergner
 fvform of auvergner
-fvfirst-person plural imperfect indicative
+fvform of auvergner
 fafeminine plural of auxerrois
 svform of auxiliar
 svform of auxiliar
@@ -1496,15 +1496,15 @@ svinfinitive of auxiliar combined with les
 svform of auxiliar
 faauxiliary
 daform of auxochrom
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of auxochrom
+daform of auxochrom
 fnauxotrophy
 fvform of avachir
 fvform of avachir
 fvform of avachir
 fvpresent participle of avachir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of avachir
+fvform of avachir
 faavalanche-prone
 svgerund of avalar combined with las
 svgerund of avalar combined with les
@@ -1526,7 +1526,7 @@ svform of avalentar
 svform of avalentar
 svform of avalentar
 svform of avalentar
-svfirst-person plural present subjunctive
+svform of avalentar
 fvform of avaliser
 fvform of avaliser
 fvform of avaliser
@@ -1563,13 +1563,13 @@ fvform of avancer
 fvform of avancer
 dvpresent participle of avancieren
 dvform of avancieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-fvfirst-person plural present indicative
+dvform of avancieren
+dvform of avancieren
 fvform of avantager
 fvform of avantager
 fvform of avantager
-fvfirst-person plural imperfect indicative
+fvform of avantager
+fvform of avantager
 fncentre forward
 dnplural of Avantgarde
 fnthe pre-war period
@@ -1593,7 +1593,7 @@ svinfinitive of avasallar combined with os
 svinfinitive of avasallar combined with se
 svform of avasallar
 svform of avasallar
-svfirst-person plural present subjunctive
+svform of avasallar
 svform of avecinar
 svform of avecinar
 svform of avecinar
@@ -1621,7 +1621,7 @@ svinfinitive of avecindar combined with te
 svform of avecindar
 svform of avecindar
 svform of avecindar
-svfirst-person plural present subjunctive
+svform of avecindar
 svform of avejentar
 svform of avejentar
 safeminine plural of avejentado
@@ -1633,7 +1633,7 @@ svform of avejentar
 svform of avejentar
 svform of avejentar
 svform of avejentar
-svfirst-person plural present subjunctive
+svform of avejentar
 svform of avellanar
 svform of avellanar
 snplural of avellanada
@@ -1649,7 +1649,7 @@ svform of avellanar
 svform of avellanar
 svform of avellanar
 svform of avellanar
-svfirst-person plural present subjunctive
+svform of avellanar
 snLomatia dentata, a Chilean tree.
 sndrainage
 svform of avenar
@@ -1704,8 +1704,8 @@ fnplural of averroïsme
 snplural of averroísmo
 saplural of averroísta
 daform of avestisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of avestisch
+daform of avestisch
 daform of avestisch
 snplural of avetorillo
 fvform of aveugler
@@ -1717,9 +1717,9 @@ fvform of aveulir
 fvform of aveulir
 fvform of aveulir
 fvpresent participle of aveulir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of aveulir
+fvform of aveulir
+fvform of aveulir
 faof Aveyron
 svgerund of avezar combined with las
 svgerund of avezar combined with les
@@ -1727,8 +1727,8 @@ svgerund of avezar combined with los
 svgerund of avezar combined with nos
 svform of avezar
 daform of aviatisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of aviatisch
+daform of aviatisch
 daform of aviatisch
 fnplural of aviculteur
 snplural of avicultora
@@ -1737,7 +1737,7 @@ snplural of avicultura
 fnnative or inhabitant of the city of Avignon, the…
 svform of avilar
 fvform of avilir
-fvfirst-person plural imperfect indicative
+fvform of avilir
 svform of avinagrar
 svform of avinagrar
 svform of avinagrar
@@ -1750,7 +1750,7 @@ svform of avinagrar
 svform of avinagrar
 svform of avinagrar
 svform of avinagrar
-svfirst-person plural present subjunctive
+svform of avinagrar
 fvform of aviner
 fvform of aviner
 svgerund of avenir combined with la
@@ -1767,7 +1767,7 @@ svgerund of avisar combined with las
 svgerund of avisar combined with los
 fvform of aviser
 fvform of aviser
-dvsecond-person singular preterite
+dvform of avisieren
 svform of avispar
 svgerund of avispar combined with la
 svgerund of avispar combined with le
@@ -1799,8 +1799,8 @@ fvpresent participle of avitailler
 fvfeminine plural of avitaillé
 fvform of avitailler
 fvform of avitailler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of avitailler
+fvform of avitailler
 svform of avituallar
 svfeminine singular of avituallado
 svform of avituallar
@@ -1842,7 +1842,7 @@ fvform of avoisiner
 fvform of avoisiner
 fvform of avoisiner
 fvform of avoisiner
-fvfirst-person plural imperfect indicative
+fvform of avoisiner
 fvform of avorter
 fvform of avorter
 fvform of avorter
@@ -1855,15 +1855,15 @@ svform of avulsionar
 svform of avulsionar
 svform of avulsionar
 daform of awestisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of awestisch
+daform of awestisch
 daform of awestisch
 fnplural of axérophtol
 safeminine plural of axiológico
 samasculine plural of axiológico
 faaxiological
 daaxiological
-svthird-person plural present subjunctive
+svform of axiomatizar
 svform of axiomatizar
 samasculine plural of axiomático
 dnplural of Axiomatik
@@ -1872,7 +1872,7 @@ fvform of axiomatiser
 fvform of axiomatiser
 fvfeminine singular of axiomatisé
 fvto axiomatize
-fvsecond-person plural present indicative
+fvform of axiomatiser
 svform of axiomatizar
 svform of axiomatizar
 svaxiomatize
@@ -1943,7 +1943,7 @@ svinfinitive of azafranar combined with te
 svform of azafranar
 svform of azafranar
 svform of azafranar
-svfirst-person plural present subjunctive
+svform of azafranar
 safeminine plural of azangarino
 samasculine plural of azangarino
 svgerund of azarar combined with las
@@ -1954,7 +1954,7 @@ svform of azarar
 fafeminine singular of azawadien
 snplural of azdárquido
 snplural of azelastina
-dastrong/mixed nominative/accusative feminine…
+daform of azentrisch
 safeminine singular of azeotrópico
 saazeotropic
 dnalternative spelling of Acetaldehyd;…

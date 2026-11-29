@@ -1544,7 +1544,7 @@ svform of acordar
 svform of adjuntar
 safeminine plural of adosado
 svform of afirmar
-svthird-person plural present subjunctive
+svform of afrontar
 svform of agrandar
 svform of agrietar
 svinfinitive of aguar combined with nos
@@ -1554,7 +1554,7 @@ svform of alejar
 snalginate
 svform of amputar
 svform of animar
-svfirst-person plural present subjunctive
+svform of anular
 snmuffler
 saAppalachian
 svform of apañar
@@ -1578,7 +1578,7 @@ svform of bendecir
 snfemale equivalent of biógrafo
 snplural of bombita
 snplural of boquete
-svthird-person plural present subjunctive
+svform of brincar
 snalternative form of bulevar
 safeminine plural of buscón
 sntrade or traffic along the coast
@@ -1597,7 +1597,7 @@ svinfinitive of clonar combined with lo
 svthird-person plural imperative of coger combined…
 svform of colmar
 snapiary (a place where beehives are kept)
-svfirst/third-person singular present subjunctive
+svform of comerciar
 svform of condensar
 svsecond-person singular voseo imperative of…
 sacourageous
@@ -1613,13 +1613,13 @@ snplural of doblaje
 svform of doler
 svform of emancipar
 safeminine singular of embotado
-svthird-person singular present indicative
+svform of enardecer
 svform of encajar
 svform of encarnar
 svform of encubrir
 svform of enfadar
 snlicense plate sticker
-svthird-person singular present indicative
+svform of enjuiciar
 svform of enjuiciar
 fvform of entabler¦svform of entablar
 svform of enterrar
@@ -1699,8 +1699,8 @@ svform of reasignar
 svform of recaer
 svform of recrear
 svto re-educate
-fvform of réfracter¦svthird-person singular present indicative
-svthird-person plural present subjunctive¦dnplural of Refugium
+fvform of réfracter¦svform of refractar
+svform of refugiar¦dnplural of Refugium
 svform of relajar
 svform of relajar
 svfeminine singular of relatado
@@ -1751,7 +1751,7 @@ samasculine plural of wiccano
 fvform of abattre
 fvmasculine plural of abstenu
 fvform of accélérer
-fvsecond-person plural imperfect indicative
+fvform of adopter
 fvform of affubler
 fvform of ajourner
 fvform of allonger
@@ -1759,7 +1759,7 @@ fvform of améliorer
 fafeminine plural of amorcé
 fvform of apprécier
 fvform of apprendre
-fvsecond-person plural present indicative
+fvform of arpenter
 fvform of asseoir
 fvform of asseoir
 fnatheist
@@ -1786,15 +1786,15 @@ fvform of concevoir
 fvform of côtoyer
 fvpresent participle of couiner
 fnfemale equivalent of coupeur
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cracher
+fvform of cracher
 fvform of croquer
 faplural of cubique¦svform of cubicar
 fnplural of curatif
 fvto debug
 fvfeminine singular of débouté
 fvto declutch; to disengage
-fvsecond-person plural present indicative
+fvform of débrayer
 fvpresent participle of décorer
 fafeminine plural of déduit
 fvpast participle of défaillir
@@ -1812,10 +1812,10 @@ fvform of ébattre
 fvpast participle of échancrer
 famasculine plural of embrumé
 fvform of émettre
-fvfirst-person plural present indicative
+fvform of empirer
 fvpast participle of enamourer
 fvpast participle of enchâsser
-fvsecond-person plural present indicative
+fvform of encocher
 fvfeminine plural of encodé
 fnplural of encrier
 fvpresent participle of enculer
@@ -1836,7 +1836,7 @@ fvform of fendre
 fafeminine plural of festif
 fnplural of fifille
 fvform of filer
-fvsecond-person plural present indicative
+fvform of flanquer
 faformic
 fvfeminine plural of frotté
 fafeminine plural of fruité
@@ -1844,21 +1844,21 @@ fvform of être
 fnpetroleum ether
 fvform of geler
 fvform of gêner
-fvfirst-person plural present indicative
+fvform of hériter
 fvfeminine singular of imploré
 famasculine plural of inavoué
 fvpresent participle of influer
 fvpresent participle of ingérer
 fafeminine singular of inusité
-fvsecond-person plural present indicative
+fvform of jardiner
 fvform of juger
 fvform of jurer
-fvfirst-person plural present indicative
+fvform of larguer
 fvform of loger
 fnmeshing (of a net)
 fnfault
-fvsecond-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
+fvform of marquer
+fvform of méditer
 fvform of mendier
 fvform of mener
 fvform of miauler
@@ -1870,7 +1870,7 @@ fvto dawdle
 fnplural of nichoir
 fafeminine singular of notarié
 famasculine plural of nuptial
-fvsecond-person plural imperfect indicative
+fvform of obliger
 fnkook, weirdo, nutter
 fafeminine plural of opiacé
 fvform of orbiter
@@ -1878,19 +1878,19 @@ faorgiastic
 fnpankration (Ancient Greek martial art)
 fvpresent participle of papoter
 fvform of parsemer
-fvsecond-person plural present indicative
-fvfirst-person plural present indicative
+fvform of patauger
+fvform of patiner
 fvform of pédaler
 fvform of peindre
 faPunjabi
 fnplural of périple
 fvform of piéger
-fvsecond-person plural imperfect indicative
+fvform of plaider
 fvpresent participle of plaquer
 fnplural of plumard
 fvform of polluer
 fvfeminine singular of pondéré
-fvsecond-person plural imperfect indicative
+fvform of presser
 fnfemale equivalent of prêteur
 saplural of primal
 faprudish
@@ -1898,11 +1898,11 @@ fvform of rabattre
 fncoypu
 fvform of rater
 fvform of recréer
-fvsecond-person plural imperfect indicative
+fvform of rédiger
 fvform of réécrire
-fvsecond-person plural present indicative
+fvform of réfréner
 fvform of rejouer
-fvsecond-person plural present indicative
+fvform of remarier
 fvpast participle of remplumer
 fvmasculine plural of répondu
 fvform of rester
@@ -1917,7 +1917,7 @@ fvform of ruminer
 fnplural of rustine
 fvfeminine plural of rythmé
 fnplural of sagesse
-fvfirst-person plural present indicative
+fvform of saigner
 fvform of saouler
 fvform of saturer
 fvform of scanner
@@ -1933,7 +1933,7 @@ fnsweetener
 fafeminine singular of terreux
 fafeminine singular of traçant
 fnplural of trépied
-fvsecond-person plural imperfect indicative
+fvform of veiller
 fvpast participle of verglacer
 fnfemale equivalent of violeur
 fvpast participle of zombifier
@@ -1949,7 +1949,7 @@ svinfinitive of acotar combined with lo
 svform of acusar
 svform of adornar
 svform of agitar
-svfirst-person plural present subjunctive
+svform of agitar
 svform of aislar
 svinfinitive of aislar combined with le
 samasculine plural of akásico
@@ -1969,7 +1969,7 @@ svform of atar
 svgerund of atajar
 svform of atascar
 svgerund of atorar
-svthird-person plural present subjunctive
+svform of atracar
 svform of ausentar
 saplural of avícola
 snbustard
@@ -1983,7 +1983,7 @@ svform of bastar
 svfeminine plural of bateado
 svform of beber
 snalternative form of bisnieto
-svfirst/third-person singular present subjunctive
+svform of blanquear
 snplural of bombín
 snembroiderer
 svfeminine singular of bordeado

@@ -262,6 +262,12 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   { // settings: size of results
     await ev(`document.getElementById('settingsBtn').click()`); await sleep(100);
     check("settings: the drawer opens", !(await ev(`document.getElementById('settings').hidden`)));
+    check("settings: no theme button left in the header", !(await ev(`!!document.getElementById('themeBtn')`)));
+    await ev(`document.querySelector('#settings [data-theme-choice="light"]').click()`); await sleep(100);
+    check("settings: Light mode can be chosen here", (await ev(`document.documentElement.dataset.theme`)) === "light" && (await ev(`localStorage.getItem('aw.theme')`)) === '"light"' && (await ev(`document.querySelector('#settings [data-theme-choice="light"]').getAttribute('aria-checked')`)) === "true");
+    await ev(`document.querySelector('#settings [data-theme-choice="dark"]').click()`); await sleep(100);
+    check("settings: ... and Dark again", (await ev(`document.documentElement.dataset.theme`)) === "dark" && (await ev(`document.querySelector('#settings [data-theme-choice="dark"]').getAttribute('aria-checked')`)) === "true");
+    check("header has a little extra room at the top (for the camera cut-out)", parseFloat(await ev(`getComputedStyle(document.querySelector('.app')).paddingTop`)) >= 22);
     const fs = () => ev(`parseFloat(getComputedStyle(document.querySelector('#settings .sample .word')).fontSize)`);
     const normal = await fs();
     await ev(`document.querySelector('#settings [data-size="1"]').click()`); await sleep(100);

@@ -119,7 +119,7 @@ svinfinitive of acompasar combined with te
 svform of acompasar
 svform of acompasar
 svform of acompasar
-svfirst-person plural present subjunctive
+svform of acompasar
 svform of acomplejar
 svform of acomplejar
 svform of acomplejar
@@ -146,7 +146,7 @@ svinfinitive of acongojar combined with os
 svform of acongojar
 svform of acongojar
 svform of acongojar
-svfirst-person plural present subjunctive
+svform of acongojar
 svform of aconsejar
 svform of aconsejar
 svform of aconsejar
@@ -217,11 +217,11 @@ svform of acoquinar
 fvform of acoquiner
 svform of acoquinar
 fvform of acoquiner
-svfirst-person plural present subjunctive
+svform of acoquinar
 fvform of acoquiner
 fvform of acoquiner
 fvform of acoquiner
-fvfirst-person plural imperfect indicative
+fvform of acoquiner
 svform of acorar
 svform of acorazar
 svform of acorazar
@@ -322,7 +322,7 @@ svinfinitive of acovachar combined with te
 svform of acovachar
 svform of acovachar
 svform of acovachar
-svfirst-person plural present subjunctive
+svform of acovachar
 faplural of acquérable
 fnplural of acquéreuse
 fvform of acquérir
@@ -355,7 +355,7 @@ svform of acreditar
 svinfinitive of acreditar combined with os
 svform of acreditar
 svform of acreditar
-svfirst-person plural present subjunctive
+svform of acreditar
 svform of acreer
 svform of acremar
 svform of acremar
@@ -368,7 +368,7 @@ samasculine plural of acretinado
 svform of acreer
 svform of acreer
 svform of acreer
-svfirst-person plural present subjunctive
+svform of acrianzar
 svform of acrianzar
 svform of acrianzar
 svfeminine plural of acrianzado
@@ -403,7 +403,7 @@ svform of acriminar
 svform of acriminar
 svform of acriminar
 svform of acriminar
-svfirst-person plural present subjunctive
+svform of acriminar
 fafeminine singular of acrimonial
 famasculine plural of acrimonial
 svform of acrisolar
@@ -428,7 +428,7 @@ svinfinitive of acrisolar combined with te
 svform of acrisolar
 svform of acrisolar
 svform of acrisolar
-svfirst-person plural present subjunctive
+svform of acrisolar
 svform of acristalar
 svform of acristalar
 svform of acristalar
@@ -476,7 +476,7 @@ fvform of actionner
 fvform of actionner
 fafeminine singular of actionnel
 fvform of actionner
-fvfirst-person plural imperfect indicative
+fvform of actionner
 saattitudinal
 safeminine plural of activador
 svgerund of activar combined with le
@@ -507,7 +507,7 @@ svform of acuantiar
 svform of acuantiar
 svform of acuantiar
 svform of acuantiar
-svfirst-person plural present subjunctive
+svform of acuantiar
 safeminine plural of acuapónico
 samasculine plural of acuapónico
 snplural of acuaporina
@@ -533,14 +533,14 @@ svinfinitive of acuarelar combined with te
 svform of acuarelar
 svform of acuarelar
 svform of acuarelar
-svfirst-person plural present subjunctive
+svform of acuarelar
 snaquarist
 svform of acuartelar
 svform of acuartelar
 svform of acuartelar
 svform of acuartelar
 svform of acuartelar
-svfirst-person plural present subjunctive
+svform of acuatizar
 svform of acuatizar
 svform of acuatizar
 svfeminine plural of acuatizado
@@ -618,7 +618,7 @@ svform of aculebrar
 svform of aculebrar
 svform of aculebrar
 svform of aculebrar
-svfirst-person plural present subjunctive
+svform of aculebrar
 faaculeiform
 svinfinitive of aculillar combined with se
 svform of aculturar
@@ -643,7 +643,7 @@ svinfinitive of aculturar combined with te
 svform of aculturar
 svform of aculturar
 svform of aculturar
-svfirst-person plural present subjunctive
+svform of aculturar
 svform of acumular
 svform of acumular
 svform of acumular
@@ -714,21 +714,21 @@ fvform of adapter
 dvpresent participle of adaptieren
 dngenitive of Adaptieren
 dvform of adaptieren
-dvsecond-person plural preterite
+dvform of adaptieren
 daform of adaptiv
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of adaptiv
+daform of adaptiv
 daform of adaptiv
 daform of adaptiv
 dasuperlative degree of adaptiv
-dastrong/mixed nominative masculine singular…
+daform of adaptiv
 daform of adaptiv
 snplural of adaptógeno
 daform of adäquat
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of adäquat
-dastrong/mixed nominative/accusative feminine…
+daform of adäquat
+daform of adäquat
+daform of adäquat
 dnadequacy, adequateness
 svform of adarvar
 svform of adarvar
@@ -778,7 +778,7 @@ svform of adelantar
 svform of adelantar
 snplural of adelantón
 snadelphophagy (the consumption of one embryo by…
-svfirst-person plural present subjunctive
+svform of adelgazar
 svthird-person plural imperative of adelgazar…
 svform of adelgazar
 svfeminine plural of adelgazado
@@ -883,7 +883,7 @@ svinfinitive of adicionar combined with os
 svinfinitive of adicionar combined with te
 svform of adicionar
 svform of adicionar
-svfirst-person plural present subjunctive
+svform of adicionar
 svsecond-person singular imperative of adestrar…
 svsecond-person singular imperative of adestrar…
 svsecond-person singular imperative of adestrar…
@@ -928,8 +928,8 @@ famasculine plural of adjectival
 fvfeminine plural of adjectivé
 fvform of adjectiver
 fvform of adjectiver
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of adjectiver
+fvform of adjectiver
 svform of adjetivar
 svform of adjetivar
 svfeminine plural of adjetivado
@@ -953,9 +953,9 @@ svinfinitive of adjetivar combined with te
 svform of adjetivar
 svform of adjetivar
 svform of adjetivar
-svfirst-person plural present subjunctive
+svform of adjetivar
 fvform of adjoindre
-fvfirst-person plural imperfect indicative
+fvform of adjoindre
 fvform of adjoindre
 fvform of adjoindre
 fvform of adjoindre
@@ -987,7 +987,7 @@ fvform of adjurer
 fvform of adjurer
 fvform of adjurer
 dvform of adjustieren
-dastrong/mixed nominative/accusative feminine…
+daform of adlerartig
 dngenitive singular of Adlerfarn
 dngenitive singular of Adlerhorst
 dneaglet, eagle chick, eagle fledgling
@@ -1009,8 +1009,8 @@ fvform of admonester
 fvfeminine plural of admonesté
 fvform of admonester
 fvform of admonester
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of admonester
+fvform of admonester
 fafeminine plural of adnominal
 svgerund of adobar combined with las
 svgerund of adobar combined with les
@@ -1044,7 +1044,7 @@ svform of adolecer
 svform of adolecer
 svform of adolecer
 svform of adolecer
-svfirst-person plural present subjunctive
+svform of adolecer
 fvform of adoniser
 fvform of adoniser
 fvform of adoniser
@@ -1065,7 +1065,7 @@ fvform of adopter
 dvpresent participle of adoptieren
 dngenitive of Adoptieren
 dvform of adoptieren
-dvsecond-person plural preterite
+dvform of adoptieren
 svform of adoquinar
 svform of adoquinar
 svform of adoquinar
@@ -1086,7 +1086,7 @@ svinfinitive of adoquinar combined with te
 svform of adoquinar
 svform of adoquinar
 svform of adoquinar
-svfirst-person plural present subjunctive
+svform of adoquinar
 sasuperlative degree of adorado
 svgerund of adorar combined with las
 fvform of adorer
@@ -1138,7 +1138,7 @@ fnplural of adoubement
 fvform of adouber
 fvform of adoucir
 fnsweetening
-fvsecond-person plural imperfect indicative
+fvform of adoucir
 snplural of adquirente
 saplural of adquirible
 svform of adquirir
@@ -1152,11 +1152,11 @@ fvform of adresser
 dvform of adressieren
 daform of adrett
 dasuperlative degree of adrett
-dastrong/mixed nominative masculine singular…
+daform of adrett
 daform of adrett
 fnplural of adrézarach
 faplural of adriatique
-svfirst-person plural present subjunctive
+svform of adscribir
 svform of adscribir
 saassignable
 svform of adscribir
@@ -1195,13 +1195,13 @@ svform of adsorber
 dvform of adsorbieren
 svform of adsorber
 dvform of adsorbieren
-dvfirst/third-person singular preterite
+dvform of adsorbieren
 svform of adsorber
 svform of adsorber
 snplural of adsorción
 daform of adsorptiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of adsorptiv
+daform of adsorptiv
 snplural of aducanumab
 svgerund of aducir combined with la
 svgerund of aducir combined with le
@@ -1235,12 +1235,12 @@ svinfinitive of adulterar combined with te
 svform of adulterar
 svform of adulterar
 fvform of adultérer
-svfirst-person plural present subjunctive
+svform of adulterar
 fvform of adultérer
 fvform of adultérer
 fvform of adultérer
 snplural of adulterino
-fvfirst-person plural imperfect indicative
+fvform of adultérer
 saplural of adulticida
 svform of adunar
 svform of adurir
@@ -1263,9 +1263,9 @@ svform of adverar
 svform of adverar
 svform of adverar
 svform of adverar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative/accusative feminine…
+daform of adverbial
+daform of adverbial
+daform of adverbiell
 svform of adversar
 svform of adversar
 svform of adversar
@@ -1304,8 +1304,8 @@ svform of adyacer
 svform of adyacer
 svform of adyacer
 daform of adygeisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of adygeisch
+daform of adygeisch
 daform of adygeisch
 faplural of adynamique
 fvform of ædifier
@@ -1340,7 +1340,7 @@ dngenitive singular of Aerobiont
 saplural of aerocivil
 svform of aerografiar
 svform of aerografiar
-svthird-person plural present subjunctive
+svform of aerografiar
 svform of aerografiar
 dndative plural of Aerogramm
 fnplural of aérographe
@@ -1441,7 +1441,7 @@ snalternative form of aferra-vela
 snalternative form of aferra-vela
 daform of affabel
 dasuperlative degree of affabel
-dastrong/mixed nominative masculine singular…
+daform of affabel
 daform of affabel
 fnplural of affabilité
 fraffably
@@ -1450,22 +1450,22 @@ fvform of affabuler
 fvform of affabuler
 fvform of affabuler
 fvform of affabuler
-fvfirst-person plural imperfect indicative
+fvform of affabuler
 fvform of affacturer
 fvform of affacturer
 fvpresent participle of affacturer
 fvfeminine plural of affacturé
 fvform of affacturer
 fvform of affacturer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of affacturer
+fvform of affacturer
 fvform of affadir
 fvform of affadir
 fvform of affadir
 fvpresent participle of affadir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of affadir
+fvform of affadir
+fvform of affadir
 fvform of affaiblir
 fvform of affaiblir
 fvform of affairer
@@ -1480,7 +1480,7 @@ fvform of affaisser
 fvform of affaisser
 fvform of affaisser
 fvform of affaisser
-fvfirst-person plural imperfect indicative
+fvform of affaisser
 fvform of affaiter
 fvform of affaiter
 fnsynonym of affaitage
@@ -1558,12 +1558,12 @@ faaffirming, affirmative
 fvform of affirmer
 fvform of affirmer
 daform of äffisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of äffisch
+daform of äffisch
 daform of äffisch
 daform of äffisch
 dasuperlative degree of äffisch
-dastrong/mixed nominative masculine singular…
+daform of äffisch
 daform of äffisch
 fvform of affixer
 fvform of affixer
@@ -1574,7 +1574,7 @@ fvform of affleurer
 fvform of affleurer
 fvform of affleurer
 fvform of affleurer
-fvfirst-person plural imperfect indicative
+fvform of affleurer
 fafeminine plural of afflictif
 fvform of affliger
 fvform of affliger
@@ -1602,31 +1602,31 @@ fvpresent participle of afforester
 fvfeminine plural of afforesté
 fvform of afforester
 fvform of afforester
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of afforester
+fvform of afforester
 fvform of affouiller
 fvform of affouiller
 fvpresent participle of affouiller
 fvfeminine plural of affouillé
 fvform of affouiller
 fvform of affouiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of affouiller
+fvform of affouiller
 fvform of affourager
 fvform of affourager
 fvform of affourager
 fvfeminine plural of affouragé
 fvform of affourager
 fvform of affourager
-fvsecond-person plural imperfect indicative
+fvform of affourager
 fvform of affourcher
 fvform of affourcher
 fvpresent participle of affourcher
 fvfeminine plural of affourché
 fvform of affourcher
 fvform of affourcher
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of affourcher
+fvform of affourcher
 fnadelphopoiesis (a ceremony where two men are…
 fvform of affréter
 fvform of affréter
@@ -1641,22 +1641,22 @@ fvpresent participle of affriander
 fvfeminine plural of affriandé
 fvform of affriander
 fvform of affriander
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of affriander
+fvform of affriander
 fvform of affrioler
 fvform of affrioler
 fvform of affrioler
 fvform of affrioler
 fvform of affrioler
 fvform of affrioler
-fvfirst-person plural imperfect indicative
+fvform of affrioler
 fvform of affriquer
 fvform of affriquer
 fvform of affriquer
 fvform of affriquer
 fvform of affriquer
 fvform of affriquer
-fvfirst-person plural imperfect indicative
+fvform of affriquer
 fvform of affriter
 fvform of affriter
 fvform of affriter
@@ -1670,7 +1670,7 @@ fvform of affronter
 fvform of affronter
 daform of affrös
 dasuperlative degree of affrös
-dastrong/mixed nominative masculine singular…
+daform of affrös
 daform of affrös
 fvform of affruiter
 fvform of affruiter
@@ -1678,7 +1678,7 @@ fvform of affruiter
 fvform of affruiter
 fvform of affruiter
 fvform of affruiter
-fvfirst-person plural imperfect indicative
+fvform of affruiter
 fvform of affubler
 fvform of affubler
 fvform of affubler
@@ -1715,7 +1715,7 @@ svinfinitive of aficionar combined with lo
 svinfinitive of aficionar combined with os
 svform of aficionar
 svform of aficionar
-svfirst-person plural present subjunctive
+svform of aficionar
 svthird-person plural imperative of aficionar…
 svonly used in os afiebrabais, second-person…
 svonly used in os afiebrarais, second-person…
@@ -1746,7 +1746,7 @@ svform of afiligranar
 svform of afiligranar
 svto filigree (to decorate something with…
 svform of afiligranar
-svthird-person plural present subjunctive
+svform of afiligranar
 svform of afiligranar
 svgerund of afinar combined with las
 svgerund of afinar combined with les
@@ -1779,7 +1779,7 @@ svform of aflamencar
 svform of aflamencar
 svform of aflamencar
 svform of aflamencar
-svthird-person plural present subjunctive
+svform of aflamencar
 svform of aflamencar
 svform of afligir
 svform of afligir
@@ -1836,7 +1836,7 @@ svform of afortunar
 svform of afortunar
 svform of afortunar
 svform of afortunar
-svfirst-person plural present subjunctive
+svform of afortunar
 svform of afrancesar
 svform of afrancesar
 svform of afrancesar
@@ -1851,12 +1851,12 @@ svinfinitive of afrentar combined with las
 svinfinitive of afrentar combined with los
 svinfinitive of afrentar combined with nos
 svform of afrentar
-svthird-person plural present subjunctive
+svform of africanizar
 svform of africanizar
 fvform of africaniser
 fvform of africaniser
 fvform of africaniser
-fvsecond-person plural present indicative
+fvform of africaniser
 snAfricanist (a specialist in African studies)
 fnAfricanist
 snplural of africanito
@@ -1908,7 +1908,7 @@ svform of agarrotar
 svform of agarrotar
 svform of agarrotar
 svform of agarrotar
-svfirst-person plural present subjunctive
+svform of agarrotar
 svform of agasajar
 svform of agasajar
 svform of agasajar
@@ -1945,7 +1945,7 @@ svinfinitive of agavillar combined with te
 svform of agavillar
 svform of agavillar
 svform of agavillar
-svfirst-person plural present subjunctive
+svform of agavillar
 svform of agazapar
 svform of agazapar
 svform of agazapar

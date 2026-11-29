@@ -3,7 +3,7 @@ snplural of pallaringa
 fvform of pallier
 fvform of pallier
 daform of palliativ
-dastrong/mixed nominative masculine singular
+daform of palliativ
 frpallidly
 fvform of pallier
 fnpallisander
@@ -43,7 +43,7 @@ svinfinitive of palmotear combined with te
 svform of palmotear
 svform of palmotear
 svform of palmotear
-svfirst-person plural present subjunctive
+svform of palmotear
 faPalmyrene
 svgerund of palpar combined with las
 svgerund of palpar combined with les
@@ -96,7 +96,7 @@ svform of pambacear
 svform of pambacear
 svform of pambacear
 svform of pambacear
-svfirst-person plural present subjunctive
+svform of pambacear
 snplural of pambacería
 snstonecrop, esp. wallpepper.
 dncolocolo, pampas cat (Leopardus colocolo), a…
@@ -118,7 +118,7 @@ fafeminine plural of panamien
 fnpan-Arabism
 snpan-Arabism
 snpan-Arabist
-dvfirst-person singular present
+dvform of panaschieren
 safeminine singular of panatenaico
 saPanathenaic
 sndiminutive of pancarta
@@ -138,7 +138,7 @@ svform of pandear
 svform of pandear
 svform of pandear
 svform of pandear
-dastrong/mixed nominative/accusative feminine…
+daform of pandemisch
 sngang violence
 snplural of pandillita
 safeminine plural of panegírico
@@ -187,7 +187,7 @@ svform of panificar
 svform of panificar
 svform of panificar
 svform of panificar
-dastrong/mixed nominative/accusative feminine…
+daform of panikartig
 fvform of paniquer
 svform of paniquear
 svform of paniquear
@@ -204,16 +204,16 @@ svform of paniquear
 svform of paniquear
 svform of paniquear
 svform of paniquear
-svfirst-person plural present subjunctive
+svform of paniquear
 fnPan-Iranism
 snPan-Iranism
 daform of panisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of panisch
+daform of panisch
 daform of panisch
 daform of panisch
 dasuperlative degree of panisch
-dastrong/mixed nominative masculine singular…
+daform of panisch
 daform of panisch
 dnpanlogism
 dnalternative form of Pfannkuchen (“pancake”)
@@ -251,7 +251,7 @@ dnpaper bag
 dngenitive singular of Papierkorb
 dndative of Papierkram
 daform of papierlos
-dastrong genitive masculine/neuter singular
+daform of papierlos
 fapapilliferous
 fvform of papillonner
 fvform of papillonner
@@ -262,8 +262,8 @@ fvform of papilloter
 fvform of papilloter
 fvpresent participle of papilloter
 fvform of papilloter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of papilloter
+fvform of papilloter
 snpapyrograph
 snplural of papiróloga
 snpapyrology
@@ -277,7 +277,7 @@ dndative plural of Pappdeckel
 dngenitive of Pappdeckel
 dnform of Pappkarton
 dvroasting paprika in hot oil or fat and deglazing…
-dastrong/mixed nominative/accusative feminine…
+daform of papstfähig
 dnpapal coats of arms
 fnalternative spelling of papy-boomer
 fnpapyrology
@@ -297,15 +297,15 @@ fvform of paraboler
 fvform of paraboler
 fvform of paraboler
 fvform of paraboler
-svthird-person plural present subjunctive
 svform of parabolizar
-fvfirst-person plural imperfect indicative
+svform of parabolizar
+fvform of paraboler
 fvform of paraboliser
 fvform of paraboliser
 fvform of paraboliser
 fvfeminine singular of parabolisé
 fvto parabolize
-fvsecond-person plural present indicative
+fvform of paraboliser
 svform of parabolizar
 svform of parabolizar
 svto parabolize
@@ -317,12 +317,12 @@ fnplural of paracerque
 fvform of parachever
 fafeminine plural of parachevé
 fvform of parachever
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of parachever
+fvform of parachever
 fvform of parachuter
 fndropshipper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of parachuter
+fvform of parachuter
 snparascience
 fafeminine singular of paracolois
 fnplural of paraconide
@@ -345,7 +345,7 @@ fvform of paradoxer
 fvform of paradoxer
 fvform of paradoxer
 fvform of paradoxer
-fvfirst-person plural imperfect indicative
+fvform of paradoxer
 fnplural of paraedrite
 fvform of parafer
 fvform of parafer
@@ -357,10 +357,10 @@ fvpresent participle of paraffiner
 fafeminine plural of paraffiné
 fvform of paraffiner
 fvform of paraffiner
-fvsecond-person plural imperfect indicative
+fvform of paraffiner
 dnform of Paraffinöl
 dngenitive singular of Paraffinöl
-fvfirst-person plural present indicative
+fvform of paraffiner
 snparaphimosis
 svform of parafinar
 svform of parafinar
@@ -377,13 +377,13 @@ svform of parafinar
 svform of parafinar
 svform of parafinar
 svform of parafinar
-svfirst-person plural present subjunctive
+svform of parafinar
 faalternative form of paraffinique
 fafeminine singular of parafiscal
 famasculine plural of parafiscal
 fnplural of parafoudre
 svform of parafrasear
-svthird-person plural present subjunctive
+svform of parafrasear
 fnparageusia
 fnplural of paraglosse
 safeminine plural of paragógico
@@ -407,7 +407,7 @@ svform of paragonar
 svform of paragonar
 svform of paragonar
 svform of paragonar
-svfirst-person plural present subjunctive
+svform of paragonar
 dndative plural of Paraguayer
 dngenitive singular of Paraguayer
 sndiminutive of paraguaya
@@ -431,8 +431,8 @@ svform of paralelar
 svform of paralelar
 svform of paralelar
 svform of paralelar
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of paralelar
+svform of paralelizar
 svform of paralelizar
 svform of paralelizar
 svform of paralelizar
@@ -451,7 +451,7 @@ fvform of paralyser
 fvform of paralyser
 fvform of paralyser
 fvform of paralyser
-fvfirst-person plural imperfect indicative
+fvform of paralyser
 daparalytic (affected by paralysis)
 svform of parametrar
 svfeminine singular of parametrado
@@ -464,8 +464,8 @@ svform of parametrar
 svsecond-person singular voseo imperative of…
 svform of parametrar
 fvform of paramétrer
-svfirst/third-person singular present subjunctive
-fvsecond-person plural imperfect indicative
+svform of parametrizar
+fvform of paramétrer
 svform of parametrizar
 svform of parametrizar
 fnplural of paramnésie
@@ -486,16 +486,16 @@ fvfeminine plural of parangoné
 svform of parangonar
 fvform of parangoner
 fvform of parangoner
-fvsecond-person plural imperfect indicative
+fvform of parangoner
 fvform of parangonner
 fvform of parangonner
 fvform of parangonner
 fvfeminine singular of parangonné
 fvto paragon
 fvform of parangonner
-fvsecond-person plural present indicative
-fvfirst-person plural present indicative
-dastrong/mixed nominative/accusative feminine…
+fvform of parangonner
+fvform of parangoner
+daform of paranoid
 fnplural of paranomase
 fnany primate of the genus Paranthropus
 dnform of Paranussöl
@@ -528,7 +528,7 @@ svform of parapetear
 svform of parapetear
 svform of parapetear
 svform of parapetear
-svfirst-person plural present subjunctive
+svform of parapetar
 fvform of parapher
 fvform of parapher
 fvform of parapher
@@ -572,14 +572,14 @@ fvform of parasiter
 fvform of parasiter
 dndiminutive of Parasit
 fnparasitemia
-svfirst-person plural present subjunctive
+svform of parasitar
 fvform of parasiter
 fvform of parasiter
 fvform of parasiter
-fvfirst-person plural imperfect indicative
+fvform of parasiter
 daparasitic
 fnplural of parasomnie
-dastrong/mixed nominative/accusative feminine…
+daform of parasozial
 faparasport
 fafeminine singular of parassien
 fafeminine singular of parastatal
@@ -612,7 +612,7 @@ fvform of parcelliser
 fvform of parcelliser
 fvfeminine singular of parcellisé
 fvform of parcelliser
-fvsecond-person plural present indicative
+fvform of parcelliser
 svform of parchar
 svform of parchar
 svform of parchar
@@ -628,7 +628,7 @@ svinfinitive of parchear combined with les
 svinfinitive of parchear combined with los
 svinfinitive of parchear combined with nos
 svform of parchear
-svthird-person plural present subjunctive
+svform of parcializar
 svform of parcializar
 svform of parcializar
 svform of parcializar
@@ -707,9 +707,9 @@ fvform of parjurer
 fvform of parjurer
 fvform of parjurer
 fvform of parjurer
-dvfirst-person singular present
+dvform of parkettieren
 dvpast participle of parkettieren
-dvsecond-person singular preterite
+dvform of parkieren
 fnspeakability
 svform of parlamentar
 svform of parlamentar
@@ -725,7 +725,7 @@ fvform of parlementer
 fvform of parlementer
 fvfeminine singular of parlementé
 fvarchaic spelling of parleraient, third-person…
-dvsecond-person singular preterite
+dvform of parlieren
 svfeminine plural of parloteado
 svmasculine plural of parloteado
 svform of parlotear
@@ -733,7 +733,7 @@ svform of parlotear
 svform of parlotear
 svform of parlotear
 svform of parlotear
-svfirst-person plural present subjunctive
+svform of parlotear
 fnplural of parloteuse
 safeminine plural of parmenídeo
 samasculine plural of parmenídeo
@@ -757,7 +757,7 @@ dvform of parodieren
 fvform of parodier
 fvform of parodier
 fvform of parodier
-dvsecond-person plural preterite
+dvform of parodieren
 fnplural of paronomase
 faparonymic
 famasculine plural of parotidien
@@ -768,7 +768,7 @@ svmasculine plural of parpadeado
 svform of parpadear
 svform of parpadear
 svform of parpadear
-svfirst-person plural present subjunctive
+svform of parpadear
 fnobsolete form of parpaillot
 svform of parpar
 fvform of parquer
@@ -786,8 +786,8 @@ fvform of parqueter
 fvform of parqueter
 fvform of parqueter
 fnparqueter
-fvfirst-person plural imperfect indicative
-svfirst-person plural present subjunctive
+fvform of parqueter
+svform of parquizar
 svform of parquizar
 svform of parquizar
 svfeminine plural of parquizado
@@ -809,7 +809,7 @@ fvform of parrainer
 fvform of parrainer
 fvform of parrainer
 fvform of parrainer
-fvfirst-person plural imperfect indicative
+fvform of parrainer
 snsynonym of parranda
 svform of parrandear
 svform of parrandear
@@ -850,21 +850,21 @@ snplural of partecilla
 daparty-owned
 dnparty list (a list of candidates nominated by a…
 daform of parteinah
-dastrong/mixed nominative masculine singular
+daform of parteinah
 daform of parteinah
 faassociative, as a partner
 safeminine plural of partenopeo
 samasculine plural of partenopeo
 dnobituary
 daform of parthisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of parthisch
+daform of parthisch
 daform of parthisch
 fnplural of partialité
 svform of particionar
 sapartitional
 svform of particionar
-svthird-person plural present subjunctive
+svform of particionar
 svsecond-person plural imperative of participar…
 fnpartocracy, partitocracy, partocracy
 faplural of partidaire
@@ -876,11 +876,11 @@ svform of partidizar
 svform of partidizar
 svform of partidizar
 svform of partidizar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of partiell
+daform of partiell
 svgerund of partir combined with os
 svform of partir
-dastrong/mixed nominative/accusative feminine…
+daform of partikulär
 fvform of partir
 fvform of partitionner
 dnplural of Partizip
@@ -892,7 +892,7 @@ snsmallholding
 fvform of parvenir
 fvform of parvenir
 snplural of parvularia
-dvfirst-person singular present
+dvform of parzellieren
 snalternative form of pasacasete
 snhit in the face
 snplural of pasamiento
@@ -907,10 +907,10 @@ svgerund of pasmar combined with les
 svgerund of pasmar combined with los
 svgerund of pasmar combined with nos
 svform of pasmar
-dastrong/mixed nominative/accusative feminine…
 daform of passabel
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of passabel
+daform of passabel
+daform of passabel
 daform of passabel
 dngenitive singular of Passafest
 daof Passarge or the Passarge (pertaining in some…
@@ -919,7 +919,7 @@ fnplural of passe-droit
 fnplural of passe-fleur
 daform of passend
 daform of passend
-dastrong/mixed nominative masculine singular…
+daform of passend
 daform of passend
 dnplural of Passerelle
 fvform of passeriller
@@ -928,11 +928,11 @@ fvform of passeriller
 fvfeminine singular of passerillé
 fvto dry bunches of grapes by exposing them to the…
 fvmasculine plural of passerillé
-fvsecond-person plural present indicative
+fvform of passeriller
 fnliability
-dvsecond-person singular preterite
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+dvform of passieren
+fvform of passionner
+fvform of passionner
 fvform of passiver
 fvform of passiver
 fvform of passiver
@@ -944,11 +944,11 @@ fvform of passiver
 fvform of passiviser
 fvform of passiviser
 fvpresent participle of passiviser
-dastrong/mixed nominative/accusative feminine…
+daform of passivisch
 fvfeminine plural of passivisé
 fvform of passiviser
 fvform of passiviser
-fvfirst-person plural present indicative
+fvform of passiviser
 snplural of pastafrola
 svgerund of pastar combined with las
 svgerund of pastar combined with les
@@ -984,11 +984,11 @@ svinfinitive of pastelear combined with te
 svform of pastelear
 svform of pastelear
 svform of pastelear
-svfirst-person plural present subjunctive
+svform of pastelear
 snplural of pastelista
 daform of pastellen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of pastellen
+daform of pastellen
 daform of pastellen
 fnpastellist
 svform of pasterizar
@@ -997,12 +997,12 @@ svpast participle of pasterizar
 svform of pasterizar
 svform of pasterizar
 svform of pasterizar
-svthird-person plural present subjunctive
+svform of pasteurizar
 svform of pasteurizar
 fvform of pasteuriser
 fvform of pasteuriser
 fvform of pasteuriser
-fvsecond-person plural present indicative
+fvform of pasteuriser
 svform of pasteurizar
 fvform of pasticher
 fvform of pasticher
@@ -1011,7 +1011,7 @@ fvform of pasticher
 fvform of pasticher
 fvform of pasticher
 fnpasticher
-fvfirst-person plural imperfect indicative
+fvform of pasticher
 fnplural of pastillage
 fnplural of pastophore
 svform of pastorear
@@ -1032,7 +1032,7 @@ svform of pastorear
 dnplural of Pastorin
 daform of pastös
 dasuperlative degree of pastös
-dastrong/mixed nominative masculine singular…
+daform of pastös
 daform of pastös
 snthe political beliefs, or regime of, Andrés…
 sndiminutive of patacón
@@ -1064,7 +1064,7 @@ fvform of pateliner
 fvform of pateliner
 fvform of pateliner
 fvform of pateliner
-fvfirst-person plural imperfect indicative
+fvform of pateliner
 dndative plural of Patenonkel
 svform of patentar
 svform of patentar
@@ -1076,7 +1076,7 @@ svinfinitive of patentar combined with nos
 svform of patentar
 daform of patent
 dasuperlative degree of patent
-dastrong/mixed nominative masculine singular…
+daform of patent
 daform of patent
 svform of patentizar
 dvform of patentieren
@@ -1097,7 +1097,7 @@ fvform of patienter
 fvform of patienter
 fvform of patienter
 fnplural of patientèle
-fvfirst-person plural imperfect indicative
+fvform of patienter
 svgerund of patinar combined with la
 svgerund of patinar combined with le
 svgerund of patinar combined with lo
@@ -1125,7 +1125,7 @@ fvform of patoiser
 fvform of patoiser
 fvform of patoiser
 fvform of patoiser
-svthird-person plural present subjunctive
+svform of patologizar
 svform of patologizar
 svform of patologizar
 svform of patologizar
@@ -1158,7 +1158,7 @@ svform of patronear
 svform of patronear
 svform of patronear
 svform of patronear
-svfirst-person plural present subjunctive
+svform of patronear
 svform of patronizar
 safeminine singular of patronímico
 svform of patronizar
@@ -1173,7 +1173,7 @@ fvform of patronner
 fvform of patronner
 fvform of patronner
 fvform of patronner
-fvfirst-person plural imperfect indicative
+fvform of patronner
 dnplural of Patronymikon
 fvform of patrouiller
 fvform of patrouiller
@@ -1191,7 +1191,7 @@ svinfinitive of patrullar combined with se
 svinfinitive of patrullar combined with te
 svform of patrullar
 svform of patrullar
-dastrong/mixed nominative/accusative feminine…
+daform of patschnass
 svform of patullar
 svform of patullar
 svform of patullar
@@ -1208,7 +1208,7 @@ fvform of pâturer
 sapauci-immune
 safeminine plural of pauliciano
 samasculine plural of pauliciano
-dastrong/mixed nominative/accusative feminine…
+daform of paulinisch
 safeminine plural of paulistano
 fapaullinic
 fvform of paumer
@@ -1220,11 +1220,11 @@ fvpresent participle of paupériser
 fvfeminine plural of paupérisé
 fvform of paupériser
 fvform of paupériser
-fvsecond-person plural imperfect indicative
+fvform of paupériser
 fnplural of paupérisme
 snplural of pauperismo
 dnpauperism
-fvfirst-person plural present indicative
+fvform of paupériser
 svform of pauperizar
 svpast participle of pauperizar
 svform of pauperizar
@@ -1358,7 +1358,7 @@ svinfinitive of pedorrear combined with lo
 svinfinitive of pedorrear combined with os
 svform of pedorrear
 svform of pedorrear
-svfirst-person plural present subjunctive
+svform of pedorrear
 snplural of pedraplén
 snfemale equivalent of pedregaleño
 saof, from or relating to El Pedregal
@@ -1389,12 +1389,12 @@ fvform of peiner
 fnperson who has trouble reaching orgasm, person…
 fvform of peiner
 daform of peinsam
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of peinsam
+daform of peinsam
 daform of peinsam
 daform of peinsam
 dasuperlative degree of peinsam
-dastrong/mixed nominative masculine singular…
+daform of peinsam
 daform of peinsam
 fvform of peinturer
 fvform of peinturer
@@ -1402,14 +1402,14 @@ fvform of peinturer
 fvform of peinturer
 fvform of peinturer
 fvform of peinturer
-fvfirst-person plural imperfect indicative
+fvform of peinturer
 fvform of peinturlurer
-dvsecond-person singular preterite
+dvform of peitschen
 sngar; garfish (fish of the family Lepisosteidae)
-dvsecond-person singular preterite
+dvform of pekzieren
 fafeminine plural of pélagien
 daform of pelagisch
-dastrong genitive masculine/neuter singular
+daform of pelagisch
 daform of pelagisch
 svgerund of pelear combined with las
 svgerund of pelear combined with les
@@ -1426,8 +1426,8 @@ fvform of pèleriner
 fvform of pèleriner
 fvform of pèleriner
 fvform of pèleriner
-fvfirst-person plural imperfect indicative
-svfirst-person plural present subjunctive
+fvform of pèleriner
+svform of peletizar
 svform of peletizar
 svform of peletizar
 svfeminine plural of peletizado
@@ -1474,8 +1474,8 @@ fvfeminine plural of pelletisé
 fvform of pelletiser
 fvform of pelletiser
 fnpelletizer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of pelletiser
+fvform of pelletiser
 svform of pellizcar
 svform of pellizcar
 svform of pellizcar
@@ -1499,8 +1499,8 @@ snplural of peloterito
 fvform of pelotonner
 fvfeminine plural of pelotonné
 fvform of pelotonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of pelotonner
+fvform of pelotonner
 snplural of pelotudaza
 snplural of pelotudazo
 svform of pelotudear
@@ -1547,9 +1547,9 @@ svinfinitive of peluquear combined with te
 svform of peluquear
 svform of peluquear
 svform of peluquear
-svfirst-person plural present subjunctive
+svform of peluquear
 fnpelycosaur
-svfirst-person plural present subjunctive
+svform of penalizar
 fvform of pénaliser
 fafeminine singular of pénalisant
 famasculine plural of pénalisant
@@ -1557,7 +1557,7 @@ fvform of pénaliser
 fvform of pénaliser
 fvform of pénaliser
 fvform of pénaliser
-fvfirst-person plural imperfect indicative
+fvform of pénaliser
 svform of penalizar
 sapenalizing
 svform of penalizar
@@ -1591,7 +1591,7 @@ svinfinitive of pendejear combined with te
 svform of pendejear
 svform of pendejear
 svform of pendejear
-svfirst-person plural present subjunctive
+svform of pendejear
 dnplural of Pendeltür
 svform of pender
 svform of pender
@@ -1603,7 +1603,7 @@ fvform of pendiller
 fvform of pendiller
 fvform of pendiller
 fvform of pendiller
-fvfirst-person plural imperfect indicative
+fvform of pendiller
 fvform of pendre
 snplural of pendolista
 sndiminutive of pendón
@@ -1621,12 +1621,12 @@ svform of pendonear
 svform of pendonear
 svform of pendonear
 svform of pendonear
-svfirst-person plural present subjunctive
+svform of pendonear
 fvform of pendouiller
 fvform of pendouiller
 fvform of pendouiller
 fvfeminine singular of pendouillé
-fvsecond-person plural present indicative
+fvform of pendouiller
 snpendulation
 fnplural of pendulaire
 snplural of penectomía
@@ -1647,7 +1647,7 @@ saplural of peneuvista
 snplural of penfigoide
 daform of penibel
 dasuperlative degree of penibel
-dastrong/mixed nominative masculine singular…
+daform of penibel
 daform of penibel
 dnmeticulousness
 fnplural of pénibilité
@@ -1657,7 +1657,7 @@ snpeneplain
 dnglans penis
 svform of penitenciar
 svform of penitenciar
-svthird-person plural present subjunctive
+svform of penitenciar
 fapenitential
 svform of peñizcar
 svform of peñizcar
@@ -1665,7 +1665,7 @@ svform of peñizcar
 svform of peñizcar
 svform of peñizcar
 svform of peñizcar
-svfirst-person plural present subjunctive
+svform of peñizcar
 dnNative or inhabitant of Pennewang
 faplural of penniforme
 safeminine plural of penosísimo
@@ -1691,14 +1691,14 @@ svinfinitive of pensionar combined with te
 svform of pensionar
 svform of pensionar
 svform of pensionar
-svfirst-person plural present subjunctive
+svform of pensionar
 fvform of pensionner
 fvform of pensionner
 fvfeminine plural of pensionné
 fvform of pensionner
 fvform of pensionner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of pensionner
+fvform of pensionner
 dngenitive singular of Pentaborat
 snpentadecane
 famasculine plural of pentagonal
@@ -1716,7 +1716,7 @@ fapentaspermous
 dnpentasulfide
 snplural of pentatleta
 sapentatonic
-dastrong/mixed nominative/accusative feminine…
+daform of pentelisch
 fnpenteteris
 saplural of penumbral
 snpaenungulate
@@ -1848,7 +1848,7 @@ svform of perdigar
 svform of perdigar
 svform of perdigar
 svform of perdigar
-svfirst-person plural present subjunctive
+svform of perdigar
 snloss
 fvform of perdre
 svform of perdonar
@@ -1888,8 +1888,8 @@ fvpresent participle of pérenniser
 fvfeminine plural of pérennisé
 fvform of pérenniser
 fvform of pérenniser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of pérenniser
+fvform of pérenniser
 svform of perennizar
 svfeminine singular of perennizado
 svpast participle of perennizar
@@ -1903,12 +1903,12 @@ safeminine plural of perfectivo
 samasculine plural of perfectivo
 daform of perfekt
 daform of perfektiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of perfektiv
+daform of perfektiv
 daform of perfektiv
 daform of perfide
 dasuperlative degree of perfide
-dastrong/mixed nominative masculine singular…
+daform of perfide
 svform of perfilar
 svform of perfilar
 svform of perfilar
@@ -1941,7 +1941,7 @@ svform of performar
 svform of performar
 svform of performar
 svform of performar
-svfirst-person plural present subjunctive
+svform of performar
 snplural of performer
 svform of perfumar
 svform of perfumar
@@ -1983,8 +1983,8 @@ svform of periclitar
 svform of periclitar
 fvfeminine plural of périclité
 svform of periclitar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of péricliter
+fvform of péricliter
 snperichondrium
 fnplural of pérididyme
 snplural of peridotita

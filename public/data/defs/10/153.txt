@@ -39,16 +39,16 @@ dnarchaic form of Seidelbast (“daphne”)
 dnpointing device
 dntypographic alignment
 dndative of Zeitgeist
-dastrong/mixed nominative/accusative feminine…
+daform of zeitherig
 daform of zeitig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of zeitig
+daform of zeitig
 daform of zeitig
 daform of zeitig
 dasuperlative degree of zeitig
-dastrong/mixed nominative masculine singular…
 daform of zeitig
-dvsecond-person singular preterite
+daform of zeitig
+dvform of zeitigen
 dntime standard
 dngenitive singular of Zeitplan
 dnhour, clock hour (period of 60 minutes)
@@ -76,10 +76,10 @@ fnplural of zénonisme
 fnplural of zénoniste
 dvpresent participle of zensieren
 dvform of zensieren
-dvsecond-person plural preterite
-dvfirst-person singular present
+dvform of zensieren
+dvform of zensurieren
 dvpast participle of zensurieren
-dastrong/mixed nominative/accusative feminine…
+daform of zentral
 dvform of zentrieren
 dvform of zentrieren
 fvform of zéolitiser
@@ -87,7 +87,7 @@ fvform of zéolitiser
 fvform of zéolitiser
 fvfeminine singular of zéolitisé
 fvto zeolitize
-fvsecond-person plural present indicative
+fvform of zéolitiser
 fnplural of zéphirine
 famasculine plural of zéphyrien
 fnplural of zéphyrine
@@ -106,25 +106,25 @@ dvpresent participle of zerfasern
 dvform of zerfasern
 dvform of zerfasern
 dvform of zerfetzen
-dvsecond-person plural preterite
+dvform of zerfetzen
 dvform of zerfallen
 dvform of zerfließen
 dvto fray out
 dvto make deep furrows
 dvform of zergehen
 dvto hammer something to pieces
-dvfirst-person singular present
+dvform of zerkleinern
 dvto fracture or fissure, to score
-dvfirst-person singular present
+dvform of zerknittern
 dvform of zerkratzen
 dvto contaminate a people; to ruin through…
 dvform of zerkreuzen
 dvform of zerkreuzen
-dvfirst/third-person singular preterite
-dvsecond-person singular preterite
+dvform of zerkreuzen
+dvform of zerlegen
 dvto destroy (sth) by riddling it with holes
 dvform of zermalmen
-dvsecond-person plural preterite
+dvform of zermalmen
 fvform of zéroter
 fvform of zéroter
 fvform of zéroter
@@ -141,12 +141,12 @@ dvform of zerreißen
 dvform of zerreiben
 dvform of zerreißen
 dvpresent participle of zerrütten
-dvsecond-person singular present
+dvform of zerrütten
 dvto scrape to pieces
 dvform of zersetzen
 daform of zersetzt
 daform of zersetzt
-dvsecond-person plural preterite
+dvform of zersetzen
 dvto build and spread out numerous detached…
 dnmachining, specifically referring to…
 dvform of zerstechen
@@ -199,17 +199,17 @@ fvform of zézayer
 fna type of bottle opener in French central Africa
 fnplural of Zicavaise
 daform of zickig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of zickig
 daform of zickig
-dastrong/mixed nominative masculine singular…
+daform of zickig
+daform of zickig
+daform of zickig
 daform of zickig
 dndative plural of Zickzack
 dngenitive singular of Zickzack
 dndative plural of Ziehsohn
 dngenitive singular of Ziehsohn
-dastrong/mixed nominative/accusative feminine…
+daform of ziellos
 dngenitive of Zierfisch
 dnform of Ziergras
 dngenitive singular of Ziergras
@@ -237,7 +237,7 @@ fvform of zigouiller
 fnplural of ziguéline
 famasculine plural of zigzagant
 svform of zigzaguear
-svthird-person plural present subjunctive
+svform of zigzaguear
 fvfeminine plural of zigzagué¦svform of zigzaguear
 fnzigzagger
 fnplural of zigzagure
@@ -245,7 +245,7 @@ dndative plural of Zikkurat
 dnform of Zikkurrat
 dnObsolete spelling of Zillertal which was…
 dndative plural of Zilpzalp
-dvsecond-person singular preterite
+dvform of zimmern
 dngenitive singular of Zimtstern
 faplural of zincifère
 fnplural of zincosite
@@ -292,7 +292,7 @@ fvform of zinzinuler
 fvfeminine singular of zinzinulé
 fvto warble (make the cry of certain birds)
 fvform of zinzinuler
-fvsecond-person plural present indicative
+fvform of zinzinuler
 fafeminine plural of zinzolin
 fvform of zipper
 fvform of zipper
@@ -307,13 +307,13 @@ dacircular
 dndative plural of Zirkonat
 dngenitive singular of Zirkonium
 dncirculator
-dvfirst-person singular present
-dndative singular
+dvform of zirkulieren
+dndative singular of Zirkumfix
 dncircumflex
 dnplural of Zischägge
 dvform of zischeln
-dvstrong/mixed nominative/accusative feminine…
-dvsecond-person plural preterite
+dvform of zischelnd
+dvform of zischeln
 dngenitive singular of Zischlaut
 dvto engrave
 famasculine plural of zitounien
@@ -345,8 +345,8 @@ svform of zombificar
 fvfeminine plural of zombifié
 fvform of zombifier
 fvform of zombifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zombifier
+fvform of zombifier
 svform of zombificar
 snplural of zompancle
 snplural of zompantli
@@ -359,7 +359,7 @@ svform of zonificar
 svform of zonificar
 svform of zonificar
 svform of zonificar
-svthird-person plural present subjunctive
+svform of zonificar
 svform of zonificar
 faplural of zonulaire
 fvform of zonzonner
@@ -368,8 +368,8 @@ fvpresent participle of zonzonner
 fvfeminine plural of zonzonné
 fvform of zonzonner
 fvform of zonzonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zonzonner
+fvform of zonzonner
 fna gall produced on a plant by an insect or…
 fnplural of zoochimie
 fnplural of zoochorie
@@ -382,9 +382,9 @@ fnplural of zooïatrie
 fvform of zoomer
 fvform of zoomer
 fvform of zoomer
-svfirst/third-person singular present subjunctive
+svform of zoomorfizar
 sazoomorphic
-svthird-person singular present indicative
+svform of zoomorfizar
 svform of zoomorfizar
 faplural of zoomorphe
 fnzoomorphy
@@ -404,11 +404,11 @@ fnplural of zoothèque
 fnzootomist
 snzooxanthella
 daform of zornig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of zornig
 daform of zornig
-dastrong/mixed nominative masculine singular…
+daform of zornig
+daform of zornig
+daform of zornig
 daform of zornig
 sawily, crafty
 svform of zorrear
@@ -453,18 +453,18 @@ dvpresent participle of zubringen
 dvform of zubringen
 dnsandwich (two slices of bread)
 fnplural of zucchette
-dvsecond-person singular preterite
+dvform of züchten
 dvpresent participle of züchtigen
 dvform of züchtigen
-dvsecond-person plural preterite
+dvform of züchtigen
 dnform of Zuckerei
 dngenitive singular of Zuckerei
 dnsilverfish (insect)
 dnconfectionery
-dvsecond-person singular dependent preterite
+dvform of zudecken
 dvpresent participle of zudrücken
 dvform of zudrücken
-dvsecond-person plural dependent preterite
+dvform of zudrücken
 dvform of zuerkennen
 dvform of zuerkennen
 dvform of zuerkennen
@@ -473,11 +473,11 @@ dvto award, to bestow
 dvpresent participle of zufrieren
 dvform of zufrieren
 daform of zugängig
-dastrong genitive masculine/neuter singular
+daform of zugängig
 dacomparative degree of zugängig
 daform of zugängig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of zugegeben
+daform of zugesetzt
 dvform of zugestehen
 dvform of zugestehen
 dvform of zugestehen
@@ -490,15 +490,15 @@ dngenitive singular of Zugunfall
 dntensile strength test
 dndative plural of Zugzwang
 dngenitive singular of Zugzwang
-dvsecond-person singular dependent preterite
+dvform of zukehren
 dvpresent participle of zuknöpfen
 dvform of zuknöpfen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of zuknöpfen
+dvform of zuknöpfen
 dnplural of Zuladung
 daadequate, sufficient
 daform of zulässig
-dastrong/mixed nominative/accusative feminine…
+daform of zulegiert
 dnfemale supplier
 dvpresent participle of zuliefern
 fnplural of zultanite
@@ -520,13 +520,13 @@ dnplural of Zündmasse
 dnform of Zündpunkt
 dngenitive singular of Zündpunkt
 dnfuse
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of zünftig
+dvform of züngeln
 dnlingual
-dvsecond-person singular dependent preterite
+dvform of zunicken
 da[with dative] assignable; capable of being…
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of zuordnen
+dvform of zuordnen
 dnsynonym of Zürbel
 safeminine plural of zurcidor
 samasculine plural of zurcidor
@@ -576,7 +576,7 @@ dvform of zurückziehen
 dvto cover (i.e. by scraping stuff onto it)
 dvpresent participle of zuschauen
 dvform of zuschauen
-dvsecond-person plural dependent preterite
+dvform of zuschauen
 dvform of zuschieben
 dvform of zuschlagen
 dvform of zuschlagen
@@ -589,7 +589,7 @@ dvpresent participle of zusichern
 dvform of zusichern
 dvpresent participle of zuspitzen
 dvform of zuspitzen
-dvsecond-person plural dependent preterite
+dvform of zuspitzen
 dvform of zusprechen
 dvform of zusprechen
 dvform of zusprechen
@@ -599,21 +599,21 @@ dvform of zustehen
 dastateless
 dvpresent participle of zustellen
 dndative plural of Zusteller
-dvfirst/third-person plural dependent preterite
+dvform of zustoßen
 dvform of zustoßen
 dvform of zustimmen
-dvsecond-person plural dependent preterite
+dvform of zustimmen
 dvpresent participle of zustopfen
 dvform of zustopfen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of zustopfen
+dvform of zustopfen
 dvto plug up, to stopple, to stop up
 dvpresent participle of zustoßen
 dvform of zustoßen
 dvpresent participle of zustreben
 dvform of zustehen
 dnfemale equivalent of Zuteiler
-dvsecond-person singular dependent preterite
+dvform of zuteilen
 dvform of zutrinken
 dvpresent participle of zutrinken
 dvform of zutrinken
@@ -625,11 +625,11 @@ dvform of zuwachsen
 dvform of zuwandern
 dvpresent participle of zuwandern
 dvform of zuwandern
-dvfirst/third-person singular dependent preterite
 dvform of zuwandern
-dvsecond-person singular dependent preterite
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of zuwandern
+dvform of zuwenden
+dvform of zuwenden
+dvform of zuwenden
 dvform of zuwachsen
 svform of zuzar
 dnfemale equivalent of Zuzügler
@@ -651,11 +651,11 @@ dacomparative degree of zwecklos
 dabiaxial
 dadiatomic
 dvform of zweifeln
-dvsecond-person plural preterite
+dvform of zweifeln
 dnform of Zweiklang
 dngenitive of Zweiklang
 datwo-wheeled, birotate
-dvfirst/third-person singular preterite
+dvform of zweiteilen
 dabivalent, divalent
 dalasting two weeks, two weeks old
 dnwall dormer (a projection out of a slanted roof…
@@ -675,8 +675,8 @@ snfemale equivalent of zwingliano
 saZwinglian (relating to Zwingli, Swiss Protestant…
 famasculine plural of zwinglien
 dvform of zwinkern
-dvsecond-person plural preterite
-dvfirst-person singular present
+dvform of zwinkern
+dvform of zwitschern
 dvform of zwitschern
 dngenitive singular of Zwölfeck
 dadodecagonal
@@ -689,7 +689,7 @@ fvform of zyeuter
 fvform of zyeuter
 fvform of zyeuter
 fvform of zyeuter
-fazygomorphic¦dastrong/mixed nominative/accusative feminine…
+fazygomorphic¦daform of zygomorph
 fnzygopetalum
 fnplural of zygoptère
 faplural of zygotique
@@ -697,9 +697,9 @@ daform of zyklisch
 dncyclometer
 fnplural of zymologie
 faplural of zymotique
-dastrong/mixed nominative/accusative feminine…
+daform of zynisch
 daform of zyprisch
-dastrong/mixed nominative masculine singular
+daform of zyprisch
 daform of zyprisch
 fnplural of zythogala
 fnplural of zythogale

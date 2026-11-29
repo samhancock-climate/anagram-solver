@@ -13,8 +13,8 @@ svform of heñir
 dna jar made out of stoneware
 fvform of hennir
 fvform of hennir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of hennir
+fvform of hennir
 fafeminine plural of hennuyer
 snhenotheism
 safeminine singular of heparínico
@@ -47,7 +47,7 @@ dvform of herantreten
 dvform of heranziehen
 dvform of heranziehen
 dvform of heraufkommen
-dvfirst-person singular dependent present
+dvform of herausreden
 dvform of herauswerfen
 dvform of herausziehen
 dvform of herausziehen
@@ -74,21 +74,21 @@ svform of herbolar
 svform of herbolar
 svform of herbolar
 svform of herbolar
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of herbolar
+svform of herborizar
 svform of herborizar
 fvform of herboriser
 fvform of herboriser
 fvform of herboriser
 fvfeminine singular of herborisé
-fvsecond-person plural present indicative
+fvform of herboriser
 svform of herborizar
 svform of herborizar
 svform of herborizar
 faof the town of Les Herbiers
 dnend of autumn, end of fall
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of herbsten
+dvform of herbsten
 dnfall time, autumn time, fall period, autumnal…
 safeminine singular of herciniano
 saHercynian
@@ -111,7 +111,7 @@ dvpresent participle of herfallen
 dngenitive singular of Herforder
 dvpresent participle of herführen
 dvform of herführen
-dvsecond-person plural dependent preterite
+dvform of herführen
 dvpast participle of herrühren
 dvform of hergehen
 fvform of hérisser
@@ -120,7 +120,7 @@ fvform of hérisser
 fvform of hérisser
 fvform of hérisser
 fvform of hérisser
-fvfirst-person plural imperfect indicative
+fvform of hérisser
 fnfemale equivalent of hérisson
 faplural of héritable
 fvform of hériter
@@ -130,8 +130,8 @@ dvform of herkommen
 dndative plural of Herkunft
 dvform of herlaufen
 dvpresent participle of herleiten
-dvsecond-person singular dependent present
-dvfirst/third-person singular dependent preterite
+dvform of herleiten
+dvform of herleiten
 dvform of herlaufen
 svform of hermanar
 svform of hermanar
@@ -160,7 +160,7 @@ svonly used in se hermandare, third-person…
 svonly used in se hermandase, third-person…
 svonly used in os hermandéis, second-person plural…
 snhermeneut, hermeneuticist (one who interprets…
-svthird-person plural present subjunctive
+svform of hermetizar
 svform of hermetizar
 fvto hermetically seal
 svform of hermetizar
@@ -194,7 +194,7 @@ fvform of héroïser
 fvform of héroïser
 fvform of héroïser
 dvpast participle of heroisieren
-fvfirst-person plural imperfect indicative
+fvform of héroïser
 safeminine plural of heroniano
 samasculine plural of heroniano
 fnheronry
@@ -214,7 +214,7 @@ svform of herrar
 svform of herrar
 svform of herrar
 dvto snatch, to snatch up
-dnnominative/genitive/accusative plural
+dnform of Herrentag
 dngenitive singular of Herrentag
 dnmen
 safeminine plural of herrerano
@@ -225,12 +225,12 @@ saHerrerian
 saHerrerist
 sna type of short cape without a hood (capilla or…
 dvto mansplain
-dvsecond-person plural preterite
+dvform of herrschen
 svform of herrumbrar
 svto rust, go rusty
 svform of herrumbrar
-svthird-person plural present subjunctive
-dvsecond-person singular dependent preterite
+svform of herrumbrar
+dvform of hersagen
 fvform of herser
 fvform of herser
 fvform of herser
@@ -241,10 +241,10 @@ samasculine plural of hertciano
 samasculine plural of hertziano
 dnFormer spelling of Herzogin which is no longer…
 dvform of herumhängen
-dvsecond-person plural dependent preterite
+dvform of herumhängen
 dvto muck about, to fiddle around
-dvfirst-person singular dependent present
-dvthird-person singular dependent present
+dvform of herumzappen
+dvform of herumzappen
 snplural of hervencia
 svform of herventar
 svfeminine singular of herventado
@@ -256,7 +256,7 @@ svform of herventar
 svform of herventar
 svform of herventar
 svform of herventar
-svthird-person plural present subjunctive
+svform of herventar
 svform of herventar
 svform of hervir
 svform of hervir
@@ -265,7 +265,7 @@ dvform of hervorheben
 dvform of hervorheben
 safeminine plural of hervoroso
 samasculine plural of hervoroso
-dvfirst-person singular dependent present
+dvform of hervorrufen
 dvform of hervorziehen
 dvform of hervorziehen
 dnplural of Herzacht
@@ -273,14 +273,14 @@ daform of herzhaft
 dvpresent participle of herziehen
 dvform of herziehen
 daform of herzig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of herzig
 daform of herzig
-dastrong/mixed nominative masculine singular…
+daform of herzig
+daform of herzig
+daform of herzig
 daform of herzig
 dngenitive singular of Herzkönig
-dastrong/mixed nominative/accusative feminine…
+daform of herzlos
 dnplural of Herzneun
 daduke's, duchess's, of a duke or duchess; ducal…
 dnObsolete spelling of Herzogtum which was…
@@ -313,8 +313,8 @@ saheterotic
 dnHittite (a woman from the Hittite people)
 dnhay infusion
 dvform of heucheln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of heucheln
+dvform of heucheln
 fvform of heurter
 fahexacanth
 snplural of hexacordo
@@ -322,7 +322,7 @@ fafeminine singular of hexadenté
 famasculine plural of hexadenté
 fnhexahedrite
 dnhexahydrate
-dastrong/mixed nominative/accusative feminine…
+daform of hexameren
 fvform of hexamériser
 fahexanoic
 dnhexanoic acid, caproic acid (C₅H₁₁COOH; C₆H₁₂O₂)
@@ -334,15 +334,15 @@ faplural of hexatique
 snhexokinase
 snalternative form of hexocinasa
 snhexosamine
-dastrong/mixed nominative/accusative feminine…
+daform of heydnisch
 daform of heyß
 dasuperlative degree of heyß
-dastrong/mixed nominative masculine singular…
+daform of heyß
 daform of heyß
 safeminine plural of hialoideo
 samasculine plural of hialoideo
 daform of hibbelig
-dastrong genitive masculine/neuter singular
+daform of hibbelig
 daform of hibbelig
 svform of hibernar
 fvform of hiberner
@@ -357,11 +357,11 @@ svinfinitive of hibernar combined with se
 svform of hibernar
 svform of hibernar
 fvform of hiberner
-svfirst-person plural present subjunctive
+svform of hibernar
 fvform of hiberner
 fvform of hiberner
 fvform of hiberner
-fvfirst-person plural imperfect indicative
+fvform of hiberner
 svform of hibridar
 svform of hibridar
 svfeminine plural of hibridado
@@ -384,7 +384,7 @@ svform of hibridar
 svform of hibridar
 svform of hibridar
 snplural of hibridez
-svfirst-person plural present subjunctive
+svform of hibridar
 snhybridism
 snplural of hidalguía
 snhydantoin
@@ -414,12 +414,12 @@ svform of hidrogenar
 svform of hidrogenar
 svto hydrogenate
 svform of hidrogenar
-svthird-person plural present subjunctive
+svform of hidrogenar
 svform of hidrogenar
 snfemale equivalent of hidrógrafo
 snhydrograph
 snplural of hidrolasa
-svthird-person plural present subjunctive
+svform of hidrolizar
 svform of hidrolizar
 svform of hidrolizar
 svto hydrolyse
@@ -493,12 +493,12 @@ svinfinitive of hilvanar combined with os
 svinfinitive of hilvanar combined with te
 svform of hilvanar
 svform of hilvanar
-svfirst-person plural present subjunctive
+svform of hilvanar
 safeminine singular of himalayano
 saHimalayan
 saplural of himenial
 snhymenophore
-dvsecond-person singular preterite
+dvform of himmeln
 snhymnology
 saplural of himyarita
 dvform of hinauskommen
@@ -529,7 +529,7 @@ svform of henchir
 svform of henchir
 svform of henchir
 svform of henchir
-dvsecond-person singular preterite
+dvform of hindern
 dvpresent participle of hindeuten
 dvform of hineinstecken
 dvform of hineinziehen
@@ -541,7 +541,7 @@ dvpresent participle of hinfallen
 dvform of hinfahren
 dngenitive singular of Hingucker
 dvform of hinhalten
-dvsecond-person plural dependent preterite
+dvform of hinhalten
 dvform of hinhalten
 snplural of hiniestra
 dvpresent participle of hinknieen
@@ -552,7 +552,7 @@ dvpresent participle of hinnehmen
 dnagent noun of hinreißen
 dvpresent participle of hinsetzen
 dvform of hinsetzen
-dvsecond-person plural dependent preterite
+dvform of hinsetzen
 dvform of hinstarren
 dvform of hinstellen
 dvto rush somewhere
@@ -572,8 +572,8 @@ dvform of hinwerfen
 dvform of hinweisen
 dnpresent participle of hinwirken
 dnform of hinwirken
-dnfirst/third-person plural dependent preterite
-dnsecond-person plural dependent preterite
+dnform of hinwirken
+dnform of hinwirken
 dvform of hinwerfen
 dvpresent participle of hinziehen
 dvform of hinziehen
@@ -644,7 +644,7 @@ svform of hirmar
 svform of hirmar
 dngenitive singular of Hirnfrost
 dndative plural of Hirnhaut
-dastrong/mixed nominative/accusative feminine…
+daform of hirnlos
 dnform of Hirnstamm
 snplural of hirudíneo
 svform of hervir
@@ -658,7 +658,7 @@ svform of hisopar
 svform of hisopar
 snplural of hisopillo
 saSevillian, Sevillan
-svthird-person plural present subjunctive
+svform of hispanizar
 svform of hispanizar
 fvform of hispaniser
 fvform of hispaniser
@@ -666,7 +666,7 @@ fvform of hispaniser
 fvfeminine singular of hispanisé
 fvto Hispanicize
 fvmasculine plural of hispanisé
-fvsecond-person plural present indicative
+fvform of hispaniser
 fnHispanism (a Spanish word, phrase or idiom used…
 snHispanicism, Hispanism, Castilianism (a…
 svform of hispanizar
@@ -694,7 +694,7 @@ fafeminine singular of historial¦svsecond-person singular voseo imperative of�
 svform of historiar
 svform of historiar
 famasculine plural of historial
-svthird-person plural present subjunctive
+svform of historizar
 svform of historizar
 fafeminine plural of historié
 svform of historiar
@@ -707,13 +707,13 @@ svform of hitar
 snplural of hiteador
 daHitlerish
 dnHitler's buzzsaw (MG 42)
-dastrong/mixed nominative/accusative feminine…
+daform of hitzefrei
 dnheat index
 daform of hitzig
-dastrong/mixed nominative masculine singular…
 daform of hitzig
 daform of hitzig
-dastrong/mixed nominative masculine singular…
+daform of hitzig
+daform of hitzig
 daform of hitzig
 dngenitive singular of Hitzkopf
 fvform of hiverner
@@ -725,7 +725,7 @@ dnfemale equivalent of Hobbyist
 dnform of Hobelbank
 dndative plural of Hobelkäse
 dngenitive singular of Hobelkäse
-dastrong/mixed nominative/accusative feminine…
+daform of hochalpin
 dnform of Hochaltar
 dngenitive singular of Hochaltar
 fvform of hocher
@@ -733,8 +733,8 @@ fvform of hocher
 dnform of Hochdruck
 dngenitive singular of Hochdruck
 fvform of hocher
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hochfest
+daform of hochfest
 daform of hochfest
 dna plain that is higher than the surrounding…
 daobsolete spelling of hochgeboren
@@ -746,8 +746,8 @@ dvform of hochheben
 dvform of hochheben
 dvto sensationalize, to hype
 daform of hochkant
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hochkant
+daform of hochkant
 daform of hochkant
 dngenitive singular of Hochkomma
 dvto be able to move upwards
@@ -756,12 +756,12 @@ dapowerful, influential
 dndative plural of Hochnebel
 dngenitive singular of Hochnebel
 dndative plural of Hochrad
-dastrong genitive masculine/neuter singular
+daform of hochrein
 dnhigh relief, raised relief
 dngenitive singular of Hochrhein
 dahighly-stable
 dvform of hochsteigen
-dvsecond-person plural dependent preterite
+dvform of hochsteigen
 dnform of Hochstift
 dngenitive singular of Hochstift
 daextremely pure
@@ -788,15 +788,15 @@ svform of hociquear
 svform of hociquear
 svform of hociquear
 svform of hociquear
-svfirst-person plural present subjunctive
+svform of hocicar
 snplural of hociquito
 snThe great curassow, Crax rubra.
 fnhodograph
 dnyard entrance, courtyard entrance
 dnplural of Hoferin
-dastrong/mixed nominative/accusative feminine…
+daform of hoffärtig
 dngenitive singular of Hofheimer
-dastrong/mixed nominative/accusative feminine…
+daform of höfisch
 dnplural of Hofkirche
 dnplural of Hofschule
 dnform of Hofstaat
@@ -869,7 +869,7 @@ snholoenzyme
 snhologenome
 dngenitive singular of Holohoax
 saplural of holomorfa
-faholomorphic (of a complex function)¦dastrong/mixed nominative/accusative feminine…
+faholomorphic (of a complex function)¦daform of holomorph
 snplural of holonomía
 fnholophyly
 saholotypic
@@ -877,23 +877,23 @@ snplural of holoturia
 snholothurian
 daform of holperig
 dacomparative degree of holperig
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of holpern
+daform of holprig
 dngenitive singular of Holzdübel
 dahaving the color of wood, wood-colored
 daform of holzfrei
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of holzfrei
+daform of holzfrei
 daform of holzfrei
 dacontaining wood, especially wood pulp
 dngenitive singular of Holzhaus
 daform of holzig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of holzig
+daform of holzig
 daform of holzig
 daform of holzig
 dasuperlative degree of holzig
-dastrong/mixed nominative masculine singular…
+daform of holzig
 daform of holzig
 dngenitive of Holzkitt
 dnform of Holzplatz
@@ -926,7 +926,7 @@ svinfinitive of hombrear combined with te
 svform of hombrear
 svform of hombrear
 svform of hombrear
-svfirst-person plural present subjunctive
+svform of hombrear
 svform of homenajear
 svform of homenajear
 svform of homenajear
@@ -943,8 +943,8 @@ fvform of homicider
 fvfeminine plural of homicidé
 fvform of homicider
 fvform of homicider
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of homicider
+fvform of homicider
 safeminine singular of homilético
 sahomiletic
 faman-eating
@@ -959,8 +959,8 @@ snplural of homofobia
 snplural of homofonía
 safeminine singular of homofónico
 sahomophonic
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of homogen
+daform of homogen
 fnhomoglyph¦dnalternative form of Homoglyph
 safeminine plural of homógrafo
 samasculine plural of homógrafo
@@ -979,16 +979,16 @@ sahomological
 fvform of homologuer
 fvform of homologuer
 fvform of homologuer
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of homologar
+fvform of homologuer
 snplural of homonimia
 dahomeomorphic
 daform of homophob
 fnhomoplasy
 fnplural of homoptère
 daform of homorgan
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of homorgan
+daform of homorgan
 faplural of homorgane¦daform of homorgan
 snhomoserine
 dnhomosphere
@@ -1024,22 +1024,22 @@ svinfinitive of honestar combined with te
 svform of honestar
 svform of honestar
 svform of honestar
-svfirst-person plural present subjunctive
+svform of honestar
 daform of honett
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of honett
-dastrong/mixed nominative/accusative feminine…
+daform of honett
+daform of honett
+daform of honett
 dnquenepa, mamoncillo (Melicoccus bijugatus)
-dnnominative/genitive/accusative plural
+dnform of Honigmond
 dngenitive singular of Honigmond
 dngenitive singular of Honigtopf
 fvform of honnir
 fvform of honnir
 fvform of honnir
 fvpresent participle of honnir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of honnir
+fvform of honnir
 svform of honorar
 svform of honorar
 svform of honorar
@@ -1050,8 +1050,8 @@ svinfinitive of honorar combined with nos
 svform of honorar
 fvform of honorer
 fvform of honorer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of honorig
+daform of honorig
 snplural of honradez
 svgerund of honrar combined with os
 svgerund of honrar combined with se
@@ -1059,7 +1059,7 @@ snplural of hontanar
 snplural of hooligan
 snplural of hopalanda
 fnplural of hopanoïde¦snplural of hopanoide
-dvsecond-person singular preterite
+dvform of hoppeln
 famasculine plural of hoppérien
 fvform of hoqueter
 fvform of hoqueter
@@ -1067,7 +1067,7 @@ fvform of hoqueter
 fvform of hoqueter
 fvform of hoqueter
 fvform of hoqueter
-fvfirst-person plural imperfect indicative
+fvform of hoqueter
 fvform of hoqueter
 fvform of hoqueter
 safeminine plural of horaciano
@@ -1085,12 +1085,12 @@ svinfinitive of horadar combined with los
 svinfinitive of horadar combined with nos
 svform of horadar
 daform of hörbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hörbar
+daform of hörbar
 daform of hörbar
 daform of hörbar
 dasuperlative degree of hörbar
-dastrong/mixed nominative masculine singular…
+daform of hörbar
 daform of hörbar
 snfemale equivalent of horchatero
 sna person who sells or makes horchata
@@ -1102,7 +1102,7 @@ svform of hormigonar
 svform of hormigonar
 svto concrete (cover with concrete)
 svform of hormigonar
-svthird-person plural present subjunctive
+svform of hormigonar
 svform of hormiguear
 svform of hormiguear
 svform of hormiguear
@@ -1121,19 +1121,19 @@ dngenitive of Hornmoos
 fnhorometry
 snplural of horóptera
 fnplural of horoptère
-dastrong/mixed nominative/accusative feminine…
+daform of horrend
 fvform of horrifier
 fvform of horrifier
 fvform of horrifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of horrifier
+fvform of horrifier
 svform of horripilar
 fvform of horripiler
 svto horrify
 fvform of horripiler¦svform of horripilar
 fvform of horripiler
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of horripilar
+fvform of horripiler
 safeminine plural of horrísono
 samasculine plural of horrísono
 svform of horrorizar
@@ -1165,7 +1165,7 @@ svform of hostigar
 safeminine plural of hostigoso
 samasculine plural of hostigoso
 svform of hostigar
-svthird-person plural present subjunctive
+svform of hostilizar
 svform of hostilizar
 svform of hostilizar
 svform of hostilizar
@@ -1217,7 +1217,7 @@ svform of huaquear
 svform of huaquear
 svform of huaquear
 svform of huaquear
-svfirst-person plural present subjunctive
+svform of huaquear
 snfemale equivalent of huarachudo
 snbumpkin
 samasculine plural of huaracino
@@ -1264,15 +1264,15 @@ dngenitive singular of Hufschlag
 dndative plural of Hüftbein
 dngenitive of Hüftbein
 daform of hüfthoch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hüfthoch
+daform of hüfthoch
 daform of hüfthoch
 dnform of Hügelbeet
 dngenitive singular of Hügelbeet
 dndative singular of Hügelgrab
 dngenitive singular of Hügelgrab
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hügelig
+daform of hügelig
 dnplural of Hühnchen
 dnform of Hühnerei
 dnA stone (to be found at the coasts of the Baltic…
@@ -1311,7 +1311,7 @@ svgerund of humar combined with los
 svgerund of humar combined with nos
 svform of humanizar
 fvform of humaniser
-fvsecond-person plural imperfect indicative
+fvform of humaniser
 safeminine singular of humanísimo
 fnplural of humanisme
 snplural of humanismo
@@ -1352,10 +1352,10 @@ svform of humectar
 svform of humectar
 fvform of humecter
 svform of humectar
-svfirst-person plural present subjunctive
+svform of humectar
 fvform of humecter
 fvform of humecter
-fvfirst-person plural imperfect indicative
+fvform of humecter
 svform of humedecer
 fvform of humer
 frhumidly
@@ -1366,21 +1366,21 @@ svform of humidificar
 snplural of humildad
 fvform of humilier
 fvform of humilier
-fvfirst-person plural imperfect indicative
+fvform of humilier
 svform of humillar
 svform of humillar
 svform of humillar
 dnhumus, humic acid
 sndiminutive of humor
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of humorig
+daform of humorig
 snplural of humorismo
 dnfemale equivalent of Humorist
-dvsecond-person singular preterite
+dvform of humpeln
 dadoglike, canine
 dnTerm of abuse.
 daform of hundemüde
-dastrong/mixed nominative masculine singular
+daform of hundemüde
 daform of hundemüde
 dnform of Hundenapf
 dnpack of dogs
@@ -1396,17 +1396,17 @@ dnalternative form of Hundefotze
 dndative plural of Hundshai
 dngenitive singular of Hundshai
 daform of hundsmüde
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hundsmüde
+daform of hundsmüde
 daform of hundsmüde
 dntrue seal, earless seal
 dnplural of Hundsrose
 dndative singular of Hundsvieh
 dngenitive singular of Hundsvieh
 dnhound's tongue (plant)
-dvsecond-person singular preterite
+dvform of hungern
 daform of hunnisch
-dastrong/mixed nominative masculine singular
+daform of hunnisch
 daform of hunnisch
 dndative plural of Hüpfseil
 dngenitive singular of Hüpfseil
@@ -1432,9 +1432,9 @@ svform of huronear
 svform of huronear
 svform of huronear
 svform of huronear
-svfirst-person plural present subjunctive
+svform of huronear
 fafeminine singular of huronien
-dastrong/mixed nominative/accusative feminine…
+daform of huronisch
 dnfemale equivalent of Hurriter: female Hurrian…
 safeminine plural of hurtador
 samasculine plural of hurtador
@@ -1468,11 +1468,11 @@ fvpresent participle of hussarder
 fvfeminine plural of hussardé
 fvform of hussarder
 fvform of hussarder
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of hussarder
+fvform of hussarder
 faRelating to Hussein Ben Ali or to his branch of…
 fnHussitism
-dvsecond-person singular preterite
+dvform of hüsteln
 dndiminutive of Huster
 dngenitive singular of Hütehund
 fvform of hutter
@@ -1485,7 +1485,7 @@ fvform of hybrider
 fvform of hybrider
 fvform of hybrider
 fvform of hybrider
-fvfirst-person plural imperfect indicative
+fvform of hybrider
 fnhybridism
 fnplural of hydracide
 fvform of hydrater
@@ -1497,13 +1497,13 @@ fvform of hydrater
 dngenitive singular of Hydridion
 dvpresent participle of hydrieren
 dvform of hydrieren
-dvsecond-person plural preterite
+dvform of hydrieren
 fnhydrogamy
 fvform of hydrogéner
 fvform of hydrogéner
 fvform of hydrogéner
 fvto hydrogenate
-fvsecond-person plural present indicative
+fvform of hydrogéner
 dnplural of Hydrolase
 famasculine plural of hydrolien
 fnplural of hydrolite
@@ -1512,7 +1512,7 @@ fvform of hydrolyser
 fvform of hydrolyser
 fvform of hydrolyser
 dnplural of Hydrolyse
-fvsecond-person plural present indicative
+fvform of hydrolyser
 fnhydronymy
 fahydropathic
 fnhydrotaxis
@@ -1520,8 +1520,8 @@ dndative plural of Hydroxid
 fafeminine singular of hydroxylé
 fnwerehyena
 daform of hygrisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hygrisch
+daform of hygrisch
 daform of hygrisch
 fahygrophanous
 fahydrophilic
@@ -1551,8 +1551,8 @@ fvpresent participle of hyperlier
 fvfeminine plural of hyperlié
 fvform of hyperlier
 fvform of hyperlier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of hyperlier
+fvform of hyperlier
 fahyperheavy
 fnhypermeter
 fnhypernucleus
@@ -1592,14 +1592,14 @@ fvform of hystériser
 fvfeminine singular of hystérisé
 fvto hystericize
 fvmasculine plural of hystérisé
-fvsecond-person plural present indicative
+fvform of hystériser
 daform of iatrisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of iatrisch
+daform of iatrisch
 daform of iatrisch
 daform of iatrogen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of iatrogen
+daform of iatrogen
 sniatrogenesis
 snfemale equivalent of ibaguereño
 saof, from or relating to the city of Ibagué,…
@@ -1610,7 +1610,7 @@ samasculine plural of iberófono
 snplural of icaridina
 fafeminine plural of icarien
 fnichnology
-dastrong/mixed nominative/accusative feminine…
+daform of ich-synton
 snichnogenus
 safeminine singular of icnológico
 saichnological
@@ -1640,19 +1640,19 @@ svform of idear
 svinfinitive of idear combined with indirect…
 snideasthesia
 daform of ideell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ideell
+daform of ideell
 daform of ideell
 daform of ideell
 dasuperlative degree of ideell
-dastrong/mixed nominative masculine singular…
+daform of ideell
 daform of ideell
 fvform of identifier
 fvform of identifier
 fvform of identifier
 fnideograph
 fnconlang
-svfirst/third-person singular present subjunctive
+svform of ideologizar
 svform of ideologizar
 svform of ideologizar
 snplural of ideomorfo
@@ -1692,12 +1692,12 @@ fvform of ignifuger
 fvform of ignifuger
 fvform of ignifuger
 fvform of ignifuger
-fvsecond-person plural imperfect indicative
-dastrong/mixed nominative/accusative feminine…
+fvform of ignifuger
+daform of ignobel
 fnignobility (state or condition of not being noble)
 daform of ignobel
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ignobel
+daform of ignobel
 daform of ignobel
 daform of ignorant
 svform of ignorar
@@ -1731,18 +1731,18 @@ samasculine plural of ilicitano
 snplural of ilicitud
 fvform of illégaliser
 faplural of illégible
-fafeminine singular of illibéral¦dastrong/mixed nominative/accusative feminine…
+fafeminine singular of illibéral¦daform of illiberal
 famasculine plural of illibéral
 faof, from or relating to the town of Elne,…
 dnillocution (the aim of a speaker in making an…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of illokutiv
+daform of illoyal
+daform of illoyal
 fnilluminator, enlightener
-fvsecond-person plural imperfect indicative
+fvform of illuminer
 fvform of illusionner
 dvform of illustrieren
-fvsecond-person plural imperfect indicative
+fvform of illustrer
 fafeminine plural of illuvial
 fafeminine singular of illyrien
 safeminine plural of ilocutivo
@@ -1833,7 +1833,7 @@ fvform of imbriquer
 fvpresent participle of imbriquer
 svform of imbricar
 fvform of imbriquer
-fvsecond-person plural imperfect indicative
+fvform of imbriquer
 svform of imbuir
 svform of imbuir
 svform of imbuir
@@ -1849,13 +1849,13 @@ safeminine plural of imitativo
 samasculine plural of imitativo
 fvform of imiter
 dvform of imitieren
-dvsecond-person plural preterite
-dastrong/mixed nominative masculine singular
+dvform of imitieren
+daform of immanent
 daform of immanent
 dnplural of Immanenz
 fvform of immerger
 fvform of immerger
-fvfirst-person plural imperfect indicative
+fvform of immerger
 dngenitive singular of Immergrün
 fafeminine plural of immérité
 fvform of immigrer
@@ -1863,8 +1863,8 @@ fvform of immigrer
 fvform of immigrer
 fvform of immigrer
 fvform of immigrer
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of immigrieren
+fvform of immigrer
 fvform of imminer
 fvform of imminer
 fvform of imminer
@@ -1877,14 +1877,14 @@ fvform of immiscer
 fvform of immiscer
 fvform of immiscer
 fnplural of immixtion
-dastrong/mixed nominative/accusative feminine…
+daform of immobil
 fvform of immoler
 fvform of immoler
 fvform of immoler
 fvform of immuniser
 fvform of immuniser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of immuniser
+fvform of immuniser
 fvform of impacter
 famasculine plural of impactant
 svform of impactar
@@ -1901,9 +1901,9 @@ svform of impagar
 svform of impagar
 svform of impagar
 svform of impagar
-svfirst-person plural present subjunctive
+svform of impagar
 fafeminine singular of impareil
-svfirst-person plural present subjunctive
+svform of impartir
 svform of impartir
 snimparter, provider
 svform of impartir
@@ -1913,7 +1913,7 @@ fvform of impartir
 fvform of impartir
 svinfinitive of impartir combined with me
 svinfinitive of impartir combined with se
-fvfirst/third-person singular present subjunctive
+fvform of impartir
 fvform of impartir
 saplural of impasable
 fvform of impatienter
@@ -1933,7 +1933,7 @@ svform of impeler
 svform of impeler
 svform of impeler
 svform of impeler
-svfirst-person plural present subjunctive
+svform of impender
 svform of impender
 svform of impender
 svform of impender
@@ -1982,9 +1982,9 @@ svinfinitive of impetrar combined with te
 svform of impetrar
 svform of impetrar
 svform of impetrar
-svfirst-person plural present subjunctive
+svform of impetrar
 dnanti-vaxxer
-dastrong/mixed nominative/accusative feminine…
+daform of impfmüde
 dngenitive singular of Impfneid
 svform of impedir
 svform of impedir

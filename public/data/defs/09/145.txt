@@ -24,21 +24,21 @@ svform of ulcerar
 fvform of ulcérer
 svform of ulcerar
 faulcerative
-svfirst-person plural present subjunctive
+svform of ulcerar
 fvform of ulcérer
 fvform of ulcérer
 fvform of ulcérer
-fvfirst-person plural imperfect indicative
+fvform of ulcérer
 faulcer-shaped
 safeminine singular of uliginoso
 sauliginose; marshy
 daform of ulkig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ulkig
+daform of ulkig
 daform of ulkig
 daform of ulkig
 dasuperlative degree of ulkig
-dastrong/mixed nominative masculine singular…
+daform of ulkig
 daform of ulkig
 svform of ultimar
 safeminine plural of ultimado
@@ -85,8 +85,8 @@ fvform of ululer
 fvform of ululer
 dnagent noun of umändern
 dvpresent participle of umändern
-dvdependent first-person singular present
-dvsecond-person singular preterite
+dvform of umarbeiten
+dvform of umbauen
 safeminine plural of umbelado
 snplural of umbélula
 dvpresent participle of umbiegen
@@ -110,12 +110,12 @@ dngenitive singular of Umbruch
 dngenitive singular of Umbucher
 dvpresent participle of umdenken
 dvpresent participle of umdeuten
-dvsecond-person singular dependent present
-dvfirst/third-person singular dependent preterite
+dvform of umdeuten
+dvform of umdeuten
 dnreinterpretation
 dngenitive singular of Umdreher
 dvform of umdrehen
-dvsecond-person plural dependent preterite
+dvform of umdrehen
 dvpresent participle of umfahren
 dngenitive singular of Umfahrer
 dvform of umfahren
@@ -126,9 +126,9 @@ dvpresent participle of umfärben
 dngenitive singular of Umfärber
 dvform of umfassen
 daform of umfasst
-dastrong/mixed nominative masculine singular
 daform of umfasst
-dvsecond-person plural preterite
+daform of umfasst
+dvform of umfassen
 dvform of umfangen
 daconvertible, transformable
 dvpresent participle of umformen
@@ -149,55 +149,55 @@ dvpast participle of umlügen
 dvpast participle of umnutzen
 dvpast participle of umwenden
 dvform of umgehen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of umgucken
+dvform of umgucken
 dvpresent participle of umhüllen
 dngenitive singular of Umhüller
 dvform of umhüllen
 daform of umhüllt
 daform of umhüllt
-dvsecond-person plural preterite
+dvform of umhüllen
 dvpresent participle of umkehren
 dngenitive singular of Umkehrer
 dvform of umkehren
-dvsecond-person plural dependent preterite
+dvform of umkehren
 dvpresent participle of umkippen
 dngenitive singular of Umkipper
-dvfirst-person singular present
+dvform of umklammern
 dnagent noun of umklappen
-dvsecond-person plural dependent present
+dvform of umkleiden
 dvpresent participle of umkommen
 dvform of umkommen
 dnagent noun of umkreisen; orbiter
 dvform of umkrempeln
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of umkucken
+dvform of umkucken
 dvpresent participle of umlaufen
 dvform of umlaufen
-dastrong/mixed nominative/accusative feminine…
+daform of umläufig
 dvpresent participle of umlauten
 dnumlauting (vowel transformation)
 dvpresent participle of umleiten
-dvsecond-person singular dependent present
+dvform of umleiten
 dvpresent participle of umlernen
 dvform of umlernen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of umlernen
+dvform of umlernen
 dvform of umlaufen
 dvpresent participle of umliegen
-dvfirst-person singular present
+dvform of ummanteln
 dvform of ummanteln
 dvpresent participle of umparken
 dnreparking
 dvpresent participle of umranden
 dngenitive singular of Umranden
-dvsecond-person singular present
+dvform of umranden
 dvpresent participle of umringen
-dvsecond-person plural preterite
+dvform of umringen
 dvpresent participle of umrüsten
 dngenitive singular of Umrüster
 dnagent noun of Umschauen
-dvfirst-person singular present
+dvform of umschiffen
 dvform of umschlingen
 dvform of umschlagen
 dvform of umschlagen
@@ -205,16 +205,16 @@ dvform of umschmelzen
 dvform of umschmelzen
 dvform of umschreiben
 dnagent noun of umschulen
-dvfirst-person singular present
-dastrong/mixed nominative/accusative feminine…
+dvform of umschweben
+daform of umseitig
 dvpresent participle of umsetzen
 dngenitive of Umsetzen
-dvfirst-person singular dependent present
+dvform of umsiedeln
 dvform of umsiedeln
 dvform of umsteigen
 dvform of umsteigen
 dvform of umstellen
-dvfirst/third-person plural dependent preterite
+dvform of umsteigen
 dngenitive singular of Umstieg
 dvform of umsteigen
 dvform of umsteigen
@@ -229,20 +229,20 @@ dngenitive singular of Umwerfer
 dvform of umwerfen
 dnrevaluation
 daform of umwölkt
-dastrong/mixed nominative masculine singular
+daform of umwölkt
 daform of umwölkt
 dnclouding (becoming foggy or gloomy)
 dvform of umwerben
 dvform of umwerfen
 dvpresent participle of umzäunen
 dvform of umzäunen
-dvsecond-person plural preterite
+dvform of umzäunen
 dvform of umziehen
 dvform of umzingeln
 dndative plural of Umzügler
 dngenitive singular of Umzügler
 daunappreciated
-dastrong/mixed nominative/accusative feminine…
+daform of unbetont
 dauninflectable
 daunmarried, unfriended
 daunpleasant
@@ -258,31 +258,31 @@ safeminine singular of undécuplo
 saelevenfold, undecuple
 dnAND gate, a logic gate performing a Boolean…
 daform of undulös
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of undulös
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of undulös
+daform of undulös
+daform of uneben
+daform of uneben
+daform of unecht
 daform of unedel
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of unedel
+daform of unedel
+daform of unedel
 daform of unedel
 daform of uneinig
-dastrong/mixed nominative masculine singular
+daform of uneinig
 daform of unfähig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of unfair
+daform of unfrei
+daform of ungalant
 daimpassable
 daform of ungar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ungar
+daform of ungar
 daform of ungar
 daform of ungar
 dasuperlative degree of ungar
-dastrong/mixed nominative masculine singular…
+daform of ungar
 daform of ungar
 daunpleasant, unpleasing
 dndative of Ungemach
@@ -292,7 +292,7 @@ daform of ungerade
 daform of ungerade
 drimmediately
 daform of ungetan
-dastrong/mixed nominative masculine singular
+daform of ungetan
 daform of ungetan
 daform of ungeübt
 dacomparative degree of ungeübt
@@ -302,7 +302,7 @@ svform of ungir
 svform of ungir
 svform of ungir
 svform of ungir
-dastrong/mixed nominative/accusative feminine…
+daform of ungnädig
 fafeminine plural of unguéal¦saplural of ungueal
 faunguiferous
 safeminine plural of ungulado
@@ -314,7 +314,7 @@ svform of unificar
 svsecond-person singular voseo imperative of…
 fvform of unifier
 fvform of unifier
-fvfirst-person plural imperfect indicative
+fvform of unifier
 fafeminine singular of unifolié
 famasculine plural of unifolié
 svform of uniformar
@@ -327,8 +327,8 @@ fabiliteral
 fafeminine plural of unilobé
 fauninucleated
 daform of unional
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of unional
+daform of unional
 daform of unional
 saof, from or relating to Unión, Paraguay; La…
 snunionism
@@ -336,45 +336,45 @@ fafeminine singular of unisérié
 famasculine plural of unisérié
 fafeminine singular of unisexué
 famasculine plural of unisexué
-dastrong/mixed nominative/accusative feminine…
+daform of unitär
 fnunitarity
-dastrong/mixed nominative/accusative feminine…
+daform of unitär
 dndative of Unittest
 dngenitive singular of Unittest
 fafeminine singular of univarié
 famasculine plural of univarié
 fnunambiguity
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of unklar
+daform of unklar
+daform of unklug
 dngenitive singular of Unkraut
 daunalloyed
-dastrong/mixed nominative/accusative feminine…
+daform of unleidig
 daunlined
 daimmeasurable
-dastrong/mixed nominative/accusative feminine…
+daform of unpaarig
 daunbelievable, inconceivable, incredible
 daform of unpolar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of unpolar
+daform of unpolar
 daform of unpolar
 daunreactive, inert
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of unreif
+daform of unrein
+daform of unrein
 daform of unsanft
 doform of unsereiner
 dahazy
 dngenitive singular of Unstern
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of unstet
+daform of unstet
 svgerund of untar combined with os
 svform of untar
 svform of untar
 daform of untätig
 daform of unterer
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of unterer
+daform of unterer
 daform of unterer
 dnunderwear
 dvform of unterkommen
@@ -385,14 +385,14 @@ dnflush mounting, concealed (installation)
 dngenitive singular of Unterton
 dvform of unterziehen
 dvform of unterziehen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of untreu
+daform of untreu
 srimmediately; right away
 dainadvisable
 fnplural of ununbium
 danot maintainable
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of unwohl
+daform of unwohl
 svform of upar
 fvform of updater
 fvform of updater
@@ -401,11 +401,11 @@ fvform of updater
 fvform of updater
 fvform of updater
 daform of üppig
-dastrong/mixed nominative masculine singular…
 daform of üppig
-dastrong/mixed nominative masculine singular…
 daform of üppig
-dastrong/mixed nominative/accusative feminine…
+daform of üppig
+daform of üppig
+daform of urämisch
 dnuranium (fission) bomb
 dndative plural of Uranerz
 dngenitive singular of Uranerz
@@ -423,26 +423,26 @@ snfemale equivalent of urartiano
 saUrartian
 snplural of urbanato
 daform of urban
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of urban
-svthird-person plural present subjunctive
+daform of urban
+daform of urban
+svform of urbanizar
 svform of urbanizar
 fvform of urbaniser
 fvform of urbaniser
 fvform of urbaniser
-fvsecond-person plural present indicative
+fvform of urbaniser
 svform of urbanizar
 svform of urbanizar
 daform of urban
 dasuperlative degree of urban
-dastrong/mixed nominative masculine singular…
+daform of urban
 daform of urban
 dngenitive singular of Urbarium
 safeminine singular of urceolado
 saurceolate
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of urchig
+daform of urchig
 safeminine plural of urcitano
 samasculine plural of urcitano
 snplural of urdidora
@@ -462,8 +462,8 @@ svform of urgir
 svform of urgir
 dvpresent participle of urgieren
 dvform of urgieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of urgieren
+dvform of urgieren
 svform of urgir
 svform of urgir
 svform of urgir
@@ -496,7 +496,7 @@ sarelating to the Democratic Republican Union…
 dnoriginal document
 faursolic
 dvform of urteilen
-dvsecond-person plural preterite
+dvform of urteilen
 dvObsolete spelling of urteilen which was…
 dngenitive singular of Urtheil
 dvObsolete spelling of urteilte which was…
@@ -546,12 +546,12 @@ svform of usurpar
 svform of usurpar
 fvform of usurper
 fvform of usurper
-svfirst-person plural present subjunctive
+svform of usurpar
 fvform of usurper
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of usurpieren
+fvform of usurper
 svthird-person singular imperative of utilizar…
-dastrong/mixed nominative/accusative feminine…
+daform of utilitär
 svsecond-person singular imperative of utilizar…
 svsecond-person plural imperative of utilizar…
 svsecond-person singular imperative of utilizar…
@@ -583,8 +583,8 @@ svform of vacar
 svform of vacar
 fna variety of black grape from the Rhône region
 famasculine plural of vaccinal
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vacciner
+fvform of vacciner
 svform of vaciar
 saplural of vaciante
 svform of vaciar
@@ -595,7 +595,7 @@ svinfinitive of vacilar combined with lo
 svform of vacilar
 svform of vacilar
 fvfeminine plural of vacillé
-fvsecond-person plural imperfect indicative
+fvform of vaciller
 safeminine plural of vacilón
 svform of vacunar
 svform of vacunar
@@ -626,16 +626,16 @@ svform of vagar
 svform of vagar
 dnplural of Vagheit
 daform of vagil
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of vagil
+daform of vagil
 daform of vagil
 daform of vagil
 dasuperlative degree of vagil
-dastrong/mixed nominative masculine singular…
+daform of vagil
 daform of vagil
 fvform of vagir
 fvform of vagir
-fvsecond-person plural imperfect indicative
+fvform of vagir
 safeminine plural of vagoroso
 samasculine plural of vagoroso
 fvform of vaguer
@@ -653,7 +653,7 @@ svform of vaguear
 svform of vaguear
 svform of vaguear
 svform of vaguear
-svfirst-person plural present subjunctive
+svform of vaguear
 fvform of vaguer
 fvform of vaguer
 fvform of vaguer
@@ -671,11 +671,11 @@ fvform of vaironner
 fvfeminine singular of vaironné
 fvto minnow (fish trout using a minnow as bait)
 fvform of vaironner
-fvsecond-person plural present indicative
+fvform of vaironner
 snplural of vaisnava
 svto swing, to to and fro
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of vakuolär
+daform of valabel
 fvform of valdinguer
 faOf or from the Aosta Valley
 fnthe state of being ruined and/or abandoned
@@ -702,8 +702,8 @@ svform of validar
 fvform of valider
 snplural of validez
 fvform of valider
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of validieren
+fvform of valider
 fnableism
 snindependence (not needing a career)
 fnplural of validité
@@ -732,7 +732,7 @@ saevaluating
 svform of valorar
 svform of valorar
 safeminine plural of valórico
-svthird-person plural present subjunctive
+svform of valorizar
 svform of valorizar
 fvform of valoriser
 fvform of valoriser
@@ -819,7 +819,7 @@ fvform of vapoter
 fvform of vapoter
 fvform of vapoter
 fvform of vapoter
-fvfirst-person plural imperfect indicative
+fvform of vapoter
 svform of vapulear
 svform of vapulear
 svform of vapulear
@@ -849,8 +849,8 @@ fvpresent participle of varapper
 fvfeminine plural of varappé
 fvform of varapper
 fvform of varapper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of varapper
+fvform of varapper
 svform of varar
 svform of varar
 svform of varar
@@ -890,8 +890,8 @@ fvform of varier
 fafeminine singular of variétal
 dvform of variieren
 daform of varikös
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of varikös
+daform of varikös
 daform of varikös
 snalternative spelling of vasallaje; vassalage
 snfemale equivalent of vascófilo
@@ -905,18 +905,18 @@ fnvassalage
 sasuperlative degree of vasto: very vast
 svform of vaticinar
 svform of vaticinar
-svthird-person plural present subjunctive
+svform of vaticinar
 fafeminine plural of vaudais
 fafeminine plural of vaudois
 saplural of vaupense
 fvform of vautrer
 fvform of vautrer
 fvform of vautrer
-fvfirst-person plural imperfect indicative
+fvform of vautrer
 svfirst-person plural imperative of ir combined…
 svfirst-person plural imperative of ir combined…
 svfirst-person plural imperative of ir combined…
-svfirst/third-person singular present subjunctive
+svform of vectorizar
 fvform of vectoriser
 svform of vectorizar
 svform of vectorizar
@@ -945,12 +945,12 @@ daform of vedisch
 daform of vedisch
 snplural of veeduría
 daform of vegan
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of vegan
+daform of vegan
 daform of vegan
 daform of vegan
 dasuperlative degree of vegan
-dastrong/mixed nominative masculine singular…
+daform of vegan
 daform of vegan
 fnplural of végépâté
 svform of vegetar
@@ -967,14 +967,14 @@ svform of vegetar
 svform of vegetar
 fvform of végéter
 svform of vegetar
-svfirst-person plural present subjunctive
-fvfirst-person plural imperfect indicative
+svform of vegetar
+fvform of végéter
 snplural of veguería
 svform of vehicular
 fvform of véhiculer
 svform of vehicular
 fvform of véhiculer
-svthird-person plural present subjunctive
+svform of vehicular
 fvform of veiller
 fafeminine singular of veillant
 fvform of veiller
@@ -1007,7 +1007,7 @@ svgerund of velar combined with os
 svgerund of velar combined with se
 svform of velar
 svform of velar
-svthird-person plural present subjunctive
+svform of velarizar
 svform of velarizar
 svform of velarizar
 svform of velarizar
@@ -1022,7 +1022,7 @@ fvform of velcroter
 fvfeminine singular of velcroté
 fvto velcro
 fvform of velcroter
-fvsecond-person plural present indicative
+fvform of velcroter
 svfirst-person plural imperative of velar combined…
 svfirst-person plural imperative of velar combined…
 svfirst-person plural imperative of velar combined…
@@ -1059,8 +1059,8 @@ fvpresent participle of velouter
 fvform of velouter
 fvform of velouter
 fnsynonym of héliotrope argenté (“velvetleaf…
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of velouter
+fvform of velouter
 dndative plural of Veloweg
 dngenitive singular of Veloweg
 svform of venadear
@@ -1087,7 +1087,7 @@ svform of vender
 svform of vender
 svform of vendimiar
 svform of vendimiar
-svthird-person plural present subjunctive
+svform of vendimiar
 svform of vendimiar
 fvform of vendre
 faof Vendôme
@@ -1096,10 +1096,10 @@ svform of venenciar
 svform of venenciar
 svto pour sherry using a venencia
 snplural of venencia
-svthird-person plural present subjunctive
+svform of venenciar
 svform of venenciar
 daform of venenös
-dastrong genitive masculine/neuter singular
+daform of venenös
 dacomparative degree of venenös
 daform of venenös
 fvform of vénérer
@@ -1144,16 +1144,16 @@ svinfinitive of ventear combined with se
 svinfinitive of ventear combined with te
 svform of ventear
 svform of ventear
-svfirst-person plural present subjunctive
+svform of ventear
 fvform of venter
 svform of ventilar
-fvsecond-person plural imperfect indicative
+fvform of ventiler
 snplural of ventorro
 svform of ventosear
 svform of ventosear
-svthird-person plural present subjunctive
 svform of ventosear
-dastrong/mixed nominative masculine singular
+svform of ventosear
+daform of ventral
 famasculine plural of ventrier
 safeminine plural of ventrudo
 samasculine plural of ventrudo
@@ -1161,7 +1161,7 @@ snaventurine
 fnmail-order company; person/firm selling remotely
 fnplural of véracité
 dvpresent participle of veralten
-dvsecond-person singular present
+dvform of veralten
 snplural of veranada
 dvform of verändern
 svfeminine singular of veraneado
@@ -1175,24 +1175,24 @@ dvform of verärgern
 dvpresent participle of verarmen
 dngenitive of Verarmen
 dvform of verarmen
-dvsecond-person plural preterite
-dvfirst-person singular present
+dvform of verarmen
+dvform of verästeln
 dvto branch out
 dvform of verästeln
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of veräußern
+dvform of veräußern
 fvform of verbaliser
 dvform of verbinden
 dvform of verbergen
 snplural of verbasco
-dvfirst-person singular present
+dvform of verbaseln
 dvto lose or forget something out of carelessness…
 dvform of verbaseln
 dvform of verbitten
 dvpresent participle of verbauen
 dngenitive of Verbauen
 dvform of verbauen
-dvsecond-person plural preterite
+dvform of verbauen
 snfemale equivalent of verbenero
 sndiminutive of verbena
 svform of verberar
@@ -1209,34 +1209,34 @@ fafeminine plural of verbeux
 dvform of verbiegen
 dvto miseducate
 dvform of verbeißen
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of verbittern
+dvform of verbittern
 dvform of verbleichen
 dvform of verbleien
 dvform of verbleien
-dastrong/mixed nominative/accusative feminine…
-dvfirst-person singular present
+daform of verbleit
+dvform of verblenden
 dvform of verbleichen
 dvform of verbleichen
 dvform of verbleiben
-dvfirst/third-person singular preterite
+dvform of verblühen
 dvform of verbiegen
 dvform of verbieten
 dvform of verbrechen
 dvform of verbrämen
-dvfirst/third-person singular preterite
-dvsecond-person plural present
+dvform of verbrämen
 dvform of verbraten
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of verbraten
+dvform of verbrüdern
+dvform of verbrüdern
 dvform of verbuchen
 dngenitive singular of Verbund
 dvform of verbüßen
-dvfirst-person singular present
+dvform of verchromen
 dvform of verdanken
 dvpresent participle of verdauen
 dvform of verdauen
-dvsecond-person plural preterite
+dvform of verdauen
 svform of verdear
 svfeminine plural of verdeado
 svmasculine plural of verdeado
@@ -1253,9 +1253,9 @@ svform of verdear
 svform of verdear
 dngenitive singular of Verdeck
 dvform of verdecken
-svfirst-person plural present subjunctive
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of verdear
+svform of verdeguear
+svform of verdeguear
 svform of verdeguear
 dvform of verderben
 saplural of verdial
@@ -1267,21 +1267,21 @@ fvform of verdir
 fvform of verdir
 fvform of verdir
 fvform of verdir
-fvsecond-person plural present indicative
+fvform of verdir
 fvform of verdoyer
 fvform of verdoyer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of verdoyer
+fvform of verdoyer
 dvform of verdrehen
 dvform of verdrießen
 dnform of Verdruss
 dvform of verdummen
 dvform of verdummen
-dvfirst/third-person singular preterite
-dvfirst-person singular present
+dvform of verdummen
+dvform of verdunkeln
 dvform of verdünnen
 faof Verdun
-dvfirst-person singular present
+dvform of verdunsten
 dvform of verderben
 dvform of verderben
 dvform of verderben
@@ -1296,16 +1296,16 @@ dvform of vereinen
 daform of vereint
 dvpresent participle of vereisen
 dvform of vereisen
-dvsecond-person plural preterite
-dvfirst-person singular present
+dvform of vereisen
+dvform of verelenden
 dvpresent participle of verenden
 dvpresent participle of verengen
 dvform of verengen
-dvsecond-person plural preterite
+dvform of verengen
 dvpresent participle of vererben
 dngenitive of Vererben
 dvform of vererben
-dvsecond-person plural preterite
+dvform of vererben
 dvform of verewigen
 dvform of verfahren
 dngenitive singular of Verfall
@@ -1316,7 +1316,7 @@ dvform of verfaulen
 dvform of verfehlen
 dvpresent participle of verfemen
 dvform of verfemen
-dvsecond-person plural preterite
+dvform of verfemen
 dvform of verfestigen
 dvform of verfallen
 dvform of verfilmen
@@ -1333,24 +1333,24 @@ dvpresent participle of verfügen
 dvform of verfügen
 daform of verfügt
 daform of verfügt
-dvsecond-person plural preterite
+dvform of verfügen
 dvform of verführen
 dvform of vergeben
 daform of vergagt
-dastrong genitive masculine/neuter singular
+daform of vergagt
 dacomparative degree of vergagt
 daform of vergagt
 snwhip, lash
 dvform of vergelten
 dvform of vergelten
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of vergammeln
+dvform of vergammeln
 dvpresent participle of vergasen
 dvform of vergasen
 dvform of vergessen
-dvsecond-person plural preterite
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of vergasen
+dvform of vergattern
+dvform of vergattern
 dvform of vergeben
 dvform of vergehen
 saplural of vergente
@@ -1363,13 +1363,13 @@ dvform of verglühen
 fnalternative form of vergobret
 fnplural of vergogne
 dvform of vergelten
-dvfirst/third-person singular preterite
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of vergönnen
+dvform of vergöttern
+dvform of vergöttern
 dvform of vergraben
 dnagent noun of vergrämen
 dvform of vergreifen
-dvsecond-person plural preterite
+dvform of vergreifen
 dvform of vergraben
 svform of verguear
 snbeating
@@ -1394,7 +1394,7 @@ dvto incite (hate)
 dvpresent participle of verhexen
 dvform of verhexen
 daform of verhext
-dvsecond-person plural preterite
+dvform of verhexen
 dvform of verheißen
 dvform of verheißen
 dnhope
@@ -1404,19 +1404,19 @@ dvpresent participle of verhören
 dndative plural of Verhörer
 dngenitive singular of Verhörer
 dvform of verhören
-dvsecond-person plural preterite
+dvform of verhören
 dvform of verhelfen
 dvform of verhelfen
 dvform of verhüllen
 dvto smelt (ore to retrieve the metal)
 snplural of verifón
 dvform of verirren
-dvsecond-person plural preterite
+dvform of verirren
 saobsolete spelling of verosímil
 daveritable
 dvpresent participle of verjagen
 dvform of verjagen
-dvsecond-person plural preterite
+dvform of verjagen
 dvform of verjähren
 dvform of verjähren
 dvform of verjubeln
@@ -1428,8 +1428,8 @@ dvform of verkabeln
 dvform of verkacken
 dvto bare or become bare of growth
 dvTo cap.
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of verkapseln
+dvform of verkapseln
 dvform of verkaufen
 dngenitive singular of Verkehr
 dvform of verkehren
@@ -1438,19 +1438,19 @@ dvform of verkennen
 dvform of verklagen
 dvform of verklingen
 dvform of verklingen
-dvfirst-person singular present
+dvform of verklappen
 dvform of verklären
-dvfirst-person singular present
-dvthird-person singular present
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of verklicken
+dvform of verklicken
+dvform of verklingen
+dvform of verkörpern
 dacancerous
 dvform of verkriechen
 dvform of verkriechen
-dvfirst-person singular present
+dvform of verkrusten
 dvalternative spelling of vergucken
 dvform of verkucken
-dvfirst/third-person singular preterite
+dvform of verkucken
 dvto form into a ball
 dvform of verkühlen
 dvform of verkürzen
@@ -1461,7 +1461,7 @@ dvform of verladen
 dvform of verlagern
 dvto make lame
 dvto silt up
-dvfirst-person singular present
+dvform of verlängern
 fvform of verlaniser
 dvform of verlesen
 dngenitive singular of Verlass
@@ -1469,11 +1469,11 @@ dngenitive singular of Verlauf
 dvform of verlaufen
 dvpresent participle of verleben
 dvform of verleben
-dvsecond-person plural preterite
+dvform of verleben
 dadeployable
 dvpresent participle of verlegen
 dvform of verlegen
-dvsecond-person plural preterite
+dvform of verlegen
 dngenitive singular of Verleih
 dvform of verlernen
 dvpresent participle of verlesen
@@ -1485,14 +1485,14 @@ dvform of verleihen
 dvform of verlieren
 dvpresent participle of verloben
 dvform of verloben
-dvsecond-person plural preterite
+dvform of verloben
 dvform of verlocken
 dvform of verlocken
 dvperfect participle of verlaufen
 dvto be worth it, to be worthwhile
 dvpresent participle of verlöten
-dvsecond-person singular present
-dvfirst/third-person singular preterite
+dvform of verlöten
+dvform of verlöten
 dvform of verladen
 dvform of vermachen
 dvform of vermessen
@@ -1501,12 +1501,12 @@ dvform of vermengen
 dvform of vermerken
 dvform of vermerken
 dvform of vermessen
-dvsecond-person plural preterite
+dvform of vermeiden
 safeminine singular of vermífugo
-dvfirst-person singular present
+dvform of vermindern
 dvpresent participle of verminen
 dvform of verminen
-dvsecond-person plural preterite
+dvform of verminen
 dvform of vermissen
 dvform of vermöbeln
 dvform of vermögen
@@ -1522,13 +1522,13 @@ snvernation
 dvto tell on, to snitch, to rat on/out
 dvform of vernehmen
 dna light red wine from South Tyrol
-dvfirst-person singular present
+dvform of vernebeln
 dvform of vernebeln
 dvform of verneigen
 dvform of verneinen
 dvform of vernetzen
 safeminine plural of verniano
-dvfirst-person singular present
+dvform of vernickeln
 fvform of vernir
 fvform of vernir
 fvform of vernir
@@ -1540,8 +1540,8 @@ fvform of vernisser
 fvform of vernisser
 fvfeminine singular of vernissé
 fvform of vernir
-fvsecond-person plural present indicative
-dvsecond-person plural preterite
+fvform of vernir
+dvform of veröden
 safeminine plural of veronés
 dvform of verpacken
 dvform of verpassen
@@ -1549,7 +1549,7 @@ dvto mess up, to be out of it, to forget
 dntattler, squealer (of male or unspecified sex)
 dvform of verpetzen
 dvto cover with pitch
-dvfirst/third-person singular preterite
+dvform of verpichen
 dvform of verpissen
 dvpresent participle of verpönen
 daform of verpönt
@@ -1564,10 +1564,10 @@ fvform of verrer
 dvpresent participle of verraten
 dvObsolete spelling of verraten which was…
 dngenitive singular of Verrath
-dvsecond-person plural present
 dvform of verrathen
-dastrong/mixed nominative/accusative feminine…
-dvfirst-person singular present
+dvform of verrathen
+daform of verratzt
+dvform of verrauchen
 dvform of verreisen
 fvform of verrer
 fvform of verrer
@@ -1575,24 +1575,24 @@ fvform of verrer
 fvform of verrer
 fvform of verrer
 fvform of verrer
-dvsecond-person plural preterite
+dvform of verraten
 dvform of verrathen
-dvfirst-person singular present
-dvfirst/third/third-person singular preterite
+dvform of verringern
+dvform of verrinnen
 safeminine singular of verriondo
 saon heat
 safeminine singular of verrucoso
 saverrucose
 dnagent noun of verrühren; mixer, scrambler
 dvform of verrühren
-dvfirst/third-person singular preterite
+dvform of verrühren
 svform of versar
 dvform of versagen
 dvform of versehen
 sna letter in small caps
 dnone who put too much salt in
 dvform of versalzen
-dvfirst/third-person singular preterite
+dvform of versalzen
 dngenitive singular of Versand
 dvform of versinken
 svform of versar
@@ -1612,8 +1612,8 @@ dnagent noun of versäumen;
 dvform of versäumen
 dvform of versauern
 daform of versaut
-dvsecond-person plural preterite
-dvfirst-person singular present
+dvform of versauen
+dvform of verschalen
 dngenitive singular of Verschen
 dvform of verschieben
 dvform of verschieben
@@ -1631,7 +1631,7 @@ svform of versear
 svform of versear
 svform of versear
 svform of versear
-svfirst-person plural present subjunctive
+svform of versear
 dvpresent participle of versehen
 dvform of versehen
 dvform of versehren
@@ -1639,8 +1639,8 @@ dvform of versehren
 dvto saponify
 dvform of verseifen
 dvform of verseifen
-dvfirst/third-person singular preterite
-dvfirst-person singular present
+dvform of verseifen
+dvform of versemmeln
 dnagent noun of versengen
 dvform of versengen
 dnagent noun of versenken
@@ -1652,23 +1652,23 @@ dvform of versiegen
 fvform of versifier
 fvform of versifier
 fvform of versifier
-svthird-person singular present indicative
+svform of versificar
 svform of versificar
 fvfeminine singular of versifié
-fvsecond-person plural present indicative
+fvform of versifier
 dndative plural of Versikel
 dngenitive singular of Versikel
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of versilbern
+dvform of versilbern
 snplural of versillo
 dvform of versinken
 svform of versionar
 svform of versionar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of versionear
+svform of versionear
 svform of versionear
 dvto marry into, to intermarry
-dvfirst/third-person singular preterite
+dvform of versippen
 dnmetrics
 dngenitive singular of Verslein
 dvto turn to slum, to become like slum, to decay
@@ -1677,29 +1677,29 @@ dnagent noun of versohlen; spanker
 dnagent noun of versöhnen; reconciler
 snbertsolari
 dvform of versorgen
-dvfirst-person singular present
+dvform of verspröden
 dvform of versterben
 dvform of verstauen
 dnagent noun of verstehen; understander
-dvfirst-person singular present
-dvsecond-person plural present
+dvform of versterben
+dvform of versterben
 dvform of verstrahlen
 dvform of versterben
 dvpresent participle of vertagen
 dvform of vertagen
-dvsecond-person plural preterite
+dvform of vertagen
 svform of vertebrar
 svform of vertebrar
-svthird-person plural present subjunctive
+svform of vertebrar
 svform of verter
 svinfinitive of verter combined with nos
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of verteufeln
+dvform of verteufeln
 snwhorl
 fnverticity
 dvform of vertiefen
 svform of verter¦dvto become brutalized, bestialized
-dastrong/mixed nominative/accusative feminine…
+daform of vertiert
 svform of verter
 dvform of vertilgen
 dvto mistype
@@ -1707,49 +1707,49 @@ dvform of vertippen
 dvform of vertippen
 dvpresent participle of vertonen
 dvform of vertonen
-dvsecond-person plural preterite
+dvform of vertonen
 dvform of vertragen
-dastrong/mixed nominative/accusative feminine…
+daform of vertränt
 dvform of vertreten
 dvform of vertreiben
 dvform of vertreten
 dvform of vertragen
 dvform of vertragen
 dvto entangle
-dvsecond-person singular preterite
+dvform of verüben
 dvform of verunzieren
 dvform of verwählen
 dvform of verwahren
 dvform of verwaisen
 dvform of verwanzen
-dvfirst-person singular present
+dvform of verwässern
 dvpresent participle of verweben
 dvpresent participle of verwehen
 dvform of verwehen
-dvsecond-person plural preterite
-dvfirst-person singular present
+dvform of verwehen
+dvform of verweigern
 dvform of verweisen
 dvform of verwelken
 dvform of verwerfen
 dvform of verwesen
-dvsecond-person plural preterite
+dvform of verwesen
 dvpast participle of verweichen
-dvfirst-person singular present
+dvform of verwickeln
 dvto weigh
 dvform of verweisen
 dvform of verwirren
 dvform of verwittern
 dvto widow someone, to make someone a widow or…
 dnagent noun of verwöhnen
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of verwundern
+dvform of verwundern
 dvform of verwerfen
 dvform of verwerfen
 dvpresent participle of verzagen
 dvform of verzagen
-dvsecond-person plural preterite
+dvform of verzagen
 dvform of verzählen
-dvfirst-person singular present
+dvform of verzaubern
 dvto fence
 dnagent noun of verzäunen
 dvto spend on drinking (e.g. time or money)
@@ -1758,9 +1758,9 @@ dvform of verzehren
 dvto report (to bring a charge against)
 dvform of verzeigen
 dvform of verzeigen
-dvfirst/third-person singular preterite
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of verzeigen
+dvform of verzetteln
+dvform of verzetteln
 dnagent noun of verziehen
 dvform of verzeihen
 dvform of verzieren
@@ -1772,10 +1772,10 @@ dvform of verzinnen
 dvform of verzinsen
 dvform of verziehen
 dvform of verzögern
-dastrong/mixed nominative/accusative feminine…
-dvfirst-person singular present
-dvfirst-person singular present
-dvfirst-person singular present
+daform of verzopft
+dvform of verzuckern
+dvform of verzuckern
+dvform of verzweigen
 safeminine plural of vesánico
 samasculine plural of vesánico
 favesanic
@@ -1827,8 +1827,8 @@ fvfeminine plural of vétillé
 fvform of vétiller
 fvform of vétiller
 faparticular, fastidious, punctilious
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vétiller
+fvform of vétiller
 fvform of vêtir
 fvform of vêtir
 fvobsolete form of voulant
@@ -1845,15 +1845,15 @@ svform of vezar
 svform of vezar
 svform of vezar
 svform of vezar
-dastrong/mixed nominative/accusative feminine…
+daform of viabel
 svform of viabilizar
 fvform of viabiliser
 fvpast participle of viabiliser
-svthird-person singular present indicative
+svform of viabilizar
 svform of viabilizar
 daform of viabel
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of viabel
+daform of viabel
 daform of viabel
 svinfinitive of viajar combined with las
 svinfinitive of viajar combined with les
@@ -1921,7 +1921,7 @@ svinfinitive of vichear combined with te
 svform of vichear
 svform of vichear
 svform of vichear
-svfirst-person plural present subjunctive
+svform of vichear
 fnplural of vichysme
 svform of viciar
 fvform of vicier
@@ -1953,20 +1953,20 @@ fvfeminine plural of victimé
 svform of victimar
 fvform of victimer
 fvform of victimer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of victimer
+fvform of victimer
 svform of victorear
 svform of victorear
 svalternative spelling of vitorear
 svform of victorear
-svthird-person plural present subjunctive
+svform of victorear
 svform of victorear
 snthe political support of María Eugenia Vidal…
 fvform of vidanger
 fvform of vidanger
 fvform of vidanger
 fvform of vidanger
-fvsecond-person plural imperfect indicative
+fvform of vidanger
 fvform of vider
 fvform of vider
 snB-movie
@@ -1992,7 +1992,7 @@ svinfinitive of vidriar combined with te
 svform of vidriar
 svform of vidriar
 svform of vidriar
-svfirst-person plural present subjunctive
+svform of vidriar
 dngenitive singular of Viehdieb
 snplural of viejismo
 dapolygonal, polygonic

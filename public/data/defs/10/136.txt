@@ -1,7 +1,7 @@
 #wxvox6
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
-dvfirst-person singular dependent present
+daform of nieder
+daform of nieder
+dvform of niedermähen
 daform of nieder
 daform of nieder
 daform of niedlich
@@ -25,8 +25,8 @@ fnplural of nigelline
 safeminine plural of nigérrimo
 samasculine plural of nigérrimo
 daform of nigrisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nigrisch
+daform of nigrisch
 daform of nigrisch
 fnGymnadenia R.Br.
 fnalternative form of nécromancie
@@ -37,7 +37,7 @@ dalow-nicotine
 faplural of niladique
 dnform of Nilbarsch
 dngenitive of Nilbarsch
-dastrong/mixed nominative/accusative feminine…
+daform of nilotisch
 snnilpotent
 svform of nimbar
 svgerund of nimbar combined with la
@@ -55,7 +55,7 @@ fvform of nimber
 fvform of nimber
 svform of nimbar
 fvform of nimber
-dastrong/mixed nominative masculine singular
+daform of nimbiert
 dnThe act of adorning a depicted figure with a…
 snplural of nimrávido
 faNingbonese
@@ -97,15 +97,15 @@ svinfinitive of niquelar combined with te
 svform of niquelar
 svform of niquelar
 svform of niquelar
-svfirst-person plural present subjunctive
+svform of niquelar
 safeminine plural of niquelero
 samasculine plural of niquelero
 snplural of niquelina
 fvform of niquer
 drfrom nowhere (from no place)
 drnowhere (to no place)
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of nischig
+daform of nischig
 fnclarity
 svform of nitrar
 svform of nitrar
@@ -132,8 +132,8 @@ svform of nitrificar
 fvfeminine plural of nitrifié
 fvform of nitrifier
 fvform of nitrifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of nitrifier
+fvform of nitrifier
 svform of nitrificar
 fvform of nitriler
 fvform of nitriler
@@ -141,7 +141,7 @@ fvform of nitriler
 fvform of nitriler
 fvform of nitriler
 fvform of nitriler
-fvfirst-person plural imperfect indicative
+fvform of nitriler
 fanitrinic
 snnitroarene
 safeminine plural of nitrófilo
@@ -154,7 +154,7 @@ fvform of nitroser
 fvform of nitroser
 fvform of nitroser
 fvform of nitroser
-fvfirst-person plural imperfect indicative
+fvform of nitroser
 fnplural of nitrosyle
 snplural of nitróxido
 snplural of nitroxilo
@@ -176,7 +176,7 @@ fvform of niveler
 fvform of niveler
 fvform of niveler
 fvform of niveler
-dvfirst-person singular present
+dvform of nivellieren
 fafeminine singular of nivernais
 fnplural of nivologue
 snnizatidine
@@ -198,8 +198,8 @@ fafeminine plural of noëlien
 fafeminine plural of noëlleux
 faNoetherian / noetherian
 daform of noetisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of noetisch
+daform of noetisch
 daform of noetisch
 fvform of noircir
 fvform of noircir
@@ -213,9 +213,9 @@ fvpresent participle of nomadiser
 fvfeminine plural of nomadisé
 fvform of nomadiser
 fvform of nomadiser
-fvsecond-person plural imperfect indicative
+fvform of nomadiser
 fnplural of nomadisme
-fvfirst-person plural present indicative
+fvform of nomadiser
 snplural of nombradía
 fvform of nombrer
 saplural of nombrante
@@ -230,8 +230,8 @@ fvform of nombrer
 fvform of nombrer
 svform of nominar
 fvform of nominer
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of nominalizar
+svform of nominalizar
 svform of nominalizar
 svform of nominar
 svform of nominar
@@ -261,8 +261,8 @@ fanonanoic
 foninety-six
 fanon-binary
 daform of nonbinär
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nonbinär
+daform of nonbinär
 daform of nonbinär
 fnindifference; nonchalance
 svform of ñoñear
@@ -282,7 +282,7 @@ fvform of nonupler
 fvform of nonupler
 fvform of nonupler
 fvform of nonupler
-fvfirst-person plural imperfect indicative
+fvform of nonupler
 famasculine plural of non-verbal
 fanoological
 svform of noquear
@@ -303,10 +303,10 @@ saNorthern European
 dndative plural of NOR-Gatter
 dngenitive singular of NOR-Gatter
 dacomparative degree of nörgelig
-dvsecond-person singular preterite
+dvform of nörgeln
 svform of normar
 daform of normal
-dastrong/mixed nominative masculine singular…
+daform of normal
 fnplural of normalien
 fvform of normaliser
 fvform of normaliser
@@ -383,7 +383,7 @@ svform of notariar
 svform of notariar
 svform of notariar
 svform of notarizar
-svfirst-person plural present subjunctive
+svform of notariar
 svform of notarizar
 svfeminine singular of notarizado
 svform of notarizar
@@ -397,14 +397,14 @@ dnform of Notenkopf
 dngenitive singular of Notenkopf
 dnform of Notenwert
 dngenitive singular of Notenwert
-dastrong/mixed nominative/accusative feminine…
+daform of notgeil
 daform of nöthig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of nöthig
+daform of nöthig
 daform of nöthig
 daform of nöthig
 dasuperlative degree of nöthig
-dastrong/mixed nominative masculine singular…
+daform of nöthig
 daform of nöthig
 daObsolete spelling of notwendig which was…
 svform of noticiar
@@ -424,8 +424,8 @@ svinfinitive of noticiar combined with se
 svform of noticiar
 svform of noticiar
 svform of noticiar
-svfirst-person plural present subjunctive
-dvsecond-person singular preterite
+svform of noticiar
+dvform of notieren
 fvform of notifier
 fvform of notifier
 fvform of notifier
@@ -433,11 +433,11 @@ svform of notificar
 svform of notificar
 fvform of notifier
 fvform of notifier
-fvfirst-person plural imperfect indicative
+fvform of notifier
 dndative of Notizbuch
 dngenitive singular of Notizheft
 dvpresent participle of notlanden
-dvsecond-person singular present
+dvform of notlanden
 fnnotochord
 fanotochordal
 snplural of notocorda
@@ -500,7 +500,7 @@ fvform of noyauter
 fvform of noyauter
 fvform of noyauter
 fvform of noyauter
-fvfirst-person plural imperfect indicative
+fvform of noyauter
 famasculine plural of NP-complet
 fvform of nuancer
 fvform of nuancer
@@ -527,9 +527,9 @@ svform of nuclear
 svform of nuclear
 svform of nuclear
 svform of nuclear
-svfirst/third-person singular present subjunctive
+svform of nuclearizar
 fvform of nucléariser
-svthird-person singular present indicative
+svform of nuclearizar
 svform of nuclearizar
 svinfinitive of nuclear combined with las
 svinfinitive of nuclear combined with les
@@ -580,7 +580,7 @@ svform of nulificar
 svform of nulificar
 svform of nulificar
 svform of nulificar
-svthird-person plural present subjunctive
+svform of nulificar
 svform of nulificar
 dnan unskilled person, bungler
 dnzero object, null object
@@ -603,13 +603,13 @@ fanumerical, computational
 dvFormerly standard spelling of nummerieren which…
 dvform of numerieren
 dvform of numerieren
-dvfirst/third-person singular preterite
+dvform of numerieren
 fvform of numériser
 snplural of numerismo
 snnumeronym
 fvpresent participle of numéroter
 fvform of numéroter
-fvsecond-person plural imperfect indicative
+fvform of numéroter
 dnnumismatic sheet
 dnnumiscover/numisletter (a special letter for…
 dnnumismatics
@@ -626,19 +626,19 @@ dngenitive singular of Nürtinger
 dndative plural of Nusairier
 dngenitive singular of Nusairier
 dvform of nuscheln
-dvsecond-person plural preterite
+dvform of nuscheln
 dndative plural of Nussbaum
 dngenitive of Nussbaum
 dna certain type of kipfel with a nut filling
 danuciform
 dnnut (a fruit with a woody pericarp developing…
 daform of nussig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of nussig
+daform of nussig
 daform of nussig
 daform of nussig
 dasuperlative degree of nussig
-dastrong/mixed nominative masculine singular…
+daform of nussig
 daform of nussig
 dngenitive singular of Nusskern
 snplural of nutación
@@ -648,21 +648,21 @@ svform of nutrir
 svform of nutrir
 svform of nutrir
 daform of nutritiv
-dastrong genitive masculine/neuter singular
+daform of nutritiv
 dacomparative degree of nutritiv
 dnson of a whore, variant of Hurensohn
 dnform of Nutterich
 dngenitive of Nutterich
 daform of nuttig
-dastrong/mixed nominative masculine singular…
+daform of nuttig
 daform of nuttig
 daform of nuttig
 dasuperlative degree of nuttig
-dastrong/mixed nominative masculine singular…
+daform of nuttig
 daform of nuttig
 dnform of Nutzgarten
 dnplural of Nutzlast
-dastrong/mixed nominative/accusative feminine…
+daform of nutzlos
 dngenitive singular of Nutzvieh
 fnnight vision (the ability for certain animals to…
 fnnymphalid
@@ -679,7 +679,7 @@ svinfinitive of obcecar combined with les
 svinfinitive of obcecar combined with los
 svinfinitive of obcecar combined with nos
 svform of obcecar
-svfirst-person plural present subjunctive
+svform of obcecar
 snthe act of hardening, obduration
 saobeyable
 svform of obedecer
@@ -689,11 +689,11 @@ fvform of obérer
 dngenitive singular of Oberbayer
 fvform of obérer
 daform of oberfaul
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of oberfaul
+daform of oberfaul
 daform of oberfaul
 dnA native or inhabitant of the German region of…
-dastrong/mixed nominative/accusative feminine…
+daform of obergärig
 dna Hungarian Lord-Lieutenant of counties, the…
 dnsupremacy
 dnovergarment
@@ -710,9 +710,9 @@ fnplural of obésiciel
 safeminine plural of obesógeno
 samasculine plural of obesógeno
 snobestatin
-dvfirst-person singular present
+dvform of obfuskieren
 dvpast participle of obfuskieren
-dastrong/mixed nominative/accusative feminine…
+daform of obgenannt
 svform of obispar
 svform of obispar
 svform of obispar
@@ -727,7 +727,7 @@ fvform of objecter
 fvform of objectiver
 fvform of objectiver
 fvform of objectiver
-fvsecond-person plural present indicative
+fvform of objectiver
 fnfemale objector
 svform of objetar
 svform of objetar
@@ -746,7 +746,7 @@ svform of objetivar
 saplural of objetual
 saplural of obligante
 svform of obligar
-dastrong/mixed nominative/accusative feminine…
+daform of obligat
 fvform of obliger
 fvform of obliger
 fvform of obliger
@@ -755,7 +755,7 @@ fvform of obliquer
 fvform of obliquer
 fvform of obliquer
 fvform of obliquer
-fvfirst-person plural imperfect indicative
+fvform of obliquer
 fnplural of obliquité
 svform of obliterar
 fvform of oblitérer¦svform of obliterar
@@ -766,10 +766,10 @@ fvfeminine plural of oblitéré
 svform of obliterar
 fvform of oblitérer
 fvform of oblitérer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of oblitérer
+fvform of oblitérer
 daform of obliviös
-dastrong genitive masculine/neuter singular
+daform of obliviös
 dacomparative degree of obliviös
 daform of obliviös
 fvform of obnubiler¦svform of obnubilar
@@ -778,8 +778,8 @@ svform of obnubilar
 svform of obnubilar
 svform of obnubilar
 fvform of obnubiler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of obnubiler
+fvform of obnubiler
 svform of oboear
 svform of oboear
 svform of oboear
@@ -813,13 +813,13 @@ daform of obsessiv
 snplural of obsidiana
 dndative plural of Obsidian
 daform of obskur
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of obskur
 daform of obskur
-dastrong/mixed nominative masculine singular…
 daform of obskur
-dastrong/mixed nominative/accusative feminine…
+daform of obskur
+daform of obskur
+daform of obskur
+daform of obsolet
 svgerund of obstar combined with la
 svgerund of obstar combined with le
 svgerund of obstar combined with lo
@@ -847,9 +847,9 @@ svform of obstinar
 svform of obstinar
 fvform of obstiner
 fvform of obstiner
-svfirst-person plural present subjunctive
+svform of obstinar
 fvform of obstiner
-fvfirst-person plural imperfect indicative
+fvform of obstiner
 dnfruit spoon
 fvform of obstruer
 fvform of obstruer
@@ -858,7 +858,7 @@ fvform of obstruer
 fvform of obstruer
 fvform of obstruer
 svform of obstruir
-fvfirst-person plural imperfect indicative
+fvform of obstruer
 svform of obstruir
 svinfinitive of obstruir combined with os
 svinfinitive of obstruir combined with te
@@ -866,7 +866,7 @@ svform of obstruir
 svform of obstruir
 dndative plural of Obstsaft
 daform of obszön
-dastrong/mixed nominative masculine singular…
+daform of obszön
 daform of obszön
 daform of obszön
 daform of obszön
@@ -935,7 +935,7 @@ fvform of occulter
 fvform of occulter
 fvform of occulter
 fvform of occulter
-fvfirst-person plural imperfect indicative
+fvform of occulter
 fvform of occuper
 snplural of oceanario
 fnplural of océanaute
@@ -972,7 +972,7 @@ fafeminine singular of octavien
 fvform of octavier
 fvform of octavier
 fvform of octavier
-fvfirst-person plural imperfect indicative
+fvform of octavier
 fosexdecillion (10⁵¹)
 famasculine plural of octogonal
 fvform of octomériser
@@ -986,7 +986,7 @@ fvform of octroyer
 fvform of octroyer
 fvform of octroyer
 fvform of octroyer
-fvfirst-person plural imperfect indicative
+fvform of octroyer
 safeminine plural of octubrino
 samasculine plural of octubrino
 snOctoberism
@@ -996,7 +996,7 @@ fvform of octupler
 fvform of octupler
 fvform of octupler
 fvform of octupler
-fvfirst-person plural imperfect indicative
+fvform of octupler
 fnocularist
 fnoculogyria
 svsecond-person plural imperative of ocultar…
@@ -1018,12 +1018,12 @@ dnOR gate, a logic gate performing a Boolean logic…
 safeminine singular of odiosísimo
 sasuperlative degree of odioso
 daform of ödipal
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ödipal
+daform of ödipal
 daform of ödipal
 daform of ödipal
 dasuperlative degree of ödipal
-dastrong/mixed nominative masculine singular…
+daform of ödipal
 daform of ödipal
 sntoothed whale
 fafeminine singular of odysséen (“Odyssean”)
@@ -1076,24 +1076,24 @@ dnagent noun of offenlegen
 fvform of offenser
 fvform of offenser
 fvform of offenser
-fvfirst-person plural imperfect indicative
+fvform of offenser
 daform of offensiv
-dvfirst-person singular dependent present
+dvform of offenstehen
 dvform of offerieren
 fvform of officier
 fvform of officier
 fvform of officier
-fvfirst-person plural imperfect indicative
+fvform of officier
 dngenitive singular of Offizier
 daofficinal
 daform of offiziös
-dastrong genitive masculine/neuter singular
+daform of offiziös
 dacomparative degree of offiziös
 daform of offiziös
 fvform of offrir
 dnplural of Offstimme
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of offusquer
+fvform of offusquer
 snplural of oficentro
 svform of oficiar
 snofficialship
@@ -1124,7 +1124,7 @@ svinfinitive of ofrendar combined with te
 svform of ofrendar
 svform of ofrendar
 svform of ofrendar
-svfirst-person plural present subjunctive
+svform of ofrendar
 svform of ofuscar
 svform of ofuscar
 svform of ofuscar
@@ -1135,8 +1135,8 @@ svinfinitive of ofuscar combined with les
 svform of ofuscar
 faplural of oghamique
 daform of ogygisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ogygisch
+daform of ogygisch
 daform of ogygisch
 dnalternative form of Ohrkerze
 dneared seal, walking seal
@@ -1169,23 +1169,23 @@ safeminine plural of ojituerto
 samasculine plural of ojituerto
 snfire-eye
 daform of okklusal
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of okklusal
+daform of okklusal
 daform of okklusal
 daform of okkult
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of okkult
-dastrong/mixed nominative/accusative feminine…
+daform of okkult
+daform of okkult
+daform of okkult
 daform of oknophil
-dastrong genitive masculine/neuter singular
+daform of oknophil
 dacomparative degree of oknophil
 daform of oknophil
-dvfirst-person singular present
+dvform of oktroyieren
 dvpresent participle of okulieren
 dvform of okulieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of okulieren
+dvform of okulieren
 svform of okupar
 svform of okupar
 svform of okupar
@@ -1225,8 +1225,8 @@ fnoligopsony
 snoligochaete
 fnplural of oligoside
 daform of oligozän
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of oligozän
+daform of oligozän
 daform of oligozän
 safeminine plural of oligúrico
 samasculine plural of oligúrico
@@ -1247,18 +1247,18 @@ svfeminine singular of olisqueado
 svform of olisquear
 svform of olisquear
 svform of olisquear
-svfirst-person plural present subjunctive
+svform of oliscar
 safrom the Chilean city of Olivar
 safeminine plural of olivarino
 samasculine plural of olivarino
-dastrong/mixed nominative/accusative feminine…
+daform of olivbraun
 dndative plural of Olivenöl
 dngenitive singular of Olivenöl
 snfemale equivalent of oliventino
 saof, from or relating to Olivenza
 daform of olivgrün
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of olivgrün
+daform of olivgrün
 faolivinic
 dnolmsteadite
 dnfemale person from Olomouc
@@ -1270,11 +1270,11 @@ dngenitive singular of Ölteppich
 dngenitive of Öltropfen
 fnplural of olympisme
 fvform of ombrager
-fvfirst-person plural present indicative
 fvform of ombrager
 fvform of ombrager
 fvform of ombrager
-fvfirst-person plural imperfect indicative
+fvform of ombrager
+fvform of ombrager
 fvform of ombrer
 fvform of ombrer
 fvform of ombrer
@@ -1292,10 +1292,10 @@ svform of ominar
 svform of ominar
 svform of ominar
 daform of ominös
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ominös
-dastrong/mixed nominative/accusative feminine…
+daform of ominös
+daform of ominös
+daform of ominös
 svform of omitir
 svform of omitir
 svform of omitir
@@ -1308,7 +1308,7 @@ fnplural of omnigamie
 snomnitheism
 safeminine singular of omohioideo
 dvform of onanieren
-dvsecond-person plural preterite
+dvform of onanieren
 svfeminine plural of onanizado
 svmasculine plural of onanizado
 safeminine singular of oncolítico
@@ -1349,7 +1349,7 @@ fvform of onduler
 fvform of onduler
 dvform of ondulieren
 dvform of ondulieren
-dvfirst/third-person singular preterite
+dvform of ondulieren
 dnone-man show; solo exhibition
 fashaped like a nail (anatomy, not tool)
 snonychophagia
@@ -1390,8 +1390,8 @@ fvform of opacifier
 fvform of opacifier
 fvform of opacifier
 fvform of opacifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of opacifier
+fvform of opacifier
 fropaquely
 safeminine plural of opcionado
 samasculine plural of opcionado
@@ -1407,7 +1407,7 @@ saoperculate
 fafeminine plural of operculé
 fvform of opérer
 dvform of operieren
-dvsecond-person plural preterite
+dvform of operieren
 dnsacrificial anode
 dnAustria victim theory (1949–1988 Austrian…
 fafeminine of ophélien
@@ -1449,16 +1449,16 @@ svform of opositar
 svform of opositar
 svform of opositar
 svform of opositar
-svfirst-person plural present subjunctive
+svform of opositar
 fvform of opposer
 fvform of oppresser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of oppresser
+fvform of oppresser
 fvform of opprimer
 fvform of opprimer
 fvform of opprimer
 fvform of opprimer
-fvfirst-person plural imperfect indicative
+fvform of opprimer
 svform of opresar
 svform of opresar
 svform of opresar
@@ -1495,7 +1495,7 @@ svgerund of optar combined with nos
 svform of optar
 fvform of opter
 svform of optimar
-dastrong/mixed nominative/accusative feminine…
+daform of optimal
 svform of optimar
 svform of optimar
 svform of optimar
@@ -1503,10 +1503,10 @@ svform of optimar
 svform of optimar
 svform of optimizar
 dvform of optimieren
-fvsecond-person plural imperfect indicative
+fvform of optimiser
 fnplural of optimisme
 snplural of optimismo
-fvfirst-person plural present indicative
+fvform of optimiser
 svform of optimizar
 svform of optimizar
 svform of optimizar
@@ -1528,7 +1528,7 @@ svform of oponer
 svform of oponer
 svform of oponer
 faoracular
-svfirst-person plural present subjunctive
+svform of oralizar
 snplural of oralidad
 svform of oralizar
 svform of oralizar
@@ -1548,10 +1548,10 @@ svform of oralizar
 dndative plural of Orangeat
 dngenitive of Orangeat
 daorange-yellow
-dastrong/mixed nominative/accusative feminine…
+daform of orangerot
 daform of orange
 dasuperlative degree of orange
-dastrong/mixed nominative masculine singular…
+daform of orange
 daform of orange
 safeminine singular of oratoriano
 saoratorian
@@ -1582,8 +1582,8 @@ svform of ordenar
 saplural of ordenable
 svform of ordenar
 svform of ordenar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ordinär
+daform of ordinär
 safeminine singular of ordinativo
 saregulatory
 dvto hold surgery
@@ -1615,7 +1615,7 @@ fvform of orgasmer
 fvform of orgasmer
 fvform of orgasmer
 fvform of orgasmer
-fvfirst-person plural imperfect indicative
+fvform of orgasmer
 dnorgan sound
 dnpedal point
 saplural of orgivense
@@ -1630,7 +1630,7 @@ svform of orientar
 fvform of orienter
 fnplural of orienteur
 fnfemale equivalent of orienteur
-fvfirst-person plural imperfect indicative
+fvform of orienter
 svform of orificar
 svform of orificar
 svfeminine plural of orificado
@@ -1658,7 +1658,7 @@ svinfinitive of originar combined with me
 svinfinitive of originar combined with os
 svinfinitive of originar combined with te
 svform of originar
-svfirst-person plural present subjunctive
+svform of originar
 svform of orillar
 svform of orillar
 svform of orillar
@@ -1690,7 +1690,7 @@ fvform of ornementer
 fvform of ornementer
 fvform of ornementer
 fvto ornement
-fvsecond-person plural present indicative
+fvform of ornementer
 fvform of orner
 snornithopod
 safeminine plural of orogénico
@@ -1724,7 +1724,7 @@ fnplural of orthopnée
 fnplural of orthoptie
 fnorthorexia
 fnorthoteny
-faorthotropic¦dastrong/mixed nominative/accusative feminine…
+faorthotropic¦daform of orthotrop
 svform of ortigar
 svform of ortigar
 svform of ortigar
@@ -1735,14 +1735,14 @@ svinfinitive of ortigar combined with les
 svinfinitive of ortigar combined with los
 svinfinitive of ortigar combined with nos
 svform of ortigar
-svfirst-person plural present subjunctive
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+svform of ortigar
+daform of örtlich
+daform of örtlich
 snorthocenter
 snplural of ortoclasa
 snplural of ortodoxia
 snplural of ortógrafa
-svfirst/third-person singular present subjunctive¦dnObsolete spelling of Orthographie which was…
+svform of ortografiar¦dnObsolete spelling of Orthographie which was…
 svform of ortografiar
 snplural of ortógrafo
 saorthonormal (both orthogonal and normal)
@@ -1769,8 +1769,8 @@ fvform of oscariser
 fvpresent participle of oscariser
 fvform of oscariser
 fvform of oscariser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of oscariser
+fvform of oscariser
 svfirst-person singular future indicative of…
 svform of oscilar
 svform of oscilar
@@ -1828,7 +1828,7 @@ fvform of ossifier
 fvform of ossifier
 fvform of ossifier
 fvform of ossifier
-fvfirst-person plural imperfect indicative
+fvform of ossifier
 danostalgic for East Germany; displaying Ostalgie
 dna native or inhabitant of East Belgium
 snostectomy
@@ -1838,7 +1838,7 @@ fafeminine singular of ostendais
 daostensible
 safeminine plural of ostensivo
 daform of ostensiv
-dastrong genitive masculine/neuter singular
+daform of ostensiv
 dacomparative degree of ostensiv
 daform of ostensiv
 samasculine plural of ostensivo
@@ -1855,7 +1855,7 @@ svinfinitive of ostentar combined with te
 svform of ostentar
 svform of ostentar
 svform of ostentar
-svfirst-person plural present subjunctive
+svform of ostentar
 snplural of osteocito
 fnthe coating of lime that builds up on objects…
 snosteoderm
@@ -1886,7 +1886,7 @@ faoyster; oyster farming
 safeminine plural of ostrogodo
 fafeminine plural of ostrogot
 dnfemale equivalent of Osweiler: female person…
-dvfirst-person singular present
+dvform of oszillieren
 safeminine plural of otavaleño
 samasculine plural of otavaleño
 svgerund of otear combined with las
@@ -1912,7 +1912,7 @@ fafeminine singular of otroverti
 famasculine plural of otroverti
 dngenitive singular of Ottomotor
 fafeminine singular of ottonien
-dastrong/mixed nominative/accusative feminine…
+daform of ottonisch
 dnA female person from the Ötztal or of Ötztal…
 fafeminine singular of ouagalais
 fvform of ouater
@@ -1935,8 +1935,8 @@ fafeminine singular of oulipien
 fafeminine singular of ouranien
 fvform of ourdir
 fvform of ourdir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ourdir
+fvform of ourdir
 faalternative spelling of ourdouphone
 safeminine plural of ourensano
 samasculine plural of ourensano
@@ -1954,18 +1954,18 @@ fvform of outiller
 fvform of outiller
 fvform of outiller
 fvform of outiller
-fvfirst-person plural imperfect indicative
-fvform of outrager
-fvfirst-person plural present indicative
+fvform of outiller
 fvform of outrager
 fvform of outrager
-fvfirst-person plural imperfect indicative
+fvform of outrager
+fvform of outrager
+fvform of outrager
 fvform of outrer
 fvform of outrer
 fvform of outrer
 daform of outriert
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of outriert
+daform of outriert
 daform of outriert
 snplural of outsider
 fvform of ouvrer
@@ -1987,14 +1987,14 @@ fvform of ovaliser
 fvform of ovaliser
 fvform of ovaliser
 fvform of ovaliser
-fvfirst-person plural imperfect indicative
+fvform of ovaliser
 fvform of ovationner
 fvform of ovationner
 fvform of ovationner
 fvform of overbooker
 fvform of overbooker
 fvform of overbooker
-fvsecond-person plural present indicative
+fvform of overbooker
 sasheep and goats
 snplural of oviedismo
 snplural of oviedista

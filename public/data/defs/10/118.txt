@@ -11,14 +11,14 @@ fvform of détapisser
 fvform of détapisser
 fvfeminine singular of détapissé
 fvform of détapisser
-fvsecond-person plural present indicative
+fvform of détapisser
 fvform of détartrer
 fvform of détartrer
 fvfeminine plural of détartré
 fvform of détartrer
 fvform of détartrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of détartrer
+fvform of détartrer
 fvform of détaxer
 fvform of détaxer
 fvform of détaxer
@@ -37,11 +37,11 @@ fvform of détecter
 fvform of détecter
 fvform of déteindre
 fvpresent participle of déteindre
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
 fvform of déteindre
 fvform of déteindre
-dvfirst-person singular present
+fvform of déteindre
+fvform of déteindre
+dvform of detektieren
 fvform of dételer
 fvform of dételer
 fvform of dételer
@@ -72,7 +72,7 @@ svinfinitive of detentar combined with te
 svform of detentar
 svform of detentar
 svform of detentar
-svfirst-person plural present subjunctive
+svform of detentar
 svform of deterger
 svform of deterger
 svform of deterger
@@ -91,7 +91,7 @@ svform of deterger
 svform of deteriorar
 fvform of détériorer
 fvform of détériorer
-svfirst-person plural present subjunctive
+svform of deterger
 fvform of déterminer
 fvform of déterrer
 fvform of déterrer
@@ -133,9 +133,9 @@ fvform of détonner
 fvform of détonner
 fvform of détonner
 fvform of détonner
-fvfirst-person plural imperfect indicative
+fvform of détonner
 fvform of détordre
-fvfirst-person plural imperfect indicative
+fvform of détordre
 fvform of détordre
 fvform of détordre
 fvform of détordre
@@ -149,12 +149,12 @@ fvform of détoxifier
 svform of detoxificar
 svform of detoxificar
 fvfeminine singular of détoxifié
-fvsecond-person plural present indicative
+fvform of détoxifier
 fvform of détoxiquer
 fvform of détoxiquer
 fvform of détoxiquer
 fvform of détoxiquer
-fvsecond-person plural present indicative
+fvform of détoxiquer
 svform of detraer
 svform of detraer
 svform of detraer
@@ -174,19 +174,19 @@ svform of detraer
 svform of detraer
 svform of detraer
 fvform of détraquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of détraquer
+fvform of détraquer
 svgerund of detraer
 fvform of détremper
 fvform of détremper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of détremper
+fvform of détremper
 fvform of détricoter
 fvform of détricoter
 fvform of détricoter
 fvfeminine singular of détricoté
 fvform of détricoter
-fvsecond-person plural present indicative
+fvform of détricoter
 safeminine plural of detrítico
 samasculine plural of detrítico
 fadetrital
@@ -198,13 +198,13 @@ fvpresent participle of détromper
 fvfeminine plural of détrompé
 fvform of détromper
 fnpoka-yoke
-fvfirst-person plural present indicative
+fvform of détromper
 fadethronable
 fvform of détrôner
 fvform of détrôner
 fvform of détrôner
 fvform of détrôner
-fvfirst-person plural imperfect indicative
+fvform of détrôner
 fvform of détrousser
 fvform of détrousser
 fvform of détrousser
@@ -230,7 +230,7 @@ svinfinitive of deturpar combined with te
 svform of deturpar
 svform of deturpar
 svform of deturpar
-svfirst-person plural present subjunctive
+svform of deturpar
 svform of detener
 svform of detener
 saof, from or relating to Deusto
@@ -238,7 +238,7 @@ dndative plural of Deuterid
 fnplural of deutérure
 snplural of deutóxido
 fnplural of deutoxyde
-dastrong/mixed nominative/accusative feminine…
+daform of deutsch
 fvform of dévaler
 fvform of dévaler
 fvform of dévaler
@@ -262,7 +262,7 @@ svform of devaluar
 fvform of dévaluer
 fvform of dévaluer
 fvform of dévaluer
-fvfirst-person plural imperfect indicative
+fvform of dévaluer
 svform of devanar
 snspool; reel
 svform of devanar
@@ -277,7 +277,7 @@ fvform of devancer
 fvform of devancer
 fvform of devancer
 fnfemale equivalent of devancier: precursor,…
-fvfirst-person plural imperfect indicative
+fvform of devancer
 svform of devastar
 fvform of dévaster
 svform of devastar
@@ -289,11 +289,11 @@ svinfinitive of devastar combined with os
 svform of devastar
 svform of devastar
 fvform of dévaster
-svfirst-person plural present subjunctive
+svform of devastar
 fvform of dévaster
 fvform of dévaster
 fvform of dévaster
-fvfirst-person plural imperfect indicative
+fvform of dévaster
 svform of develar
 svform of develar
 svform of develar
@@ -307,7 +307,7 @@ svform of devenir
 svform of devenir
 svform of devengar
 svform of devengar
-svfirst-person plural present subjunctive
+svform of devenir
 svgerund of devengar
 svform of devengar
 svform of devengar
@@ -334,12 +334,12 @@ fvform of déverminer
 fvform of déverminer
 fvfeminine singular of déverminé
 fvmasculine plural of déverminé
-fvsecond-person plural present indicative
+fvform of déverminer
 fvform of déverser
 fvform of déverser
 fvform of déverser
 fvform of déverser
-fvfirst-person plural imperfect indicative
+fvform of déverser
 fvform of dévêtir
 fvform of dévêtir
 fvform of dévêtir
@@ -403,7 +403,7 @@ fvform of dévisser
 fvform of dévisser
 fvform of dévisser
 fvform of dévisser
-fvfirst-person plural imperfect indicative
+fvform of dévisser
 fvform of dévitaliser
 fvform of dévoyer
 fvform of dévoyer
@@ -424,7 +424,7 @@ svform of devorar
 fvform of dévorer
 fadevouring
 daform of devot
-dastrong/mixed nominative masculine singular…
+daform of devot
 daform of devot
 safeminine singular of devotísimo
 fvform of dévouer
@@ -449,25 +449,25 @@ saclockwise, dextrogyre
 sadextromanual, right-hander
 safeminine plural of dextrorso
 samasculine plural of dextrorso
-dastrong/mixed nominative masculine singular…
-dastrong/mixed nominative/accusative feminine…
+daform of dezent
+daform of dezent
 dngenitive singular of Dezernat
 dngenitive singular of Dezimeter
 fvform of dézinguer
 fvform of dézinguer
 fvpresent participle of dézinguer
 fvform of dézinguer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dézinguer
+fvform of dézinguer
 fvform of dézipper
 fvform of dézipper
 fvform of dézipper
 fvform of dézipper
 fvform of dézipper
 fvform of dézipper
-fvfirst-person plural imperfect indicative
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+fvform of dézipper
+daform of dezisiv
+daform of dezisiv
 svform of dezmar
 svform of dezmar
 svform of dezmar
@@ -488,12 +488,12 @@ fvform of dézoomer
 fvform of dézoomer
 fvform of dézoomer
 fvform of dézoomer
-fvfirst-person plural imperfect indicative
+fvform of dézoomer
 fnDhu'l-Hijja (the twelfth and final month of the…
 fnDhu'l-Qa'da (the eleventh month of the Islamic…
 dadiabetic
 fna little devil; an imp
-svthird-person plural present subjunctive
+svform of diabolizar
 svform of diabolizar
 fvform of diaboliser
 fvform of diaboliser
@@ -505,7 +505,7 @@ svto demonize
 svform of diabolizar
 sndiacerein
 daform of diachron
-dastrong genitive masculine/neuter singular
+daform of diachron
 daform of diachron
 fndiachrony
 snplural of diaconado
@@ -516,7 +516,7 @@ safeminine singular of diacrónico
 sadiachronic
 svform of diafragmar
 svto diaphragm
-svthird-person plural present subjunctive
+svform of diafragmar
 svform of diafragmar
 fndiagometer
 svform of diagramar
@@ -527,7 +527,7 @@ svform of diagramar
 fnplural of diagraphe
 dnplural of Diakritikon
 famasculine plural of dialectal
-svfirst-person plural present subjunctive
+svform of dializar
 safeminine plural of dialítico
 samasculine plural of dialítico
 svform of dializar
@@ -557,7 +557,7 @@ svform of dialogar
 svform of dialogar
 svinfinitive of dialogar combined with la
 svinfinitive of dialogar combined with le
-svinfinitive of dialogar combined with me¦dastrong/mixed nominative/accusative feminine…
+svinfinitive of dialogar combined with me¦daform of dialogarm
 svinfinitive of dialogar combined with os
 svinfinitive of dialogar combined with se
 svinfinitive of dialogar combined with te
@@ -572,7 +572,7 @@ fvform of dialyser
 fvform of dialyser
 fvform of dialyser
 fvform of dialyser
-fvfirst-person plural imperfect indicative
+fvform of dialyser
 svform of diamantar
 svpast participle of diamantar
 fvform of diamanter¦svform of diamantar
@@ -585,8 +585,8 @@ svsecond-person singular voseo imperative of…
 svform of diamantar
 fvform of diamanter
 fvform of diamanter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of diamanter
+fvform of diamanter
 famasculine plural of diamétral
 dnlouvar (Luvarus imperialis)
 samasculine plural of dianético
@@ -627,15 +627,15 @@ dngenitive singular of Dichlorid
 fndichogamy
 sngreat kiskadee (Pitangus sulphuratus).
 daform of dichotom
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of dichotom
+daform of dichotom
 daform of dichotom
 fndichroism
 dndative singular of Dichtband
 dngenitive singular of Dichtband
 daform of dicht
 daform of dicht
-dvsecond-person singular preterite
+dvform of dichten
 fnsayableness
 safeminine singular of dicigótico
 sadizygotic
@@ -644,7 +644,7 @@ daform of dicklich
 dacomparative degree of dicklich
 daform of dicklich
 snplural of dicloruro
-svfirst/third-person singular present subjunctive
+svform of dicotomizar
 svform of dicotomizar
 svform of dicotomizar
 svform of dictaminar
@@ -669,7 +669,7 @@ safeminine plural of diegético
 samasculine plural of diegético
 dadiegetic
 daform of dienlich
-dastrong genitive masculine/neuter singular
+daform of dienlich
 snplural of dienófilo
 faplural of diénoïque
 dngenitive singular of Dienstag
@@ -679,12 +679,12 @@ fndiesel car mechanic
 dndative plural of Dieselöl
 dngenitive singular of Dieselöl
 daform of diesig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of diesig
+daform of diesig
 daform of diesig
 daform of diesig
 dasuperlative degree of diesig
-dastrong/mixed nominative masculine singular…
+daform of diesig
 daform of diesig
 svform of dietar
 svform of dietar
@@ -718,29 +718,29 @@ fvform of diffamer
 fvform of diffamer
 fvform of diffamer
 fvform of diffamer
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of diffamieren
+fvform of diffamer
 fvform of différer
 fvform of différer
 fvform of différer
 fvform of différer
-fvfirst-person plural imperfect indicative
+fvform of différer
 daform of diffizil
 daform of diffizil
 fvform of diffracter
 fvform of diffracter
 fvform of diffracter
 fvform of diffracter
-fvsecond-person plural present indicative
+fvform of diffracter
 fadiffractive
 dvform of diffundieren
 fvform of diffuser
 fvform of diffuser
 daform of diffus
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of diffus
-dastrong/mixed nominative/accusative feminine…
+daform of diffus
+daform of diffus
+daform of diffus
 dadiffusible
 fafeminine plural of diffusif
 safeminine singular of dificílimo
@@ -786,13 +786,13 @@ svform of digerir
 dvto digest
 dvform of digerieren
 dvform of digerieren
-dvfirst/third-person singular preterite
+dvform of digerieren
 svform of digerir
 svinfinitive of digerir combined with les
 fnplural of digesteur
 daform of digestiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of digestiv
+daform of digestiv
 snplural of digestor
 svform of digerir
 svform of digerir
@@ -823,13 +823,13 @@ fvform of digresser
 fvpresent participle of digresser
 fvfeminine plural of digressé
 fvform of digresser
-fvsecond-person plural imperfect indicative
+fvform of digresser
 famasculine plural of digressif
-fvfirst-person plural present indicative
+fvform of digresser
 fndisaccharide
 daform of dihybrid
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of dihybrid
+daform of dihybrid
 daform of dihybrid
 fafeminine singular of dihydraté
 dndative plural of Dihydrat
@@ -837,12 +837,12 @@ fadihydric
 fnplural of dihydrure
 dvpresent participle of diktieren
 dvform of diktieren
-dvsecond-person plural preterite
+dvform of diktieren
 dnform of Diktionär
 dngenitive singular of Diktionär
 svform of dilapidar
 svform of dilapidar
-fvsecond-person plural imperfect indicative
+fvform of dilapider
 svform of dilatar
 faplural of dilatable
 svform of dilatar
@@ -860,7 +860,7 @@ svform of diligenciar
 fvform of diligenter
 fvform of diligenter
 fvform of diligenter
-fvsecond-person plural present indicative
+fvform of diligenter
 dngenitive singular of Dilithium
 fvform of diluer
 fvform of diluer
@@ -885,7 +885,7 @@ svform of dimanar
 svform of dimanar
 svform of dimanar
 svform of dimanar
-svfirst/third-person singular present subjunctive
+svform of dimensionar
 svform of dimensionar
 svform of dimerizar
 faplural of dimérique
@@ -896,8 +896,8 @@ fvfeminine plural of dimérisé
 fvform of dimériser
 fvform of dimériser
 dvform of dimerisieren
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dimériser
+fvform of dimériser
 svform of dimerizar
 svfeminine singular of dimerizado
 svpast participle of dimerizar
@@ -929,7 +929,7 @@ svinfinitive of dimidiar combined with te
 svform of dimidiar
 svform of dimidiar
 svform of dimidiar
-svfirst-person plural present subjunctive
+svform of dimidiar
 fvform of diminuer
 fvform of diminuer
 fvform of diminuer
@@ -941,7 +941,7 @@ svform of dimisionar
 svform of dimisionar
 svto resign
 svform of dimisionar
-svthird-person plural present subjunctive
+svform of dimisionar
 saplural of dimitente
 svform of dimitir
 svform of dimitir
@@ -976,11 +976,11 @@ svform of diñar
 fvform of dîner
 samasculine plural of dinerario
 daform of dingfest
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of dingfest
+daform of dingfest
 daform of dingfest
 daform of dinglich
-dastrong genitive masculine/neuter singular
+daform of dinglich
 dacomparative degree of dinglich
 daform of dinglich
 fvform of dinguer
@@ -993,7 +993,7 @@ fvform of dinguer
 fvform of dinguer
 dnform of Dingwort
 dngenitive singular of Dingwort
-dvsecond-person singular preterite
+dvform of dinieren
 snplural of dinitrato
 snplural of dinitrilo
 sndinocephalian
@@ -1010,12 +1010,12 @@ snminor goddess
 snplural of dioxígeno
 fnplural of dioxygène
 daform of diözesan
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of diözesan
+daform of diözesan
 daform of diözesan
 daform of diözisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of diözisch
+daform of diözisch
 daform of diözisch
 sndipeptidyl
 snplural of dipéptido
@@ -1045,7 +1045,7 @@ svform of diplomar
 fvform of diplômer
 fvform of diplômer
 fvform of diplômer
-fvfirst-person plural imperfect indicative
+fvform of diplômer
 snplural of diplópodo
 snplural of diplosoma
 fnwall rocket (of the genus Diplotaxis)
@@ -1067,7 +1067,7 @@ svform of diptongar
 svform of diptongar
 svform of diptongar
 svform of diptongar
-svthird-person plural present subjunctive
+svform of diptongar
 svform of diptongar
 dadiptotic
 snplural of dipurrata
@@ -1085,7 +1085,7 @@ svform of diputar
 sna corrupt deputy
 fndipyramid
 daform of direkt
-dastrong/mixed nominative masculine singular…
+daform of direkt
 snfemale equivalent of diriambino
 saof, from or relating to Diriamba
 fvform of diriger
@@ -1122,7 +1122,7 @@ svform of discar
 svform of discar
 svform of discernir
 svsecond-person singular voseo imperative of…
-svthird-person plural present subjunctive
+svform of discernir
 fadisciform
 snplural of discóbola
 snplural of discóbolo
@@ -1151,17 +1151,17 @@ svform of discretear
 svform of discretear
 svto pretend to be discrete
 svform of discretear
-svthird-person plural present subjunctive
 svform of discretear
-svfirst/third-person singular present subjunctive
+svform of discretear
+svform of discretizar
 fvform of discrétiser
-svthird-person singular present indicative
+svform of discretizar
 svform of discretizar
 svform of discordar
 svform of discordar
-svthird-person plural present subjunctive
 svform of discordar
-fvfirst-person plural present indicative
+svform of discordar
+fvform of disculper
 svform of discurrir
 svfeminine singular of discurrido
 svsecond-person singular voseo imperative of…
@@ -1173,7 +1173,7 @@ svform of discursar
 svform of discursar
 svform of discursear
 svform of discursear
-svthird-person plural present subjunctive
+svform of discursear
 svform of discursear
 svform of discursar
 famasculine plural of discursif
@@ -1207,7 +1207,7 @@ svform of disectar
 svform of disectar
 svform of disectar
 svform of disectar
-svfirst-person plural present subjunctive
+svform of disectar
 dngenitive singular of Diselenid
 svform of diseminar
 svsecond-person singular voseo imperative of…
@@ -1234,7 +1234,7 @@ svform of disertar
 svform of disertar
 svform of disertar
 svform of disertar
-svfirst-person plural present subjunctive
+svform of disertar
 fnfemale equivalent of disetteux
 svform of disfamar
 svform of disfamar
@@ -1251,7 +1251,7 @@ svform of disfamar
 svform of disfamar
 svform of disfamar
 svform of disfamar
-svfirst-person plural present subjunctive
+svform of disfamar
 sndysphemism
 sndisphenoid
 safeminine plural of disfórico
@@ -1284,7 +1284,7 @@ svform of disipar
 safeminine singular of disipativo
 sadissipative
 fvform of disjoindre
-fvsecond-person plural present indicative
+fvform of disjoindre
 fvform of disjoindre
 fvform of disjoindre
 fvform of disjoindre
@@ -1292,12 +1292,12 @@ fvform of disjoncter
 fvform of disjoncter
 fvform of disjoncter
 daform of disjunkt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of disjunkt
+daform of disjunkt
 daform of disjunkt
 dndiscus throw
 dnDiscordian (follower of Discordianism)
-dastrong/mixed nominative/accusative feminine…
+daform of diskursiv
 dn1990s indie pop with German lyrics, often…
 safeminine plural of dislálico
 samasculine plural of dislálico
@@ -1311,8 +1311,8 @@ svform of dislocar
 svform of dislocar
 fvform of disloquer
 svform of dislocar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of disloquer
+fvform of disloquer
 snplural of dismetría
 svform of disminuir
 safeminine singular of dismórfico
@@ -1323,7 +1323,7 @@ fvform of dismuter
 fvform of dismuter
 fvform of dismuter
 fvform of dismuter
-fvfirst-person plural imperfect indicative
+fvform of dismuter
 svform of disociar
 svform of disociar
 svform of disociar
@@ -1338,7 +1338,7 @@ svform of disociar
 svinfinitive of disociar combined with os
 svform of disociar
 svform of disociar
-svfirst-person plural present subjunctive
+svform of disociar
 faplural of disodique
 svinfinitive of disolver combined with le
 svform of disolver
@@ -1354,7 +1354,7 @@ svform of disparatar
 svform of disparatar
 svform of disparatar
 daform of disparat
-svthird-person plural present subjunctive¦dastrong genitive masculine/neuter singular
+svform of disparatar¦daform of disparat
 dacomparative degree of disparat
 famasculine plural of dispareil
 svthird-person plural imperative of disparar…
@@ -1363,7 +1363,7 @@ fvform of disparaître
 fvform of dispatcher
 fvform of dispatcher
 fvform of dispatcher
-dastrong/mixed nominative/accusative feminine…
+daform of dispers
 sadispersive
 svform of dispertar
 svfeminine singular of dispertado
@@ -1375,7 +1375,7 @@ svform of dispertar
 svform of dispertar
 svform of dispertar
 svform of dispertar
-svthird-person plural present subjunctive
+svform of dispertar
 svform of dispertar
 famasculine plural of displacif
 snplural of displasia
@@ -1408,20 +1408,20 @@ fvform of disrupter
 fvfeminine plural of disrupté
 fvform of disrupter
 fvform of disrupter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of disrupter
+fvform of disrupter
 fvform of disséminer
 fvform of disséminer
 fvform of disséminer
-fvsecond-person plural present indicative
+fvform of disséminer
 fvfeminine plural of disserté
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of disserter
+fvform of disserter
 fvform of dissimiler
 fvform of dissimiler
 fvform of dissimiler
 fvfeminine singular of dissimilé
-fvsecond-person plural present indicative
+fvform of dissimiler
 fvform of dissimuler
 fvform of dissimuler
 fvform of dissimuler
@@ -1430,7 +1430,7 @@ fvform of dissiper
 fadissipative
 dadissipative
 fvform of dissiper
-fvfirst-person plural imperfect indicative
+fvform of dissiper
 fvform of dissocier
 fvform of dissocier
 fadissolutive
@@ -1456,15 +1456,15 @@ svform of distender
 svsecond-person singular voseo imperative of…
 svform of distender
 svform of distender
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of distendre
+fvform of distendre
 fvform of distendre
 fvform of distendre
 fvform of distendre
 safeminine singular of distensivo
 sadistensive
 dndative plural of Distiban
-svthird-person plural present subjunctive
+svform of distender
 svform of distender
 svform of distilar
 svform of distilar
@@ -1488,14 +1488,14 @@ svinfinitive of distilar combined with te
 svform of distilar
 svform of distilar
 svform of distilar
-svfirst-person plural present subjunctive
+svform of distilar
 svform of distinguir
 svthird-person singular imperative of distinguir…
 fvform of distinguer
 fvform of distinguer
 svform of distinguir
 daform of distinkt
-dastrong genitive masculine/neuter singular
+daform of distinkt
 dacomparative degree of distinkt
 daform of distinkt
 dadistinctive
@@ -1503,8 +1503,8 @@ safeminine plural of distónico
 samasculine plural of distópico
 fvform of distordre
 fvpresent participle of distordre
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of distordre
+fvform of distordre
 fvform of distordre
 fvform of distordre
 fvform of distordre
@@ -1549,7 +1549,7 @@ fvform of divaguer
 fvform of divaguer
 fvform of divaguer
 fvform of divaguer
-fvfirst-person plural imperfect indicative
+fvform of divaguer
 saplural of divalente
 sadivaricate
 fvform of diverger
@@ -1558,7 +1558,7 @@ fvform of diverger
 svform of divergir
 svfeminine plural of divergido
 svform of divergir
-svform of divergir¦dvfirst-person singular present
+svform of divergir¦dvform of divergieren
 svform of divergir
 svform of divergir
 svform of divergir
@@ -1571,12 +1571,12 @@ svinfinitive of divergir combined with me
 svinfinitive of divergir combined with os
 svinfinitive of divergir combined with se
 svinfinitive of divergir combined with te
-svfirst-person plural present subjunctive
+svform of divergir
 daform of divers
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of divers
-dastrong/mixed nominative/accusative feminine…
+daform of divers
+daform of divers
+daform of divers
 fvform of diversifier
 safeminine plural of diversivo
 samasculine plural of diversivo
@@ -1585,7 +1585,7 @@ fvform of divertir
 dnagent noun of dividieren
 svform of dividir
 dvform of dividieren
-dvfirst/third-person singular preterite
+dvform of dividieren
 svform of dividir
 svform of divinar
 snsynonym of adivinación
@@ -1603,8 +1603,8 @@ fvpresent participle of diviniser
 fvfeminine plural of divinisé
 fvform of diviniser
 fvform of diviniser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of diviniser
+fvform of diviniser
 svform of divinizar
 svform of divinizar
 svform of divinizar
@@ -1674,7 +1674,7 @@ svform of doctorar
 svinfinitive of doctorar combined with os
 svform of doctorar
 svform of doctorar
-svfirst-person plural present subjunctive
+svform of doctorar
 sndiminutive of doctor
 svform of doctrinar
 svfeminine singular of doctrinado
@@ -1692,8 +1692,8 @@ fndodecagon
 sndodecamer
 fvfeminine plural of dodeliné
 fvform of dodeliner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dodeliner
+fvform of dodeliner
 fvform of dodiner
 fvform of dodiner
 fvform of dodiner
@@ -1703,13 +1703,13 @@ fvform of dodiner
 fvform of dodiner
 fvform of dodiner
 dndoge cap
-svthird-person plural present subjunctive
+svform of dogmatizar
 svform of dogmatizar
 fvform of dogmatiser
 fvform of dogmatiser
 fvform of dogmatiser
 fvfeminine singular of dogmatisé
-fvsecond-person plural present indicative
+fvform of dogmatiser
 fndogmatist
 svform of dogmatizar
 svform of dogmatizar
@@ -1721,7 +1721,7 @@ fvform of doigter
 fvform of doigter
 fvform of doigter
 fvform of doigter
-dastrong/mixed nominative/accusative feminine…
+daform of doktrinär
 svgerund of dolar combined with las
 svgerund of dolar combined with les
 svgerund of dolar combined with los
@@ -1772,8 +1772,8 @@ fvform of domicilier
 svform of domiciliar
 fvform of domicilier¦svform of domiciliar
 fvform of domicilier
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of domiciliar
+fvform of domicilier
 svform of dominar
 saplural of dominable
 dnplural of Dominanz
@@ -1795,7 +1795,7 @@ svgerund of donar combined with les
 svgerund of donar combined with nos
 snplural of donataria
 dnDonatism
-dastrong/mixed nominative/accusative feminine…
+daform of donauisch
 dnsynonym of Huchen
 dngenitive singular of Donautal
 svform of doñear
@@ -1822,7 +1822,7 @@ samasculine plural of donjonado
 dadonjuanist
 fvform of donner
 fvform of donner
-dvsecond-person singular preterite
+dvform of donnern
 safeminine singular of donosísimo
 sasuperlative degree of donoso
 dadopaminergic
@@ -1869,16 +1869,16 @@ svform of dormitar
 svform of dormitar
 svform of dormitar
 svform of dormitar
-svfirst-person plural present subjunctive
+svform of dormitar
 fatired, fatigued
 dnform of Dornbusch
 dngenitive singular of Dornbusch
 daform of dornig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of dornig
 daform of dornig
-dastrong/mixed nominative masculine singular…
+daform of dornig
+daform of dornig
+daform of dornig
 daform of dornig
 dnthorny devil
 dnmummy
@@ -1902,7 +1902,7 @@ sanon-residential
 svform of dotar
 fvform of doter
 fvform of doter
-dvsecond-person singular preterite
+dvform of dotieren
 dayolk-yellow
 fvform of douer
 fnplural of doubeurre
@@ -1914,7 +1914,7 @@ fnalternative spelling of double sens
 dvalternative spelling of dublieren
 dvform of doublieren
 dvform of doublieren
-dvfirst/third-person singular preterite
+dvform of doublieren
 fnbittersweet nightshade (Solanum dulcamara)
 fvform of doucher
 fvform of doucher
@@ -1993,8 +1993,8 @@ fvform of draguer
 fvform of draguer
 dngenitive of Drähtchen
 dngenitive singular of Drahtesel
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of drahtig
+daform of drahtig
 dngenitive singular of Drahtseil
 dnform of Drahtsieb
 dngenitive singular of Drahtsieb

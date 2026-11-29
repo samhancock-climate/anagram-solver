@@ -6,8 +6,8 @@ dnfollow-up application
 dnform of Folgemonat
 dngenitive singular of Folgemonat
 daform of folgenlos
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of folgenlos
+daform of folgenlos
 daform of folgenlos
 dacontrary to logic, inconsistent
 snplural of foliación
@@ -36,7 +36,7 @@ svform of folletear
 svform of folletear
 svform of folletear
 svform of folletear
-svfirst-person plural present subjunctive
+svform of folletear
 snplural of folletería
 snplural of follódromo
 fvform of follower
@@ -119,7 +119,7 @@ svform of forcegear
 svform of forcegear
 svform of forcegear
 svform of forcegear
-svfirst-person plural present subjunctive
+svform of forcegear
 svform of forcejar
 svform of forcejar
 svform of forcejar
@@ -150,13 +150,13 @@ fvform of forcener
 fvform of forcener
 fvform of forcener
 fvform of forcener
-dvsecond-person singular preterite
+dvform of forcieren
 fvform of forcir
-fvfirst-person plural imperfect indicative
+fvform of forcir
 fnplural of forclusion
 daform of förderbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of förderbar
+daform of förderbar
 daform of förderbar
 daeligible (for grants)
 dngenitive singular of Fördergeld
@@ -193,7 +193,7 @@ svform of formalizar
 fvform of formaliser
 fvpresent participle of formaliser
 dvform of formalisieren
-fvsecond-person plural imperfect indicative
+fvform of formaliser
 safeminine singular of formalísimo
 sasuperlative degree of formal
 fnplural of formalisme
@@ -220,7 +220,7 @@ svinfinitive of formatear combined with os
 svinfinitive of formatear combined with se
 svform of formatear
 svform of formatear
-svfirst-person plural present subjunctive
+svform of formatear
 fvform of formater
 fvform of formater
 fvform of formater
@@ -230,30 +230,30 @@ fvform of formater
 dvform of formatieren
 dvform of formatieren
 daform of formbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of formbar
+daform of formbar
 daform of formbar
 daform of formbar
 dasuperlative degree of formbar
-dastrong/mixed nominative masculine singular…
+daform of formbar
 daform of formbar
 dngenitive singular of Förmelchen
-dastrong/mixed nominative masculine singular…
+daform of formell
 daform of formell
 dasuperlative degree of formell
-dastrong/mixed nominative masculine singular…
+daform of formell
 daform of formell
 dnmorphology
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of formieren
+daform of förmlich
+daform of förmlich
 daform of formlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of formlos
-dastrong/mixed nominative/accusative feminine…
+daform of formlos
+daform of formlos
+daform of formlos
 daform of formschön
-dastrong/mixed nominative/accusative feminine…
+daform of formstabil
 svform of formular
 faplural of formulable
 fvform of formuler
@@ -278,7 +278,7 @@ svform of fornicar
 fvform of forniquer
 fvform of forniquer
 fvform of forniquer
-svfirst-person plural present subjunctive
+svform of fornicar
 svform of forrajear
 svform of forrajear
 svfeminine plural of forrajeado
@@ -293,14 +293,14 @@ svform of forrajear
 svform of forrajear
 svform of forrajear
 svform of forrajear
-svfirst-person plural present subjunctive
+svform of forrajear
 svgerund of forrar combined with las
 svgerund of forrar combined with les
 svgerund of forrar combined with los
 dnform of Forschender
 daform of forsch
 dasuperlative degree of forsch
-dastrong/mixed nominative masculine singular…
+daform of forsch
 daform of forsch
 snplural of forsterita
 dnform of Forsthaus
@@ -310,15 +310,15 @@ safeminine plural of fortachón
 svform of fortalecer
 dvform of fortbewegen
 dvpresent participle of fortbilden
-dvsecond-person singular dependent present
-dvfirst/third-person singular dependent preterite
+dvform of fortbilden
+dvform of fortbilden
 dvform of fortbleiben
-dvfirst/third-person plural dependent preterite
 dvform of fortbleiben
-dvsecond-person singular dependent preterite
+dvform of fortbleiben
+dvform of fortbleiben
 dvform of fortfahren
 dvform of fortfahren
-dvsecond-person plural dependent preterite
+dvform of fortführen
 dvpast participle of fortekeln
 dvform of fortgehen
 fvform of fortifier
@@ -328,14 +328,14 @@ svform of fortificar
 svform of fortificar
 fvform of fortifier
 fvform of fortifier
-fvfirst-person plural imperfect indicative
+fvform of fortifier
 dvpresent participle of fortkommen
 dngenitive singular of Fortkommen
-dvsecond-person singular dependent preterite
+dvform of fortleben
 snplural of fortnitera
 snplural of fortnitero
 dvform of fortsetzen
-dvsecond-person plural dependent preterite
+dvform of fortsetzen
 dvpresent participle of fortziehen
 dvform of fortziehen
 dvzu-infinitive of fortekeln
@@ -365,7 +365,7 @@ svform of fosforecer
 svform of fosforecer
 svfeminine singular of fosforecido
 svpast participle of fosforecer
-svthird-person plural present subjunctive
+svform of fosforescer
 svform of fosforescer
 svform of fosforescer
 svform of fosforescer
@@ -373,7 +373,7 @@ svto phosphoresce
 svform of fosforescer
 svform of fosforescer
 svform of fosforescer
-svthird-person plural present subjunctive
+svform of fosforecer
 svform of fosforecer
 svform of fosforilar
 safeminine singular of fosforilado
@@ -406,8 +406,8 @@ fvform of fossiliser
 fvpresent participle of fossiliser
 fvform of fossiliser
 fvform of fossiliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of fossiliser
+fvform of fossiliser
 fnplural of fossoyeuse
 snphotoallergy
 snplural of fotobionte
@@ -419,11 +419,11 @@ svsecond-person singular voseo imperative of…
 svform of fotocopiar
 snphotoemission
 daform of fotogen
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of fotogen
 daform of fotogen
-dastrong/mixed nominative masculine singular…
+daform of fotogen
+daform of fotogen
+daform of fotogen
 daform of fotogen
 dnplural of Fotokatode
 safeminine singular of fotométrico
@@ -433,7 +433,7 @@ dngenitive singular of Fotopapier
 snphotoperiod
 svform of fotoshopear
 svform of fotoshopear
-svthird-person plural present subjunctive
+svform of fotoshopear
 svform of fotoshopear
 snphotosynthate
 dnplural of Fotosphäre
@@ -469,10 +469,10 @@ fnplural of foultitude
 fvform of fourbir
 fvform of fourbir
 fvpresent participle of fourbir
-fvthird-person plural present indicative/subjunctive
+fvform of fourbir
 fnfurbisher (of weapons)
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of fourbir
+fvform of fourbir
 fvform of fourcher
 fvform of fourcher
 fvform of fourcher
@@ -490,15 +490,15 @@ fvform of fourguer
 fna murderer, an assassin.
 fvform of fourmiller
 fvfeminine plural of fourmillé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of fourmiller
+fvform of fourmiller
 fnplural of fourniment
 fvform of fourrager
-fvfirst-person plural present indicative
 fvform of fourrager
 fvform of fourrager
 fvform of fourrager
-fvfirst-person plural imperfect indicative
+fvform of fourrager
+fvform of fourrager
 fvform of fourrer
 fvform of fourrer
 fvform of fourrer
@@ -508,17 +508,17 @@ fvform of fourvoyer
 fvform of fourvoyer
 fvform of fourvoyer
 fvform of fourvoyer
-fvfirst-person plural imperfect indicative
+fvform of fourvoyer
 fvform of foutre
 daform of Fowlersch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of Fowlersch
+daform of Fowlersch
 daform of Fowlersch
 svform of fracasar
 fvform of fracasser
 fvform of fracasser
 fvform of fracasser
-fvfirst-person plural imperfect indicative
+fvform of fracasser
 svform of fraccionar
 svform of fraccionar
 svform of fraccionar
@@ -530,7 +530,7 @@ fvform of fractionner
 fvform of fractionner
 fvform of fractionner
 fafractional
-fvsecond-person plural present indicative
+fvform of fractionner
 svform of fracturar
 fvform of fracturer
 svform of fracturar
@@ -540,16 +540,16 @@ svform of fracturar
 svform of fracturar
 fvform of fracturer
 fvform of fracturer
-svfirst-person plural present subjunctive
+svform of fracturar
 fvform of fracturer
 fvform of fracturer
-fvfirst-person plural imperfect indicative
+fvform of fracturer
 dasuperlative degree of fragend
 dnform of Fragewort
 dngenitive of Fragewort
 svform of fragilizar
 fvform of fragiliser
-fvsecond-person plural imperfect indicative
+fvform of fragiliser
 safeminine singular of fragilísimo
 svform of fragilizar
 svpast participle of fragilizar
@@ -557,14 +557,14 @@ svform of fragilizar
 svform of fragilizar
 svform of fragilizar
 svform of fragilizar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fraglich
+daform of fraglich
 fvform of fragmenter¦svform of fragmentar
 fvform of fragmenter
 svsecond-person singular voseo imperative of…
 svform of fragmentar
 svform of fragmentar
-fvfirst-person plural present indicative
+fvform of fragmenter
 svform of fraguar
 svgerund of fraguar combined with la
 svgerund of fraguar combined with le
@@ -585,7 +585,7 @@ fvform of fraîchir
 fvform of fraîchir
 fvform of fraîchir
 fvform of fraîchir
-fvsecond-person plural present indicative
+fvform of fraîchir
 fvform of frayer
 fvform of fraiser
 fvform of fraiser
@@ -595,8 +595,8 @@ fnFrenchness
 fvform of franchiser
 fvform of franchiser
 fvform of franchiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of franchiser
+fvform of franchiser
 fafeminine plural of francien
 famasculine plural of francilien
 fvform of franciser
@@ -605,7 +605,7 @@ fvform of franciser
 fvform of franciser
 fvform of franciser
 fvform of franciser
-fvfirst-person plural imperfect indicative
+fvform of franciser
 fnplural of francisque
 fnplural of francitude
 snfreeboard
@@ -632,7 +632,7 @@ svform of franelear
 svform of franelear
 svform of franelear
 svform of franelear
-svfirst-person plural present subjunctive
+svform of franelear
 fvform of franger
 fvform of franger
 fvform of franger
@@ -656,11 +656,11 @@ dvform of frankiert
 daform of fränkisch
 dngenitive singular of Franklinit
 daform of frankofon
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of frankofon
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of frankofon
+daform of frankofon
+daform of frankophil
+daform of frankophon
 svform of franquear
 svform of franquear
 sathat one can pass through; walkable
@@ -674,20 +674,20 @@ svinfinitive of franquear combined with me
 svinfinitive of franquear combined with os
 svform of franquear
 svform of franquear
-svfirst-person plural present subjunctive
+svform of franquear
 svform of franquiciar
 svform of franquiciar
 svform of franquiciar
 fnplural of franquisme
 snplural of franquismo
 dngenitive singular of Franzmann
-dastrong/mixed nominative/accusative feminine…
+daform of frappant
 fvform of frapper
 fvform of frapper
 fvform of frapper
 dvform of frappieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of frappieren
+dvform of frappieren
 fvform of fraser
 svform of frasear
 svgerund of frasear combined with la
@@ -716,19 +716,19 @@ fvform of frauder
 dngenitive singular of Frauenfilm
 dncostmary
 dnA secular convent for canonesses.
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fraulich
+daform of fraulich
 fvform of frayer
 snfemale equivalent of fraybentino
 saof, from or relating to the city of Fray Bentos,…
 fvform of frayer
 daform of freakig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of freakig
+daform of freakig
 daform of freakig
 daform of freakig
 dasuperlative degree of freakig
-dastrong/mixed nominative masculine singular…
+daform of freakig
 daform of freakig
 snplural of freatofita
 faFrederician
@@ -762,10 +762,10 @@ svinfinitive of fregotear combined with te
 svform of fregotear
 svform of fregotear
 svform of fregotear
-svfirst-person plural present subjunctive
+svform of fregotear
 daform of freiäugig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of freiäugig
+daform of freiäugig
 daform of freiäugig
 dngenitive singular of Freibergit
 dngenitive singular of Freibetrag
@@ -779,12 +779,12 @@ dngenitive singular of Freigeist
 dvpresent participle of freihalten
 dvpresent participle of freilassen
 dvform of freilassen
-dastrong/mixed nominative/accusative feminine…
+daform of freilebend
 dvform of freilassen
 dvpresent participle of freimachen
 dvform of freimachen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of freimachen
+dvform of freimachen
 dnemancipation
 fvform of freiner
 fvform of freiner
@@ -806,17 +806,17 @@ fvform of frelater
 fvform of frelater
 daform of frembd
 dasuperlative degree of frembd
-dastrong/mixed nominative masculine singular…
+daform of frembd
 daform of frembd
 dndative plural of Fremdatom
 dnxenophobia
 dvto cheat; to be unfaithful (have sexual…
 dvpresent participle of fremdgehen
-dvfirst-person singular present
-dvthird-person singular present
+dvform of fremdschämen
+dvform of fremdschämen
 dngenitive singular of Fremdwort
 fvform of frémir
-fvfirst-person plural imperfect indicative
+fvform of frémir
 svgerund of frenar combined with las
 svgerund of frenar combined with los
 fvform of frencher
@@ -857,13 +857,13 @@ fvform of frétiller
 fvform of frétiller
 fvform of frétiller
 fvform of frétiller
-fvfirst-person plural imperfect indicative
-daform of freudig
-dastrong/mixed nominative masculine singular…
+fvform of frétiller
 daform of freudig
 daform of freudig
-dastrong/mixed nominative masculine singular…
-dastrong/mixed nominative/accusative feminine…
+daform of freudig
+daform of freudig
+daform of freudig
+daform of freudlos
 dngenitive singular of Freundchen
 svform of frezar
 snfriability
@@ -875,13 +875,13 @@ fvform of fricasser
 fvform of fricasser
 fvform of fricasser
 fvform of fricasser
-fvfirst-person plural imperfect indicative
+fvform of fricasser
 svfeminine singular of friccionado
 svform of friccionar
 svform of friccionar
 svform of friccionar
 svform of friccionar
-dvsecond-person singular preterite
+dvform of frickeln
 fvform of fricoter
 fvform of fricoter
 fvform of fricoter
@@ -891,9 +891,9 @@ fvform of frictionner
 fvform of frictionner
 fvform of frictionner
 fafrictional
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of friedsam
+daform of friedsam
+dvform of friemeln
 daform of friesisch
 daform of friesisch
 fvform of frigéliser
@@ -902,15 +902,15 @@ fvpresent participle of frigéliser
 fvfeminine plural of frigélisé
 fvform of frigéliser
 fvform of frigéliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of frigéliser
+fvform of frigéliser
 safeminine singular of frigidísimo
 sasuperlative degree of frígido
 fvform of frigorifier
 fvform of frigorifier
 fvform of frigorifier
-fvsecond-person plural present indicative
-dvfirst-person singular present
+fvform of frigorifier
+dvform of frikassieren
 snplural of frikiplaza
 fvform of frimer
 fvform of frimer
@@ -939,7 +939,7 @@ fvform of friser
 dndative plural of Frischkäse
 dngenitive singular of Frischkäse
 fvform of friser
-dvsecond-person singular preterite
+dvform of frisieren
 dnplural of Frisörin
 fafeminine plural of frisquet
 fvfeminine plural of frissonné
@@ -949,14 +949,14 @@ svgerund of fritar combined with les
 svgerund of fritar combined with los
 svgerund of fritar combined with nos
 svform of fritar
-dvsecond-person singular preterite
+dvform of fritieren
 fnfritillary (Fritillaria)
 fvform of fritter
 fvform of fritter
 fvform of fritter
 dvpresent participle of frittieren
 dvform of frittieren
-dvsecond-person plural preterite
+dvform of frittieren
 svform of frivolizar
 svform of frivolizar
 svfeminine singular of frivolizado
@@ -972,17 +972,17 @@ svgerund of frizar combined with nos
 svform of frizar
 dnA Froebel star, a 16-pointed star made of folded…
 daform of frohgemut
-dastrong genitive masculine/neuter singular
+daform of frohgemut
 daform of frohgemut
 dvform of frohlocken
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of frohlocken
+daform of frohsinnig
 fvform of froidir
 fvform of froidir
 fvform of froidir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of froidir
+fvform of froidir
+fvform of froidir
 fvform of froisser
 fvform of froisser
 fvform of froisser
@@ -1010,17 +1010,17 @@ dnform of Frontmann
 snplural of frontwoman
 dnbatrachian
 dndative singular of Froschmann
-dvsecond-person singular preterite
+dvform of frösteln
 daform of frostfrei
-dastrong/mixed nominative masculine singular
+daform of frostfrei
 daform of frostfrei
 daform of frostig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of frostig
+daform of frostig
 daform of frostig
 daform of frostig
 dasuperlative degree of frostig
-dastrong/mixed nominative masculine singular…
+daform of frostig
 daform of frostig
 dnA frosty winter (a winter with very low…
 svform of frotar
@@ -1028,24 +1028,24 @@ fvform of frotter
 fvform of frotter
 dvpresent participle of frottieren
 dvform of frottieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of frottieren
+dvform of frottieren
 fvform of froufrouter
 fvform of froufrouter
 fvform of froufrouter
 fvfeminine singular of froufrouté
 fvform of froufrouter
-fvsecond-person plural present indicative
+fvform of froufrouter
 fvform of frouiller
 fvform of frouiller
 fvform of frouiller
 fvform of frouiller
 fvform of frouiller
 fvform of frouiller
-fvfirst-person plural imperfect indicative
+fvform of frouiller
 dngenitive singular of Fruchteis
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fruchtig
+daform of fruchtig
 daform of fruchtlos
 dngenitive singular of Pflaumenmus
 dninfructescence
@@ -1054,13 +1054,13 @@ fvform of fructifier
 fvform of fructifier
 svform of fructificar
 fvform of fructifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of fructifier
+fvform of fructifier
 snplural of fructosano
 dngenitive singular of Frühbarock
 daearly-flowering
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of frühreif
+daform of frühreif
 dndative plural of Frühsommer
 dngenitive singular of Frühsommer
 dngenitive of Frühsport
@@ -1074,8 +1074,8 @@ svform of fruncir
 svform of fruncir
 svform of fruncir
 daform of frustfrei
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of frustfrei
+daform of frustfrei
 daform of frustfrei
 svform of frustrar
 svform of frustrar
@@ -1102,21 +1102,21 @@ dndative plural of Fuchshund
 dngenitive singular of Fuchshund
 fafeminine plural of fuchsien
 daform of fuchsig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of fuchsig
+daform of fuchsig
 daform of fuchsig
 daform of fuchsig
 dasuperlative degree of fuchsig
-dastrong/mixed nominative masculine singular…
 daform of fuchsig
-dvsecond-person singular preterite
+daform of fuchsig
+dvform of fuchteln
 daform of fuchtig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of fuchtig
+daform of fuchtig
 daform of fuchtig
 daform of fuchtig
 dasuperlative degree of fuchtig
-dastrong/mixed nominative masculine singular…
+daform of fuchtig
 daform of fuchtig
 svform of fucilar
 svform of fucilar
@@ -1134,12 +1134,12 @@ snplural of fugacidad
 dndative plural of Fügewort
 fvform of fuguer
 daform of fühlbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of fühlbar
+daform of fühlbar
 daform of fühlbar
 daform of fühlbar
 dasuperlative degree of fühlbar
-dastrong/mixed nominative masculine singular…
+daform of fühlbar
 daform of fühlbar
 dnant nest beetle, paussine (Paussinae)
 dna variant of the Nazi salute in which the arm is…
@@ -1206,8 +1206,8 @@ svgerund of fumigar combined with os
 svgerund of fumigar combined with te
 svform of fumigar
 svform of fumigar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fummelig
+daform of fummelig
 fnplural of fumonisine
 fvform of funambuler
 fvform of funambuler
@@ -1215,8 +1215,8 @@ fvpresent participle of funambuler
 fvfeminine plural of funambulé
 fvform of funambuler
 fvform of funambuler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of funambuler
+fvform of funambuler
 svform of funcar
 svmasculine plural of funcionado
 svform of funcionar
@@ -1239,14 +1239,14 @@ fafeminine plural of funésien
 safeminine singular of funestísimo
 sasuperlative degree of funesto
 daform of fünfeckig
-dastrong/mixed nominative masculine singular
 daform of fünfeckig
-dastrong/mixed nominative/accusative feminine…
+daform of fünfeckig
+daform of fünffüßig
 dndative plural of Fünfklang
 dngenitive of Fünfklang
 dafive-minute
 dafive-month-old
-dastrong/mixed nominative/accusative feminine…
+daform of fünfsilbig
 dafive-storey
 dafive-hour
 daform of fünftägig
@@ -1254,39 +1254,39 @@ daform of fünftägig
 dafifth-oldest
 dafifth-youngest
 daform of fünftürig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of fünftürig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fünftürig
+daform of fünftürig
+daform of fünfwertig
+daform of fünfwöchig
 dnpentadecagon
 dnform of Fünfzigeck
 dngenitive singular of Fünfzigeck
-dostrong/mixed nominative masculine singular
+doform of fünfzigste
 svform of fungir
 svform of fungir
-dvsecond-person singular preterite
+dvform of fungieren
 svform of fungir
 svform of fungir
-dastrong/mixed nominative/accusative feminine…
+daform of funkenfrei
 daform of funklig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of funklig
+daform of funklig
 daform of funklig
 daform of funklig
 dasuperlative degree of funklig
-dastrong/mixed nominative masculine singular…
+daform of funklig
 daform of funklig
 dndative plural of Funkloch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of funzelig
+daform of funzelig
 daform of funzlig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of funzlig
+daform of funzlig
 daform of funzlig
 daform of funzlig
 dasuperlative degree of funzlig
-dastrong/mixed nominative masculine singular…
+daform of funzlig
 daform of funzlig
 daform of furchtlos
 daform of furchtsam
@@ -1323,8 +1323,8 @@ svform of fusilar
 svform of fusilar
 dvpresent participle of füsilieren
 dvform of füsilieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of füsilieren
+dvform of füsilieren
 fvform of fusiller
 fvform of fusiller
 svform of fusionar
@@ -1346,10 +1346,10 @@ dngenitive singular of Fußgänger
 dnfemale equivalent of Fußgeher
 dnplural of Fußgröße
 daform of fußkrank
-dastrong/mixed nominative masculine singular
+daform of fußkrank
 daform of fußkrank
 dngenitive singular of Fußlappen
-dastrong/mixed nominative/accusative feminine…
+daform of fußläufig
 svform of fustigar
 svform of fustigar
 svform of fustigar
@@ -1386,15 +1386,15 @@ dnphycid (any hake of the family Phycidae)
 dnA room or display of prizes to be won at a…
 snplural of gabinetito
 daform of gabunisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gabunisch
+daform of gabunisch
 fvform of gâcher
 faplural of gadoléique
 dndative plural of Gadolinit
 dnplural of Gaeltacht
 fvform of gaffer
 fvform of gaffer
-dastrong/mixed nominative/accusative feminine…
+daform of gagausisch
 fvform of gager
 fvform of gagner
 fnday labourer
@@ -1433,10 +1433,10 @@ svinfinitive of galantear combined with se
 svform of galantear
 svform of galantear
 svform of galantear
-svfirst-person plural present subjunctive
+svform of galantear
 daform of galant
 dasuperlative degree of galant
-dastrong/mixed nominative masculine singular…
+daform of galant
 daform of galant
 snfemale equivalent of galapagueño
 saGalapagoan
@@ -1491,8 +1491,8 @@ dnform of Gallensaft
 dngenitive singular of Gallensaft
 dnbile acid
 daform of gallertig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gallertig
+daform of gallertig
 daform of gallertig
 fnplural of gallicisme
 fafeminine plural of gallinacé
@@ -1515,7 +1515,7 @@ svform of gallofear
 svform of gallofear
 svform of gallofear
 svform of gallofear
-svfirst-person plural present subjunctive
+svform of gallofear
 faGallo-Roman
 fafeminine plural of galochard
 fvform of galocher
@@ -1569,7 +1569,7 @@ fvform of galvaniser
 fvfeminine plural of galvanisé
 fngalvanizer
 dvform of galvanisieren
-fvsecond-person plural imperfect indicative
+fvform of galvaniser
 fnplural of galvanisme
 svform of galvanizar
 svform of galvanizar
@@ -1582,7 +1582,7 @@ fvform of galvauder
 fvform of galvauder
 fvform of galvauder
 fvform of galvauder
-fvfirst-person plural imperfect indicative
+fvform of galvauder
 fvform of gamahucher
 fvform of gamahucher
 fvpresent participle of gamahucher
@@ -1590,19 +1590,19 @@ fvfeminine plural of gamahuché
 fvform of gamahucher
 fvform of gamahucher
 fncunnilinguist or fellator
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of gamahucher
+fvform of gamahucher
 saplural of gamarrista
 fvform of gambader
 fvform of gambader
 fvform of gambader
 fvform of gambader
 fvpresent participle of gamberger
-fvfirst-person plural present indicative
 fvform of gamberger
 fvform of gamberger
 fvform of gamberger
-fvfirst-person plural imperfect indicative
+fvform of gamberger
+fvform of gamberger
 svform of gamberrear
 svpast participle of gamberrear
 svform of gamberrear
@@ -1631,21 +1631,21 @@ svinfinitive of gambetear combined with se
 svinfinitive of gambetear combined with te
 svform of gambetear
 svform of gambetear
-svfirst-person plural present subjunctive
+svform of gambetear
 fvform of gambiller
 fvform of gambiller
 fvform of gambiller
 fvform of gambiller
 fvform of gambiller
 fvform of gambiller
-fvfirst-person plural imperfect indicative
+fvform of gambiller
 snplural of gamborimbo
 snplural of gametangio
 snplural of gametocito
 snplural of gametófito
 sngamma camera
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of gammelig
+daform of gammelig
 sncaciquism
 safeminine plural of gamopétalo
 snplural of ganapierde
@@ -1668,16 +1668,16 @@ svform of gandulear
 svform of gandulear
 svform of gandulear
 svform of gandulear
-svfirst-person plural present subjunctive
+svform of gandulear
 dnform of Gangablauf
 dngenitive singular of Gangablauf
 daform of gangbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of gangbar
+daform of gangbar
 daform of gangbar
 daform of gangbar
 dasuperlative degree of gangbar
-dastrong/mixed nominative masculine singular…
+daform of gangbar
 daform of gangbar
 dna shared toilet in the hallway of an apartment…
 snganglioside
@@ -1698,11 +1698,11 @@ svform of gangrenar
 svform of gangrenar
 fvform of gangréner
 svform of gangrenar
-svfirst-person plural present subjunctive
+svform of gangrenar
 fvform of gangréner
 fvform of gangréner
 fvform of gangréner
-fvfirst-person plural imperfect indicative
+fvform of gangréner
 svform of ganguear
 svform of ganguear
 svform of ganguear
@@ -1723,9 +1723,9 @@ fvform of ganter
 fvform of ganter
 dalasting an entire hour
 daform of ganztägig
-dastrong/mixed nominative masculine singular
 daform of ganztägig
-dastrong/mixed nominative/accusative feminine…
+daform of ganztägig
+daform of ganzzahlig
 svform of garabatear
 svform of garabatear
 svform of garabatear
@@ -1762,7 +1762,7 @@ svform of garapiñar
 svform of garapiñar
 svform of garapiñar
 svform of garapiñar
-svfirst-person plural present subjunctive
+svform of garapiñar
 snany of a number of plants - see Spanish Wikipedia
 svgerund of garbar combined with las
 svgerund of garbar combined with les
@@ -1791,8 +1791,8 @@ dagargantuan (chiefly of appetite, food portions,…
 svform of gargarizar
 fvfeminine plural of gargarisé
 fvform of gargariser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of gargariser
+fvform of gargariser
 svfeminine singular of gargarizado
 svform of gargarizar
 svform of gargarizar
@@ -1805,10 +1805,10 @@ fvform of gargouiller
 fvfeminine singular of gargouillé
 fnplural of gariguette
 svform of garlar
-dvsecond-person singular preterite
+dvform of garnieren
 fvform of garnir
 fnfemale equivalent of garnisseur
-fvfirst-person plural imperfect indicative
+fvform of garnir
 fvform of garocher
 fvform of garocher
 fvform of garocher
@@ -1826,7 +1826,7 @@ svform of garrapatear
 svform of garrapatear
 svto scrawl, scribble
 svform of garrapatear
-svthird-person plural present subjunctive
+svform of garrapatear
 svform of garrapatear
 snplural of garrapateo
 snani (bird)
@@ -1856,7 +1856,7 @@ fvform of garrocher
 fvform of garrocher
 fvform of garrocher
 fvform of garrocher
-fvfirst-person plural imperfect indicative
+fvform of garrocher
 snpole vaulter
 svform of garronear
 svform of garronear
@@ -1872,7 +1872,7 @@ svform of garronear
 svform of garronear
 svform of garronear
 svform of garronear
-svfirst-person plural present subjunctive
+svform of garronear
 svform of garrotear
 svform of garrotear
 snplural of garroteada
@@ -1894,7 +1894,7 @@ svinfinitive of garrotear combined with te
 svform of garrotear
 svform of garrotear
 svform of garrotear
-svfirst-person plural present subjunctive
+svform of garrotear
 snplural of garrotería
 snplural of garrotillo
 fvform of garrotter
@@ -1903,14 +1903,14 @@ fvform of garrotter
 fvform of garrotter
 fvform of garrotter
 fvform of garrotter
-fvfirst-person plural imperfect indicative
+fvform of garrotter
 daform of garstig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of garstig
+daform of garstig
 daform of garstig
 daform of garstig
 dasuperlative degree of garstig
-dastrong/mixed nominative masculine singular…
+daform of garstig
 daform of garstig
 dncommon bean, green bean
 dnthe plant species Atriplex hortensis, garden…
@@ -1923,14 +1923,14 @@ fvform of gascher
 fnplural of gasconisme
 fnplural of gasconnade
 fnalternative form of gasconisme
-dastrong/mixed nominative/accusative feminine…
+daform of gasdicht
 svform of gasear
 snplural of gasfitería
 dnform of Gasgemisch
 dngenitive singular of Gasgemisch
 daform of gashaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gashaltig
+daform of gashaltig
 daform of gashaltig
 svform of gasificar
 svform of gasificar
@@ -1962,7 +1962,7 @@ snplural of gasolinazo
 fvform of gaspiller
 fvform of gaspiller
 fvform of gaspiller
-fvfirst-person plural imperfect indicative
+fvform of gaspiller
 faGassendist
 dnsoup kitchen
 dngas storage tank; gas storage facility
@@ -1982,7 +1982,7 @@ fvform of gastruler
 fvform of gastruler
 fvform of gastruler
 fvform of gastruler
-fvfirst-person plural imperfect indicative
+fvform of gastruler
 dnplural of Gasturbine
 sncrawling, creeping
 svform of gatear

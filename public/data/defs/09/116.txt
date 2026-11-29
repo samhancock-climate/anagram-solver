@@ -5,23 +5,23 @@ fvform of confire
 fvform of confire
 fvform of confire
 fvpresent participle of confire
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of confire
+fvform of confire
 fvform of confire
 svform of confitar
 svform of confitar
 svform of confitar
 svform of confitar
 svform of confitar
-dnnominative/genitive/accusative plural
+dnform of Conflict
 svform of confligir
 svform of confligir
 svform of confligir
 svform of confligir
 svform of confligir
 svto conflict with
-svsecond-person singular voseo present indicative
-svthird-person plural present subjunctive
+svform of confligir
+svform of confligir
 svform of confligir
 fvform of confluer
 fvform of confluer
@@ -30,11 +30,11 @@ fvfeminine plural of conflué
 fvform of confluer
 svform of confluir
 svfeminine singular of confluido
-fvsecond-person plural imperfect indicative
+fvform of confluer
 svform of confluir
 svform of confluir
 svsecond-person singular voseo imperative of…
-fvfirst-person plural present indicative
+fvform of confluer
 svform of confluir
 svform of confluir
 fvform of confondre
@@ -67,7 +67,7 @@ svform of conhortar
 svform of conhortar
 svto console
 svform of conhortar
-svthird-person plural present subjunctive
+svform of conhortar
 svform of conhortar
 fnconisterium
 fnconiferous forest
@@ -77,7 +77,7 @@ svform of conjugar
 fvform of conjuguer
 fvform of conjuguer
 fvform of conjuguer
-svthird-person plural present subjunctive
+svform of conjugar
 svform of conjuntar
 svform of conjuntar
 fvform of conjurer¦svform of conjurar
@@ -85,7 +85,7 @@ fvform of conjurer
 svform of conjurar
 fvfeminine plural of conjuré
 svform of conjurar
-fvsecond-person plural imperfect indicative
+fvform of conjurer
 svform of conllevar
 svform of conllevar
 svform of conllevar
@@ -120,8 +120,8 @@ svform of connotar
 svform of connotar
 svform of connotar
 fvform of connoter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of connoter
+fvform of connoter
 fvform of connaître
 svform of conocer
 snconodont
@@ -144,7 +144,7 @@ svform of consejar
 svform of consejar
 svform of consejar
 sncouncillor in a Catalan-speaking community
-svthird-person singular present indicative
+svform of consensuar
 svform of consensuar
 fvform of conserver
 fvform of conserver
@@ -156,9 +156,9 @@ fvform of consister¦svform of consistir
 fvform of consister
 fvfeminine singular of consisté
 fvform of consister¦svform of consistir
-fvsecond-person plural present indicative
+fvform of consister
 svform of consistir
-svsecond-person singular voseo present indicative
+svform of consistir
 snplural of consocia
 fvform of consommer
 fvform of consommer
@@ -181,8 +181,8 @@ fvform of conspuer
 fvform of conspuer
 fvfeminine plural of conspué
 fvform of conspuer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of conspuer
+fvform of conspuer
 svform of constar
 svfeminine plural of constado
 svmasculine plural of constado
@@ -201,22 +201,22 @@ svform of constelar
 svform of constelar
 svto constellate
 svform of constelar
-svthird-person plural present subjunctive
 svform of constelar
-svfirst-person plural present subjunctive
+svform of constelar
+svform of constar
 svform of constipar
 fvform of constiper
 fvform of constiper
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
-svfirst-person singular preterite indicative
+svform of constipar
+fvform of constiper
+svform of constreñir
 svform of consonar
 svform of consonar
-svthird-person plural present subjunctive
+svform of consonar
 svform of consonar
 sncustom
 svsecond-person singular voseo imperative of…
-fvsecond-person plural imperfect indicative
+fvform of consumer
 svsecond-person singular voseo imperative of…
 fvarchaic spelling of consumait, third-person…
 fvform of contacter
@@ -247,9 +247,9 @@ fvform of contester
 fvform of contester
 fnplural of conteuse
 svform of contextuar
-svfirst/third-person singular present subjunctive
 svform of contextuar
-svthird-person plural present subjunctive
+svform of contextuar
+svform of contecer
 svform of contecer
 fvform of contenir
 fvform of contenir
@@ -259,8 +259,8 @@ svform of contonear
 svform of contornar
 svform of contornar
 svform of contornar
-svfirst/third-person singular present subjunctive
-svthird-person plural present subjunctive
+svform of contornear
+svform of contornar
 svform of contornar
 snplural of contrada
 svform of contrahacer
@@ -279,14 +279,14 @@ fvform of contrefaire
 fncountersign
 fnthe practice of making spoonerisms
 fvform of contrer
-fvfirst-person plural imperfect indicative
-fvform of contrister¦svthird-person singular present indicative
+fvform of contrer
+fvform of contrister¦svform of contristar
 fvpast participle of contrister¦svform of contristar
 svform of contristar
 fvform of contrôler
 fvform of controuver
 fvpast participle of controuver
-svthird-person plural present subjunctive
+svform of contundir
 svform of contundir
 svform of contundir
 svform of contundir
@@ -294,12 +294,12 @@ svform of contundir
 svform of contundir
 svform of contundir
 svto bruise, contuse
-svsecond-person singular voseo present indicative
+svform of contundir
 svform of conturbar
 svform of conturbar
 svto dismay, perturb
 svform of conturbar
-svthird-person plural present subjunctive
+svform of conturbar
 svform of conturbar
 safeminine singular of conurbado
 sain a conurbation
@@ -310,7 +310,7 @@ fnplural of converbe
 fvform of converger
 fvfeminine singular of convergé
 svform of convergir
-svsecond-person singular voseo present indicative
+svform of convergir
 svform of converger
 fvform of converser
 fvform of converser
@@ -324,7 +324,7 @@ svsecond-person plural imperative of convidar…
 svform of convidar
 svform of convidar
 fvform of convier
-fvfirst-person plural imperfect indicative
+fvform of convier
 fvform of convenir
 fvform of convenir
 svform of convertir
@@ -338,14 +338,14 @@ fvform of convoler
 fvform of convoler
 fvfeminine plural of convolé
 fvform of convoler
-fvsecond-person plural imperfect indicative
+fvform of convoler
 fvform of convoluer
 fvform of convoluer
 fvform of convoluer
 fvfeminine singular of convolué
 fvto convolve
 fvmasculine plural of convolué
-fvsecond-person plural present indicative
+fvform of convoluer
 safeminine singular of convoluto
 saconvoluted
 fvform of convoquer
@@ -356,7 +356,7 @@ svform of convoyar
 svform of convoyar
 svform of convoyar
 svform of convoyar
-fvsecond-person plural imperfect indicative
+fvform of convoyer
 safeminine plural of convulso
 svform of conzederar
 svform of conzederar
@@ -387,7 +387,7 @@ svform of cooptar
 svform of cooptar
 fvform of coopter
 svform of cooptar
-svfirst-person plural present subjunctive
+svform of cooptar
 fvform of coopter
 fvform of coopter
 fvform of coopter
@@ -444,18 +444,18 @@ fvform of copiloter
 svform of copilotar
 fvform of copiloter
 fvfeminine singular of copiloté
-fvsecond-person plural present indicative
+fvform of copiloter
 svform of copipegar
 svform of copipegar
 svto copypaste
 svform of copipegar
-svfirst/third-person singular present subjunctive
+svform of copipegar
 fna type of harbourmaster in Middle-Ages Lyon
-fvform of coprésider¦svfirst/third-person singular present subjunctive
-svfirst-person singular preterite indicative
+fvform of coprésider¦svform of copresidir
+svform of copresidir
 svform of copresidir
 svform of coproducir
-svthird-person singular present indicative
+svform of copublicar
 svform of copublicar
 svform of copular
 fvform of copuler
@@ -470,7 +470,7 @@ svform of copular
 facopulative
 fvform of copuler
 fvform of copuler
-fvfirst-person plural imperfect indicative
+fvform of copuler
 svform of coquear
 svform of coquear
 svfeminine plural of coqueado
@@ -487,15 +487,15 @@ svform of coquear
 svform of coquear
 svform of coquear
 fnplural of coquebin
-svfirst-person plural present subjunctive
+svform of coquear
 fncockfighter
 fnplural of coquemar
 fnplural of coqueron
 fvform of coqueter
 fvform of coqueter
 fvpresent participle of coqueter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of coqueter
+fvform of coqueter
 svform of coquificar
 svform of coquificar
 snplural of coquillo
@@ -511,7 +511,7 @@ fvform of coraniser
 fvfeminine singular of coranisé
 fvto learn off-by-heart, to memorize perfectly
 fvform of coraniser
-fvsecond-person plural present indicative
+fvform of coraniser
 snQuranist
 samasculine plural of corasmio
 dnobsolete spelling of Korbacher
@@ -587,7 +587,7 @@ svform of corlear
 svform of corlear
 svform of corlear
 svform of corlear
-svfirst-person plural present subjunctive
+svform of corlear
 fnplural of cornacée
 fvform of corner
 safeminine singular of cornalón
@@ -607,7 +607,7 @@ svinfinitive of cornear combined with os
 svinfinitive of cornear combined with se
 svform of cornear
 svform of cornear
-svfirst-person plural present subjunctive
+svform of cornear
 fnplural of cornéine
 fvform of corner
 fvform of corner
@@ -621,8 +621,8 @@ fvform of corneter
 fvpresent participle of corneter
 snhonking (of vehicle horn)
 fvfeminine plural of corneté
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of corneter
+fvform of corneter
 fnplural of cornifle
 fnplural of cornille
 safeminine singular of cornipaso
@@ -645,7 +645,7 @@ snthe tree Scutia buxifolia
 snobsolete spelling of cronista
 sncorporate
 fafeminine plural of corporé
-svfirst/third-person singular present subjunctive
+svform of corporizar
 sncorral; enclosure
 sna bullfighting event where bulls are not usually…
 snsynonym of corral
@@ -660,8 +660,8 @@ fvform of corréler
 fnplural of corrélat
 fvform of corréler
 fvform of corréler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of corréler
+fvform of corréler
 snembarassment
 safeminine singular of correntío
 saflowing
@@ -674,16 +674,16 @@ fvform of corriger
 fvform of corriger
 fvform of corriger
 snknees-up; shindig; party
-svfirst-person plural present subjunctive
+svform of corroer
 fvform of corroder
 fvform of corroder
 fvform of corroder
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of corroder
+fvform of corroder
 svform of corroer
 svinfinitive of corroer combined with os
 svform of corroer
-svthird-person plural present subjunctive
+svform of corroer
 svform of corroer
 svform of corroer
 svform of corroer
@@ -699,7 +699,7 @@ svform of corrugar
 svform of corrugar
 svform of corrugar
 svform of corrugar
-svthird-person plural present subjunctive
+svform of corrugar
 svform of corrugar
 fvform of corser
 fvform of corser
@@ -710,8 +710,8 @@ fvform of corseter
 fvpresent participle of corseter
 fvform of corseter
 fvform of corseter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of corseter
+fvform of corseter
 fnCorsicanness
 snpampas grass
 svsecond-person plural imperative of cortar…
@@ -759,9 +759,9 @@ svform of cosificar
 fvform of cosigner
 fvpresent participle of cosigner
 fvform of cosigner
-fvfirst-person plural present indicative
+fvform of cosigner
 svform of coser
-svfirst/third-person singular present subjunctive
+svform of cosmetizar
 svform of cosmetizar
 svform of cosmetizar
 safeminine singular of cosmógeno
@@ -792,11 +792,11 @@ svform of costear
 svinfinitive of costear combined with os
 svform of costear
 svform of costear
-svfirst-person plural present subjunctive
+svform of costear
 fvform of costumer
 fvform of costumer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of costumer
+fvform of costumer
 sna woman who spends a lot of time out of the house
 fvform of coter
 fvform of coter
@@ -812,7 +812,7 @@ svform of cotejar
 fvform of côteler
 fvform of côteler
 fvform of côteler
-fvfirst-person plural imperfect indicative
+fvform of côteler
 fvform of coter
 fafeminine plural of cotidal
 sncotyledon
@@ -823,13 +823,13 @@ fvform of cotiser
 fvform of cotiser
 fvform of cotiser
 fvform of cotiser
-fvfirst-person plural imperfect indicative
+fvform of cotiser
 fvform of cotir
 fvform of cotir
 fvpresent participle of cotir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cotir
+fvform of cotir
+fvform of cotir
 svform of cotizar
 sncontributor
 svform of cotizar
@@ -846,13 +846,13 @@ fncotton swab, cotton bud (small wad of cotton…
 snfemale equivalent of cotoqueño
 saof, from or relating to Cotoca
 svform of cotorrear
-svthird-person plural present subjunctive
+svform of cotorrear
 snfemale parrot
 snfemale equivalent of cotorrón
 fvform of côtoyer
 fvform of côtoyer
 fvform of côtoyer
-fvfirst-person plural imperfect indicative
+fvform of côtoyer
 fafeminine singular of cottien
 saof, from or relating to Cotuí
 facotyloid
@@ -874,22 +874,22 @@ fvform of coudoyer
 fvform of coudoyer
 fvform of coudoyer
 fvpresent participle of coudoyer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of coudoyer
+fvform of coudoyer
 fnplural of coudrier
 faplural of coufique
 fvform of couiner
 fvform of couiner
 fvform of couiner
 fvform of couiner
-fvfirst-person plural imperfect indicative
+fvform of couiner
 fvform of couler
 fnflow (of liquid)
 fvform of coulisser
 fvform of coulisser
 fvform of coulisser
 fvfeminine singular of coulissé
-fvsecond-person plural present indicative
+fvform of coulisser
 fnplural of counoise
 fvform of couper
 fnalternative form of coupe choux.
@@ -903,12 +903,12 @@ fvform of coupler
 fvform of coupler
 fvform of coupler
 fvform of coupler
-fvfirst-person plural imperfect indicative
+fvform of coupler
 fvform of courber
 fvform of courber
 fvform of courber
 famasculine plural of courbatu
-fvfirst-person plural imperfect indicative
+fvform of courber
 fnacorn squash
 fvform of couronner
 fvform of couronner
@@ -919,7 +919,7 @@ fvform of courser
 fvform of courser
 fvform of courser
 fvform of courser
-fvfirst-person plural imperfect indicative
+fvform of courser
 dnplural of Courtage
 fvform of courtauder
 fvform of courtiser
@@ -932,8 +932,8 @@ fvpresent participle of cousiner
 fvfeminine plural of cousiné
 fvform of cousiner
 fvform of cousiner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cousiner
+fvform of cousiner
 fvform of coudre
 fvform of coudre
 fnwindow seat (typically soft seat placed in a…
@@ -966,7 +966,7 @@ fvform of crachoter
 fvform of crachoter
 fvform of crachoter
 fvfeminine singular of crachoté
-fvsecond-person plural present indicative
+fvform of crachoter
 svform of crackear
 svform of crackear
 svform of crackear
@@ -999,7 +999,7 @@ svform of cranear
 svform of cranear
 svform of cranear
 svform of cranear
-svfirst-person plural present subjunctive
+svform of cranear
 fvform of crâner
 fvform of crâner
 fnplural of crânerie
@@ -1011,8 +1011,8 @@ fvpresent participle of crapoter
 fvfeminine plural of crapoté
 fvform of crapoter
 fvform of crapoter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crapoter
+fvform of crapoter
 safeminine singular of crapuloso
 sadrunken
 fnplural of craquage
@@ -1026,14 +1026,14 @@ svform of craquear
 fvform of craqueler
 fvform of craqueler
 fvform of craqueler
-fvsecond-person plural present indicative
+fvform of craqueler
 fvform of craqueter
 fvform of craqueter
 fvform of craqueter
 fvfeminine singular of craqueté
 fvto crackle, snap, crepitate
 fvform of craqueter
-fvsecond-person plural present indicative
+fvform of craqueter
 svto caw (said of a crow or raven)
 fvform of crasher
 fvform of crasher
@@ -1062,20 +1062,20 @@ fvpresent participle of cravater
 fvfeminine plural of cravaté
 fvform of cravater
 fvform of cravater
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cravater
+fvform of cravater
 fvform of crawler
 fvform of crawler
 fvform of crawler
 fvform of crawler
 fvform of crawler
 fvform of crawler
-fvfirst-person plural imperfect indicative
+fvform of crawler
 fvform of crayonner
 fvform of crayonner
 fvform of crayonner
 fvfeminine singular of crayonné
-fvsecond-person plural present indicative
+fvform of crayonner
 svgerund of crear combined with os
 fvform of créer
 fvform of créer
@@ -1086,7 +1086,7 @@ svinfinitive of crecer combined with les
 fvform of crécher
 fvform of crécher
 fvform of crécher
-fvfirst-person plural imperfect indicative
+fvform of crécher
 svform of crecer
 svform of crecer
 fvform of créditer
@@ -1126,8 +1126,8 @@ fvform of créneler
 fvpresent participle of créneler
 fvform of crèneler
 fvform of crèneler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of créneler
+fvform of créneler
 sacrenulate
 sncreodont
 snplural of creolina
@@ -1136,7 +1136,7 @@ svform of creosotar
 svform of creosotar
 svto creosote
 snplural of creosota
-svthird-person plural present subjunctive
+svform of creosotar
 svform of crepar
 svform of crepar
 svform of crepar
@@ -1158,8 +1158,8 @@ svform of crepitar
 fvfeminine plural of crépité
 svform of crepitar
 fvform of crépiter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crépiter
+fvform of crépiter
 svform of crespar
 svform of crespar
 svfeminine plural of crespado
@@ -1182,7 +1182,7 @@ svinfinitive of crespar combined with te
 svform of crespar
 svform of crespar
 svform of crespar
-svfirst-person plural present subjunctive
+svform of crespar
 saOf or from Crespo, Entre Ríos
 safeminine plural of crestudo
 fnplural of crésylol
@@ -1209,7 +1209,7 @@ fvform of crevasser
 fvform of crevasser
 fvform of crevasser
 fvto chap
-fvsecond-person plural present indicative
+fvform of crevasser
 svform of creer
 sna farmer whose livestock move between summer…
 snnanny
@@ -1232,7 +1232,7 @@ fvform of cribler
 fvform of cribler
 fvform of cribler
 fnfemale equivalent of cribleur
-fvfirst-person plural imperfect indicative
+fvform of cribler
 sncricetid
 fvform of crier
 fnmane
@@ -1260,7 +1260,7 @@ svform of crimpar
 svform of crimpar
 svform of crimpar
 svform of crimpar
-svfirst-person plural present subjunctive
+svform of crimpar
 svform of crinar
 svform of crinar
 svform of crinar
@@ -1274,9 +1274,9 @@ svform of crinar
 sncrinoid
 snset of all things creole
 snCreole music group
-svfirst/third-person singular present subjunctive
+svform of criollizar
 sndiminutive of criollo
-svthird-person singular present indicative
+svform of criollizar
 svform of criollizar
 sncryoseism
 sncryptand
@@ -1296,7 +1296,7 @@ svform of crismar
 svform of crismar
 svform of crismar
 svform of crismar
-svfirst-person plural present subjunctive
+svform of crismar
 snplural of crismera
 snplural of crismón
 snchrysotile
@@ -1315,20 +1315,20 @@ svform of crispar
 fvform of crisper
 svform of crispar
 fvform of crisper
-svfirst-person plural present subjunctive
+svform of crispar
 fvform of crisper
 fvform of crisper
 fvform of crisper
-fvfirst-person plural imperfect indicative
+fvform of crisper
 fvform of crisser
 fvform of crisser
 fvform of crisser
 fvform of crisser
 fvform of crisser
-fvfirst-person plural imperfect indicative
+fvform of crisser
 safeminine plural of cristero
 svform of cristinear
-svfirst/third-person singular present subjunctive
+svform of cristinear
 svform of cristinear
 fvform of critiquer
 fvform of critiquer
@@ -1340,7 +1340,7 @@ svform of croar
 svform of croar
 fvform of croasser
 fvfeminine plural of croassé
-fvfirst-person plural present indicative
+fvform of croasser
 svform of croar
 fvform of crocheter
 fvform of crocheter
@@ -1350,7 +1350,7 @@ snplural of crocoíta
 fvform of croiser
 fvform of croiser
 fvform of croître
-fvsecond-person plural imperfect indicative
+fvform of croître
 fvform of croître
 fvform of croître
 fvform of croître
@@ -1377,11 +1377,11 @@ fvform of crooner
 fvform of crooner
 fvform of crooner
 fvform of crooner
-fvfirst-person plural imperfect indicative
+fvform of crooner
 fvform of croquer
 fvform of croquer
 fvform of croquer
-fvfirst-person plural imperfect indicative
+fvform of croquer
 svto caw
 fvform of crosser
 fvform of crosser
@@ -1389,7 +1389,7 @@ fvform of crosser
 fvform of crosser
 fvform of crosser
 fvform of crosser
-fvfirst-person plural imperfect indicative
+fvform of crosser
 snNonsensical word used in a ligma joke in which…
 safeminine singular of crotonato
 sacrotonate
@@ -1404,14 +1404,14 @@ svform of crotorear
 svform of crotorear
 svalternative form of crotorar (to make the sound…
 svform of crotorear
-svthird-person plural present subjunctive
+svform of crotorear
 svform of crotorear
 svform of crotorar
 sncrotoxin
 fvform of crouler
 fvform of crouler
 fvform of crouler
-fvfirst-person plural imperfect indicative
+fvform of crouler
 fvform of croupir
 fvform of croupir
 fnplural of crouston
@@ -1422,7 +1422,7 @@ fvform of crouter
 fvform of crouter
 fvform of crouter
 fvform of crouter
-fvfirst-person plural imperfect indicative
+fvform of crouter
 snplural of crucería
 sacruciferous
 fvform of crucifier
@@ -1436,7 +1436,7 @@ fvform of cruiser
 fvform of cruiser
 fvform of cruiser
 fvform of cruiser
-fvfirst-person plural imperfect indicative
+fvform of cruiser
 svform of crujir
 svform of crujir
 svform of crujir
@@ -1464,7 +1464,7 @@ fvform of crypter
 fvform of crypter
 fvform of crypter
 fvform of crypter
-fvfirst-person plural imperfect indicative
+fvform of crypter
 snctenophore
 saplural of ctenoide
 snblock
@@ -1493,7 +1493,7 @@ svinfinitive of cuajar combined with les
 svinfinitive of cuajar combined with los
 svinfinitive of cuajar combined with nos
 svform of cuajar
-svthird-person plural present subjunctive
+svform of cuantizar
 svform of cuantizar
 snplural of cuantil
 srthe more, the less, all the more, all the less.
@@ -1515,7 +1515,7 @@ svform of cuartelar
 svform of cuartelar
 svto quarter
 svform of cuartelar
-svthird-person plural present subjunctive
+svform of cuartelar
 safeminine plural of cuártico
 snplural of cuartico
 snplural of cuarzita
@@ -1525,7 +1525,7 @@ snplural of cuatreña
 snplural of cuatrera
 snquadruped
 snplural of cuautuza
-svthird-person plural present subjunctive
+svform of cubanizar
 svform of cubanizar
 snCubanism
 svform of cubanizar
@@ -1576,7 +1576,7 @@ svinfinitive of cubijar combined with te
 svform of cubijar
 svform of cubijar
 svform of cubijar
-svfirst-person plural present subjunctive
+svform of cubijar
 svform of cubicar
 safeminine plural of cubiteño
 samasculine plural of cubiteño
@@ -1593,7 +1593,7 @@ snspoonful
 svform of cucharear
 svform of cucharear
 svform of cucharear
-svthird-person plural present subjunctive
+svform of cucharear
 svform of cucharear
 svform of cuchar
 snspoon holder
@@ -1605,7 +1605,7 @@ svinfinitive of cuchar combined with los
 svinfinitive of cuchar combined with nos
 svform of cuchar
 svform of cuchuchear
-svfirst/third-person singular present subjunctive
+svform of cuchuchear
 svform of cuchuchear
 snplural of cuchucho
 snplural of cuchuflí
@@ -1625,11 +1625,11 @@ svform of cuckear
 svform of cuckear
 svform of cuckear
 svform of cuckear
-svfirst-person plural present subjunctive
+svform of cuckear
 snplural of cucuruca
 safeminine plural of cucuteño
 samasculine plural of cucuteño
-fvsecond-person plural imperfect indicative
+fvform of cueillir
 svthird-person plural imperative of colar combined…
 svthird-person plural imperative of colar combined…
 svthird-person plural imperative of colar combined…
@@ -1662,7 +1662,7 @@ svinfinitive of cuerear combined with te
 svform of cuerear
 svform of cuerear
 svform of cuerear
-svfirst-person plural present subjunctive
+svform of cuerear
 sndiminutive of cuerona
 svform of cuerpear
 svfeminine singular of cuerpeado
@@ -1690,7 +1690,7 @@ svform of cuetear
 svform of cuetear
 svform of cuetear
 svform of cuetear
-svfirst-person plural present subjunctive
+svform of cuetear
 snplural of cuetillo
 svthird-person plural imperative of cocer combined…
 saCuicatec
@@ -1741,14 +1741,14 @@ fvform of cuivrer
 fvform of cuivrer
 fnbrass factory
 fafeminine singular of cuivreux
-fvfirst-person plural imperfect indicative
+fvform of cuivrer
 snfaggot, fag (male homosexual)
 snplural of culantro
 fvform of culer
 fvform of culer
 snplural of culatín
 fvfeminine plural of culbuté
-fvfirst-person plural present indicative
+fvform of culbuter
 svform of culear
 saplural of culeable
 svform of culear
@@ -1760,7 +1760,7 @@ svinfinitive of culear combined with los
 svform of culear
 svform of culebrear
 svform of culebrear
-svthird-person plural present subjunctive
+svform of culebrear
 svform of culebrear
 fvform of culer
 svform of culiar
@@ -1778,8 +1778,8 @@ svsecond-person singular voseo imperative of…
 svform of culminar
 fvfeminine plural of culminé
 svform of culminar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of culminer
+fvform of culminer
 snplural of culombio
 safeminine singular of culoncito
 sadiminutive of culón
@@ -1845,10 +1845,10 @@ svform of cumular
 svform of cumular
 fvform of cumuler
 svform of cumular
-svfirst-person plural present subjunctive
+svform of cumular
 fvform of cumuler
 fvform of cumuler
-fvfirst-person plural imperfect indicative
+fvform of cumuler
 svform of cuñar
 snany small spotted jungle cat, usually referring…
 svgerund of cuñar combined with la
@@ -1897,7 +1897,7 @@ svform of cuotear
 svform of cuotear
 svform of cuotear
 svform of cuotear
-svfirst-person plural present subjunctive
+svform of cuotear
 dndative plural of Cupalit
 fnplural of cupidité
 fnplural of cupidone

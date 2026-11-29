@@ -29,12 +29,12 @@ fvform of shampouiner
 fvform of shampouiner
 dnprotection buyer (the party in a credit…
 daform of sichtbarlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of sichtbarlich
 daform of sichtbarlich
 daform of sichtbarlich
-dastrong/mixed nominative masculine singular…
+daform of sichtbarlich
+daform of sichtbarlich
+daform of sichtbarlich
 daform of sichtbarlich
 svform of sicoanalizar
 svgerund of sicoanalizar combined with la
@@ -51,50 +51,50 @@ svform of sicoanalizar
 svform of sicoanalizar
 saform of sicoterapéutico
 saform of sicoterapéutico
-dastrong/mixed nominative/accusative feminine…
+daform of siebenprozentig
 drseven thousand times
 daseven-thousandth
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative masculine singular
+daform of siebzehnköpfig
+daform of siebzigminütig
 daseventy-percent
 daform of siegerländisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of siegerländisch
+daform of siegerländisch
 daform of siegerländisch
 daform of siegesgewiss
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of siegesgewiss
-dastrong/mixed nominative/accusative feminine…
+daform of siegesgewiss
+daform of siegesgewiss
+daform of siegesgewiss
 daform of sierra-leonisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sierra-leonisch
+daform of sierra-leonisch
 daform of sierra-leonisch
 fasigillographic
 dnplural of Signiermaschine
 snsignificance, importance
 daform of signifikant
-dastrong/mixed nominative masculine singular…
+daform of signifikant
 daform of signifikant
 dnplural of Silbentrennung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of silberähnlich
+daform of silberähnlich
 dnform of Silberfischchen
 dndative plural of Silbergeflecht
 dndative plural of Silbergeschirr
 daform of silberglänzend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of silberglänzend
+daform of silberglänzend
 daform of silberglänzend
 dnform of Silberhalogenid
 dnform of Silberhalogenid
 daform of silberhaltig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of silberhaltig
 daform of silberhaltig
 daform of silberhaltig
-dastrong/mixed nominative masculine singular…
+daform of silberhaltig
+daform of silberhaltig
+daform of silberhaltig
 daform of silberhaltig
 dnplural of Silberhochzeit
 dndiminutive of Silberlöffel
@@ -106,22 +106,22 @@ dnsilver compound
 fvform of silhouetter
 fvform of silhouetter
 daform of siliciumhaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of siliciumhaltig
+daform of siliciumhaltig
 daform of siliciumhaltig
 dnform of Siliciummonoxid
 fasilicotungstic
 daform of silikatreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of silikatreich
 daform of silikatreich
 daform of silikatreich
-dastrong/mixed nominative masculine singular…
+daform of silikatreich
+daform of silikatreich
+daform of silikatreich
 daform of silikatreich
 daform of siliziumhaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of siliziumhaltig
+daform of siliziumhaltig
 dnplural of Simmentalerin
 dnplural of Simmeratherin
 svgerund of simplificar combined with las
@@ -169,23 +169,23 @@ svform of singularizar
 snplural of siniestralidad
 daform of sinnbefreit
 daform of sinnbefreit
-dastrong/mixed nominative masculine singular…
+daform of sinnbefreit
 daform of sinnbefreit
 daform of sinnbildhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of sinnbildhaft
 daform of sinnbildhaft
 daform of sinnbildhaft
-dastrong/mixed nominative masculine singular…
 daform of sinnbildhaft
-dastrong/mixed nominative/accusative feminine…
+daform of sinnbildhaft
+daform of sinnbildhaft
+daform of sinnbildhaft
+daform of sinnentstellend
 dnsensation of stimuli
 daform of sinnverwandt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of sinnverwandt
-dastrong/mixed nominative/accusative feminine…
+daform of sinnverwandt
+daform of sinnverwandt
+daform of sinnverwandt
 svgerund of sinonimizar combined with las
 svgerund of sinonimizar combined with les
 svgerund of sinonimizar combined with los
@@ -219,7 +219,7 @@ dnplural of Skalierbarkeit
 dnplural of Skelettfluorose
 daform of skizzenhaft
 daform of skizzenhaft
-dastrong/mixed nominative masculine singular…
+daform of skizzenhaft
 daform of skizzenhaft
 dnplural of Skorpionsfliege
 fvform of snowboarder
@@ -242,7 +242,7 @@ svinfinitive of sobrealimentar combined with se
 svinfinitive of sobrealimentar combined with te
 svform of sobrealimentar
 svform of sobrealimentar
-svfirst-person plural present subjunctive
+svform of sobrealimentar
 svform of sobrecalentar
 svform of sobrecalentar
 svform of sobrecalentar
@@ -298,10 +298,10 @@ svform of sobredeterminar
 svform of sobredeterminar
 svform of sobredeterminar
 svform of sobredeterminar
-svthird-person singular present indicative
+svform of sobrediagnosticar
 svform of sobredimensionar
 svform of sobredimensionar
-svthird-person plural present subjunctive
+svform of sobredimensionar
 snplural of sobredimensión
 svform of sobredosificar
 svform of sobredosificar
@@ -387,7 +387,7 @@ svinfinitive of sobreestimular combined with te
 svform of sobreestimular
 svform of sobreestimular
 svform of sobreestimular
-svfirst-person plural present subjunctive
+svform of sobreestimular
 svform of sobreexcitar
 svgerund of sobreexcitar combined with la
 svgerund of sobreexcitar combined with le
@@ -437,7 +437,7 @@ svform of sobreimpresionar
 svform of sobreimpresionar
 svto superimpose
 svform of sobreimpresionar
-svthird-person plural present subjunctive
+svform of sobreimpresionar
 svform of sobreimprimir
 svgerund of sobreimprimir
 svform of sobreimprimir
@@ -513,7 +513,7 @@ svform of sobreproducir
 svform of sobreproducir
 svform of sobreproducir
 svform of sobreproducir
-svfirst-person plural present subjunctive
+svform of sobreproducir
 svform of sobreproteger
 svform of sobreproteger
 svform of sobreproteger
@@ -527,7 +527,7 @@ svform of sobreproteger
 svform of sobreproteger
 svform of sobrerreaccionar
 svform of sobrerreaccionar
-svthird-person plural present subjunctive
+svform of sobrerreaccionar
 svform of sobrerregular
 svform of sobrerregular
 svform of sobrerregular
@@ -646,12 +646,12 @@ faplural of soixante-sixième
 dndative plural of Solarkraftwerk
 dnform of Solarkraftwerk
 daform of solarthermisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of solarthermisch
+daform of solarthermisch
 daform of solarthermisch
 fvform of solidariser
 fvform of solidariser
-dvsecond-person singular preterite
+dvform of solidarisieren
 svgerund of solidarizar combined with las
 svgerund of solidarizar combined with les
 svgerund of solidarizar combined with los
@@ -700,8 +700,8 @@ fvform of sophistiquer
 saform of sorprendidísimo
 dnsorting algorithm
 daform of soteriologisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of soteriologisch
+daform of soteriologisch
 daform of soteriologisch
 fvform of soumissionner
 fvform of soumissionner
@@ -735,13 +735,13 @@ fvform of sous-traiter
 fvform of sous-traiter
 fnplural of sous-utilisation
 dnsocial code, a collection of codes relating to…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sozialistisch
+daform of sozialistisch
 daform of soziokulturell
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of soziokulturell
-dastrong/mixed nominative/accusative feminine…
+daform of soziokulturell
+daform of soziokulturell
+daform of sozioökologisch
 fvform of spaghettifier
 fvform of spaghettifier
 fvform of spaghettifier
@@ -758,14 +758,14 @@ dnplural of Spaßmacherin
 dnfemale equivalent of Spätaussiedler
 dnlate capitalism
 daform of spätlateinisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of spätlateinisch
+daform of spätlateinisch
 daform of spätlateinisch
 dnform of Spätmittelalter
 dndative plural of Spätnachmittag
 dnform of Spätnachmittag
 dnform of Spätneolithikum
-dastrong/mixed nominative/accusative feminine…
+daform of spätsasanidisch
 daalternative form of spätsasanidisch
 dvform of spazierengehen
 fvform of spécialiser
@@ -782,21 +782,21 @@ dndative plural of Speisenbereich
 dnform of Speisenbereich
 dnform of Spektralbereich
 dnform of Spektralbereich
-dastrong/mixed nominative/accusative feminine…
+daform of spektrometrisch
 faplural of spermatologique
 faspermatorrhoeic
 dnform of Spezialgeschäft
-dvsecond-person singular preterite
+dvform of spezialisieren
 fnsphincterectomy
 dnplural of Spiegeleiqualle
 dnplural of Spielleiterin
 daform of spielsüchtig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of spielsüchtig
 daform of spielsüchtig
 daform of spielsüchtig
-dastrong/mixed nominative masculine singular…
+daform of spielsüchtig
+daform of spielsüchtig
+daform of spielsüchtig
 daform of spielsüchtig
 dnform of Spießrutenlauf
 dnform of Spießrutenlauf
@@ -804,39 +804,39 @@ dnform of Spindelstrauch
 dnform of Spindelstrauch
 dncobweb house-leek; any plant of the species…
 faplural of spinocellulaire
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of spiritistisch
+daform of spiritistisch
 dnform of Spitzenhäubchen
-dastrong/mixed nominative/accusative feminine…
+daform of spitzenmäßig
 dnform of Spitzenprädator
 dnpeak consumption
 dnplural of Splitterpartei
 fnplural of spondylarthrite
 fvform of sponsoriser
 fasporotrichotic
-dastrong/mixed nominative masculine singular
-dnnominative/genitive/accusative plural
+daform of sportmotorisch
+dnform of Sportunterricht
 dndative plural of Sportwettkampf
 daform of spottsüchtig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of spottsüchtig
 daform of spottsüchtig
 daform of spottsüchtig
-dastrong/mixed nominative masculine singular…
 daform of spottsüchtig
-dnnominative/genitive/accusative plural
+daform of spottsüchtig
+daform of spottsüchtig
+daform of spottsüchtig
+dnform of Sprachaustausch
 dnform of Sprachaustausch
 dnplural of Sprachberatung
 dndative plural of Sprachgebrauch
 dnform of Sprachgebrauch
 daform of sprachgewaltig
-dastrong genitive masculine/neuter singular
 daform of sprachgewaltig
 daform of sprachgewaltig
-dastrong/mixed nominative/accusative feminine…
+daform of sprachgewaltig
+daform of sprachgewandt
 daform of sprachkritisch
-dastrong genitive masculine/neuter singular
+daform of sprachkritisch
 daform of sprachkritisch
 daform of sprachkritisch
 dnspeech pathology
@@ -853,16 +853,16 @@ fvform of squattériser
 fvform of squattériser
 fvform of squattériser
 daform of staatähnlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of staatähnlich
 daform of staatähnlich
 daform of staatähnlich
-dastrong/mixed nominative masculine singular…
+daform of staatähnlich
+daform of staatähnlich
+daform of staatähnlich
 daform of staatähnlich
 daform of staatenbildend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of staatenbildend
+daform of staatenbildend
 daform of staatenbildend
 dnform of Staatsbankrott
 dnplural of Staatsfeindin
@@ -872,18 +872,18 @@ dnform of Staatssekretär
 dndative plural of Stabhochsprung
 dngenitive of Stabhochsprung
 dnplural of Stabilisierung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of staccatoartig
+daform of staccatoartig
 dnform of Stachelschwein
 dnAny mollusc of the proposed clade Aculifera.
 daform of stadtbekannt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stadtbekannt
-dastrong/mixed nominative/accusative feminine…
+daform of stadtbekannt
+daform of stadtbekannt
+daform of stadtbekannt
 dndative plural of Stadtparlament
 dnform of Stadtparlament
-dnnominative plural
+dnform of Stadtpräsident
 dnfemale equivalent of Stadtpräsident
 dndiminutive of Stadtschloss
 dnurban express railway, suburban commuter rail…
@@ -891,8 +891,8 @@ dnform of Staffelschwanz
 dnrelay swimming
 dnsteel production
 dnplural of Stahllegierung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of stalinistisch
+daform of stalinistisch
 dnThe tree model theory, a theory of the evolution…
 dnA stem duchy, the princely territory of a stem…
 dnform of Stammherzogtum
@@ -906,21 +906,21 @@ fvform of standardiser
 dvform of standardisieren
 dvform of standardisieren
 daform of standardisiert
-dvsecond-person plural preterite
+dvform of standardisieren
 daform of standardmäßig
 dnplural of Standardsprache
 dnstallholder (female person)
 daform of standesamtlich
-dastrong/mixed nominative masculine singular
+daform of standesamtlich
 daform of standesamtlich
 daform of standesbewusst
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of standesbewusst
-dastrong/mixed nominative/accusative feminine…
+daform of standesbewusst
+daform of standesbewusst
+daform of standesgemäß
 daform of standrechtlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of standrechtlich
+daform of standrechtlich
 daform of standrechtlich
 fnstaphylococcemia
 dnform of Stärkungsmittel
@@ -930,17 +930,17 @@ fnplural of station-service
 dnstatistics agency
 fnstatokinesimeter
 daform of stauanfällig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stauanfällig
 daform of stauanfällig
 daform of stauanfällig
-dastrong/mixed nominative masculine singular…
+daform of stauanfällig
+daform of stauanfällig
+daform of stauanfällig
 daform of stauanfällig
 dnplural of Staubexplosion
 daform of steckbrieflich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of steckbrieflich
+daform of steckbrieflich
 daform of steckbrieflich
 dnpower strip
 dnimprov poetry
@@ -969,17 +969,17 @@ fvform of sténographier
 fvform of sténographier
 fvform of sténographier
 daform of stenographisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of stenographisch
+daform of stenographisch
 daform of stenographisch
 daform of stereochemisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of stereochemisch
+daform of stereochemisch
 daform of stereochemisch
 faplural of stéréographique
 faform of stéréosélectif
 daform of stereoselektiv
-dastrong genitive masculine/neuter singular
+daform of stereoselektiv
 daform of stereoselektiv
 daform of stereoselektiv
 fvform of stéréotyper
@@ -987,19 +987,19 @@ fvform of stéréotyper
 dnplural of Sterilisierung
 dnplural of Sternatmosphäre
 daform of sternhagelvoll
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sternhagelvoll
+daform of sternhagelvoll
 daform of sternhagelvoll
 dndative plural of Steuerparadies
 dnform of Steuerparadies
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of steuerpflichtig
+daform of steuerpolitisch
 dnfemale tax law expert
 daform of stichometrisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of stichometrisch
-dastrong/mixed nominative/accusative feminine…
+daform of stichometrisch
+daform of stichometrisch
+daform of stichprobenhaft
 dnstab protection vest, stab-proof vest, stabvest
 dnfemale equivalent of Stichwortgeber
 dndative plural of Stickstoffatom
@@ -1011,14 +1011,14 @@ dndeed of donation
 fvform of stigmatiser
 dnplural of Stigmatisation
 fvform of stigmatiser
-dvsecond-person singular preterite
+dvform of stigmatisieren
 dndative plural of Stilettostiefel
 dnform of Stilettostiefel
 dna binding undertaking from the side of a public…
 dnsplit-ticket voting (the practice of a voter…
 dndative plural of Stimmungsbild
 frstochastically
-dastrong/mixed nominative/accusative feminine…
+daform of stöchiometrisch
 fastoichiometric
 dnsynonym of Stoffname
 dndative plural of Stoffkreislauf
@@ -1027,17 +1027,17 @@ dnform of Stoffwechselweg
 dnform of Stoffwechselweg
 dnAwareness of oneself manifesting a particular…
 daform of störungsfrei
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of störungsfrei
+daform of störungsfrei
 daform of störungsfrei
 daform of strafbefreiend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of strafbefreiend
+daform of strafbefreiend
 daform of strafbefreiend
 drculpably, criminally, inexcusably
-dastrong/mixed nominative/accusative feminine…
+daform of strafverdächtig
 daform of strahlenförmig
-dastrong/mixed nominative masculine singular
+daform of strahlenförmig
 daform of strahlenförmig
 dndative plural of Strahlenschutz
 dnform of Strahlenschutz
@@ -1048,7 +1048,7 @@ dnemittance
 dnform of Strahlungsdruck
 dnform of Strahlungsdruck
 daform of stranggepresst
-dastrong genitive masculine/neuter singular
+daform of stranggepresst
 daform of strapaziert
 daform of strapaziert
 daform of strapaziert
@@ -1064,18 +1064,18 @@ dngenitive of Straßenwischer
 dnform of Straßenzustand
 dngenitive of Straßenzustand
 daform of stratigrafisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of stratigrafisch
+daform of stratigrafisch
 daform of stratigrafisch
 faplural of stratigraphique
-dastrong/mixed nominative/accusative feminine…
-daform of strauchartig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of stratigraphisch
 daform of strauchartig
 daform of strauchartig
 daform of strauchartig
-dastrong/mixed nominative masculine singular…
+daform of strauchartig
+daform of strauchartig
+daform of strauchartig
+daform of strauchartig
 daform of strauchartig
 dnform of Strauchdiebin
 dnscorpion senna
@@ -1085,22 +1085,22 @@ dnstripe diagram;horizontal stacked bar chart
 dnform of Streifenschakal
 dnform of Streifenschakal
 daform of streitbefangen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of streitbefangen
+daform of streitbefangen
 daform of streitbefangen
 dnform of Streitgespräch
 daform of streitlustig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of streitlustig
 daform of streitlustig
 daform of streitlustig
-dastrong/mixed nominative masculine singular…
 daform of streitlustig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of streitlustig
+daform of streitlustig
+daform of streitlustig
+daform of strenggläubig
+daform of strenggläubig
+daform of stressresistent
+daform of strichpunktiert
 dnplural of Strichrechnung
 dnform of Stromanschluss
 dnplural of Stromerzeugung
@@ -1115,7 +1115,7 @@ dnform of Strontiumferrit
 dnstrontium fluoride
 dnform of Strontiumgehalt
 dnform of Strontiumgehalt
-dastrong/mixed nominative/accusative feminine…
+daform of strontiumhaltig
 dnform of Strontiumisotop
 dnform of Strontiummetall
 dnform of Strontiummetall
@@ -1124,8 +1124,8 @@ dnform of Strontiumnitrat
 dnform of Strontiumnitrid
 dnstrontium ranelate
 daform of strontiumreich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of strontiumreich
+daform of strontiumreich
 daform of strontiumreich
 dnform of Strontiumsulfat
 dnform of Strontiumsulfid
@@ -1133,38 +1133,38 @@ dnplural of Strukturanalyse
 dnform of Strukturelement
 dnform of Strukturelement
 daform of strukturiert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of strukturiert
-dastrong/mixed nominative/accusative feminine…
+daform of strukturiert
+daform of strukturiert
+daform of strukturiert
 dnform of Strukturprotein
 dnform of Strukturprotein
 daform of strumpfsockert
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of strumpfsockert
+daform of strumpfsockert
 daform of strumpfsockert
 daextremely boring
 dngenitive of Studentenfutter
 dna sociolect of German that was mainly spoken…
 daform of stumpfsinnig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stumpfsinnig
 daform of stumpfsinnig
 daform of stumpfsinnig
-dastrong/mixed nominative masculine singular…
 daform of stumpfsinnig
-dastrong/mixed nominative/accusative feminine…
+daform of stumpfsinnig
+daform of stumpfsinnig
+daform of stumpfsinnig
+daform of sturmgepeitscht
 daform of sturzbetrunken
-dastrong/mixed nominative masculine singular
+daform of sturzbetrunken
 daform of sturzbetrunken
 daform of stutenbissig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stutenbissig
 daform of stutenbissig
 daform of stutenbissig
-dastrong/mixed nominative masculine singular…
+daform of stutenbissig
+daform of stutenbissig
+daform of stutenbissig
 daform of stutenbissig
 dnform of Stuttgarterin
 snvice administrator
@@ -1212,7 +1212,7 @@ svinfinitive of subclasificar combined with les
 svinfinitive of subclasificar combined with los
 svinfinitive of subclasificar combined with nos
 svform of subclasificar
-svfirst-person plural present subjunctive
+svform of subclasificar
 saplural of subcontinental
 svform of subcontratar
 svgerund of subcontratar combined with la
@@ -1296,11 +1296,11 @@ svgerund of substanciar combined with nos
 svform of substanciar
 fnplural of substantialisme
 daform of substantiell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of substantiell
 daform of substantiell
-dastrong/mixed nominative masculine singular…
+daform of substantiell
+daform of substantiell
+daform of substantiell
 daform of substantiell
 svform of substantivar
 svgerund of substantivar combined with la
@@ -1320,11 +1320,11 @@ svform of substantivar
 fvform of substantiver
 dnsubstantivization, nominalization
 daform of substanziell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of substanziell
 daform of substanziell
-dastrong/mixed nominative masculine singular…
+daform of substanziell
+daform of substanziell
+daform of substanziell
 daform of substanziell
 svgerund of substituir combined with las
 svgerund of substituir combined with les
@@ -1333,8 +1333,8 @@ dndisfix
 snplural of subtransmisión
 dnfemale equivalent of Subunternehmer
 daform of suburbikarisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of suburbikarisch
+daform of suburbikarisch
 daform of suburbikarisch
 svform of subutilizar
 svform of subvencionar
@@ -1352,7 +1352,7 @@ svform of subvencionar
 svform of subvencionar
 dvform of subventionieren
 dvform of subventionieren
-dvsecond-person plural preterite
+dvform of subventionieren
 fvform of subventionner
 fnsubsidizing
 fvform of subventionner
@@ -1362,17 +1362,17 @@ fvform of subventionner
 saform of sudcaliforniano
 saform of sudcaliforniano
 dnplural of Südeuropäerin
-dastrong/mixed nominative masculine singular
+daform of süditalienisch
 dnplural of Südkoreanerin
-dastrong/mixed nominative masculine singular
+daform of südlibanesisch
 fnsouthwest by south (compass point)
 fnsouth by west (compass point)
 daform of südsudanesisch
-dastrong/mixed nominative masculine singular
+daform of südsudanesisch
 daform of südsudanesisch
 daform of südwestdeutsch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of südwestdeutsch
+daform of südwestdeutsch
 daform of südwestdeutsch
 svgerund of sugestionar combined with las
 svgerund of sugestionar combined with les
@@ -1430,10 +1430,10 @@ saextremely professional
 fnsuperspreader
 dnform of Supersportwagen
 daform of superstitiös
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of superstitiös
-dastrong/mixed nominative/accusative feminine…
+daform of superstitiös
+daform of superstitiös
+daform of superstitiös
 saform of supertaquillero
 saform of supertaquillero
 svform of supervalorar
@@ -1493,7 +1493,7 @@ fvform of surcapitaliser
 fvform of surcapitaliser
 fvform of surcapitaliser
 fvform of surcapitaliser
-fvfirst-person plural imperfect indicative
+fvform of surcapitaliser
 fvform of surcharger
 fvform of surchauffer
 fnplural of surconsommation
@@ -1503,11 +1503,11 @@ fvform of surdimensionner
 fvform of surdimensionner
 fvform of surdimensionner
 fvform of surdimensionner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surdimensionner
+fvform of surdimensionner
 fvform of surenchérir
 fnfemale equivalent of surenchérisseur
-fvfirst-person plural imperfect indicative
+fvform of surenchérir
 fvform of surexploiter
 fvform of surexploiter
 fnplural of surexploitation
@@ -1521,9 +1521,9 @@ fvform of surinterpréter
 fvform of surinterpréter
 fvform of surinterpréter
 fvform of surinterpréter
-fvfirst-person plural imperfect indicative
+fvform of surinterpréter
 fvform of surinvestir
-fvfirst-person plural imperfect indicative
+fvform of surinvestir
 fvform of surproduire
 fvform of surproduire
 fvform of surprotéger
@@ -1540,7 +1540,7 @@ fvform of surreprésenter
 fvform of surreprésenter
 fvform of surreprésenter
 fvform of surreprésenter
-fvfirst-person plural imperfect indicative
+fvform of surreprésenter
 fvform of sursolliciter
 fvform of sursolliciter
 fvform of sursolliciter
@@ -1563,7 +1563,7 @@ daform of symbolträchtig
 daform of symbolträchtig
 daform of symbolträchtig
 fvform of sympathiser
-dvsecond-person singular preterite
+dvform of sympathisieren
 faplural of sympatholytique
 fnsymplesiomorphy
 faplural of synallagmatique
@@ -1577,72 +1577,72 @@ fvform of syndicaliser
 fnplural of syndicalisation
 fvform of syndicaliser
 daform of synergetisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of synergetisch
 daform of synergetisch
 daform of synergetisch
-dastrong/mixed nominative masculine singular…
 daform of synergetisch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of synergetisch
+daform of synergetisch
+daform of synergetisch
+daform of synergistisch
+daform of synergistisch
 daform of synkretistisch
-dastrong genitive masculine/neuter singular
+daform of synkretistisch
 daform of synkretistisch
 daform of synkretistisch
 faplural of synsédimentaire
-dastrong/mixed nominative/accusative feminine…
+daform of synsystematisch
 daform of syntaxonomisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of syntaxonomisch
+daform of syntaxonomisch
 daform of syntaxonomisch
 fvform of synthétiser
 fvform of synthétiser
-dvsecond-person singular preterite
+dvform of synthetisieren
 fvform of systématiser
 fvform of systématiser
 daform of systematisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of systematisch
 daform of systematisch
 daform of systematisch
-dastrong/mixed nominative masculine singular…
+daform of systematisch
+daform of systematisch
+daform of systematisch
 daform of systematisch
 fvform of systématiser
 dvform of systematisieren
 dvform of systematisieren
-dvsecond-person plural preterite
-dastrong/mixed nominative masculine singular
+dvform of systematisieren
+daform of systemimmanent
 dnsystemic competition, competition between…
 daform of szientifisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of szientifisch
 daform of szientifisch
 daform of szientifisch
-dastrong/mixed nominative masculine singular…
+daform of szientifisch
+daform of szientifisch
+daform of szientifisch
 daform of szientifisch
 daform of szintigrafisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of szintigrafisch
+daform of szintigrafisch
 daform of szintigrafisch
 daform of tabellenförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of tabellenförmig
-dastrong/mixed nominative/accusative feminine…
+daform of tabellenförmig
+daform of tabellenförmig
+daform of tablettenförmig
 daform of tadelnswert
 daform of tadelnswert
-dastrong/mixed nominative masculine singular…
+daform of tadelnswert
 daform of tadelnswert
 daform of tadschikisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of tadschikisch
 daform of tadschikisch
 daform of tadschikisch
-dastrong/mixed nominative masculine singular…
+daform of tadschikisch
+daform of tadschikisch
+daform of tadschikisch
 daform of tadschikisch
 svgerund of tamborilear combined with las
 svgerund of tamborilear combined with les
@@ -1658,8 +1658,8 @@ fvform of tarabistouiller
 fvform of tarabistouillé
 fvform of tarabistouiller
 fvform of tarabistouiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of tarabistouiller
+fvform of tarabistouiller
 snlate capitalism
 saplural of tardofranquista
 falate Roman Republic
@@ -1702,8 +1702,8 @@ fnplural of tectonophysique
 dnparticle detector
 dnpartial mobilization
 daform of teilnahmslos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of teilnahmslos
+daform of teilnahmslos
 daform of teilnahmslos
 dnplural of Teilpächterin
 dnpartial retardation
@@ -1791,8 +1791,8 @@ fvform of territorialiser
 fvform of territorialisé
 fvform of territorialiser
 fvform of territorialiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of territorialiser
+fvform of territorialiser
 saplural of territorialista
 svform of territorializar
 svform of territorializado
@@ -1802,8 +1802,8 @@ svform of territorializar
 svform of territorializar
 svform of territorializar
 dnform of Terroranschlag
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of terroristisch
+daform of terroristisch
 dasuspected of terrorism
 fvform of tertiariser
 fvform of tertiariser
@@ -1841,25 +1841,25 @@ faform of tétrasubstitué
 snplural of tetraterpenoide
 fnplural of thalassothermie
 daform of theatralisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of theatralisch
 daform of theatralisch
 daform of theatralisch
-dastrong/mixed nominative masculine singular…
+daform of theatralisch
+daform of theatralisch
+daform of theatralisch
 daform of theatralisch
 frtheocratically
 daform of theodosianisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of theodosianisch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of theodosianisch
+daform of theodosianisch
+daform of theorielastig
+daform of theorielastig
 fatherianthropic
 dnthermite process, thermite reaction
 fathermoacoustic
 daform of thermochemisch
-dastrong/mixed nominative masculine singular
+daform of thermochemisch
 daform of thermochemisch
 fnthermodynamicist
 faplural of thermoélastique
@@ -1880,20 +1880,20 @@ saform of tibioastragalino
 satibioastragalar
 fnmeal ticket
 dncivil engineer
-dndative singular
-dastrong/mixed nominative/accusative feminine…
+dnform of Tieffluggebiet
+daform of tiefschürfend
 dndeep-sea fishing, deep-sea fisheries
 dnform of Tiefseesaibling
 dnform of Tiefseesaibling
 daof animal geography
 dnplural of Tierkundlerin
 daform of timokratisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of timokratisch
 daform of timokratisch
 daform of timokratisch
-dastrong/mixed nominative masculine singular…
+daform of timokratisch
+daform of timokratisch
+daform of timokratisch
 daform of timokratisch
 faform of tintinnabulant
 srtypographically
@@ -1919,12 +1919,12 @@ dndative plural of Todeszeitpunkt
 dndative plural of Toilettendeckel
 dnform of Toilettendeckel
 daform of tollpatschig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of tollpatschig
 daform of tollpatschig
 daform of tollpatschig
-dastrong/mixed nominative masculine singular…
+daform of tollpatschig
+daform of tollpatschig
+daform of tollpatschig
 daform of tollpatschig
 dnform of Tomatenextrakt
 dnplural of Tonkünstlerin
@@ -1963,9 +1963,9 @@ fnriding mower
 snplural of tradicionalismo
 fnplural of traditionalisme
 daform of traditionell
-dastrong/mixed nominative masculine singular…
 daform of traditionell
-dastrong/mixed nominative masculine singular…
+daform of traditionell
+daform of traditionell
 daform of traditionell
 snplural of traducibilidad
 fafeminine plural of traductionnel
@@ -1973,12 +1973,12 @@ dnplural of Trägersubstanz
 dnplural of Tragflügelboot
 dngenitive of Tragflügelboot
 daform of tragikomisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of tragikomisch
 daform of tragikomisch
 daform of tragikomisch
-dastrong/mixed nominative masculine singular…
+daform of tragikomisch
+daform of tragikomisch
+daform of tragikomisch
 daform of tragikomisch
 fvform of traînailler
 fvform of traînailler
@@ -1998,4 +1998,4 @@ fntransactionality
 saform of transactivador
 saform of transactivador
 daform of transalpinisch
-dastrong genitive masculine/neuter singular
+daform of transalpinisch

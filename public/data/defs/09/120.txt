@@ -1,7 +1,7 @@
 #nnwp52
 fvform of échouer
 daform of echt
-dastrong/mixed nominative masculine singular…
+daform of echt
 daform of echt
 fvform of écimer
 fvform of écimer
@@ -13,12 +13,12 @@ fvform of écimer
 fvform of écimer
 dngenitive singular of Eckball
 daform of eckig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of eckig
+daform of eckig
 daform of eckig
 daform of eckig
 dasuperlative degree of eckig
-dastrong/mixed nominative masculine singular…
+daform of eckig
 daform of eckig
 dngenitive singular of Eckladen
 dngenitive singular of Eckpunkt
@@ -39,13 +39,13 @@ fvform of écluser
 fvform of écluser
 fvform of écluser
 fvform of écluser
-fvfirst-person plural imperfect indicative
+fvform of écluser
 snplural of ecoaldea
 fnecochemistry
 snecocity
 snecodesign
 fvform of écœurer
-fvfirst-person plural present indicative
+fvform of écœurer
 snplural of ecoferia
 snplural of ecolalia
 fnplural of écolâtre
@@ -66,8 +66,8 @@ fvform of écorcer
 fvform of écorcer
 fvform of écorcer
 fnplural of écorceur
-fvsecond-person plural imperfect indicative
-fvfirst-person plural imperfect indicative
+fvform of écorcher
+fvform of écorcer
 fvform of écorner
 fvform of écorner
 fvform of écorner
@@ -75,7 +75,7 @@ fvform of écorner
 fvform of écorner
 fvform of écorner
 fvform of écornifler
-fvfirst-person plural imperfect indicative
+fvform of écorner
 fnecosophy
 fvform of écosser
 fvform of écosser
@@ -90,10 +90,10 @@ fvform of écouler
 fvform of écouler
 fvform of écouler
 fvform of écouler
-fvfirst-person plural imperfect indicative
+fvform of écouler
 fnplural of écoumène
 fvform of écourter
-fvsecond-person plural imperfect indicative
+fvform of écourter
 fvform of écouter
 fvform of écouter
 fnfemale equivalent of écouteur
@@ -106,8 +106,8 @@ fvpresent participle of écranter
 fvfeminine plural of écranté
 fvform of écranter
 fvform of écranter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of écranter
+fvform of écranter
 fvform of écraser
 fvform of écraser
 fvform of écraser
@@ -117,7 +117,7 @@ fvform of écrémer
 fvform of écrémer
 fvform of écrémer
 fvform of écrémer
-fvfirst-person plural imperfect indicative
+fvform of écrémer
 fnplural of écrêtage
 fnplural of écrêteur
 fvform of écrier
@@ -133,11 +133,11 @@ fvform of écrouer
 fvform of écrouer
 fvform of écrouer
 fvform of écrouer
-fvfirst-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
+fvform of écrouer
+fvform of écrouler
 safeminine plural of ectópico
 snectotherm
-svthird-person plural present subjunctive
+svform of ecualizar
 svform of ecualizar
 svform of ecualizar
 svform of ecualizar
@@ -167,10 +167,10 @@ snedaphologist
 faedaphic
 daedaphic
 dndative singular of Edelmann
-dastrong/mixed nominative/accusative feminine…
-svfirst/third-person singular present subjunctive
+daform of edelsüß
+svform of edematizar
 saoedematic, pertaining to oedemata
-svthird-person singular present indicative
+svform of edematizar
 svform of edematizar
 safeminine plural of edentado
 samasculine plural of edentado
@@ -179,21 +179,21 @@ fvform of édenter
 fvform of édenter
 fvform of édenter
 fvform of édenter
-fvfirst-person plural imperfect indicative
+fvform of édenter
 fvform of édicter
 fvform of édicter
 fvform of édicter
 fvform of édicter
 fvform of édicter
-fvfirst-person plural imperfect indicative
-dvsecond-person singular preterite
+fvform of édicter
+dvform of edieren
 fvform of édifier
 fvform of édifier
 fvform of édifier
 svform of edificar
 fvform of édifier
 fvform of édifier
-fvfirst-person plural imperfect indicative
+fvform of édifier
 svform of edificar
 svform of editar
 faplural of éditable¦saplural of editable
@@ -225,11 +225,11 @@ fvform of édulcorer
 svform of edulcorar
 fvform of édulcorer¦svform of edulcorar
 fvform of édulcorer
-svthird-person plural present subjunctive
+svform of edulcorar
 fvform of éduquer
 fvform of éduquer
 fvform of éduquer
-svfirst-person plural present subjunctive
+svform of educir
 svto effectivate
 safeminine plural of efector
 svform of efectuar
@@ -252,7 +252,7 @@ fvform of effarer
 fvform of effarer
 fvform of effarer
 fvform of effarer
-fvfirst-person plural imperfect indicative
+fvform of effarer
 fvform of effectuer
 fvform of effectuer
 fvform of effectuer
@@ -263,7 +263,7 @@ fvform of effiler
 fvform of effiler
 fvform of effiler
 fvform of effiler
-fvfirst-person plural imperfect indicative
+fvform of effiler
 fvform of effilocher
 fvform of effiloquer
 fvpast participle of effiloquer
@@ -280,19 +280,19 @@ fvpresent participle of effoirer
 fvfeminine plural of effoiré
 fvform of effoirer
 fvform of effoirer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of effoirer
+fvform of effoirer
 fvform of effondrer
 fvform of effondrer
 fvfeminine plural of efforcé
 fafeminine singular of effrangé
 famasculine plural of effrangé
 fvform of effriter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of effriter
+fvform of effriter
 svform of eficientar
 svform of eficientar
-svfirst-person plural present subjunctive
+svform of efundir
 svform of efundir
 svfeminine plural of efundido
 svmasculine plural of efundido
@@ -310,13 +310,13 @@ fvform of égailler
 fvpresent participle of égailler
 fvfeminine plural of égaillé
 fvform of égailler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of égailler
+fvform of égailler
 faplural of égalable
 fvform of égaler
 fvform of égaler
 fvform of égaler
-fvsecond-person plural imperfect indicative
+fvform of égaliser
 fvform of égarer
 saplural of egarense
 fvform of égarer
@@ -329,7 +329,7 @@ fvform of égermer
 fvform of égermer
 fvform of égermer
 fvform of égermer
-fvfirst-person plural imperfect indicative
+fvform of égermer
 snfemale equivalent of egipciano
 saEgyptian
 snplural of egiptana
@@ -339,7 +339,7 @@ samasculine plural of eglógico
 safeminine singular of egológico
 saegological
 fnfemale equivalent of égorgeur
-fvfirst-person plural imperfect indicative
+fvform of égorger
 fvform of égosiller
 fvform of égosiller
 fvform of égosiller
@@ -350,15 +350,15 @@ fndrainer
 fnfemale equivalent of égoutier
 fvfeminine plural of égoutté
 fvform of égoutter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of égoutter
+fvform of égoutter
 fvform of égrainer
 fvform of égrainer
 fvfeminine plural of égrainé
 fvform of égrainer
 fvform of égrainer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of égrainer
+fvform of égrainer
 fnstalking (removing stalks from bunches of grapes…
 fvform of égrener
 fvform of égrener
@@ -366,7 +366,7 @@ fvform of égrener
 fvform of égrener
 fvform of égrener
 fvform of égrener
-fvfirst-person plural imperfect indicative
+fvform of égrener
 svform of egresar
 svform of egresar
 svgerund of egresar
@@ -384,7 +384,7 @@ svinfinitive of egresar combined with se
 svinfinitive of egresar combined with te
 svform of egresar
 svform of egresar
-svfirst-person plural present subjunctive
+svform of egresar
 fafeminine singular of égrotant
 famasculine plural of égrotant
 fnfine particles of a hard body separated by…
@@ -392,22 +392,22 @@ dvform of ehelichen
 dnplural of Ehemann
 dngenitive singular of Ehering
 daform of ehern
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ehern
+daform of ehern
 daform of ehern
 daform of ehern
 dasuperlative degree of ehern
-dastrong/mixed nominative masculine singular…
+daform of ehern
 daform of ehern
 dndowry
 dnform of Eheweib
-dastrong/mixed nominative/accusative feminine…
+daform of ehrbar
 dnA woman of honor; a woman who acts with…
 dndative plural of Ehrgeiz
-dastrong/mixed nominative/accusative feminine…
+daform of ehrlos
 dadefamatory
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ehrsam
+daform of ehrsam
 snfemale equivalent of eibarrés
 dndative singular of Eibenast
 dngenitive singular of Eibenast
@@ -426,42 +426,42 @@ dngenitive singular of Eierkopf
 dnform of Eiertanz
 dnplural of Eieruhr
 dnA female person from the Eifel or of Eifel descent
-dastrong/mixed nominative/accusative feminine…
+daform of eifrig
 dngenitive singular of Eigentor
 dnform of Eigentum
 dnurine from the same person that uses it for…
 dnproper time (time as measured by a clock…
-dvsecond-person singular preterite
+dvform of eignen
 dngenitive singular of Eileiter
 daform of eilig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of eilig
+daform of eilig
 daform of eilig
 dasuperlative degree of eilig
-dastrong/mixed nominative masculine singular…
+daform of eilig
 daform of eilig
 damonatomic
 damonatomic
 dvpresent participle of einbauen
 dvform of einbauen
-dvsecond-person plural dependent preterite
+dvform of einbauen
 dnA native or resident of Einbeck
 dvform of einbeziehen
 dngenitive singular of Einblick
 dvform of einbrechen
-dvfirst-person singular dependent present
+dvform of einbrennen
 dvform of einbüßen
-dvfirst-person singular dependent present
-dvthird-person singular dependent present
+dvform of eindampfen
+dvform of eindampfen
 dvto familiarize oneself
 dvto dock
 dvform of eindocken
 dvform of eindocken
-dvfirst/third-person singular dependent preterite
+dvform of eindocken
 dvpresent participle of eindosen
 dvform of eindosen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of eindosen
+dvform of eindosen
 daform of eineiig
 daform of eineiig
 dvto harvest, reap
@@ -475,7 +475,7 @@ dvform of einfangen
 dnagent noun of einfärben
 dvform of einfärben
 dvform of einfärben
-dvfirst/third-person singular dependent preterite
+dvform of einfärben
 dnagent noun of einfassen
 dvform of einfallen
 dvform of einfallen
@@ -484,7 +484,7 @@ dvform of einfrieren
 dvform of einfrieren
 dvpresent participle of einfügen
 dvform of einfügen
-dvsecond-person plural dependent preterite
+dvform of einfügen
 dvform of einführen
 dvform of eingeben
 dngenitive singular of Eingang
@@ -499,24 +499,24 @@ dngenitive singular of Einguß
 dngenitive singular of Einhalt
 dvpresent participle of einheben
 dvform of einheizen
-dvfirst/third-person singular dependent preterite
+dvform of einheizen
 dvpresent participle of einholen
 dvform of einholen
-dvsecond-person plural dependent preterite
+dvform of einholen
 dngenitive of Einhorn
 dvform of einhüllen
 dvform of einhüllen
-dvsecond-person singular preterite
+dvform of einigen
 dvform of einimpfen
-dvfirst/third-person singular dependent preterite
+dvform of einimpfen
 dvform of einkapseln
-dvfirst-person singular dependent present
+dvform of einkapseln
 dngenitive singular of Einkauf
 dvform of einkaufen
 dvform of einkehren
 dvform of einkehren
 dvform of einkerkern
-dvfirst-person singular dependent present
+dvform of einkerkern
 dasingle-chain
 dnform of Einklang
 dnagent noun of einkochen
@@ -526,13 +526,13 @@ dvform of einlaufen
 dvform of einlaufen
 dvpresent participle of einleben
 dvform of einleben
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of einleben
+dvform of einleben
 dvpresent participle of einlegen
 dvform of einlegen
-dvsecond-person plural dependent preterite
+dvform of einlegen
 dvform of einlenken
-dvfirst/third-person singular dependent preterite
+dvform of einlenken
 dvform of einlaufen
 dvform of einlaufen
 dvpresent participle of einlösen
@@ -545,17 +545,17 @@ dvto muffle up
 dvform of einnehmen
 dvform of einnehmen
 dvform of einnicken
-dvsecond-person singular dependent preterite
+dvform of einölen
 dvform of einpacken
 dvform of einprägen
-dvfirst/third-person singular dependent preterite
+dvform of einprägen
 dndative plural of Einrad
 dvform of einräumen
 dvpresent participle of einreden
 dvform of einsehen
 dvform of einsargen
 dvform of einsargen
-dvfirst/third-person singular dependent preterite
+dvform of einsargen
 dvform of einsaugen
 dvform of einsaugen
 dngenitive singular of Einschub
@@ -563,7 +563,7 @@ dvto bless
 dvpresent participle of einsehen
 dvform of einsehen
 dvform of einseifen
-dvfirst/third-person singular dependent preterite
+dvform of einseifen
 dvform of einsetzen
 dvform of einsaugen
 dvform of einsteigen
@@ -572,17 +572,17 @@ dngenitive singular of Einstrom
 dasingle-stage
 dvform of einteilen
 dvform of eintippen
-dvfirst/third-person singular dependent preterite
+dvform of eintippen
 dvform of eintreffen
 dvform of eintragen
 dvform of eintreten
 dvform of eintrudeln
-dvfirst-person singular dependent present
+dvform of eintrudeln
 dvform of eintragen
 dvform of eintragen
 dngenitive singular of Einwand
 dasingle-walled
-dvfirst-person singular dependent present
+dvform of einwandern
 dvform of einwerfen
 dnagent noun of einwecken
 dvform of einweihen
@@ -609,11 +609,11 @@ dngenitive singular of Eisenion
 dnsiderite
 dngenitive singular of Eisessig
 daform of eisfrei
-dastrong/mixed nominative masculine singular
+daform of eisfrei
 daform of eisfrei
 daform of eisig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of eisig
+daform of eisig
 daform of eisig
 daform of eisig
 dasuperlative degree of eisig
@@ -630,19 +630,19 @@ dngenitive singular of Eisvogel
 dndative plural of Eiswein
 dngenitive of Eiswein
 daform of eitel
-dastrong/mixed nominative masculine singular…
+daform of eitel
 daform of eitel
 daform of eiterig
-dastrong genitive masculine/neuter singular
+daform of eiterig
 dacomparative degree of eiterig
 daform of eiterig
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of eitern
+daform of eitrig
+daform of eitrig
 dngenitive singular of Eiweiß
 fvfeminine plural of éjaculé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of éjaculer
+fvform of éjaculer
 dnform of Ejakulat
 fvform of éjecter
 fvform of éjecter
@@ -654,12 +654,12 @@ svinfinitive of ejercer combined with te
 svform of ejercer
 svform of ejercer
 saplural of ejidense
-dastrong/mixed nominative/accusative feminine…
+daform of ekelig
 daform of eklig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of eklig
-dastrong/mixed nominative masculine singular…
+daform of eklig
+daform of eklig
+daform of eklig
 daform of eklig
 dnectoenzyme
 snplural of elación
@@ -668,7 +668,7 @@ fvform of élaguer
 fvform of élaguer
 fvform of élaguer
 fvform of élaguer
-fvfirst-person plural imperfect indicative
+fvform of élaguer
 fnplural of élaïdine
 faelaidic
 fvform of élancer
@@ -676,7 +676,7 @@ fvform of élancer
 fvform of élancer
 fvform of élancer
 fvform of élancer
-fvfirst-person plural imperfect indicative
+fvform of élancer
 fvform of élargir
 fvform of élargir
 snplural of elastasa
@@ -699,21 +699,21 @@ dngenitive singular of Elektrik
 fnelemicin
 snplural of elencazo
 daform of elend
-dastrong/mixed nominative masculine singular…
+daform of elend
 daform of elend
 daform of elendig
 daform of elend
-dastrong/mixed nominative masculine singular…
+daform of elend
 daform of elend
 safeminine plural of eleusino
 samasculine plural of eleusino
 svform of elevar
 svform of elevar
 fvform of élever
-dastrong/mixed nominative/accusative feminine…
+daform of elfeckig
 daform of elffach
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of elffach
+daform of elffach
 daform of elffach
 daeleven-year
 daeleven-headed
@@ -760,7 +760,7 @@ svinfinitive of elijar combined with los
 svinfinitive of elijar combined with nos
 svform of elijar
 svsecond-person plural imperative of eliminar…
-dastrong/mixed nominative/accusative feminine…
+daform of elitär
 fnplural of élitisme
 snplural of elitismo
 dngenitive singular of Elitist
@@ -790,7 +790,7 @@ svform of elongar
 dvto anodize
 dvform of eloxieren
 dvform of eloxieren
-dastrong/mixed nominative/accusative feminine…
+daform of eloxiert
 dna native or inhabitant of Elsdorf
 fvform of éluer
 fvform of éluer
@@ -807,9 +807,9 @@ fvform of élucubrer
 fvform of élucubrer¦svform of elucubrar
 fvform of élucubrer
 fvfeminine singular of élucubré
-svthird-person plural present subjunctive
+svform of elucubrar
 fvform of élucubrer¦svform of elucubrar
-fvsecond-person plural present indicative
+fvform of élucubrer
 fvform of éluder
 fvform of éluder
 fvform of éluder
@@ -836,14 +836,14 @@ fvform of émacier
 fvform of émacier
 fvform of émacier
 fvform of émacier
-fvfirst-person plural imperfect indicative
+fvform of émacier
 fnenamelling
 fvform of émailler
 fvform of émailler
 fvform of émailler
 fnenameler; enamelist
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of émailler
+fvform of émailler
 svform of emanar
 svform of emanar
 svform of emanar
@@ -857,7 +857,7 @@ fvform of émaner
 svform of emancipar
 fvform of émanciper
 fvform of émanciper
-fvsecond-person plural present indicative
+fvform of émanciper
 fvform of émaner
 fvform of émaner
 fvform of émaner
@@ -866,16 +866,16 @@ fvform of émarger
 fvpresent participle of émarger
 fvform of émarger
 fvform of émarger
-fvfirst-person plural imperfect indicative
+fvform of émarger
 svform of emascular
 fvform of émasculer
 svform of emascular
 fvform of émasculer¦svform of emascular
 fvform of émasculer
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of emascular
+fvform of émasculer
 svdisused or dialectal form of embaucar
-svfirst-person plural present subjunctive
+svform of embazar
 svform of embaír
 svform of embaír
 svform of embaír
@@ -897,7 +897,7 @@ svform of embalsar
 svform of embalsar
 fvto sit on a bench
 svform of embanderar
-svfirst/third-person singular present subjunctive
+svform of embanderar
 svform of embanderar
 fvform of embarasser
 svform of embargar
@@ -905,8 +905,8 @@ fvform of embarquer
 fvform of embarquer
 svform of embarrar
 svform of embarrar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of embarrilar
+svform of embarrilar
 svform of embarrilar
 svonly used in se embasaban, third-person plural…
 svonly used in te embasabas, second-person…
@@ -945,8 +945,8 @@ svform of embaular
 svform of embaular
 svform of embaular
 svform of embaular
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of embaumer
+fvform of embaumer
 svgerund of embaír
 svform of embaír
 svform of embaír
@@ -975,7 +975,7 @@ svinfinitive of embazar combined with se
 svinfinitive of embazar combined with te
 svform of embazar
 svform of embazar
-svfirst-person plural present subjunctive
+svform of embeber
 svform of embebecer
 svform of embebecer
 svto charm, to captivate, to enthrall
@@ -988,7 +988,7 @@ svform of embeber
 svinfinitive of embeber combined with la
 svinfinitive of embeber combined with le
 svinfinitive of embeber combined with os
-svfirst/third-person singular present subjunctive
+svform of embebecer
 svform of embebecer
 svform of embeber
 svform of embeber
@@ -1002,7 +1002,7 @@ svform of embejucar
 svform of embejucar
 svto cover with bejuco
 svform of embejucar
-svfirst/third-person singular present subjunctive
+svform of embejucar
 svform of embelecar
 svform of embelecar
 svto deceive
@@ -1013,11 +1013,11 @@ svform of embestir
 fvform of embêter
 fvform of embêter
 fvform of embêter
-fvfirst-person plural imperfect indicative
+fvform of embêter
 svform of embetunar
 svto shine with shoe polish
 svform of embetunar
-svthird-person plural present subjunctive
+svform of embetunar
 svform of embetunar
 svform of embiar
 svform of embiar
@@ -1032,8 +1032,8 @@ fvpresent participle of emblaver
 fvfeminine plural of emblavé
 fvform of emblaver
 fvform of emblaver
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of emblaver
+fvform of emblaver
 fnland that has been sown (typically with wheat)
 svform of embobar
 svform of embobar
@@ -1054,8 +1054,8 @@ svto render silly or stupid
 svform of embobecer
 svform of embobecer
 svform of embobecer
-svfirst-person plural present subjunctive
-svfirst/third-person singular present subjunctive
+svform of embobar
+svform of embobecer
 svform of embobecer
 fvform of embobiner
 svto wind; to wind up
@@ -1075,13 +1075,13 @@ svinfinitive of embocar combined with se
 svinfinitive of embocar combined with te
 svform of embocar
 svform of embocar
-svfirst-person plural present subjunctive
+svform of embozar
 svform of embodegar
 svform of embodegar
 svform of embodegar
 svform of embodegar
 fvform of emboiter
-fvsecond-person plural imperfect indicative
+fvform of emboiter
 fnsocket (or any similar device in which something…
 svform of embolar
 svform of embolar
@@ -1103,8 +1103,8 @@ svinfinitive of embolar combined with te
 svform of embolar
 svform of embolar
 svform of embolar
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of embolar
+svform of embolizar
 svform of embolizar
 svform of embolizar
 svform of embolizar
@@ -1132,7 +1132,7 @@ svinfinitive of embonar combined with te
 svform of embonar
 svform of embonar
 svform of embonar
-svfirst-person plural present subjunctive
+svform of embonar
 svform of embocar
 svform of emboscar
 svform of emboscar
@@ -1141,8 +1141,8 @@ fvform of embosser
 fvpresent participle of embosser
 fvform of embosser
 fvform of embosser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of embosser
+fvform of embosser
 safeminine singular of embostado
 sastuffed, having eaten a lot/too much
 svform of embotar
@@ -1159,25 +1159,25 @@ svinfinitive of embotar combined with se
 svform of embotar
 svform of embotar
 svform of embotar
-svfirst-person plural present subjunctive
+svform of embotar
 fvform of embouer
 fvform of embouer
 fvform of embouer
 fvform of emboucher
 fvform of emboucher
 fvform of emboucher
-fvsecond-person plural present indicative
+fvform of emboucher
 fvform of embouer
 fvform of embouer
 fvform of embouer
-fvfirst-person plural imperfect indicative
+fvform of embouer
 fvform of embouquer
 fvform of embouquer
 fvform of embouquer
 fvfeminine singular of embouqué
 fvto sail through a canal, strait or similar…
 fvmasculine plural of embouqué
-fvsecond-person plural present indicative
+fvform of embouquer
 fvform of embourber
 fvform of embourber
 fvform of embourber
@@ -1187,13 +1187,13 @@ fvpresent participle of embouter
 fvform of embouter
 fvform of embouter
 fvfeminine plural of embouti
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of embouter
+fvform of embouter
 svform of embovedar
 svform of embovedar
 svto vault
 svform of embovedar
-svthird-person plural present subjunctive
+svform of embovedar
 svform of embovedar
 svform of embozar
 svform of embozar
@@ -1202,7 +1202,7 @@ svform of embozalar
 svform of embozalar
 svto muzzle
 svform of embozalar
-svthird-person plural present subjunctive
+svform of embozalar
 svform of embozalar
 svform of embozar
 svform of embozar
@@ -1227,18 +1227,18 @@ svform of embragar
 svform of embragar
 svform of embragar
 svform of embragar
-svthird-person plural present subjunctive
+svform of embragar
 fvform of embrayer
 fvform of embrayer
 safeminine singular of embramado
 sain heat
 fvform of embrancher
-fvsecond-person plural imperfect indicative
+fvform of embraser
 svform of embravecer
 fvform of embrayer
 fvform of embrayer
 fvform of embrayer
-fvsecond-person plural imperfect indicative
+fvform of embrayer
 svform of embrazar
 svpast participle of embrazar
 svform of embrazar
@@ -1263,7 +1263,7 @@ svinfinitive of embrear combined with te
 svform of embrear
 svform of embrear
 svform of embrear
-svfirst-person plural present subjunctive
+svform of embrear
 svform of embretar
 svfeminine singular of embretado
 svpast participle of embretar
@@ -1285,7 +1285,7 @@ fvform of embrocher
 fvform of embrocher
 fvform of embrocher
 svform of embrollar
-svthird-person plural present subjunctive
+svform of embrollar
 svform of embromar
 svform of embromar
 svform of embromar
@@ -1307,8 +1307,8 @@ fvfeminine plural of embuché
 svform of embuchar
 fvform of embucher
 fvform of embucher
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of embucher
+fvform of embucher
 svform of embullar
 svfeminine singular of embullado
 svform of embullar
@@ -1320,20 +1320,20 @@ svto push
 fvform of embusquer
 fvform of embusquer
 fvform of embusquer
-fvsecond-person plural present indicative
+fvform of embusquer
 svform of embustir
 svform of embustear
 svform of embustear
 svto lie; to be a liar
 svform of embustear
-svthird-person plural present subjunctive
+svform of embustear
 svform of embustear
 svform of embustir
 svform of embustir
 svfeminine singular of embustido
 svform of embustir
 svform of embustir
-svfirst-person plural present subjunctive
+svform of embutir
 svform of embutir
 svform of embutir
 svform of embutir
@@ -1363,8 +1363,8 @@ svform of emendar
 svform of emendar
 svform of emendar
 svform of emendar
-svfirst-person plural present subjunctive
-dvfirst-person singular present
+svform of emendar
+dvform of emendieren
 dvpast participle of emendieren
 svinfinitive of emerger combined with la
 svinfinitive of emerger combined with le
@@ -1375,17 +1375,17 @@ svinfinitive of emerger combined with te
 svform of emerger
 svform of emerger
 svform of emerger
-fvfirst-person plural imperfect indicative
+fvform of émerger
 dndative plural of Emesener
 dngenitive singular of Emesener
 faEmesene
 fnfemale equivalent of Émésien
-fvfirst-person plural imperfect indicative
+fvform of émettre
 fvform of émettre
 fafeminine singular of émeutier
 fvpresent participle of émietter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of émietter
+fvform of émietter
 svform of emigrar
 fvform of émigrer
 svform of emigrar
@@ -1400,16 +1400,16 @@ svinfinitive of emigrar combined with te
 svform of emigrar
 svform of emigrar
 fvform of émigrer
-svfirst-person plural present subjunctive
+svform of emigrar
 fvform of émigrer
 fvform of émigrer
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of emigrieren
+fvform of émigrer
 fvform of émincer
 fvform of émincer
 fvform of émincer
 fvform of émincer
-fvfirst-person plural imperfect indicative
+fvform of émincer
 fafeminine plural of émirati¦saplural of emiratí
 fafeminine singular of émirien
 famasculine plural of émisseur
@@ -1422,13 +1422,13 @@ svform of emitir
 fvform of emmancher
 fvform of emmancher
 fvform of emmancher
-fvsecond-person plural present indicative
+fvform of emmancher
 fvform of emmêler
 fvform of emmêler
 fvform of emmêler
 fvform of emmêler
 fvform of emmêler
-fvfirst-person plural imperfect indicative
+fvform of emmêler
 fvform of emmener
 fvform of emmener
 fnplural of emmental
@@ -1438,7 +1438,7 @@ fvform of emmurer
 fvform of emmurer
 fvform of emmurer
 fvform of emmurer
-fvfirst-person plural imperfect indicative
+fvform of emmurer
 fvto muzzle
 fvform of émonder
 fvform of émonder
@@ -1447,12 +1447,12 @@ fvform of émonder
 fvform of émonder
 fvform of émonder
 fnplural of émondeur
-fvfirst-person plural imperfect indicative
+fvform of émonder
 fvform of émousser
 fvform of émousser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-fvfirst-person plural imperfect indicative
+fvform of émousser
+fvform of émousser
+fvform of émouvoir
 fvform of émouvoir
 fvform of émouvoir
 fvform of émouvoir
@@ -1472,8 +1472,8 @@ fvpresent participle of empaffer
 fvfeminine plural of empaffé
 fvform of empaffer
 fvform of empaffer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of empaffer
+fvform of empaffer
 fvform of empailler
 fvform of empailler
 fvform of empailler
@@ -1491,9 +1491,9 @@ fvform of empaler
 fvform of empaler
 fvform of empaler
 fnfemale equivalent of empaleur
-svthird-person plural present subjunctive
 svform of empalizar
-fvfirst-person plural imperfect indicative
+svform of empalizar
+fvform of empaler
 svform of empalizar
 svform of empalizar
 svform of empalizar
@@ -1513,10 +1513,10 @@ svform of empañetar
 svform of empañetar
 svTo plaster or smear (a surface)
 svform of empañetar
-svthird-person plural present subjunctive
+svform of empañetar
 svform of empañetar
 svalternative form of paniquear
-svthird-person plural present subjunctive
+svform of empanizar
 svform of empanizar
 svform of empanizar
 svform of empanizar
@@ -1527,7 +1527,7 @@ svform of empapar
 svform of empapar
 svform of empapelar
 svform of empapelar
-svthird-person plural present subjunctive
+svform of empapuzar
 svform of empapuzar
 svform of empapuciar
 svform of empapuciar
@@ -1541,9 +1541,9 @@ fvform of emparer
 fvform of emparer
 svform of emparchar
 svform of emparchar
-svthird-person plural present subjunctive
+svform of emparchar
 svform of emparedar
-svthird-person plural present subjunctive
+svform of emparedar
 svform of emparedar
 svform of emparejar
 svform of empastar
@@ -1551,8 +1551,8 @@ svform of empastar
 svform of empastar
 svform of empastar
 svform of empastar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of empastelar
+svform of empastelar
 svform of empastelar
 svform of empatar
 fvform of empâter
@@ -1566,7 +1566,7 @@ fvform of empâter
 fvform of empâter
 fvform of empâter
 dnplural of Empathie
-fvfirst-person plural imperfect indicative
+fvform of empâter
 svform of empatizar
 fvform of empaumer
 fvform of empaumer
@@ -1574,8 +1574,8 @@ fvpresent participle of empaumer
 fvfeminine plural of empaumé
 fvform of empaumer
 fvform of empaumer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of empaumer
+fvform of empaumer
 svform of empavar
 svform of empavar
 svfeminine plural of empavado
@@ -1598,17 +1598,17 @@ svinfinitive of empavar combined with te
 svform of empavar
 svform of empavar
 svform of empavar
-svfirst-person plural present subjunctive
+svform of empavar
 svform of empavesar
 svform of empavesar
 svto decorate (a boat)
 svform of empavesar
-svthird-person plural present subjunctive
+svform of empavesar
 svform of empavesar
 svform of empavonar
 svform of empavonar
 svalternative spelling of pavonar
-svthird-person plural present subjunctive
+svform of empavonar
 svform of empavonar
 svform of empecer
 svform of empecer
@@ -1619,9 +1619,9 @@ svform of empecer
 svform of empecer
 svform of empecinar
 svto smear with mud
-svthird-person plural present subjunctive
+svform of empecinar
 svinfinitive of empedar combined with se
-svfirst-person singular preterite indicative
+svform of empedernir
 svform of empedrar
 svform of empedrar
 svform of empedrar
@@ -1633,8 +1633,8 @@ fvpresent participle of empéguer
 fvfeminine plural of empégué
 fvform of empéguer
 fvform of empéguer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of empéguer
+fvform of empéguer
 svform of empelar
 svform of empelar
 svfeminine plural of empelado
@@ -1648,7 +1648,7 @@ svform of empelar
 svform of empelar
 svform of empelar
 svform of empelar
-svfirst-person plural present subjunctive
+svform of empelar
 svform of empellar
 svfeminine singular of empellado
 svpast participle of empellar
@@ -1677,7 +1677,7 @@ svform of empeñar
 snplural of empeñero
 fvfeminine plural of empenné
 fvform of empenner
-fvfirst-person plural present indicative
+fvform of empenner
 safeminine plural of empeñoso
 svsecond-person plural imperative of empeorar…
 svform of emperar
@@ -1699,17 +1699,17 @@ svform of emperchar
 svform of emperchar
 svto hang on a perch, to perch
 svform of emperchar
-svthird-person plural present subjunctive
 svform of emperchar
-svfirst-person plural present subjunctive
+svform of emperchar
+svform of emperar
 fvform of emperler
 fvform of emperler
 fvpresent participle of emperler
 fvfeminine plural of emperlé
 fvform of emperler
 fvform of emperler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of emperler
+fvform of emperler
 sabolted; bolt-on
 svonly used in se emperraba, third-person singular…
 svonly used in os emperráis, second-person plural…
@@ -1723,16 +1723,16 @@ fvform of empeser
 fvform of empeser
 fvform of empeser
 fvform of empeser
-fvfirst-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of empeser
+fvform of empester
 fvform of empétarder
 fvpast participle of empétarder
 fvform of empêtrer
 fvpresent participle of empêtrer
 fvform of empêtrer
 fvform of empêtrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of empêtrer
+fvform of empêtrer
 dvform of empfehlen
 dvform of empfehlen
 dvform of empfangen
@@ -1740,7 +1740,7 @@ dvform of empfehlen
 dvform of empfehlen
 svform of empedrar
 svform of empedrar
-svthird-person plural present subjunctive
+svform of empedrar
 svform of empedrar
 fvform of empiéger
 fvform of empiéger
@@ -1748,14 +1748,14 @@ fvform of empiéger
 fvfeminine plural of empiégé
 fvform of empiéger
 fvform of empiéger
-fvsecond-person plural imperfect indicative
+fvform of empiéger
 fvform of empierrer
 fvform of empierrer
 fvform of empierrer
 fvfeminine singular of empierré
 fvto metal (a road)
 fvform of empierrer
-fvsecond-person plural present indicative
+fvform of empierrer
 fvfeminine plural of empiété
 fvform of empiffrer
 fvform of empiffrer
@@ -1764,7 +1764,7 @@ fvform of empiler
 fvform of empiler
 fvform of empiler
 fvform of empiler
-fvfirst-person plural imperfect indicative
+fvform of empiler
 svonly used in se empiltran, third-person plural…
 svonly used in se ... empiltrar, syntactic variant…
 svonly used in te empiltras, second-person…
@@ -1801,7 +1801,7 @@ svform of emplatar
 fvform of emplâtrer
 fvform of emplâtrer
 fvform of emplâtrer
-fvsecond-person plural present indicative
+fvform of emplâtrer
 svform of emplazar
 svform of emplazar
 svform of emplear
@@ -1822,10 +1822,10 @@ svform of emplumar
 svform of emplumar
 svform of emplumar
 svform of empobrecer
-svfirst-person plural present subjunctive
+svform of empozar
 svform of empoderar
 svform of empoderar
-svthird-person singular present indicative
+svform of empodrecer
 svform of empodrecer
 fvform of empoigner
 fvform of empoigner
@@ -1838,20 +1838,20 @@ svform of empollar
 svform of empolvar
 svform of empolvar
 svform of empolvar
-dvfirst-person singular dependent present
-dvsecond-person plural dependent present
 dvform of emporheben
 dvform of emporheben
 dvform of emporheben
 dvform of emporheben
-dvsecond-person singular preterite
+dvform of emporheben
+dvform of emporheben
+dvform of empören
 fvform of empoter
 fvform of empoter
 fvform of empoter
 fvform of empoter
 fvform of empoter
 fvform of empoter
-fvfirst-person plural imperfect indicative
+fvform of empoter
 svform of empotrar
 svform of empotrar
 svform of empotrar
@@ -1891,7 +1891,7 @@ fvform of empresser
 fvform of empresser
 svform of emprestar
 svform of emprestar
-svthird-person plural present subjunctive
+svform of emprestar
 svform of emprestar
 snrehearsal
 svform of emprimir
@@ -1901,8 +1901,8 @@ fvpresent participle of emproser
 fvfeminine plural of emprosé
 fvform of emproser
 fvform of emproser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of emproser
+fvform of emproser
 fvform of emprunter
 fvform of emprunter
 svform of empujar
@@ -1921,7 +1921,7 @@ svinfinitive of empuñar combined with se
 svinfinitive of empuñar combined with te
 svform of empuñar
 svform of empuñar
-svfirst-person plural present subjunctive
+svform of empuñar
 svonly used in se emputaban, third-person plural…
 svonly used in te emputabas, second-person…
 svfeminine plural of emputado
@@ -1941,16 +1941,16 @@ svform of emputecer
 svform of emputecer
 svform of emputecer
 svonly used in nos ... emputemos, syntactic…
-svfirst/third-person singular present subjunctive
+svform of emputecer
 svform of emputecer
 fnempyreuma
 daform of emsig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of emsig
+daform of emsig
 daform of emsig
 daform of emsig
 dasuperlative degree of emsig
-dastrong/mixed nominative masculine singular…
+daform of emsig
 daform of emsig
 svform of emular
 snfemale equivalent of emulador
@@ -1983,11 +1983,11 @@ svform of emulger
 svform of emulger
 dvform of emulieren
 dvform of emulieren
-dvfirst/third-person singular preterite
-svfirst-person plural present subjunctive
+dvform of emulieren
+svform of emulger
 fvform of émulsifier
 fnplural of émulsine
-svthird-person singular present indicative
+svform of emulsionar
 svform of emulsionar
 svform of emulsionar
 svform of emunger

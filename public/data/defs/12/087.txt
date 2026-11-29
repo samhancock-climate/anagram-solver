@@ -101,7 +101,7 @@ svform of estudiar
 svform of esvarar
 fvform of établer
 fvform of établer
-dvsecond-person singular preterite
+dvform of etablieren
 fvform of étager
 fvform of étalonner
 fvform of étalonner
@@ -118,7 +118,7 @@ fvform of étanchéifier
 fvform of étanchéifier
 fvform of étanchéifier
 fvform of étanchéifier
-fvsecond-person plural present indicative
+fvform of étanchéifier
 fnplural of étanchement
 fvform of étancher
 fvform of étançonner
@@ -127,17 +127,17 @@ fvform of étançonner
 fvform of étançonner
 fvform of étançonner
 fvform of étançonner
-fvfirst-person plural imperfect indicative
+fvform of étançonner
 snplural of etanolamina
 fnnight watchman state
 fvform of étatiser
 fvform of étatiser
 fnplural of étatisation
 fvform of étatiser
-dastrong/mixed nominative/accusative feminine…
+daform of etatistisch
 daform of etatmäßig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of etatmäßig
+daform of etatmäßig
 daform of etatmäßig
 fnplural of État-nation
 fvform of éteindre
@@ -162,7 +162,7 @@ fvform of éterniser
 fvform of éterniser
 fvform of éterniser
 dvto immortalize, eternalize
-dvfirst/third-person singular preterite
+dvform of eternisieren
 svform of eternizar
 svform of eternizar
 svform of eternizar
@@ -193,7 +193,7 @@ daethnologic, ethnological
 dnform of Ethnostaat
 dngenitive singular of Ethnostaat
 fnplural of éthographie
-dastrong/mixed nominative/accusative feminine…
+daform of ethologisch
 faplural of éthylénique
 dngenitive singular of Ethylenoxid
 dnplural of Ethylgruppe
@@ -201,7 +201,7 @@ fnplural of éthylomètre
 dvform of etikettieren
 snplural of etilbenceno
 snethylmercury
-svthird-person plural present subjunctive
+svform of etimologizar
 svform of etimologizar
 samasculine plural of etimológico
 svform of etimologizar
@@ -214,7 +214,7 @@ fvform of étinceler
 fvform of étinceler
 fvform of étinceler
 fvform of étioler
-dvsecond-person singular preterite
+dvform of etiolieren
 svform of etiquetar
 saplural of etiquetable
 fvform of étiqueter
@@ -241,7 +241,7 @@ fvform of étouffer
 fvform of étouper
 fvform of étouper
 fvform of étourdir
-fvsecond-person plural imperfect indicative
+fvform of étourdir
 svform of etoxilar
 svgerund of etoxilar combined with la
 svgerund of etoxilar combined with le
@@ -258,7 +258,7 @@ svform of etoxilar
 fvform of étrangler
 fvform of étrangler
 fvform of étrécir
-fvfirst-person plural imperfect indicative
+fvform of étrécir
 fvform of étreindre
 fvform of étreindre
 fvform of étrenner
@@ -281,8 +281,8 @@ fvform of étronçonner
 fvfeminine plural of étronçonné
 fvform of étronçonner
 fvform of étronçonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of étronçonner
+fvform of étronçonner
 fnEtruscology
 fnEtruscologist
 daform of etruskisch
@@ -294,7 +294,7 @@ saplural of etxarriarra
 fnetymography
 fvfeminine singular of étymologisé
 fvto etymologize
-fvsecond-person plural present indicative
+fvform of étymologiser
 fnetymologist (person who specializes in etymology)
 snplural of eucaliptal
 samasculine plural of eucariótico
@@ -320,7 +320,7 @@ dnform of EU-Kommissar
 dnsynonym of Europäische Kommission
 dnform of Eupenerin
 daform of euphonisch
-dastrong genitive masculine/neuter singular
+daform of euphonisch
 dacomparative degree of euphonisch
 daform of euphonisch
 faplural of euphorbique
@@ -334,21 +334,21 @@ safeminine plural of eurocrático
 samasculine plural of eurocrático
 fnplural of eurodéputée
 sneuro starter kit
-dvfirst-person singular present
+dvform of europäisieren
 dvpast participle of europäisieren
-dastrong/mixed nominative/accusative feminine…
+daform of europamüde
 dngenitive singular of Europapokal
 daform of europaweit
-dastrong/mixed nominative masculine singular
+daform of europaweit
 fvform of européaniser
 fvform of européaniser
 fvform of européaniser
 fvfeminine singular of européanisé
 fvto Europeanize
-fvsecond-person plural present indicative
+fvform of européaniser
 fnEuropeanism
 fnplural of européanité
-svfirst-person plural present subjunctive
+svform of europeizar
 svform of europeizar
 svform of europeizar
 svfeminine plural of europeizado
@@ -374,7 +374,7 @@ svform of europeizar
 svform of europeizar
 svform of europeizar
 dngenitive singular of Euroschein
-svfirst/third-person singular present subjunctive
+svform of euscaldunizar
 svform of euscaldunizar
 svform of euscaldunizar
 svform of euskaldunizar
@@ -397,10 +397,10 @@ svform of eutanasiar
 svform of eutanasiar
 svform of eutanasiar
 svform of eutanasiar
-svfirst-person plural present subjunctive
+svform of eutanasiar
 daform of eutektisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of eutektisch
+daform of eutektisch
 daform of eutektisch
 fvform of euthanasier
 fvform of euthanasier
@@ -411,12 +411,12 @@ svgerund of evacuar combined with les
 svgerund of evacuar combined with nos
 fvform of évacuer
 svgerund of evadir combined with les
-dvsecond-person singular preterite
+dvform of evakuieren
 svgerund of evaluar combined with les
 svgerund of evaluar combined with nos
 svform of evaluar
 fvform of évaluer
-dvsecond-person singular preterite
+dvform of evaluieren
 svfirst-person plural imperative of evanescer…
 svthird-person plural imperative of evanescer…
 svthird-person plural imperative of evanescer…
@@ -450,8 +450,8 @@ fvfeminine plural of évangélisé
 fvform of évangéliser
 fvform of évangéliser
 dvform of evangelisieren
-fvsecond-person plural imperfect indicative
-dvfirst-person singular present
+fvform of évangéliser
+dvform of evangelisiren
 dvpast participle of evangelisiren
 fnplural of évangélisme
 snplural of evangelismo
@@ -491,7 +491,7 @@ fvform of éventiller
 fvform of éventiller
 fvform of éventiller
 fvform of éventiller
-fvfirst-person plural imperfect indicative
+fvform of éventiller
 fvform of éventrer
 fvform of éventrer
 fvform of éventrer
@@ -514,7 +514,7 @@ svinfinitive of evidenciar combined with te
 svform of evidenciar
 svform of evidenciar
 svform of evidenciar
-svfirst-person plural present subjunctive
+svform of evidenciar
 fvform of évincer
 svform of eviscerar
 fvform of éviscérer
@@ -574,7 +574,7 @@ svgerund of exaltar combined with los
 svform of exaltar
 fvform of exalter
 fvform of exalter
-dastrong/mixed nominative/accusative feminine…
+daform of exaltiert
 svgerund of examinar combined with os
 svform of examinar
 fvform of examiner
@@ -630,7 +630,7 @@ svinfinitive of excarcelar combined with se
 svform of excarcelar
 svform of excarcelar
 svform of excarcelar
-svfirst-person plural present subjunctive
+svform of excarcelar
 svgerund of excavar combined with las
 svgerund of excavar combined with les
 svgerund of excavar combined with los
@@ -722,8 +722,8 @@ fvform of excommunier
 fvform of excommunier
 fvfeminine plural of excommunié
 fvform of excommunier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of excommunier
+fvform of excommunier
 snformer competitor
 snformer member
 snformer composer
@@ -794,7 +794,7 @@ fvform of excursionner
 fvfeminine singular of excursionné
 fvto trip (take a trip)
 fvform of excursionner
-fvsecond-person plural present indicative
+fvform of excursionner
 fnexcusability
 snplural of excusación
 svgerund of excusar combined with las
@@ -839,8 +839,8 @@ fvform of exécuter
 svform of executar
 fvform of exécuter
 daform of exegetisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of exegetisch
+daform of exegetisch
 daform of exegetisch
 snplural of exejecutiva
 snplural of exejecutivo
@@ -989,7 +989,7 @@ svform of existimar
 saputative
 samasculine plural of exitosísimo
 daform of exklusiv
-dastrong/mixed nominative masculine singular…
+daform of exklusiv
 daform of exklusiv
 snplural of exlendakari
 snplural of exluchadora
@@ -1042,17 +1042,17 @@ svgerund of exornar combined with les
 svgerund of exornar combined with los
 svgerund of exornar combined with nos
 svform of exornar
-dvsecond-person singular preterite
+dvform of exorzieren
 dngenitive singular of Exoskelett
-dastrong/mixed nominative masculine singular…
 daform of exotisch
-dastrong/mixed nominative masculine singular…
+daform of exotisch
+daform of exotisch
 daform of exotisch
 daexocentric
 svform of expandir
 svform of expandir
 dvform of expandieren
-dvsecond-person plural preterite
+dvform of expandieren
 svform of expandir
 snformer gangster
 svform of expandir
@@ -1106,17 +1106,17 @@ svform of expectorar
 svform of expectorar
 fvform of expectorer
 svform of expectorar
-svfirst-person plural present subjunctive
+svform of expectorar
 fvform of expectorer
 fvform of expectorer
 fvform of expectorer
-fvfirst-person plural imperfect indicative
+fvform of expectorer
 fvform of expédier
 fvform of expédier
 svform of expedicionar
 svform of expedicionar
 svform of expedicionar
-svthird-person plural present subjunctive
+svform of expedicionar
 svform of expedientar
 svform of expedientado
 svform of expedientar
@@ -1152,7 +1152,7 @@ svform of expender
 svform of expender
 svform of experienciar
 svform of experienciar
-svthird-person plural present subjunctive
+svform of experienciar
 svform of experienciar
 fvform of expérimenter
 fvform of expertiser
@@ -1163,7 +1163,7 @@ fvform of expertiser
 fvform of expertiser
 safeminine plural of expertísimo
 samasculine plural of expertísimo
-fvfirst-person plural imperfect indicative
+fvform of expertiser
 svgerund of expedir combined with la
 svgerund of expedir combined with le
 svgerund of expedir combined with lo
@@ -1233,20 +1233,20 @@ svform of explicitar
 svform of explicitar
 fvform of expliciter
 svform of explicitar
-svfirst-person plural present subjunctive
+svform of explicitar
 fvform of expliciter
 fvform of expliciter
 fvform of expliciter
-fvfirst-person plural imperfect indicative
+fvform of expliciter
 fvform of expliquer
 svthird-person plural imperative of explicar…
 svthird-person plural imperative of explicar…
 dvform of explizieren
 dvform of explizieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of explizieren
+dvform of explizieren
 dvform of explodieren
-dvsecond-person plural preterite
+dvform of explodieren
 fafeminine plural of exploitant
 fvform of exploiter
 dvto exploit
@@ -1265,11 +1265,11 @@ svform of explosionar
 svform of explosionar
 svform of explosionar
 daform of explosiv
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of explosiv
+daform of explosiv
 fnplural of explosivité
 daform of explosiv
-dastrong/mixed nominative masculine singular…
+daform of explosiv
 daform of explosiv
 svgerund of explotar combined with os
 svform of explotar
@@ -1313,15 +1313,15 @@ dndative plural of Exportgut
 dngenitive singular of Exporthafen
 dvform of exportieren
 dvform of exportieren
-dvsecond-person plural preterite
+dvform of exportieren
 fvform of exposer
 snformer preacher
 svgerund of expresar combined with os
 svform of expresar
 svfirst-person plural imperative of expresar…
 faplural of expressible
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of expressiv
+daform of expressiv
 fvform of exprimer
 fvform of exprimer
 svform of exprimir
@@ -1343,7 +1343,7 @@ fvform of exproprier
 fvform of exproprier
 fvform of exproprier
 fvform of exproprier
-fvfirst-person plural imperfect indicative
+fvform of exproprier
 snplural of exprovincia
 svform of expugnar
 svgerund of expugnar combined with la
@@ -1382,8 +1382,8 @@ fvform of expurger
 svform of exponer
 svform of exponer
 daform of exquisit
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of exquisit
+daform of exquisit
 snformer tax collector
 snplural of exreceptor
 snplural of exreportero
@@ -1418,7 +1418,7 @@ dnform of Extemporale
 dngenitive singular of Extemporale
 fafeminine singular of extemporané
 famasculine plural of extemporané
-dvfirst-person singular present
+dvform of extemporieren
 svform of extender
 svform of extender
 svform of extender
@@ -1453,11 +1453,11 @@ svform of exterminar
 svform of exterminar
 fvform of exterminer
 svform of externar
-svthird-person plural present subjunctive
+svform of externalizar
 fvform of externaliser
 fvform of externaliser
 fvform of externaliser
-fvsecond-person plural present indicative
+fvform of externaliser
 snexternalism
 dnexternality
 svform of externalizar
@@ -1529,15 +1529,15 @@ fvform of extradosser
 fvfeminine plural of extradossé
 fvform of extradosser
 fvform of extradosser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of extradosser
+fvform of extradosser
 svform of extraer
 svinfinitive of extraer combined with indirect…
 saform of extraeuropeo
 saextra-European
 dvform of extrahieren
 dvform of extrahieren
-dvsecond-person plural preterite
+dvform of extrahieren
 fvform of extraire
 svform of extraer
 svform of extraer
@@ -1565,12 +1565,12 @@ svform of extrapolar
 svform of extrapolar
 fvform of extrapoler
 svform of extrapolar
-svfirst-person plural present subjunctive
+svform of extrapolar
 fvform of extrapoler
 fvform of extrapoler
-fvfirst-person plural imperfect indicative
+fvform of extrapoler
 daform of extrasolar
-dastrong/mixed nominative masculine singular
+daform of extrasolar
 safeminine plural of extraurbano
 samasculine plural of extraurbano
 fvform of extravaguer
@@ -1578,8 +1578,8 @@ fvform of extravaguer
 fvfeminine plural of extravagué
 fvform of extravaguer
 fvform of extravaguer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of extravaguer
+fvform of extravaguer
 svonly used in se extravasaban, third-person…
 svonly used in te extravasabas, second-person…
 svfeminine plural of extravasado
@@ -1602,7 +1602,7 @@ svform of extravasarse
 fvform of extravaser
 fvform of extravaser
 fvform of extravaser
-fvfirst-person plural imperfect indicative
+fvform of extravaser
 svform of extraviar
 svform of extraviar
 svform of extraviar
@@ -1627,7 +1627,7 @@ svform of extremar
 svform of extremar
 svform of extremar
 svform of extremar
-dnnominative/genitive/accusative plural
+dnform of Extremsport
 dndative plural of Extremwert
 dngenitive singular of Extremwert
 fafeminine plural of extroverti
@@ -1639,8 +1639,8 @@ svform of extrudir
 dvform of extrudieren
 dngenitive singular of Extrudieren
 dvform of extrudieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of extrudieren
+dvform of extrudieren
 svform of extrudir
 svform of extrudir
 svform of extrudir
@@ -1689,13 +1689,13 @@ fvform of exulter
 fvform of exulter
 snformer police officer
 snplural of exvocalista
-dastrong/mixed nominative/accusative feminine…
-daform of exzessiv
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of exzellent
 daform of exzessiv
 daform of exzessiv
-dastrong/mixed nominative masculine singular…
+daform of exzessiv
+daform of exzessiv
+daform of exzessiv
+daform of exzessiv
 daform of exzessiv
 svform of eyacular
 svgerund of eyacular combined with la
@@ -1721,7 +1721,7 @@ svgerund of eyectar combined with los
 svgerund of eyectar combined with nos
 svform of eyectar
 saplural of ezcarayense
-dastrong/mixed nominative/accusative feminine…
+daform of fabelhaft
 fnsynonym of micocoulier de Provence (“European…
 svgerund of fabricar combined with le
 svgerund of fabricar combined with me
@@ -1731,7 +1731,7 @@ svform of fabricar
 fnfemale equivalent of fabricateur
 fvform of fabriquer
 fvform of fabriquer
-dvsecond-person plural preterite
+dvform of fabrizieren
 svgerund of fabular combined with las
 svgerund of fabular combined with les
 svgerund of fabular combined with los
@@ -1741,13 +1741,13 @@ fvform of fabuler
 fafeminine plural of fabulateur
 fvform of fabuler
 dnfemale equivalent of Fabulierer
-dvsecond-person singular preterite
+dvform of fabulieren
 safeminine plural of facebookero
 fvform of facetter
 fvform of facetter
 fvform of facetter
 dngenitive singular of Fachbegriff
-dastrong/mixed nominative/accusative feminine…
+daform of fächerartig
 dafan-shaped
 dnplural of Fächerpalme
 dnfemale equivalent of Fachexperte: female…
@@ -1769,7 +1769,7 @@ safactographical
 fvform of factorialiser
 fvpast participle of factorialiser
 fnfactoriality
-svfirst-person plural present subjunctive
+svform of factorizar
 fafeminine plural of factoriel
 fvform of factoriser
 fvform of factoriser
@@ -1777,7 +1777,7 @@ fvform of factoriser
 fvform of factoriser
 fvform of factoriser
 fvform of factoriser
-fvfirst-person plural imperfect indicative
+fvform of factoriser
 svform of factorizar
 svform of factorizar
 svfeminine plural of factorizado
@@ -1827,8 +1827,8 @@ svform of facultar
 dngenitive singular of Fadenkreuz
 dacompletely naked (without a stitch of clothing)
 daform of fadennackt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of fadennackt
+daform of fadennackt
 daform of fadennackt
 dndative plural of Fadenwurm
 snplural of faenamiento
@@ -1846,16 +1846,16 @@ fvform of fagoter
 fvform of fagoter
 snabsorption
 daform of fahlblau
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of fahlblau
+daform of fahlblau
 daform of fahlblau
 daform of fahlblau
 dasuperlative degree of fahlblau
-dastrong/mixed nominative masculine singular…
+daform of fahlblau
 daform of fahlblau
 daform of fahrbereit
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of fahrbereit
+daform of fahrbereit
 daform of fahrbereit
 dndative plural of Fährdienst
 dngenitive singular of Fährdienst
@@ -1867,19 +1867,19 @@ dngenitive singular of Fahrschein
 dngenitive singular of Fahrzeugbau
 fvform of faiblir
 fvform of faillir
-fvfirst-person plural imperfect indicative
+fvform of faillir
 fvform of fainéanter
 fvform of fainéanter
 fvform of fainéanter
 fvform of fainéanter
 fvform of fainéanter
 fvform of fainéanter
-fvfirst-person plural imperfect indicative
+fvform of fainéanter
 fnplural of fainéantise
 fnplural of faisabilité
-dnnominative/genitive/dative/accusative plural
+dnform of Faktencheck
 daform of fakultativ
-dastrong genitive masculine/neuter singular
+daform of fakultativ
 daform of fakultativ
 svgerund of falagar combined with las
 svgerund of falagar combined with les
@@ -1911,7 +1911,7 @@ svform of fallecer
 svform of fallecer
 dngenitive singular of Fallschirm
 dngenitive singular of Fallstrick
-dastrong/mixed nominative/accusative feminine…
+daform of fallsüchtig
 safeminine plural of falocrático
 samasculine plural of falocrático
 snplural of faloplastia
@@ -1937,25 +1937,25 @@ svform of falsificar
 dvpast participle of falsifizieren
 dndative plural of Faltblatt
 daform of faltenfrei
-dastrong/mixed nominative masculine singular
+daform of faltenfrei
 daform of faltenfrei
 dnform of Falterfisch
 dngenitive singular of Falterfisch
 fafamilialist
 daform of familiär
-dastrong/mixed nominative masculine singular…
+daform of familiär
 daform of familiär
 fvform of familiariser
 fvform of familiariser
 fvform of familiariser
 svform of familiarizar
 daform of familiär
-dastrong/mixed nominative masculine singular…
+daform of familiär
 daform of familiär
 sngenogram
 fvform of fanatiser
 fvform of fanatiser
-dastrong/mixed nominative/accusative feminine…
+daform of fanatisch
 fvform of fanatiser
 fvform of fanatiser
 fvform of fanatiser
@@ -1964,7 +1964,7 @@ fvform of fanatiser
 fvform of fanatiser
 dvform of fanatisieren
 dvform of fanatisieren
-dvfirst/third-person singular preterite
+dvform of fanatisieren
 svform of fanatizar
 snthe turning into a fanatic
 svform of fanatizar
@@ -1994,7 +1994,7 @@ svform of fanfarrear
 svform of fanfarrear
 svform of fanfarrear
 svform of fanfarrear
-svfirst-person plural present subjunctive
+svform of fanfarrear
 svform of fanfarronear
 fvform of fanfrelucher
 fvform of fanfrelucher

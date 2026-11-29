@@ -9,7 +9,7 @@ fvform of réserver
 fvform of résonner
 fvform of résorber
 fvform of retenir
-fvfirst/second-person singular present indicative
+fvform of retransmettre
 fvform of révolter
 fvform of révoquer
 fnplural of ringardise
@@ -40,7 +40,7 @@ fvpresent participle of solidifier
 fvform of sommeiller
 fvform of souffler
 fvform of souscrire
-fvsecond-person plural present indicative
+fvform of sous-estimer
 fvform of soustraire
 fvform of soustraire
 fafeminine plural of soustrait
@@ -63,12 +63,12 @@ fnplural of suintement
 fvform of supplanter
 fvpresent participle of supplanter
 fvform of supplanter
-fvfirst-person plural imperfect indicative
+fvform of supporter
 fnovercapacity
-fvsecond-person plural present indicative
+fvform of surchauffer
 fvfeminine plural of surclassé
 fvform of surestimer
-fvfirst-person plural present indicative
+fvform of surestimer
 fnfreezer
 fvform of survivre
 faplural of synoptique
@@ -95,26 +95,26 @@ fvform of traverser
 fnplural of traversier
 fvform of trébucher
 fvform of trémousser
-fvsecond-person plural present indicative
+fvform of tressaillir
 fvform of tricoter
-fvsecond-person plural present indicative
+fvform of trifouiller
 fvform of tringler
-fvfirst-person plural imperfect indicative
+fvform of triompher
 fvform of tripoter
 fvform of trucider
 fnplural of tubérosité
 fvpresent participle of tyranniser
 frusually, commonly
 fvform of vaciller
-fvsecond-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of vadrouiller
+fvform of vagabonder
 fvform of vaincre
 fvform of vaincre
 fnvideodisc / videodisk
 fvform of vieillir
 fnplural of virtualité
 fvform of visionner
-fvfirst-person plural present indicative
+fvform of visualiser
 fvform of zigouiller
 svsecond-person plural imperative of abandonar…
 svthird-person plural imperative of abandonar…
@@ -182,7 +182,7 @@ svform of ahondar
 svgerund of ahorrar combined with me
 svform of ahorrar
 svform of ahuyentar
-svfirst-person plural present subjunctive
+svform of ahuyentar
 svform of ajustar
 svform of alborotar
 svform of alborotar
@@ -245,7 +245,7 @@ saharmonizing
 svsecond-person singular imperative of arrastrar…
 sasuperlative degree of arrecho
 svfeminine singular of arremangado
-svfirst-person plural present subjunctive
+svform of arremeter
 svform of arremeter
 svform of arremeter
 svinfinitive of arrendar combined with los
@@ -276,7 +276,7 @@ svinfinitive of avasallar combined with me
 svform of aventajar
 svinfinitive of aventajar combined with lo
 svinfinitive of aventajar combined with me
-svfirst-person plural present subjunctive
+svform of aventurar
 samasculine plural of ayurvédico
 snazathioprine
 svgerund of azotar combined with los
@@ -290,7 +290,7 @@ svform of besuquear
 svinfinitive of besuquear combined with la
 svform of besuquear
 svform of besuquear
-svfirst-person plural present subjunctive
+svform of besuquear
 snbillionth
 safeminine plural of bituminoso
 svinfinitive of blanquear combined with te
@@ -363,11 +363,11 @@ svinfinitive of colocar combined with indirect…
 svform of colocar
 svinfinitive of colonizar combined with la
 svform of comerciar
-svfirst-person plural present subjunctive
+svform of comerciar
 svform of comparecer
 snplural of compasión
 svto get along with
-svfirst-person plural present subjunctive
+svform of componer
 sacompositional
 saplural of computable
 sacommunicable
@@ -396,12 +396,12 @@ svform of conmocionar
 svform of conmover
 svform of conocer
 svgerund of consignar
-svthird-person plural present subjunctive
+svform of constituir
 svform of construir
 svform of consultar
 svfeminine plural of consultado
 samasculine plural of consultivo
-svfirst/third-person singular present subjunctive
+svform of contabilizar
 fvform of contaminer¦svform of contaminar
 svinfinitive of contener combined with les
 svthird-person plural imperative of contener…
@@ -419,7 +419,7 @@ svform of converger
 svinfinitive of conversar combined with le
 svinfinitive of coordinar combined with me
 svgerund of copiar combined with nos
-svfirst-person plural present subjunctive
+svform of coquetear
 snplural of coreógrafa
 saplural of corregible
 svform of corroborar
@@ -427,12 +427,12 @@ svinfinitive of corromper combined with le
 svgerund of cosificar
 sncosmography
 svgerund of creer combined with las
-svthird-person singular present indicative
+svform of criminalizar
 snfemale equivalent of criptógrafo
 svform of criticar
 snplural of cuatrimoto
 svform of cuestionar
-svthird-person singular present indicative
+svform of cumplimentar
 sncupronickel (alloy of copper and nickel)
 svform of curiosear
 samasculine plural of darwiniano
@@ -441,7 +441,7 @@ svgerund of deber combined with les
 svinfinitive of decantar combined with nos
 svform of decapitar
 safeminine singular of declarativo
-svthird-person singular present indicative
+svform of deconstruir
 svgerund of decorar combined with la
 snplural of deferencia
 svform of degenerar
@@ -453,20 +453,20 @@ svinfinitive of denigrar combined with los
 svform of depender
 svgerund of depilar combined with te
 svinfinitive of depositar combined with le
-svfirst-person plural present subjunctive
+svform of depositar
 saderogatory, abrogative
 svform of derramar
-svthird-person plural present subjunctive
+svform of desabrochar
 svto desalinate
 svinfinitive of desalojar combined with le
 svsecond-person singular imperative of desamarrar…
 svinfinitive of desarmar combined with les
-svfirst/third-person singular present subjunctive
+svform of desarraigar
 svform of desatender
 svgerund of desaturar
 svinfinitive of desayunar combined with se
 svinfinitive of desayunar combined with te
-svthird-person singular present indicative
+svform of desbalancear
 svto scalp (something)
 snplural of descalabro
 svform of descalzar
@@ -477,18 +477,18 @@ svto break in, break into, break through (a locked…
 sadecipherable, legible
 svform of descompensar
 svform of descongelar
-svthird-person plural present subjunctive
+svform of desconocer
 svform of descorazonar
 svfeminine singular of descorchado
 svform of descorchar
 svfeminine plural of descorrido
 svgerund of descoser
 samasculine plural of descremado
-svfirst-person plural present subjunctive
+svform of describir
 svinfinitive of desdoblar combined with me
 svform of desempatar
 svform of desenamorar
-svthird-person plural present subjunctive
+svform of desenrollar
 svform of desenrollar
 svform of desenroscar
 svform of desentonar
@@ -512,14 +512,14 @@ svform of desistir
 svform of deslizar
 svpast participle of desmadejar
 svform of desmembrar
-svthird-person plural present subjunctive
+svform of desmembrar
 svform of desmontar
 svform of desmontar
 svinfinitive of desmontar combined with me
 svfeminine singular of desmotivado
 svpast participle of desobligar
 svto clear, deobstruct, or unblock
-svfirst-person plural present subjunctive
+svform of desocupar
 svsecond-person singular imperative of despedazar…
 svform of despellejar
 svform of despedir
@@ -549,7 +549,7 @@ samasculine plural of dialéctico
 svform of dictaminar
 svform of dictaminar
 safeminine singular of dieléctrico
-svthird-person plural present subjunctive
+svform of diferenciar
 svinfinitive of difundir combined with los
 svform of digitalizar
 svmasculine plural of dilapidado
@@ -610,7 +610,7 @@ svform of encapotar
 svgerund of encarar combined with me
 svform of encarnizar
 svform of encoger
-svfirst-person plural present subjunctive
+svform of enderezar
 svmasculine plural of enderezado
 svform of enderezar
 svgerund of enemistar
@@ -647,7 +647,7 @@ svform of ensuciar
 svform of entorpecer
 svform of entorpecer
 safeminine singular of entorpecido
-svthird-person plural present subjunctive
+svform of entorpecer
 svsecond-person plural imperative of entretener…
 svform of enturbiar
 svinfinitive of envejecer combined with la
@@ -675,8 +675,8 @@ snplural of esperpento
 snsplendidness, magnificence
 svform of esquilmar
 snstanozolol
-svfirst-person plural present subjunctive
-svfirst-person plural present subjunctive
+svform of estimular
+svform of estipular
 svgerund of estirar combined with la
 svinfinitive of estrechar combined with os
 snspur, ridge, buttress (protruding part of…
@@ -710,7 +710,7 @@ saphilharmonic
 snfemale equivalent of filibustero
 svgerund of filtrar combined with le
 svform of filtrar
-svfirst-person plural present subjunctive
+svform of financiar
 svgerund of fingir combined with se
 svfeminine singular of finiquitado
 svform of flexionar
@@ -755,7 +755,7 @@ safeminine singular of hipersónico
 safeminine plural of hipertenso
 svform of hipotecar
 snplural of histiocito
-svthird-person plural present subjunctive
+svform of holgazanear
 safeminine singular of honradísimo
 svgerund of honrar combined with nos
 svform of honrar
@@ -771,10 +771,10 @@ svgerund of idiotizar
 svinfinitive of idolatrar combined with me
 svinfinitive of idolatrar combined with te
 svinfinitive of iluminar combined with les
-svfirst-person plural present subjunctive
+svform of ilusionar
 svinfinitive of ilustrar combined with los
 snplural of impedancia
-svfirst-person plural present subjunctive
+svform of implantar
 svform of importar
 svinfinitive of importar combined with las
 svfeminine singular of importunado
@@ -790,10 +790,10 @@ svform of incomodar
 svinfinitive of incomodar combined with os
 svform of inculpar
 faunexpected; not hoped for
-svthird-person singular present indicative
+svform of infantilizar
 sninfiltrator
 sainfiltrating
-svfirst-person plural present subjunctive
+svform of infiltrar
 safeminine plural of infractor
 sainfrasonic
 svfeminine singular of infusionado
@@ -834,7 +834,7 @@ snfemale equivalent of kinesiólogo
 snplural of ladrillazo
 snplural of laminador
 samasculine plural of langostero
-svfirst/third-person singular present subjunctive
+svform of languidecer
 svgerund of largar combined with nos
 samasculine plural of lechuguino
 safeminine plural of leguminoso
@@ -856,7 +856,7 @@ svform of maniobrar
 snrigger
 snlayout
 svform of maquillar
-svfirst-person plural present subjunctive
+svform of maquillar
 samarathon
 snplural of marchador
 svgerund of marinar combined with se
@@ -952,7 +952,7 @@ svform of perseverar
 svinfinitive of persignar combined with se
 svform of persistir
 svform of perturbar
-svfirst-person plural present subjunctive
+svform of perturbar
 svform of pervertir
 svform of photoshopear
 svgerund of pedir combined with las
@@ -1013,12 +1013,12 @@ svgerund of propulsar
 svinfinitive of propulsar combined with lo
 svinfinitive of propulsar combined with se
 svform of prorrogar
-svfirst-person plural present subjunctive
+svform of prosperar
 safeminine plural of prostético
 svform of prostituir
 svform of prostituir
 saprotozoan, protozoic
-svfirst-person plural present subjunctive
+svform of proyectar
 safeminine singular of psicomotor
 snplural of psicopatía
 svform of publicitar
@@ -1039,7 +1039,7 @@ svinfinitive of ratificar combined with la
 svform of reabastecer
 svform of reacomodar
 svinfinitive of reactivar combined with te
-svfirst-person plural present subjunctive
+svform of reactivar
 svgerund of readaptar
 svform of readmitir
 svfeminine plural of reagrupado
@@ -1057,7 +1057,7 @@ svmasculine plural of recolocado
 svinfinitive of recolocar combined with se
 svform of recomenzar
 svform of recompensar
-svthird-person plural present subjunctive
+svform of recomponer
 svpast participle of reconducir
 sncompiler, collator
 svform of recorrer
@@ -1079,14 +1079,14 @@ svsecond-person singular imperative of registrar…
 saplural of registral
 svform of regocijar
 snrerecording
-svthird-person plural present subjunctive
+svform of rehabilitar
 svform of rehusar
 svform of reiniciar
 svform of reinstalar
 svpast participle of reinvertir
 svform of relacionar
 snflash of lightning
-svfirst-person plural present subjunctive
+svform of remarcar
 snremediation
 svform of remodelar
 saremunerating, compensating
@@ -1167,19 +1167,19 @@ samasculine plural of sempiterno
 svform of señalar
 svinfinitive of señalizar combined with lo
 safeminine plural of senegalés
-svthird-person singular present indicative
+svform of sensibilizar
 svform of sentenciar
 svform of sermonear
 svform of serpentear
 safeminine plural of sicodélico
-svfirst-person plural present subjunctive
+svform of silenciar
 snforester
 snsyndactyly
 safeminine plural of sintáctico
 svform of sobreactuar
 svform of sobreexcitar
 svform of sobreexcitar
-svthird-person plural present subjunctive
+svform of sobreponer
 svfeminine singular of sobrepuesto
 snkeelson
 svform of sobresalir
@@ -1233,13 +1233,13 @@ svform of torturar
 saadding-up, totalling
 snplural of toxicólogo
 srobstinately
-svfirst-person plural present subjunctive
+svform of traducir
 safeminine singular of tragicómico
 svform of transcribir
-svthird-person plural present subjunctive
+svform of transgredir
 saTransylvanian
 svfeminine singular of transladado
-fvform of transplanter¦svthird-person singular present indicative
+fvform of transplanter¦svform of transplantar
 svpast participle of transponer
 svpast participle of trascurrir
 svform of trasferir
@@ -1381,7 +1381,7 @@ snplural of alfiletero
 svinfinitive of alfombrar combined with lo
 svgerund of aliviar combined with me
 svform of aliviar
-svfirst-person plural present subjunctive
+svform of almacenar
 svform of almorzar
 samasculine plural of alterador
 svgerund of alterar combined with lo
@@ -1400,7 +1400,7 @@ svinfinitive of amordazar combined with le
 svinfinitive of amortizar combined with la
 svform of amortizar
 svform of ampliar
-svthird-person plural present subjunctive
+svform of amplificar
 svinfinitive of amputar combined with indirect…
 svform of añadir
 safeminine plural of anaeróbico
@@ -1411,7 +1411,7 @@ svinfinitive of angustiar combined with lo
 safeminine singular of animadísimo
 svform of aniquilar
 svform of aniquilar
-svfirst-person plural present subjunctive
+svform of aniquilar
 svform of anticipar
 svform of anticipar
 sastain-resistant
@@ -1438,7 +1438,7 @@ svform of apellidar
 svform of apellidar
 samasculine plural of apelmazado
 saappendiceal
-svthird-person singular present indicative
+svform of apesadumbrar
 svgerund of apilar combined with los
 svgerund of aplicar combined with me
 svform of aplicar
@@ -1609,7 +1609,7 @@ svform of clarificar
 saplural of clasicista
 svform of claudicar
 svform of clausurar
-svfirst-person plural present subjunctive
+svform of clausurar
 saclavulanic
 samasculine plural of clitoriano
 svform of coaccionar
@@ -1618,7 +1618,7 @@ svform of cobijar
 svgerund of codear combined with nos
 svinfinitive of codificar combined with la
 sacoexistent
-svthird-person plural present subjunctive
+svform of coleccionar
 snbus driver
 svgerund of colgar combined with les
 svgerund of colocar combined with os
@@ -1655,7 +1655,7 @@ saconfirming
 svform of confiscar
 svform of congraciar
 svfeminine plural of congregado
-svfirst-person plural present subjunctive
+svform of conjugar
 safeminine plural of conjuntivo
 svinfinitive of conllevar combined with lo
 svform of conquistar
@@ -1739,16 +1739,16 @@ svform of deprimir
 safeminine singular of derogatorio
 svform of derramar
 svinfinitive of derramar combined with los
-svfirst-person plural present subjunctive
+svform of derrumbar
 svform of desafinar
 svform of desahogar
-svfirst-person plural present subjunctive
+svform of desalojar
 svfeminine singular of desamarrado
 svinfinitive of desapegar combined with se
 svinfinitive of desapegar combined with te
 svform of desaprobar
 safeminine singular of desarrapado
-fvform of désarticuler¦svthird-person singular present indicative
+fvform of désarticuler¦svform of desarticular
 snplural of desbalance
 snplural of desbandada
 snchisel
@@ -1760,13 +1760,13 @@ svform of descifrar
 svform of descolgar
 svinfinitive of descolgar combined with me
 svinfinitive of descolgar combined with te
-svfirst/third-person singular present subjunctive
+svform of descompensar
 svto decompile
 svform of desconcertar
 svform of desconfiar
 svform of desconfiar
 svform of desconocer
-svthird-person singular present indicative
+svform of desconsolar
 svform of descontar
 svpast participle of descuadrar
 svform of descuidar
@@ -1774,22 +1774,22 @@ svform of descuidar
 svfeminine singular of desdibujado
 svgerund of desear combined with las
 svform of desembarazar
-svthird-person plural present subjunctive
+svform of desembolsar
 svfeminine singular of desempacado
 svform of desempeñar
 svform of desempolvar
 svform of desempolvar
 svform of desenamorar
 snplural of desencanto
-svthird-person singular present indicative
+svform of desencriptar
 svto degrease
-svfirst/third-person singular present subjunctive
-svthird-person plural present subjunctive
+svform of desenmarañar
+svform of desensillar
 svform of desescombrar
 svform of desfalcar
 svform of desfigurar
 snplural of desguazado
-svthird-person plural present subjunctive
+svform of deshidratar
 svform of deshinchar
 svform of deshonrar
 svform of desinflar
@@ -1812,7 +1812,7 @@ svinfinitive of desocupar combined with me
 svform of desocupar
 svform of desordenar
 svform of desordenar
-svthird-person plural present subjunctive
+svform of desorientar
 svinfinitive of despejar combined with los
 svform of despiojar
 svinfinitive of despiojar combined with se
@@ -1826,7 +1826,7 @@ svinfinitive of destapar combined with los
 svgerund of destejer
 svform of desterrar
 svform of desterrar
-svfirst-person plural present subjunctive
+svform of desterrar
 svinfinitive of destituir combined with la
 svform of destronar
 svinfinitive of destronar combined with la
@@ -1842,7 +1842,7 @@ svinfinitive of detectar combined with les
 svform of deteriorar
 svform of detestar
 svform of detener
-svfirst-person plural present subjunctive
+svform of dialogar
 svfeminine plural of diamantado
 svgerund of dibujar combined with le
 safeminine plural of difamador
@@ -1863,9 +1863,9 @@ svgerund of diseñar combined with lo
 svform of diseñar
 svform of diseñar
 svform of disgustar
-svfirst-person plural present subjunctive
+svform of disgustar
 snplural of disidencia
-svfirst-person plural present subjunctive
+svform of disimular
 svform of disminuir
 svinfinitive of disminuir combined with le
 svinfinitive of disolver combined with las
@@ -1885,10 +1885,10 @@ svform of divisar
 svinfinitive of divorciar combined with la
 svform of divorciar
 snfolding
-svfirst-person plural present subjunctive
+svform of doblegar
 svform of domesticar
 svform of domesticar
-svthird-person plural present subjunctive
+svform of domesticar
 svgerund of dominar combined with la
 sndomperidone
 svmasculine plural of dosificado
@@ -1915,11 +1915,11 @@ svfeminine singular of embaldosado
 svform of embarazar
 svinfinitive of embarazar combined with lo
 svinfinitive of embarcar combined with las
-svfirst-person plural present subjunctive
+svform of embargar
 svinfinitive of embaucar combined with los
 svfeminine plural of embelesado
 svinfinitive of embelesar combined with me
-svthird-person plural present subjunctive
+svform of embellecer
 svform of embriagar
 svform of emigrar
 svform of emocionar
@@ -1937,7 +1937,7 @@ svfeminine singular of emulsionado
 svform of enardecer
 svform of encabezar
 svinfinitive of encabezar combined with lo
-svfirst-person plural present subjunctive
+svform of encadenar
 svform of encajar
 svform of encajonar
 svform of encandilar
@@ -1963,9 +1963,9 @@ svinfinitive of endulzar combined with los
 svform of enemistar
 svform of energizar
 svform of enfadar
-svfirst-person plural present subjunctive
 svform of enfatizar
-svthird-person singular present indicative
+svform of enfatizar
+svform of enfervorizar
 svform of enfocar
 svfeminine plural of enfrascado
 svgerund of enfriar combined with lo

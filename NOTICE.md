@@ -7,7 +7,7 @@ The app's code (see `LICENSE`) is separate from the generated data in `public/da
 | [SCOWL / ESDB](https://wordlist.aspell.net) (British -ise spelling) | the core English word list and its commonness tiers | Permissive notice, below |
 | [Wiktionary](https://en.wiktionary.org) via [kaikki.org](https://kaikki.org/) ([wiktextract](https://github.com/tatuylonen/wiktextract) by Tatu Ylonen) | obscure English words and inflected forms, French / Spanish / German words, proper nouns | CC BY-SA 4.0 |
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (from OpenSubtitles) | how common each word is, used to rank results | CC BY-SA 4.0 |
-| [Wikipedia](https://en.wikipedia.org) | article titles, ranked by [Wikimedia pageview data](https://dumps.wikimedia.org/other/pageview_complete/) | CC BY-SA 4.0 |
+| [Wikipedia](https://en.wikipedia.org) | article titles, ranked by [Wikimedia pageview data](https://dumps.wikimedia.org/other/pageview_complete/), and the short descriptions of the best-known people, places and works (via the public API) | CC BY-SA 4.0 |
 | [Wiktionary](https://en.wiktionary.org) | titles of multi-word entries | CC BY-SA 4.0 |
 | [GeoNames](https://www.geonames.org) | names of cities with population >= 15,000, and of countries, states / provinces and counties | CC BY 4.0 |
 

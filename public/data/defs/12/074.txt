@@ -5,7 +5,7 @@ fvform of classifier
 fvform of classifier
 fvform of classifier
 fnplural of classifieur
-fvfirst-person plural imperfect indicative
+fvform of classifier
 svform of claudicar
 saplural of claudicante
 svform of claudicar
@@ -17,7 +17,7 @@ fvform of claudiquer
 fvform of claudiquer
 fvform of claudiquer
 fvform of claudiquer
-fvfirst-person plural imperfect indicative
+fvform of claudiquer
 dngenitive singular of Clausthalit
 fvform of claustrer
 fvform of claustrer
@@ -75,14 +75,14 @@ fvform of clignoter
 fvform of clignoter
 fvform of clignoter
 samasculine plural of climatérico
-svfirst-person plural present subjunctive
+svform of climatizar
 fvform of climatiser
 fvform of climatiser
 fvform of climatiser
 fvform of climatiser
 fvform of climatiser
 fvform of climatiser
-fvfirst-person plural imperfect indicative
+fvform of climatiser
 svform of climatizar
 svform of climatizar
 svform of climatizar
@@ -134,7 +134,7 @@ fvform of cloisonner
 fvform of cloisonner
 fvform of cloisonner
 fvform of cloisonner
-fvfirst-person plural imperfect indicative
+fvform of cloisonner
 fvform of cloîtrer
 fvform of cloîtrer
 fvform of cloîtrer
@@ -174,8 +174,8 @@ snplural of cloroalcano
 snchloroalkene
 snchloroalkene
 samasculine plural of clorofílico
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of cloroformizar
+svform of cloroformizar
 svform of cloroformizar
 snplural of clorometano
 snplural of clorotoxina
@@ -245,7 +245,7 @@ samasculine plural of coahuilteco
 svonly used in nos coaligábamos, first-person…
 svform of coaligarse
 svform of coaligarse
-svgerund
+svgerund of coaligarse
 svform of coaligarse
 svonly used in nos coaligáramos, first-person…
 svonly used in nos coaligáremos, first-person…
@@ -290,8 +290,8 @@ svform of coauspiciar
 svform of coauspiciar
 srcoaxially
 daform of cobaltblau
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of cobaltblau
+daform of cobaltblau
 daform of cobaltblau
 dncobalt group (cobalt, rhenium, iridium and…
 fnplural of cobaltocène
@@ -363,7 +363,7 @@ fvform of cocufier
 fvform of cocufier
 fvform of cocufier
 snplural of codefensora
-svthird-person singular present indicative
+svform of codesarrollar
 svform of codesarrollar
 svform of codesarrollar
 svform of codescubrir
@@ -459,7 +459,7 @@ fncoercibility
 svform of coercer
 svform of coercer
 svform of coercer
-svfirst-person plural present subjunctive
+svform of coescribir
 svform of coescribir
 svform of coescribir
 svform of coescribir
@@ -477,10 +477,10 @@ svinfinitive of coescribir combined with te
 snplural of coescritora
 sacospecific
 svform of coestructurar
-svfirst/third-person singular present subjunctive
+svform of coestructurar
 svform of coestructurar
 svform of coevolucionar
-svfirst/third-person singular present subjunctive
+svform of coevolucionar
 svform of coevolucionar
 safeminine plural of coevolutivo
 samasculine plural of coevolutivo
@@ -536,7 +536,7 @@ svform of cofinanciar
 svform of cofinanciar
 svform of cofinanciar
 svform of cofinanciar
-fvfirst-person plural imperfect indicative
+fvform of cofinancer
 fvform of cofonder
 fvform of cofonder
 fvform of cofonder
@@ -588,7 +588,7 @@ svinfinitive of cogobernar combined with te
 svform of cogobernar
 svform of cogobernar
 svform of cogobernar
-svfirst-person plural present subjunctive
+svform of cogobernar
 svform of cogotear
 svform of cogotear
 svform of cogotear
@@ -638,7 +638,7 @@ svinfinitive of cohesionar combined with te
 svform of cohesionar
 svform of cohesionar
 svform of cohesionar
-svfirst-person plural present subjunctive
+svform of cohesionar
 svgerund of cohibir combined with la
 svgerund of cohibir combined with le
 svgerund of cohibir combined with lo
@@ -680,7 +680,7 @@ svinfinitive of cohonestar combined with te
 svform of cohonestar
 svform of cohonestar
 svform of cohonestar
-svfirst-person plural present subjunctive
+svform of cohonestar
 fvform of coiffer
 fvform of coiffer
 snkoilocytosis
@@ -713,7 +713,7 @@ svform of coinfectar
 svform of coinfectar
 svform of coinfectar
 svform of coinfectar
-svfirst-person plural present subjunctive
+svform of coinfectar
 fafeminine singular of cointéressé
 famasculine plural of cointéressé
 snfemale equivalent of cojutepecano
@@ -757,7 +757,7 @@ svform of colectar
 svform of colectar
 snplural of colectivera
 snplural of colectivero
-svthird-person plural present subjunctive
+svform of colectivizar
 svform of colectivizar
 svform of colectivizar
 svform of colectivizar
@@ -833,7 +833,7 @@ svinfinitive of colisionar combined with se
 svinfinitive of colisionar combined with te
 svform of colisionar
 svform of colisionar
-svfirst-person plural present subjunctive
+svform of colisionar
 fvform of collaborer
 fvform of collaborer
 fvform of collapser
@@ -888,7 +888,7 @@ fvform of colmater
 fncolocynthin
 fncologarithm
 svform of colombianizar
-svthird-person singular present indicative
+svform of colombianizar
 svform of colombianizar
 fnMilitary rank used in some Francophone…
 sncoloniality
@@ -923,7 +923,7 @@ fvform of colorier
 svform of colorir
 svform of colorir
 fvform of colorier
-dvsecond-person singular preterite
+dvform of colorieren
 svform of colorir
 svform of colorir
 fvform of coloriser
@@ -1089,7 +1089,7 @@ svform of comisariar
 svform of comisariar
 svform of comisariar
 snplural of comisariato
-svfirst-person plural present subjunctive
+svform of comisariar
 svform of comiscar
 svgerund of comiscar combined with la
 svgerund of comiscar combined with le
@@ -1114,7 +1114,7 @@ svinfinitive of comisionar combined with os
 svinfinitive of comisionar combined with se
 svform of comisionar
 svform of comisionar
-svfirst-person plural present subjunctive
+svform of comisionar
 svform of comisquear
 svform of comisquear
 svfeminine plural of comisqueado
@@ -1130,12 +1130,12 @@ svform of comisquear
 svform of comisquear
 svform of comisquear
 svform of comisquear
-svfirst-person plural present subjunctive
+svform of comisquear
 snplural of comitología
 fvform of commander
 fvform of commander
 fnplural of commandeuse
-fvsecond-person plural imperfect indicative
+fvform of commanditer
 fvform of commémorer
 fvform of commémorer
 fvform of commémorer
@@ -1158,7 +1158,7 @@ fvform of commérer
 faminatory, threatening, menacing
 fvform of commissionner
 facommissural
-dvsecond-person singular preterite
+dvform of committen
 svform of commover
 svform of commover
 svform of commover
@@ -1206,7 +1206,7 @@ fvform of compactifier
 fvform of compactifier
 fvfeminine singular of compactifié
 fvto compactify
-fvsecond-person plural present indicative
+fvform of compactifier
 svform of compadecer
 svfeminine plural of compadecido
 svform of compadecer
@@ -1243,7 +1243,7 @@ svinfinitive of compadrear combined with te
 svform of compadrear
 svform of compadrear
 svform of compadrear
-svfirst-person plural present subjunctive
+svform of compadrear
 svform of compaginar
 svform of compaginar
 svform of compaginar
@@ -1339,7 +1339,7 @@ svinfinitive of compendiar combined with te
 svform of compendiar
 svform of compendiar
 svform of compendiar
-svfirst-person plural present subjunctive
+svform of compendiar
 safeminine plural of compendioso
 samasculine plural of compendioso
 fvform of compénétrer
@@ -1352,8 +1352,8 @@ svform of compenetrar
 fvform of compénétrer
 fvform of compénétrer
 svthird-person singular imperative of compenetrar…
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of compénétrer
+fvform of compénétrer
 svform of compensar
 svform of compensar
 svform of compensar
@@ -1407,7 +1407,7 @@ svform of complacer
 svform of complacer
 svform of complacer
 fvform of complaire
-fvfirst-person plural imperfect indicative
+fvform of complaire
 svform of complejar
 sncomplexation
 svform of complejar
@@ -1427,7 +1427,7 @@ svform of complementar
 fvform of complémenter
 fvform of complémenter
 fvfeminine singular of complémenté
-fvsecond-person plural present indicative
+fvform of complémenter
 svform of completar
 svform of completar
 fvform of compléter
@@ -1445,7 +1445,7 @@ fvform of complexifier
 fvform of complexifier
 fvform of complexifier
 fvfeminine singular of complexifié
-fvsecond-person plural present indicative
+fvform of complexifier
 svform of complicar
 sadiminutive of complicado
 svform of complicar
@@ -1458,7 +1458,7 @@ fvform of compliquer
 fvform of compliquer
 fvform of compliquer
 fvform of compliquer
-fvfirst-person plural imperfect indicative
+fvform of compliquer
 fnconspiracy sphere
 svform of complotar
 safeminine singular of complotador
@@ -1521,8 +1521,8 @@ fvform of compoter
 fvform of compoter
 fnplural of compoundage
 snearly riser, early bird, morning person
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of comprehender
+fvform of comprehendre
 svform of comprehender
 fvform of comprehendre
 fvform of comprehendre
@@ -1605,7 +1605,7 @@ svinfinitive of compurgar combined with les
 svinfinitive of compurgar combined with los
 svinfinitive of compurgar combined with nos
 svform of compurgar
-svfirst-person plural present subjunctive
+svform of compurgar
 svform of componer
 svform of componer
 svform of componer
@@ -1621,7 +1621,7 @@ svgerund of computar combined with te
 svform of computar
 svform of computar
 svform of computar
-svthird-person plural present subjunctive
+svform of computarizar
 svform of computarizar
 svform of computarizar
 svform of computarizar
@@ -1630,7 +1630,7 @@ svform of computar
 fvform of computer
 fvform of computer
 svform of computar
-svthird-person plural present subjunctive
+svform of computerizar
 svform of computerizar
 fvform of computer
 svform of computerizar
@@ -1676,7 +1676,7 @@ svform of concadenar
 svform of concadenar
 svform of concadenar
 svform of concadenar
-svfirst-person plural present subjunctive
+svform of concadenar
 fvform of concasser
 fvform of concasser
 fvform of concasser
@@ -1706,11 +1706,11 @@ svform of concatenar
 svform of concatenar
 fvform of concaténer
 svform of concatenar
-svfirst-person plural present subjunctive
+svform of concatenar
 fvform of concaténer
 fvform of concaténer
 fvform of concaténer
-fvfirst-person plural imperfect indicative
+fvform of concaténer
 snplural of concavidad
 svform of concebir
 fvform of concéder
@@ -1752,7 +1752,7 @@ svinfinitive of conceptuar combined with te
 svform of conceptuar
 svform of conceptuar
 svform of conceptuar
-svfirst-person plural present subjunctive
+svform of conceptuar
 safeminine plural of conceptuoso
 fvform of concerner
 fvform of concerner
@@ -1806,7 +1806,7 @@ svform of concienciar
 svform of concienciar
 svform of concienciar
 svform of concienciar
-svthird-person plural present subjunctive
+svform of concientizar
 svform of concientizar
 svform of concientizar
 svform of concientizar
@@ -1888,9 +1888,9 @@ fvform of concréter
 fvform of concréter
 svform of concretizar
 fvform of concrétiser
-fvsecond-person plural imperfect indicative
+fvform of concrétiser
 snplural of concretismo
-fvfirst-person plural present indicative
+fvform of concrétiser
 svform of concretizado
 svpast participle of concretizar
 svform of concretizar
@@ -1912,11 +1912,11 @@ svinfinitive of conculcar combined with les
 svinfinitive of conculcar combined with los
 svinfinitive of conculcar combined with nos
 svform of conculcar
-svfirst-person plural present subjunctive
+svform of conculcar
 fvform of concurrencer
 fvform of concurrencer
 fvform of concurrencer
-fvsecond-person plural present indicative
+fvform of concurrencer
 dnform of Concurrenz
 svform of concurrir
 svform of concurrir
@@ -1949,7 +1949,7 @@ svinfinitive of condecorar combined with la
 svinfinitive of condecorar combined with os
 svform of condecorar
 svform of condecorar
-svfirst-person plural present subjunctive
+svform of condecorar
 svform of condenar
 svform of condensar
 faplural of condensable

@@ -1509,7 +1509,7 @@ dnself-preservation, drive for self-preservation,…
 dna female newscaster
 dnresearch facility
 dnused car dealer
-dastrong/mixed nominative/accusative feminine…
+daform of gleichgeschlechtlich
 dnkidney transplantation
 dnexchange of information
 dnplural of Vergeltungsmaßnahme
@@ -1523,9 +1523,9 @@ dnplural of Infektionskrankheit
 dnplural of Politikwissenschaft
 dnplural of Sicherheitskontrolle
 dnageism (the treating of a person or people…
-dastrong genitive masculine/neuter singular
+daform of gerichtsmedizinisch
 dnsecurity measure, safeguard
-dnnominative/genitive/accusative plural
+dnform of Schönheitswettbewerb
 dnattention span
 dnescape artist, escapologist (kind of entertainer)
 daneeding refurbishment
@@ -1544,9 +1544,9 @@ dnThe history of the origin of something.
 sacounterrevolutionary
 dngeneral store
 dnplural of Tochtergesellschaft
-dastrong/mixed nominative/accusative feminine…
+daform of überdurchschnittlich
 dnuniversity degree
-dastrong/mixed nominative/accusative feminine…
+daform of verabscheuungswürdig
 daform of gerichtsmedizinisch
 dnfemale equivalent of Gesundheitsminister
 dnplural of Krankenversicherung
@@ -1572,7 +1572,7 @@ dnplural of Wirtschaftssanktion
 saform of contrarrevolucionario
 dnbroad-spectrum antibiotic
 dnauthority to make a decision, power to decide,…
-dngenitive/dative/accusative singular
+dnform of Intelligenzquotient
 dnform of Nervenzusammenbruch
 dnform of Schönheitswettbewerb
 dnfindings
@@ -1627,7 +1627,7 @@ dnnovelist (female author of novels)
 dnsafety lock, safety clasp, safety cap
 dnform of Untersuchungsrichter
 dnfemale equivalent of Antiquitätenhändler…
-dastrong/mixed nominative masculine singular
+daform of gerichtsmedizinisch
 daform of gewöhnungsbedürftig
 dnopponent of globalism, opponent of globalization…
 dnform of Haushaltsgegenstand
@@ -1655,9 +1655,9 @@ dnform of Luftwaffenstützpunkt
 dngeneral assembly (political meeting)
 dnform of Selbstmordattentäter
 dnbusiness valuation, company valuation (the…
-dastrong/mixed nominative/accusative feminine…
+daform of verantwortungsvoll
 dnconstitutional walk
-dastrong/mixed nominative/accusative feminine…
+daform of verfassungsrechtlich
 dndefense budget
 snplural of electroencefalograma
 srelectromagnetically
@@ -1666,13 +1666,13 @@ dntwenty-five-year-old
 dnform of Geburtstagsgeschenk
 daform of gerichtsmedizinisch
 dngender studies
-dnnominative/genitive/dative/accusative plural
+dnform of Himmelfahrtskommando
 dnindustrial society (a society driven by the use…
 dninformation brochure
 dnform of Inlandsgeheimdienst
 dncamaraderie
 dnpostwar Germany
-dastrong genitive masculine/neuter singular
+daform of rechtsextremistisch
 dnsafety barrier
 dninsurance swindler, insurance fraudster
 dneconomic upswing, economic recovery, economic…
@@ -1680,7 +1680,7 @@ snelectroencephalography
 dndifferential equation (equation involving the…
 dnplural of Eindämmungsmaßnahme
 darequiring authorization
-dastrong/mixed nominative/accusative feminine…
+daform of gesundheitsschädlich
 dnform of Konservierungsstoff
 dnplural of Kreislauferkrankung
 dnform of Militärgeheimdienst
@@ -1711,7 +1711,7 @@ dnalternative spelling of Differentialgleichung
 dnplural of Elektroinstallation
 dnelectron microscopy
 dnplural of Europameisterschaft
-dastrong/mixed nominative/accusative feminine…
+daform of experimentierfreudig
 dnform of Forschungsstipendium
 dnform of Fortpflanzungsorgan
 dnform of Französischkenntnis
@@ -1722,14 +1722,14 @@ dnengineering (application of science to the needs…
 dninternationalisation, i18n
 dncarbon compound
 dnform of Lebensmittelgeschäft
-dastrong genitive masculine/neuter singular
+daform of marktwirtschaftlich
 daform of marktwirtschaftlich
 dnform of Naturwissenschaftler
 dnform of Oppositionskandidat
 dnpolitical apathy
 dnquantum electrodynamics
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative/accusative feminine…
+daform of quantenphysikalisch
+daform of selbstverständlich
 dnsexologist
 dnsafety regulation / rule
 dnsolidarity statement
@@ -1747,7 +1747,7 @@ snunterritorialize
 faform of intergouvernemental
 daform of abwechslungsreich
 dnclassical studies
-dastrong/mixed nominative/accusative feminine…
+daform of antibiotikaresistent
 dnplural of Arbeitsniederlegung
 dnlack of attention, attention deficit
 dnplural of Ausfallserscheinung
@@ -1775,20 +1775,20 @@ dnform of Ermittlungsverfahren
 dnform of Erschöpfungszustand
 dnliquid chromatography
 dngenitive of Flüssigkeitshaushalt
-dastrong genitive masculine/neuter singular
+daform of forstwirtschaftlich
 dnparty whip, floor leader
 daform of furchteinflößend
 daform of furchteinflößend
 dnpedestrian overpass
 dnform of Gebrauchsgegenstand
 dnplural of Gedankenübertragung
-dastrong/mixed nominative/accusative feminine…
+daform of gemeinschaftsbildend
 dnform of Geschäftsgeheimnis
 dnform of Geschäftspartnerin
 dnplural of Geschirrspülmaschine
 dngenitive of Geschlechtschromosom
-dastrong genitive masculine/neuter singular
-dastrong genitive masculine/neuter singular
+daform of gewöhnungsbedürftig
+daform of halsabschneiderisch
 dnform of Herstellungsprozess
 dnform of Hubschraubereinsatz
 dnimmunothrombocytopenia
@@ -1807,7 +1807,7 @@ daform of menschenfeindlich
 dnform of Nervenzusammenbruch
 dnnon-profit organization
 dnform of Regierungsbeschluss
-dnnominative plural
+dnform of Regierungspräsident
 dnform of Reibungskoeffizient
 dngenitive of Rettungshubschrauber
 dnany plant of the Faboideae subfamily.
@@ -1829,7 +1829,7 @@ dnform of Überweisungsformular
 dncorporate management, corporate steering (the…
 dncorporate strategy, business strategy (the…
 dnform of Untersuchungsrichter
-dastrong/mixed nominative/accusative feminine…
+daform of verantwortungsvoll
 dnfemale constitutional law expert
 dnplural of Verleumdungskampagne
 daextravagant, generous
@@ -1841,7 +1841,7 @@ dnform of Wirtschaftsminister
 dnplural of Wissenschaftstheorie
 dnliving room design, living room furniture
 dnfemale dowser
-dnstrong genitive/accusative singular
+dnform of Zivildienstleistender
 dna person carrying out civilian service in lieu…
 daform of zufriedenstellend
 dnincoherence
@@ -1874,40 +1874,40 @@ dnplural of Ablieferungspflicht
 dnplural of Abschlusskundgebung
 dnprice skimming
 daform of abseitsverdächtig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abseitsverdächtig
 daform of abseitsverdächtig
 daform of abseitsverdächtig
-dastrong/mixed nominative masculine singular…
+daform of abseitsverdächtig
+daform of abseitsverdächtig
+daform of abseitsverdächtig
 daform of abseitsverdächtig
 dnhedging strategy (a method used by individuals…
 dnform of Abstammungsbescheid
 dnform of Abstammungsbescheid
 dadiscussed, voted on, and agreed upon
 daform of abwechslungsreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abwechslungsreich
 daform of abwechslungsreich
-dastrong/mixed nominative masculine singular…
 daform of abwechslungsreich
-dastrong/mixed nominative masculine singular
+daform of abwechslungsreich
+daform of abwechslungsreich
+daform of abwechslungsreich
+daform of achtunddreißigfach
 dathirty-eight-year
 dnforty-eight-year-old
 daforty-eight-minute
 daforty-eight-month; lasting forty-eight months
 daforty-eight-hour
 daform of achtundvierzigtägig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of achtundvierzigtägig
-dastrong/mixed nominative/accusative feminine…
+daform of achtundvierzigtägig
+daform of achtundvierzigtägig
+daform of achtundzwanzigjährig
 datwenty-eight-minute
 datwenty-eight-hour
 daform of achtundzwanzigtägig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of achtundzwanzigtägig
+daform of achtundzwanzigtägig
 daform of achtundzwanzigtägig
 faform of agroenvironnemental
 dnplural of Akkordeonspielerin
@@ -1922,43 +1922,43 @@ snaminomethyltransferase
 snplural of anarcoindividualismo
 saplural of anarcoindividualista
 daform of angloamerikanisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of angloamerikanisch
 daform of angloamerikanisch
 daform of angloamerikanisch
-dastrong/mixed nominative masculine singular…
+daform of angloamerikanisch
+daform of angloamerikanisch
+daform of angloamerikanisch
 daform of angloamerikanisch
 dnfollow-up financing, refinancing (a new…
 dnownership structure, shareholder structure (the…
 franthropocentrically
 dnanthropomorphization
 daform of anthropozentrisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of anthropozentrisch
 daform of anthropozentrisch
 daform of anthropozentrisch
-dastrong/mixed nominative masculine singular…
+daform of anthropozentrisch
+daform of anthropozentrisch
+daform of anthropozentrisch
 daform of anthropozentrisch
 dasynonym of antiangiogenetisch
 daform of antibolschewistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of antibolschewistisch
+daform of antibolschewistisch
 daform of antibolschewistisch
 faanticonscription
 faanticonstitutional (especially opposing the…
 daform of antiferromagnetisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of antiferromagnetisch
+daform of antiferromagnetisch
 daform of antiferromagnetisch
 daform of antiinflammatorisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of antiinflammatorisch
+daform of antiinflammatorisch
 daform of antiinflammatorisch
 saantiinstitutional
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of antimilitaristisch
+daform of antimilitaristisch
 snanti-Americanism
 saplural of antipresidencialista
 faplural of antiprohibitionniste
@@ -1969,8 +1969,8 @@ dnapplication development
 dnscope, applicability, relevance
 dnform of Appellationsgericht
 daform of äquatorialguineisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of äquatorialguineisch
+daform of äquatorialguineisch
 daform of äquatorialguineisch
 dnform of Arbeitseinsatzführer
 dnform of Arbeitseinsatzführer
@@ -1980,15 +1980,15 @@ dnform of Argonhydrogenfluorid
 dnactive ingredient
 daform of aspektorientiert
 daform of aspektorientiert
-dastrong/mixed nominative masculine singular…
+daform of aspektorientiert
 daform of aspektorientiert
 dnplural of Atombombenexplosion
 dnform of Aufklärungsflugzeug
 faatrioventricular
 dnform of Ausbildungsabbrecher
 dnstroll, walk taken for balancing (to impart a…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ausländerfeindlich
+daform of ausländerfeindlich
 dnform of Auslandsgeheimdienst
 dnplural of Außenhandelsbilanz
 dnform of Aussprachewörterbuch
@@ -1998,4 +1998,4 @@ snplural of autoculpabilización
 snplural of autodesvalorización
 dnautoimmune thyroiditis
 daform of autoritätsgläubig
-dastrong genitive masculine/neuter singular…
+daform of autoritätsgläubig

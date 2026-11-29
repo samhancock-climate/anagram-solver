@@ -5,13 +5,13 @@ dvform of erstürmen
 dvform of erstürmen
 dvpresent participle of ersuchen
 dvform of ersuchen
-dvsecond-person plural preterite
+dvform of ersuchen
 dvpresent participle of ertappen
 dvform of ertappen
-dvsecond-person plural preterite
+dvform of ertappen
 dvpresent participle of erteilen
-dvsecond-person plural preterite
-dvsecond-person singular preterite
+dvform of erteilen
+dvform of ertönen
 dngenitive singular of Ertragen
 dvform of ertragen
 dvform of ertrinken
@@ -44,23 +44,23 @@ fvform of éructer
 daform of eruptiv
 dvform of erwachen
 dvform of erwachsen
-dvsecond-person singular preterite
+dvform of erwägen
 daform of erwählt
 dvform of erwähnen
 daform of erwähnt
 daform of erwähnt
 dngenitive singular of Erwärmen
 dvform of erwärmen
-dastrong/mixed nominative masculine singular
 daform of erwärmt
-dvsecond-person plural preterite
+daform of erwärmt
+dvform of erwärmen
 dapredictable, foreseeable
 dvform of erwecken
-dvsecond-person plural preterite
+dvform of erwecken
 dvpresent participle of erwehren
 dvform of erwehren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of erwehren
+dvform of erwehren
 dvform of erweichen
 dvpresent participle of erweisen
 dvform of erweisen
@@ -75,17 +75,17 @@ dvform of erwachsen
 dvform of erwerben
 dvpresent participle of erwürgen
 dvform of erwürgen
-dvsecond-person plural preterite
+dvform of erwürgen
 fnplural of éryngion
 dvform of erzählen
 dnarchdruid
 daform of erzdumm
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of erzdumm
+daform of erzdumm
 daform of erzdumm
 dvform of erzeugen
 daform of erzeugt
-dvsecond-person plural preterite
+dvform of erzeugen
 dngenitive singular of Erzfeind
 dndative plural of Erzgang
 dacontaining ore
@@ -93,9 +93,9 @@ dvform of erziehen
 dvpresent participle of erzielen
 dvform of erzielen
 daform of erzielt
-dastrong/mixed nominative masculine singular
 daform of erzielt
-dvsecond-person plural preterite
+daform of erzielt
+dvform of erzielen
 dvform of erzittern
 dndative plural of Erzlager
 dngenitive singular of Erzlager
@@ -129,16 +129,16 @@ svinfinitive of esbarar combined with te
 svform of esbarar
 svform of esbarar
 svform of esbarar
-svfirst-person plural present subjunctive
+svform of esbarar
 fvform of esbigner
 fvform of esbigner
 fvpresent participle of esbigner
 fvfeminine plural of esbigné
 fvform of esbigner
 fvform of esbigner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-svfirst-person plural present subjunctive
+fvform of esbigner
+fvform of esbigner
+svform of esbozar
 svform of esbozar
 svform of esbozar
 svform of esbozar
@@ -169,7 +169,7 @@ svform of escaecer
 svform of escaecer
 svfeminine singular of escaecido
 svpast participle of escaecer
-svthird-person plural present subjunctive
+svform of escaecer
 svform of escaecer
 fvform of escagasser
 fvform of escalader
@@ -194,7 +194,7 @@ svform of escalfar
 svform of escalfar
 svform of escalfar
 svform of escalonar
-svthird-person plural present subjunctive
+svform of escalonar
 svform of escamar
 svform of escamar
 svform of escamar
@@ -212,7 +212,7 @@ svinfinitive of escamar combined with te
 svform of escamar
 svform of escamar
 svform of escamar
-svfirst-person plural present subjunctive
+svform of escamar
 snscraps, leftovers
 snplural of escamole
 sasquamosal
@@ -227,7 +227,7 @@ svform of escampar
 svto trim
 svform of escanciar
 svform of escanciar
-svthird-person plural present subjunctive
+svform of escanciar
 svform of escanciar
 svform of escandir
 svform of escandir
@@ -244,7 +244,7 @@ fafeminine singular of escarbot
 fnplural of escarbot
 svform of escarchar
 svform of escarchar
-svthird-person plural present subjunctive
+svform of escarchar
 svform of escarchar
 svform of escardar
 svfeminine singular of escardado
@@ -289,7 +289,7 @@ svform of escavar
 svform of escavar
 svform of escavar
 svform of escavar
-svfirst-person plural present subjunctive
+svform of escavar
 svform of escayolar
 svform of escayolar
 svform of escayolar
@@ -314,12 +314,12 @@ fvform of esclaffer
 fvform of esclaffer
 fvform of esclaffer
 fvfeminine singular of esclaffé
-fvsecond-person plural present indicative
+fvform of esclaffer
 snlighter
 famasculine plural of esclavon
 snsclerite
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of esclerosar
+svform of esclerosar
 svform of esclerosar
 svform of escobar
 svform of escobar
@@ -336,9 +336,9 @@ svform of escobar
 svform of escobar
 svform of escobar
 svform of escobar
-svfirst-person plural present subjunctive
+svform of escobar
 snplural of escobén
-svfirst/third-person singular present subjunctive
+svform of escobillar
 svform of escobillar
 svform of escocer
 svform of escocer
@@ -371,7 +371,7 @@ fvform of escoffier
 fvfeminine singular of escoffié
 faEscoffierian
 fvform of escoffier
-fvsecond-person plural present indicative
+fvform of escoffier
 fvform of escofier
 fvform of escofier
 fvpresent participle of escofier
@@ -379,13 +379,13 @@ fvfeminine plural of escofié
 fvform of escofier
 fvform of escofier
 sna type of headdress worn by ladies
-fvsecond-person plural imperfect indicative
+fvform of escofier
 svform of escofinar
 svform of escofinar
 svto rasp (file with a rasp)
-svthird-person plural present subjunctive
 svform of escofinar
-fvfirst-person plural present indicative
+svform of escofinar
+fvform of escofier
 svform of escoger
 svform of escolar
 svform of escolar
@@ -402,13 +402,13 @@ svform of escolar
 svform of escolar
 svform of escolar
 svform of escolar
-svfirst-person plural present subjunctive
+svform of escolar
 svform of escoltar
 svform of escombrar
 svform of escombrar
 svto clear out, clean out
 svform of escombrar
-svthird-person plural present subjunctive
+svform of escombrar
 snthe removal of rubble
 svform of escombrar
 fvform of escompter
@@ -430,7 +430,7 @@ svform of escoñar
 svform of escoñar
 svform of escoñar
 svthird-person singular imperative of esconder…
-svfirst-person plural present subjunctive
+svform of escoñar
 svform of escoñetar
 svform of escoñetar
 svform of escoñetar
@@ -439,7 +439,7 @@ svform of escoplear
 svform of escoplear
 svto chisel
 svform of escoplear
-svthird-person plural present subjunctive
+svform of escoplear
 svform of escoplear
 svform of escorar
 svfeminine plural of escorado
@@ -453,7 +453,7 @@ svform of escorar
 svform of escorar
 svform of escorar
 svform of escorzar
-svfirst-person plural present subjunctive
+svform of escorar
 svthird-person plural imperative of escorar…
 svform of escoriar
 svfeminine singular of escoriado
@@ -482,25 +482,25 @@ svform of escotar
 svform of escotar
 svform of escotar
 svform of escotar
-svfirst-person plural present subjunctive
+svform of escotar
 snplural of escotoma
-svfirst-person plural present subjunctive
+svform of escocer
 svform of escrachar
 svform of escrachar
 svto destroy; defeat
 svform of escrachar
-svthird-person plural present subjunctive
+svform of escrachar
 svthird-person singular imperative of escribir…
 safeminine singular of escribido
 svsecond-person plural imperative of escribir…
 fvfeminine plural of escrimé
 fvform of escrimer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of escrimer
+fvform of escrimer
 safeminine plural of escripto
 snobsolete form of escritor
 samasculine plural of escripto
-svfirst/third-person singular present subjunctive
+svform of escriturar
 fnobsolete spelling of écrivain
 snobsolete spelling of escribano
 fvobsolete spelling of écrivant
@@ -518,7 +518,7 @@ svform of escrutar
 svform of escuadrar
 svform of escuadrar
 svto square
-svthird-person plural present subjunctive
+svform of escuadrar
 svform of escuadrar
 snsqualene
 svform of escudar
@@ -530,7 +530,7 @@ svinfinitive of escudar combined with lo
 svform of escudar
 svform of escudar
 svform of escudar
-svfirst-person plural present subjunctive
+svform of escudar
 sasquirely
 snplural of escudete
 snplural of escudito
@@ -567,7 +567,7 @@ svinfinitive of escusar combined with se
 svform of escusar
 svform of escusar
 svform of escusar
-svfirst-person plural present subjunctive
+svform of escusar
 snplural of escusón
 dngenitive singular of Eselchen
 dndative singular of Eselsohr
@@ -607,7 +607,7 @@ svform of esgrafiar
 svform of esgrafiar
 svto sgraffito
 svform of esgrafiar
-svthird-person plural present subjunctive
+svform of esgrafiar
 svform of esgrafiar
 svform of esgrimir
 svform of esgrimir
@@ -621,7 +621,7 @@ svform of esguazar
 svform of esguazar
 svform of esguazar
 snobsolete spelling of esguízaro
-svthird-person plural present subjunctive
+svform of esguinzar
 svform of esguinzar
 svform of esguinzar
 svto sprain, break, tear
@@ -633,7 +633,7 @@ svform of eslabonar
 svform of eslabonar
 svto join
 svform of eslabonar
-svthird-person plural present subjunctive
+svform of eslabonar
 snplural of eslalom
 snplural of eslalon
 snSlavism
@@ -675,7 +675,7 @@ snmerlin (small falcon)
 svform of esmerilar
 svform of esmerilar
 svform of esmerilar
-svthird-person plural present subjunctive
+svform of esmerilar
 snplural of esmeril
 safeminine plural of esmético
 samasculine plural of esmético
@@ -685,7 +685,7 @@ svto falter; wilt
 svform of esmorecer
 svform of esmorecer
 svform of esmorecer
-svfirst/third-person singular present subjunctive
+svform of esmorecer
 svform of esmorecer
 svmasculine plural of esnifado
 svform of esnifar
@@ -704,7 +704,7 @@ svform of espaciar
 svform of espaciar
 svform of espaciar
 svform of espaciar
-fvfirst-person plural imperfect indicative
+fvform of espacer
 snbulrush field
 snplural of espadera
 snplural of espádice
@@ -725,7 +725,7 @@ svform of espalar
 svform of espalar
 svform of espalar
 snbodyguard
-svfirst-person plural present subjunctive
+svform of espalar
 snSpanglish
 snspavin, bone spavin
 sncast net
@@ -786,7 +786,7 @@ svinfinitive of espesar combined with me
 svinfinitive of espesar combined with os
 svform of espesar
 svform of espesar
-svfirst-person plural present subjunctive
+svform of espesar
 svform of espetar
 svform of espetar
 svform of espetar
@@ -804,7 +804,7 @@ svinfinitive of espetar combined with se
 svinfinitive of espetar combined with te
 svform of espetar
 svform of espetar
-svfirst-person plural present subjunctive
+svform of espetar
 snplural of espetera
 snplural of espetero
 snplural of espetón
@@ -817,7 +817,7 @@ svform of espichar
 svform of espichar
 svform of espichar
 svform of espichar
-svfirst-person plural present subjunctive
+svform of espedir
 svform of espedir
 svform of espedir
 svform of espedir
@@ -857,7 +857,7 @@ svform of espinar
 svform of espinar
 svform of espinar
 snplural of espinel
-svfirst-person plural present subjunctive
+svform of espinar
 snplural of espinero
 snplural of espineta
 snplural of espinor
@@ -879,7 +879,7 @@ svform of espirar
 svform of espirar
 svform of espirar
 svform of espirar
-svfirst-person plural present subjunctive
+svform of espirar
 svform of espitar
 svform of espitar
 svfeminine plural of espitado
@@ -895,7 +895,7 @@ svform of espitar
 svform of espitar
 svform of espitar
 svform of espitar
-svfirst-person plural present subjunctive
+svform of espitar
 safeminine plural of espitoso
 samasculine plural of espitoso
 svform of esplanar
@@ -904,7 +904,7 @@ svform of esplanar
 svform of esplanar
 svform of esplanar
 svform of esplanar
-svthird-person plural present subjunctive
+svform of esplender
 svform of esplender
 svform of esplender
 svform of esplender
@@ -920,7 +920,7 @@ svform of esplicar
 svform of esplicar
 svsecond-person singular voseo imperative of…
 snplural of espliego
-svthird-person plural present subjunctive
+svform of esplicar
 svform of esplicar
 snplural of espolazo
 svform of espolear
@@ -936,8 +936,8 @@ svform of espoliar
 svform of espoliar
 svform of espoliar
 snfootman (servant who accompanies his master on…
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of espolonear
+svform of espolonear
 svform of espolonear
 snplural of espondeo
 snspongin
@@ -965,7 +965,7 @@ svform of espresar
 svform of espresar
 svform of esprintar
 svform of esprintar
-svthird-person plural present subjunctive
+svform of esprintar
 snkick with the spur (by a bird)
 samasculine plural of espuesto
 svform of espulgar
@@ -996,7 +996,7 @@ svform of espumear
 svform of espumear
 svform of espumear
 svform of espumear
-svfirst-person plural present subjunctive
+svform of espumar
 snplural of espumuy
 snplural of espundia
 svform of esputar
@@ -1013,7 +1013,7 @@ svform of esputar
 svform of esputar
 svform of esputar
 svform of esputar
-svfirst-person plural present subjunctive
+svform of esputar
 snsqualene
 saskiable
 svmasculine plural of esquiado
@@ -1026,7 +1026,7 @@ fvform of esquicher
 fvform of esquicher
 fvto squeeze
 fvmasculine plural of esquiché
-fvsecond-person plural present indicative
+fvform of esquicher
 svto sketch
 snplural of esquicio
 snonesie, sleepsuit (typically an adult onesie)
@@ -1042,7 +1042,7 @@ svform of esquinar
 svform of esquinar
 svform of esquinar
 svform of esquinar
-svthird-person plural present subjunctive
+svform of esquinzar
 svform of esquinzar
 svform of esquinar
 fvform of esquinter
@@ -1060,20 +1060,20 @@ fvform of esquisser
 fvform of essaimer
 fvpresent participle of essaimer
 fvfeminine plural of essaimé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of essaimer
+fvform of essaimer
 fvform of essarter
 fvform of essarter
 fvpresent participle of essarter
 fvfeminine plural of essarté
 fvform of essarter
 fvform of essarter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of essarter
+fvform of essarter
 fvform of essayer
 fvform of essayer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of essbar
+daform of essbar
 dnplural of Essgabel
 dndisposable (plastic) knife
 faof Essonne
@@ -1083,7 +1083,7 @@ fvform of essorer
 fvform of essorer
 fvform of essorer
 fvform of essorer
-fvfirst-person plural imperfect indicative
+fvform of essorer
 fvto forget
 fvform of essouffler
 fnplural of essuyage
@@ -1102,7 +1102,7 @@ svsecond-person singular voseo imperative of…
 svform of estabular
 svform of estabular
 svform of estabular
-svthird-person plural present subjunctive
+svform of estabular
 svform of estabular
 svform of estacar
 svform of estacar
@@ -1124,7 +1124,7 @@ svform of estafar
 svform of estafar
 svinfinitive of estafar combined with se
 svform of estafar
-svfirst-person plural present subjunctive
+svform of estafar
 fnplural of estafier
 snplural of estalaje
 saof, from or relating to the city of Istanbul,…
@@ -1137,8 +1137,8 @@ fvpresent participle of estamper
 svform of estampar
 svform of estampar
 fvform of estamper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of estamper
+fvform of estamper
 svform of estañar
 svform of estañar
 svfeminine plural of estañado
@@ -1169,7 +1169,7 @@ svform of estanear
 svform of estanear
 snstannite
 snplural of estañón
-svthird-person plural present subjunctive
+svform of estancar
 svform of estacar
 svform of estarcir
 svform of estarcir
@@ -1177,7 +1177,7 @@ svfeminine singular of estarcido
 svform of estarcir
 svform of estarcir
 svform of estarcir
-svthird-person plural present subjunctive
+svform of estatizar
 svform of estatizar
 svform of estatizar
 svform of estatizar
@@ -1188,7 +1188,7 @@ svform of estatuir
 svfeminine singular of estatuido
 svform of estatuir
 svform of estatuir
-svthird-person plural present subjunctive
+svform of estatuir
 svform of estatuir
 svform of estatuir
 svform of estatuir
@@ -1229,7 +1229,7 @@ fvform of estérifier
 fvpast participle of estérifier
 snsterigma
 snsternite
-svthird-person plural present subjunctive
+svform of estetizar
 svform of estetizar
 svform of estetizar
 svform of estetizar
@@ -1277,8 +1277,8 @@ svform of estilar
 snstilbene
 snstilbite
 snplural of estilema
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of estilar
+svform of estilizar
 svform of estilizar
 snplural of estilita
 svform of estilizar
@@ -1304,7 +1304,7 @@ fvform of estiver
 fvform of estiver
 fvform of estiver
 fvform of estiver
-fvfirst-person plural imperfect indicative
+fvform of estiver
 fnplural of estocade
 snstockfish
 svform of estofar
@@ -1324,7 +1324,7 @@ svinfinitive of estofar combined with te
 svform of estofar
 svform of estofar
 svform of estofar
-svfirst-person plural present subjunctive
+svform of estofar
 snplural of estógamo
 safeminine plural of estólido
 samasculine plural of estólido
@@ -1333,12 +1333,12 @@ svform of estomagar
 svform of estomagar
 svto cause indigestion
 svform of estomagar
-svfirst/third-person singular present subjunctive
+svform of estomagar
 fvform of estomaquer
 snstomodeum
 fvform of estomper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of estomper
+fvform of estomper
 snstud (for clothes)
 fvform of estoquer
 fvform of estoquer
@@ -1346,11 +1346,11 @@ fvpresent participle of estoquer
 svform of estoquear
 svform of estoquear
 svform of estoquear
-svthird-person plural present subjunctive
+svform of estoquear
 fvfeminine plural of estoqué¦svform of estoquear
 fvform of estoquer
 fvform of estoquer
-fvsecond-person plural imperfect indicative
+fvform of estoquer
 svfeminine singular of estorbado
 safeminine singular of estorboso
 svform of estorcer
@@ -1362,23 +1362,23 @@ svform of estorcer
 svfeminine singular of estorcido
 svpast participle of estorcer
 svform of estorcer
-fvthird-person singular present indicative
+fvform of estourbir
 svform of estozolar
 svform of estozolar
 svto kill with a blow to the back of the neck
 svform of estozolar
-svthird-person plural present subjunctive
+svform of estozolar
 svform of estozolar
 svform of estragar
 svform of estragar
 svform of estragar
-svthird-person plural present subjunctive
+svform of estragar
 fvto tear, to rip
 svform of estregar
 svform of estregar
 svform of estregar
 svform of estregar
-svthird-person plural present subjunctive
+svform of estregar
 svform of estregar
 svform of estreñir
 svform of estreñir
@@ -1414,8 +1414,8 @@ svform of estribar
 dndative plural of Estrich
 svform of estregar
 svform of estregar
-svfirst/third-person singular present subjunctive
-svfirst-person plural present subjunctive
+svform of estregar
+svform of estriar
 safeminine singular of estrigoso
 sastrigose
 snplural of estrilda
@@ -1443,10 +1443,10 @@ svform of estruchar
 svform of estruchar
 svto break into (a building)
 svform of estruchar
-svthird-person plural present subjunctive
+svform of estruchar
 snplural of estruche
 svform of estrujar
-svthird-person plural present subjunctive
+svform of estrucar
 svform of estrucar
 fneast-southeast (compass point)
 safeminine singular of estuarino
@@ -1490,14 +1490,14 @@ svform of esvarar
 svform of esvarar
 svform of esvarar
 svform of esvarar
-svfirst-person plural present subjunctive
+svform of esvarar
 fvform of établer
 fvform of établer
 fvform of établer
 fvform of établer
 fvform of établer
 fvform of établer
-fvfirst-person plural imperfect indicative
+fvform of établer
 fvform of établir
 fvform of étager
 fvform of étager
@@ -1519,7 +1519,7 @@ fvform of étaler
 dvto exhibit, display
 dvform of etalieren
 dvform of etalieren
-dvfirst/third-person singular preterite
+dvform of etalieren
 fvform of étalonner
 fvform of étalonner
 fvform of étalonner
@@ -1535,8 +1535,8 @@ fvform of étamer
 fvform of étamer
 fnfeminine plural of étameur
 fvform of étancher
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of étancher
+fvform of étancher
 fvform of étançonner
 snplural of etanoato
 snplural of etanoilo
@@ -1548,10 +1548,10 @@ fvform of étatiser
 fvpresent participle of étatiser
 fvform of étatiser
 fvform of étatiser
-fvsecond-person plural imperfect indicative
+fvform of étatiser
 fnplural of étatisme
 dnstatism, etatism
-fvfirst-person plural present indicative
+fvform of étatiser
 fngeneral staff, high command, headquarters (group…
 fvform of étayer
 fvform of étayer
@@ -1573,14 +1573,14 @@ svform of eterizar
 svform of eterizar
 svform of eterizar
 saplural of eternal
-svthird-person plural present subjunctive
+svform of eternizar
 fvform of éterniser
 fvform of éterniser
 fvform of éterniser
 dndative plural of Eternit
 svform of eternizar
 fvfeminine plural of éternué
-fvsecond-person plural imperfect indicative
+fvform of éternuer
 fafeminine singular of étésien
 fvform of étêter
 fvform of étêter
@@ -1596,7 +1596,7 @@ fvform of éthériser
 fvform of éthériser
 fvform of éthériser
 fvfeminine singular of éthérisé
-fvsecond-person plural present indicative
+fvform of éthériser
 fnetherism
 fnethnarch
 dnethnographer (male or of unspecified gender)
@@ -1615,9 +1615,9 @@ fvform of étioler
 fvform of étioler
 fvform of étioler
 fvform of étioler
-dvfirst-person singular present
+dvform of etiolieren
 dvpast participle of etiolieren
-fvfirst-person plural imperfect indicative
+fvform of étioler
 safeminine plural of etiópico
 samasculine plural of etiópico
 fvform of étiqueter
@@ -1635,28 +1635,28 @@ fvform of étoffer
 fvform of étoffer
 fvform of étoffer
 fvform of étoffer
-fvfirst-person plural imperfect indicative
+fvform of étoffer
 fvform of étoiler
 fvform of étoiler
 fvform of étoiler
 fvform of étoiler
 fvform of étoiler
 fvform of étoiler
-fvfirst-person plural imperfect indicative
+fvform of étoiler
 fnfemale equivalent of Étolien
 saethological
 faastonishing
 fvform of étonner
 fvform of étonner
 fvform of étonner
-fvfirst-person plural imperfect indicative
+fvform of étonner
 fvform of étouper
 fvform of étouper
 fvform of étouper
 fvform of étouper
 fvform of étouper
 fvform of étouper
-fvfirst-person plural imperfect indicative
+fvform of étouper
 svform of etoxilar
 svfeminine singular of etoxilado
 svpast participle of etoxilar
@@ -1671,40 +1671,40 @@ fvform of étrécir
 fvform of étrécir
 fvform of étrécir
 fvform of étrécir
-fvfirst/third-person singular present subjunctive
+fvform of étrécir
 fvform of étrécir
 fvform of étreindre
 fvform of étreindre
 fvpresent participle of étrenner
 fvfeminine plural of étrenné
 fvform of étrenner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of étrenner
+fvform of étrenner
 fvpresent participle of étriller
 fvfeminine plural of étrillé
 fvform of étriller
 fvform of étriller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of étriller
+fvform of étriller
 fvform of étriper
 fvform of étriper
 fvform of étriper
 fvform of étriper
-fvfirst-person plural imperfect indicative
+fvform of étriper
 fvform of étriquer
 fvform of étriquer
 fvpresent participle of étriquer
 fvform of étriquer
 fvform of étriquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of étriquer
+fvform of étriquer
 fvform of étriver
 fvform of étriver
 fvform of étriver
 fvform of étriver
 fvform of étriver
 fvform of étriver
-fvfirst-person plural imperfect indicative
+fvform of étriver
 dnObsolete spelling of Etschtal which was…
 fvform of étudier
 fnplural of étudianx
@@ -1758,7 +1758,7 @@ snEurophobia
 samasculine plural of eurófobo
 dneuro coin
 snEAW; European Arrest Warrant
-dastrong/mixed nominative/accusative feminine…
+daform of europäid
 svform of europeizar
 fvform of européiser
 fvpast participle of européiser
@@ -1766,12 +1766,12 @@ fnEuropeanity, Europeanness
 svform of europeizar
 svform of europeizar
 daform of europid
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of europid
+daform of europid
 daform of europid
 dngenitive singular of Europium
 daeuryhaline
-dastrong/mixed nominative/accusative feminine…
+daform of euryhygr
 faplural of euryxène
 snBasque speaker
 faBasque
@@ -1781,7 +1781,7 @@ saBasque; originating from the Basque language
 fafeminine singular of eusocial
 snplural of eusquera
 saeustatic
-svfirst/third-person singular present subjunctive
+svform of eutanasiar
 safeminine singular of eutéctico
 dnplural of Eutektikum
 safeminine plural of eutético
@@ -1790,7 +1790,7 @@ daeuthyroid, having normal thyroid function
 safeminine singular of eutrófico
 saeutrophic
 daform of eutroph
-dastrong genitive masculine/neuter singular
+daform of eutroph
 dacomparative degree of eutroph
 faplural of eutrophe¦daform of eutroph
 fneutrophy
@@ -1815,17 +1815,17 @@ fvform of évaluer
 daevaluative
 svthird-person singular imperative of evaluar…
 svthird-person singular imperative of evaluar…
-dvfirst-person singular present
-svthird-person plural present subjunctive
+dvform of evaluieren
+svform of evanescer
 svform of evanescer
 svform of evanescer
 svto fade out, vanish (slowly disappear)
 svform of evanescer
 svform of evanescer
-fvsecond-person plural imperfect indicative
+fvform of évaporer
 snevaporite
 dngenitive singular of Evaporit
-fvfirst-person plural present indicative
+fvform of évaporer
 fvform of évaser
 fvform of évaser
 fvform of évaser
@@ -1834,9 +1834,9 @@ fvform of évaser
 fvform of évaser
 fvform of évaser
 fvform of évaser
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-fvsecond-person plural imperfect indicative
+daform of evasiv
+daform of evasiv
+fvform of éveiller
 fnplural of événement
 fvform of éventer
 fvform of éventer
@@ -1846,14 +1846,14 @@ fvform of éventer
 fvform of éventer
 fvform of éventiller
 fvpast participle of éventiller
-fvfirst-person plural imperfect indicative
+fvform of éventer
 fvform of éventrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of éventrer
+fvform of éventrer
 fneuergesy
 fvfeminine plural of évertué
 fvform of évertuer
-fvsecond-person plural imperfect indicative
+fvform of évertuer
 fvform of évider
 fvform of évider
 fvform of évider
@@ -1863,13 +1863,13 @@ fvform of évider
 fvform of évincer
 fvform of évincer
 fvform of évincer
-fvfirst-person plural imperfect indicative
+fvform of évincer
 svform of eviscerar
 fvform of éviscérer
 fvform of éviscérer¦svform of eviscerar
 fvform of éviscérer
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of eviscerar
+fvform of éviscérer
 fvform of éviter
 saavoidant
 svform of evocar
@@ -1886,19 +1886,19 @@ fvform of évoquer
 fvform of évoquer
 fvform of évoquer
 fvform of évoquer
-svfirst/third-person singular present subjunctive
+svform of exaccionar
 svform of exacerbar
 fvform of exacerber
 fvform of exacerber¦svform of exacerbar
 fvform of exacerber
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of exacerbar
+fvform of exacerber
 snplural of exactor
 fnfemale equivalent of exacteur
 fnplural of exakatal
 daform of exakt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of exakt
+daform of exakt
 snplural of exaliado
 svform of exaltar
 fvform of exalter
@@ -1915,7 +1915,7 @@ fvform of exalter
 fvform of exalter
 fvform of exalter
 fvform of exalter
-fvfirst-person plural imperfect indicative
+fvform of exalter
 snplural of exámetro
 snplural of exantema
 snformer referee
@@ -1931,7 +1931,7 @@ snplural of exatleta
 fvform of exaucer
 fvform of exaucer
 fvform of exaucer
-fvfirst-person plural imperfect indicative
+fvform of exaucer
 snformer bassist
 snformer stronghold
 snformer scholar
@@ -1940,7 +1940,7 @@ fnexbibyte
 snformer firefighter
 dngenitive singular of Exbummel
 svform of excarcelar
-svfirst/third-person singular present subjunctive
+svform of excarcelar
 svform of excarcelar
 fvform of excaver
 svform of excavar
@@ -1965,12 +1965,12 @@ fvform of excéder
 svinfinitive of exceder combined with la
 svform of exceder
 svform of exceder
-fvfirst-person plural imperfect indicative
+fvform of excéder
 fvfeminine plural of excellé
 fvform of excentrer
 fvform of excentrer
 fvform of excentrer
-fvsecond-person plural present indicative
+fvform of excentrer
 svform of exceptar
 svfeminine singular of exceptado
 svpast participle of exceptar
@@ -1982,12 +1982,12 @@ svform of exceptar
 svsecond-person singular voseo imperative of…
 svform of exceptar
 fvform of excepter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of excepter
+fvform of excepter
 svform of exceptuar
 svform of exceptuar
 svform of exceptuar
-svthird-person plural present subjunctive
+svform of exceptuar
 svform of exceptuar
 fnplural of excimère
 snplural of excímero
@@ -1997,5 +1997,5 @@ fvform of exciper
 fvform of exciper
 fvform of exciper
 fvform of exciper
-fvfirst-person plural imperfect indicative
+fvform of exciper
 fvform of exciser

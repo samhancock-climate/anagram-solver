@@ -2401,6 +2401,7 @@
 3earp	n
 3loki	n
 3yang	efdn
+3hugo	edn
 3howe	en
 3hyde	en
 3brie	efsn
@@ -2485,7 +2486,6 @@
 3noir	ef
 3togo	esn
 3stan	en
-3hugo	edn
 3lara	n
 3odin	n
 3ebay	en
@@ -5294,6 +5294,7 @@
 5mudd	en
 5pego	es
 5mant	n
+5remy	n
 5zoox	n
 5salo	esn
 5iife
@@ -8175,7 +8176,6 @@
 5wuma	n
 5lepe	n
 5rhyl	n
-5maao	n
 5olpe	edn
 5napo	sn
 5ager
@@ -11621,6 +11621,7 @@
 6pien	sn
 6renk	dn
 6osar	es
+6maao	n
 6toin	n
 6haql	n
 6eket	n
@@ -12622,7 +12623,6 @@
 6rawo	n
 6rcep	en
 6reao	n
-6remy	n
 6renu	n
 6reny	en
 6reub	n

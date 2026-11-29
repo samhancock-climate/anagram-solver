@@ -1,14 +1,14 @@
 #1n4tisb
 fvform of scroller
 fvform of scroller
-fvfirst-person plural imperfect indicative
+fvform of scroller
 fvform of scruter
 fvform of scruter
 fvform of scruter
 fvform of sculpter
 fvform of sculpter
 fvform of sculpter
-fvfirst-person plural imperfect indicative
+fvform of sculpter
 fnplural of scutellum
 fascutiform
 saplural of seatleita
@@ -31,7 +31,7 @@ svform of secesionar
 svform of secesionar
 svto secede
 svform of secesionar
-svthird-person plural present subjunctive
+svform of secesionar
 snplural of secesión
 fvform of sécher
 fvform of sécher
@@ -49,7 +49,7 @@ fvform of seconder
 fnplural of secondant
 fvform of seconder
 fvform of seconder
-fvfirst-person plural imperfect indicative
+fvform of seconder
 fvform of secouer
 fvform of secourir
 fvform of secourir
@@ -81,7 +81,7 @@ svform of secretear
 svform of secretear
 svform of secretear
 svform of secretear
-svfirst-person plural present subjunctive
+svform of secretar
 fvform of sécréter
 snplural of secretina
 fasecretory
@@ -91,21 +91,21 @@ fnfemale equivalent of sectateur
 fvform of sectionner
 fvform of sectionner
 fvform of sectionner
-svthird-person plural present subjunctive
+svform of sectorizar
 svform of sectorizar
 famasculine plural of sectoriel
 fvform of sectoriser
 fvform of sectoriser
 fvform of sectoriser
 fvfeminine singular of sectorisé
-fvsecond-person plural present indicative
+fvform of sectoriser
 svform of sectorizar
 svform of sectorizar
 svto sectorise
 svform of sectorizar
 svform of secuenciar
 svform of secuenciar
-svfirst/third-person singular present subjunctive
+svform of secularizar
 fvform of séculariser
 svform of secularizar
 svform of secundar
@@ -123,21 +123,21 @@ svgerund of sedar combined with los
 svgerund of sedar combined with nos
 svform of sedar
 snplural of sedenión
-dastrong/mixed nominative/accusative feminine…
+daform of sedezimal
 saplural of sedicente
-dvsecond-person singular preterite
+dvform of sedieren
 svform of sedimentar
 fvform of sédimenter
 fvform of sédimenter¦svform of sedimentar
 fvform of sédimenter
 fafeminine singular of sédimenté
 fvform of sédimenter¦svform of sedimentar¦dngenitive singular of Sediment
-fvsecond-person plural present indicative
+fvform of sédimenter
 svform of seducir
 svform of seducir
 fvform of séduire
 fvform of séduire
-fvfirst-person plural imperfect indicative
+fvform of séduire
 fvform of séduire
 fvform of séduire
 svform of seducir
@@ -147,8 +147,8 @@ dndative plural of Seehecht
 dngenitive of Seehecht
 dnplural of Seekiefer
 daform of seekrank
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of seekrank
+daform of seekrank
 dngenitive singular of Seelachs
 dngenitive singular of Seerecht
 dngenitive singular of Seeschiff
@@ -156,7 +156,7 @@ dnsea asparagus, glasswort
 dngenitive singular of Seestern
 dndative plural of Seestück
 dngenitive of Seestück
-dastrong/mixed nominative/accusative feminine…
+daform of seewärtig
 dndative plural of Seewasser
 dngenitive singular of Seewasser
 svgerund of segar combined with las
@@ -176,8 +176,8 @@ svform of segmentar
 famasculine plural of segmental
 svform of segmentar
 fvform of segmenter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of segmenter
+fvform of segmenter
 fnSegobrigii (an ancient tribe which dwelt in the…
 safeminine plural of segoviano
 fnplural of ségrairie
@@ -218,7 +218,7 @@ svinfinitive of segundar combined with te
 svform of segundar
 svform of segundar
 svform of segundar
-svfirst-person plural present subjunctive
+svform of segundar
 safeminine plural of seguntino
 samasculine plural of seguntino
 svform of segurar
@@ -231,48 +231,48 @@ svinfinitive of segurar combined with les
 svform of segurar
 saplural of segurista
 daform of sehnig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sehnig
+daform of sehnig
 daform of sehnig
 daform of sehnig
 dasuperlative degree of sehnig
-dastrong/mixed nominative masculine singular…
+daform of sehnig
 daform of sehnig
 daform of sehnlich
 daform of sehnlich
 daform of seicht
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of seicht
+daform of seicht
 daform of seicht
 dnshallowness
 daform of seidig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of seidig
+daform of seidig
 daform of seidig
 daform of seidig
 dasuperlative degree of seidig
-dastrong/mixed nominative masculine singular…
+daform of seidig
 daform of seidig
 dawithout soap; free of soap
 daform of seifig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of seifig
+daform of seifig
 daform of seifig
 dnsoapiness; the state or quality of being soapy
 daform of seifig
 dasuperlative degree of seifig
-dastrong/mixed nominative masculine singular…
+daform of seifig
 daform of seifig
 fnplural of seigneuse
 dngenitive singular of Seiltanz
 dnthe game tug of war
 daform of seimig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of seimig
+daform of seimig
 daform of seimig
 daform of seimig
 dasuperlative degree of seimig
-dastrong/mixed nominative masculine singular…
+daform of seimig
 daform of seimig
 fvform of seiner
 fvform of seiner
@@ -287,10 +287,10 @@ dnlateral
 dasideward (toward a side)
 fosixteen hundred, 1600
 fvfeminine plural of séjourné
-dastrong/mixed nominative/accusative feminine…
+daform of sekkant
 daform of sektoral
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sektoral
+daform of sektoral
 daform of sektoral
 safeminine plural of selandés
 samasculine plural of selandés
@@ -388,7 +388,7 @@ svinfinitive of sementar combined with te
 svform of sementar
 svform of sementar
 svform of sementar
-svfirst-person plural present subjunctive
+svform of sementar
 fvform of semer
 safeminine singular of semiactivo
 safeminine singular of semiamargo
@@ -456,7 +456,7 @@ fvfeminine plural of sémitisé
 fnplural of sémitisme
 dnSemitism (a word or phrase (construction or…
 snplural of semitista
-dnnominative plural
+dnnominative plural of Semitist
 fnplural of sémitiste
 dnSemitics
 dnfemale equivalent of Semitist
@@ -483,7 +483,7 @@ snalternative form of senderuela
 snseneschalship
 fafeminine singular of sénescent
 famasculine plural of sénescent
-dastrong/mixed nominative/accusative feminine…
+daform of senfartig
 dnmustard spoon
 frsenilely
 dndative plural of Senkblei
@@ -510,7 +510,7 @@ svinfinitive of señorear combined with te
 svform of señorear
 svform of señorear
 svform of señorear
-svfirst-person plural present subjunctive
+svform of señorear
 svform of sensar
 svform of sensar
 svform of sensar
@@ -519,7 +519,7 @@ svform of sensar
 svform of sensar
 snplural of sensatez
 daform of sensuell
-dastrong genitive masculine/neuter singular
+daform of sensuell
 dacomparative degree of sensuell
 snplural of sentadero
 svgerund of sentar combined with lo
@@ -531,7 +531,7 @@ fvform of séparer
 famasculine plural of séparatif
 dvform of separieren
 dvform of separieren
-dvfirst/third-person singular preterite
+dvform of separieren
 snplural of separrata
 svform of sepelir
 svgerund of sepelir
@@ -555,7 +555,7 @@ fafeminine singular of septennal
 fnplural of septennat
 famasculine plural of septennal
 daform of septiert
-dastrong genitive masculine/neuter singular
+daform of septiert
 daform of septiert
 fvform of septupler
 fvform of septupler
@@ -563,10 +563,10 @@ fvpresent participle of septupler
 fvfeminine plural of septuplé
 fvform of septupler
 fvform of septupler
-svthird-person singular present indicative
 svform of septuplicar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+svform of septuplicar
+fvform of septupler
+fvform of septupler
 famasculine plural of sépulcral
 svform of sepultar
 snburier; interrer
@@ -579,14 +579,14 @@ famasculine plural of séquanien
 fvform of séquencer
 fvform of séquencer
 fvpresent participle of séquencer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of séquencer
+fvform of séquencer
 svform of sequestrar
 fvform of séquestrer
 svform of sequestrar
 fvform of séquestrer¦svform of sequestrar
 fvform of séquestrer
-svthird-person plural present subjunctive
+svform of sequestrar
 safeminine plural of sequísimo
 fvform of sérancer
 fvform of sérancer
@@ -594,7 +594,7 @@ fvform of sérancer
 fvform of sérancer
 fvform of sérancer
 fvform of sérancer
-fvfirst-person plural imperfect indicative
+fvform of sérancer
 daseraphic
 svform of serenar
 fvform of sérénader
@@ -603,8 +603,8 @@ fvpresent participle of sérénader
 fvfeminine plural of sérénadé
 fvform of sérénader
 fvform of sérénader
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of sérénader
+fvform of sérénader
 saplural of serenante
 svform of serenar
 svform of serenar
@@ -618,7 +618,7 @@ snplural of serenazgo
 saplural of serenense
 fnhoe (for weeding)
 svform of seriar
-svthird-person plural present subjunctive
+svform of serializar
 svform of serializar
 snserialism
 fnplural of sérialité
@@ -654,16 +654,16 @@ fvpresent participle of seringuer
 fvfeminine plural of seringué
 fvform of seringuer
 fvform of seringuer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+fvform of seringuer
+fvform of seringuer
+daform of seriös
+daform of seriös
 fnsynonym of prêtre jureur
 snbook of sermons
 svform of sermonear
 svform of sermonear
 fvform of sermonner
-fvfirst-person plural present indicative
+fvform of sermonner
 fnSeseli montanum
 snplural of serofobia
 snplural of serogrupo
@@ -683,8 +683,8 @@ svinfinitive of serpear combined with nos
 svform of serpear
 svform of serpentear
 fvfeminine plural of serpenté¦svform of serpentear
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of serpenter
+fvform of serpenter
 svform of serrar
 svgerund of serrar combined with lo
 svgerund of serrar combined with me
@@ -710,15 +710,15 @@ fvform of sertir
 fvform of sertir
 fvform of sertir
 fvpresent participle of sertir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of sertir
+fvform of sertir
+fvform of sertir
 saSertorian
 dnservice way
 fafeminine plural of servien
 dvpresent participle of servieren
 dvform of servieren
-dvsecond-person plural preterite
+dvform of servieren
 fnplural of servilité
 fvform of servir
 fvform of servir
@@ -764,7 +764,7 @@ svinfinitive of sesionar combined with te
 svform of sesionar
 svform of sesionar
 svform of sesionar
-svfirst-person plural present subjunctive
+svform of sesionar
 dnsynonym of Reise nach Jerusalem (“musical chairs”)
 daform of sesshaft
 daform of sesshaft
@@ -796,12 +796,12 @@ fvform of seuiller
 fvform of seuiller
 fvform of seuiller
 fvform of seuiller
-fvfirst-person plural imperfect indicative
+fvform of seuiller
 fafeminine singular of sévérien
 snSupport of Sevilla FC, a football team from…
 sna fan, player, or other person associated with…
 fvform of sévir
-fvfirst-person plural imperfect indicative
+fvform of sévir
 fvform of sevrer
 fvform of sevrer
 fvform of sevrer
@@ -835,21 +835,21 @@ fvpresent participle of sextupler
 fvfeminine plural of sextuplé
 fvform of sextupler
 fvform of sextupler
-svthird-person singular present indicative
 svform of sextuplicar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-svthird-person plural present subjunctive
+svform of sextuplicar
+fvform of sextupler
+fvform of sextupler
+svform of sexualizar
 fvform of sexualiser
 fvform of sexualiser
 fvform of sexualiser
-fvsecond-person plural present indicative
+fvform of sexualiser
 fnsexualism
 svform of sexualizar
 fnplural of sexuation
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of sexuell
+daform of sexuell
+dvform of sezieren
 fafeminine plural of sfaxien
 safeminine plural of shamánico
 snplural of shamisen
@@ -880,7 +880,7 @@ svform of shippear
 svform of shippear
 svform of shippear
 svform of shippear
-svfirst-person plural present subjunctive
+svform of shippear
 snplural of shivaísta
 fnplural of shivaïste
 svform of shockear
@@ -893,7 +893,7 @@ svform of shockear
 svform of shockear
 svform of shockear
 svform of shockear
-svfirst-person plural present subjunctive
+svform of shockear
 fafeminine plural of shogunal¦saplural of shogunal
 snplural of shogunato
 fvform of shooter
@@ -908,27 +908,27 @@ sasybaritic
 samasculine plural of sicambrio
 saplural of sicarial
 snplural of sicariato
-dastrong/mixed nominative masculine singular…
+daform of sicher
 dvform of sichernd
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
-dvsecond-person singular preterite
+dvform of sichernd
+dvform of sichernd
+dvform of sichern
 dndative plural of Sichling
-dvsecond-person singular preterite
+dvform of sichten
 dndative of Sichtfeld
 dntime account
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sichtlaut
+daform of sichtlich
+dvform of sickern
+daform of sickich
+daform of sickich
 daform of sickig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sickig
+daform of sickig
 daform of sickig
 daform of sickig
 dasuperlative degree of sickig
-dastrong/mixed nominative masculine singular…
+daform of sickig
 daform of sickig
 snalternative form of psicometría
 sapsychosocial
@@ -953,11 +953,11 @@ drseventhly
 doalternative form of siebzehn
 dnheptacontagon
 daseventieth
-dvsecond-person singular preterite
+dvform of siedeln
 fvform of siéger
 fvform of siéger
 daform of sieghaft
-dastrong genitive masculine/neuter singular
+daform of sieghaft
 dacomparative degree of sieghaft
 daform of sieghaft
 safeminine plural of sienítico
@@ -968,12 +968,12 @@ fvform of siester
 snplural of sietemil
 famasculine plural of sieyésien
 daform of siffig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of siffig
+daform of siffig
 daform of siffig
 daform of siffig
 dasuperlative degree of siffig
-dastrong/mixed nominative masculine singular…
+daform of siffig
 daform of siffig
 faplural of sifflable
 fvform of siffler
@@ -982,8 +982,8 @@ fvform of siffler
 fvform of siffloter
 fvfeminine plural of siffloté
 fvform of siffloter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of siffloter
+fvform of siffloter
 snsiphonophore
 snplural of sifrinito
 dnabbreviation or siglum search
@@ -1007,7 +1007,7 @@ fvform of signaliser
 fvform of signaliser
 fvform of signaliser
 fvto signalize (set up signs or signals)
-fvsecond-person plural present indicative
+fvform of signaliser
 dngenitive singular of Signalweg
 svgerund of signar combined with la
 svgerund of signar combined with le
@@ -1025,10 +1025,10 @@ fvform of signer
 svform of signar
 dvpresent participle of signieren
 dvform of signieren
-dvsecond-person plural preterite
+dvform of signieren
 fvobsolete spelling of signifier
 svform of significar
-fvsecond-person plural imperfect indicative
+fvform of signifier
 svform of seguir
 safeminine plural of sikkimés
 samasculine plural of sikkimés
@@ -1054,7 +1054,7 @@ svform of silabear
 svform of silabear
 svform of silabear
 svform of silabear
-svfirst-person plural present subjunctive
+svform of silabear
 fvform of siler
 svgerund of silbar combined with os
 svgerund of silbar combined with se
@@ -1067,19 +1067,19 @@ snplural of silbatina
 dnsilver azide
 dnform of Silbererz
 daform of silberig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of silberig
+daform of silberig
 daform of silberig
 dngenitive singular of Silberion
 dnform of Silberlot
 dngenitive singular of Silberlot
 dnsilver salt
 daform of silbisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of silbisch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of silbisch
+daform of silbisch
+daform of silbrig
+daform of silbrig
 svform of silenciar
 faplural of silénique
 fvform of siler
@@ -1126,7 +1126,7 @@ snplural of simpatría
 safeminine singular of simpátrico
 sasympatric
 daform of simpel
-dastrong/mixed nominative masculine singular…
+daform of simpel
 daform of simpel
 fnplural of simplesse
 fvform of simplifier
@@ -1174,8 +1174,8 @@ svform of sincopar
 svform of sincopar
 svform of sincopar
 svform of sincopar
-svfirst-person plural present subjunctive
-svfirst/third-person singular present subjunctive
+svform of sincopar
+svform of sincretizar
 svform of sincretizar
 snsynderesis
 svform of sindicar
@@ -1233,39 +1233,39 @@ dna sensory nerve
 dnsensory stimulus
 daobvious, evident
 daform of sinnfrei
-dastrong genitive masculine/neuter singular
+daform of sinnfrei
 dacomparative degree of sinnfrei
 dnsearch for or construal of meaning, meaning-making
 dacomparative degree of sinnhaft
 daform of sinnhaft
 dvform of sinnieren
-dvsecond-person plural preterite
+dvform of sinnieren
 daform of sinnig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sinnig
+daform of sinnig
 daform of sinnig
 daform of sinnig
 dasuperlative degree of sinnig
-dastrong/mixed nominative masculine singular…
+daform of sinnig
 daform of sinnig
 dnplural of Sinnsuche
 snplural of sinograma
 fnplural of sinologie
 snplural of sinonimia
 safeminine singular of sinonímico
-svfirst/third-person singular present subjunctive
+svform of sinonimizar
 sasynonymic
-svthird-person singular present indicative
+svform of sinonimizar
 svform of sinonimizar
 safeminine plural of sinóptico
 snplural of sintaxina
-svthird-person plural present subjunctive
+svform of sinterizar
 svform of sinterizar
 svform of sinterizar
 svform of sinterizar
 svto sinter
 svform of sinterizar
-dvsecond-person singular preterite
+dvform of sintern
 snplural of sintetasa
 svform of sintetizar
 svform of sentir
@@ -1332,8 +1332,8 @@ svform of sitiar
 svform of sitiar
 snplural of sitofobia
 daform of sittlich
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sittsam
+daform of sittsam
 svform of situar
 svgerund of situar combined with os
 fvform of situer
@@ -1348,7 +1348,7 @@ dngenitive singular of Sitzbein
 dngenitive singular of Sitzbezug
 dnform of Sitzkrieg
 daSistine
-dastrong/mixed nominative/accusative feminine…
+daform of skabrös
 dnscalar field
 dvform of skandieren
 dvto discard and shred files
@@ -1374,15 +1374,15 @@ fvform of skipper
 fvform of skipper
 dnplural of Skischule
 dvform of skizzieren
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of skoptisch
+daform of skurril
+daform of skythisch
 fvform of slalomer
 fvform of slalomer
 fvform of slalomer
 fvform of slalomer
 fnfemale equivalent of slalomeur
-fvfirst-person plural imperfect indicative
+fvform of slalomer
 fvform of slaviser
 fafeminine singular of slavisant
 fnplural of slavisant
@@ -1391,12 +1391,12 @@ fvform of slaviser
 fvform of slaviser
 fvform of slaviser
 fvform of slaviser
-fvfirst-person plural imperfect indicative
+fvform of slaviser
 fvform of slicer
 fvform of slicer
 fvform of slicer
 dnplural of Smalltalk
-dastrong/mixed nominative/accusative feminine…
+daform of smaragden
 famasculine plural of smaragdin
 fvform of smasher
 fvform of smasher
@@ -1485,7 +1485,7 @@ svform of sobetear
 svform of sobetear
 svform of sobetear
 svform of sobetear
-svfirst-person plural present subjunctive
+svform of sobetear
 svform of sobornar
 svform of sobornar
 svform of sobornar
@@ -1530,26 +1530,26 @@ svform of sobredorar
 svform of sobredorar
 svto gild (cover with gold)
 svform of sobredorar
-svthird-person plural present subjunctive
+svform of sobredorar
 svform of sobredorar
 svform of sobreexponer
 snplural of sobrefaz
 svform of sobregirar
 svform of sobregirar
 svform of sobregirar
-svthird-person plural present subjunctive
+svform of sobregirar
 svform of sobregirar
 svform of sobregrabar
 svform of sobreimponer
 snadditional piece of saddlecloth put on top
 svto overplay
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of sobrellenar
+svform of sobrellenar
 svform of sobrenadar
 svform of sobrenadar
 svto float
 svform of sobrenadar
-svthird-person plural present subjunctive
+svform of sobrenadar
 svform of sobrenadar
 snpostpartum period
 svform of sobrepasar
@@ -1571,21 +1571,21 @@ svform of sobreseer
 snplural of sobretasa
 snplural of sobretiro
 svform of sobrevaluar
-svfirst/third-person singular present subjunctive
+svform of sobrevender
 svform of sobrevender
 svform of sobrevender
 svform of sobrevenir
 svform of sobrevenir
-svsecond-person singular voseo present indicative
+svform of sobrevenir
 snplural of sobrevida
 svform of sobrevirar
-svthird-person plural present subjunctive
+svform of sobrevirar
 svform of sobrevirar
 svform of sobrevolar
 svform of sobrevolar
 svform of sobrevolar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of sobrexcitar
+svform of sobrexcitar
 svform of sobrexcitar
 snnepotism
 sndiminutive of sobrino
@@ -1603,7 +1603,7 @@ svform of socarrar
 svform of socarrar
 svform of socarrar
 svform of socarrar
-svfirst-person plural present subjunctive
+svform of socarrar
 safeminine plural of socarrón
 svform of socavar
 svform of socavar
@@ -1638,13 +1638,13 @@ fvform of socratiser
 fvform of socratiser
 fvfeminine singular of socratisé
 fvto Socratize
-fvsecond-person plural present indicative
+fvform of socratiser
 fnbaking soda
 dndative plural of Sodalith
 fvform of sodomiser
 fvform of sodomiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of sodomiser
+fvform of sodomiser
 fnplural of sodomiste
 svform of sodomizar
 svform of sodomizar
@@ -1690,7 +1690,7 @@ svinfinitive of sofrenar combined with te
 svform of sofrenar
 svform of sofrenar
 svform of sofrenar
-svfirst-person plural present subjunctive
+svform of sofrenar
 svform of sofreír
 svform of sofreír
 svform of sofreír
@@ -1704,7 +1704,7 @@ svform of soguear
 famasculine plural of soi-disant
 fnplural of soiffarde
 fvform of soigner
-dastrong/mixed nominative/accusative feminine…
+daform of soigniert
 dndative plural of Sojamehl
 dnform of Sojamilch
 dnplural of Sojasoße
@@ -1754,8 +1754,8 @@ fvpresent participle of solariser
 fvfeminine plural of solarisé
 fvform of solariser
 fvform of solariser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of solariser
+fvform of solariser
 svform of solarizar
 svfeminine singular of solarizado
 svpast participle of solarizar
@@ -1798,7 +1798,7 @@ svform of solear
 svform of solear
 svform of solear
 snsolitude, loneliness
-svthird-person plural present subjunctive
+svform of solemnizar
 svform of solemnizar
 svform of solemnizar
 svform of solemnizar
@@ -1806,18 +1806,18 @@ svfirst-person plural imperative of solar combined…
 svfirst-person plural imperative of solar combined…
 svfirst-person plural imperative of solar combined…
 daform of solenn
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of solenn
+daform of solenn
 daform of solenn
 fvform of solenniser
 fvform of solenniser
 fvform of solenniser
 fvfeminine singular of solennisé
 fvform of solenniser
-fvsecond-person plural present indicative
+fvform of solenniser
 daform of solenn
 dasuperlative degree of solenn
-dastrong/mixed nominative masculine singular…
+daform of solenn
 daform of solenn
 svform of soler
 svform of solevar
@@ -1856,13 +1856,13 @@ svinfinitive of solidar combined with los
 svinfinitive of solidar combined with nos
 svform of solidar
 daform of solid
-dastrong/mixed nominative masculine singular…
+daform of solid
 daform of solid
 fafeminine singular of solidien
 fvform of solidifier
 fvform of solidifier
 fvform of solidifier
-fvsecond-person plural present indicative
+fvform of solidifier
 svgerund of soler combined with la
 svgerund of soler combined with le
 svgerund of soler combined with lo
@@ -1885,7 +1885,7 @@ svform of sollar
 fvform of solliciter
 fvform of solliciter
 fvform of solliciter
-svfirst-person plural present subjunctive
+svform of sollozar
 svfeminine plural of sollozado
 svmasculine plural of sollozado
 svform of sollozar
@@ -1906,7 +1906,7 @@ svform of soltar
 samasculine plural of solterito
 svform of solubilizar
 fvform of solubiliser
-svthird-person singular present indicative
+svform of solubilizar
 svform of solubilizar
 fvform of solutionner
 famasculine plural of solutréen
@@ -1941,8 +1941,8 @@ svform of somatizar
 fvform of somatiser
 fvpresent participle of somatiser
 fvfeminine plural of somatisé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of somatiser
+fvform of somatiser
 svform of somatizar
 svfeminine singular of somatizado
 svpast participle of somatizar
@@ -1972,7 +1972,7 @@ svinfinitive of sombrear combined with te
 svform of sombrear
 svform of sombrear
 svform of sombrear
-svfirst-person plural present subjunctive
+svform of sombrear
 fvform of sombrer
 safeminine singular of sombrerudo
 sahatted; wearing a hat
@@ -1996,6 +1996,6 @@ fvform of somnoler
 fvform of somnoler
 fvform of somnoler
 fvform of somnoler
-fvfirst-person plural imperfect indicative
+fvform of somnoler
 svform of somorgujar
 svform of somorgujar

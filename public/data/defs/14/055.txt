@@ -102,7 +102,7 @@ svform of repolicromar
 svform of repolicromar
 svform of repolicromar
 svform of repolicromar
-svfirst-person plural present subjunctive
+svform of repolicromar
 fvform of repolitiser
 fvform of repolitiser
 fvform of repolitiser
@@ -123,8 +123,8 @@ fvform of repopulariser
 fvfeminine plural of repopularisé
 fvform of repopulariser
 fvform of repopulariser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of repopulariser
+fvform of repopulariser
 svform of reportear
 snpaintbrush holder
 svform of reposicionar
@@ -139,7 +139,7 @@ svform of reposicionar
 svform of reposicionar
 svform of reposicionar
 fvform of repositionner
-fvsecond-person plural imperfect indicative
+fvform of repositionner
 svgerund of repostear combined with las
 svgerund of repostear combined with les
 svgerund of repostear combined with los
@@ -175,7 +175,7 @@ fvform of repræsenter
 fvform of repræsenter
 fvform of repræsenter
 fvform of repræsenter
-fvfirst-person plural imperfect indicative
+fvform of repræsenter
 dvform of repräsentieren
 snplural of repreciación
 fvform of reprécipiter
@@ -183,7 +183,7 @@ fvform of reprécipiter
 fvform of reprécipiter
 fvform of reprécipiter
 fvform of reprécipiter
-fvfirst-person plural imperfect indicative
+fvform of reprécipiter
 svform of repreguntar
 svform of repreguntar
 svform of repreguntar
@@ -267,9 +267,9 @@ dareproducible
 dvform of reproduzieren
 dvform of reproduzieren
 daform of reproduziert
-dastrong/mixed nominative masculine singular
 daform of reproduziert
-dvsecond-person plural preterite
+daform of reproduziert
+dvform of reproduzieren
 svform of reprogramar
 saplural of reprogramable
 svform of reprogramar
@@ -282,7 +282,7 @@ fvform of reprogrammer
 fvform of reprogrammer
 fvform of reprogrammer
 fvform of reprogrammer
-fvfirst-person plural imperfect indicative
+fvform of reprogrammer
 fvform of reproposer
 fvform of reproposer
 fvform of reproposer
@@ -308,10 +308,10 @@ svform of republicar
 fvform of republier
 daform of reputabel
 dasuperlative degree of reputabel
-dastrong/mixed nominative masculine singular…
+daform of reputabel
 daform of reputabel
 daform of reputierlich
-dastrong genitive masculine/neuter singular
+daform of reputierlich
 daform of reputierlich
 daform of reputierlich
 fvform of requalifier
@@ -400,10 +400,10 @@ svinfinitive of residenciar combined with nos
 svform of residenciar
 snplural of residualidad
 daform of resigniert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of resigniert
-dastrong/mixed nominative/accusative feminine…
+daform of resigniert
+daform of resigniert
+daform of resigniert
 svform of resignificar
 svform of resignificar
 svfeminine plural of resignificado
@@ -442,7 +442,7 @@ svform of resilvestrar
 svform of resilvestrar
 svform of resilvestrar
 svform of resilvestrar
-svfirst-person plural present subjunctive
+svform of resilvestrar
 svform of resincronizar
 svform of resincronizar
 svform of resincronizar
@@ -452,7 +452,7 @@ svform of resincronizar
 fvform of résinifier
 fvform of résinifier
 fvform of résinifier
-svfirst-person plural present subjunctive
+svform of resintonizar
 svform of resintonizar
 svform of resintonizar
 svfeminine plural of resintonizado
@@ -480,14 +480,14 @@ svgerund of resistir combined with las
 svgerund of resistir combined with les
 svgerund of resistir combined with los
 snplural of resistividad
-svfirst-person plural present subjunctive
+svform of resocializar
 fvform of resocialiser
 fvform of resocialiser
 fvform of resocialiser
 fvform of resocialiser
 fvform of resocialiser
 fvform of resocialiser
-fvfirst-person plural imperfect indicative
+fvform of resocialiser
 svform of resocializar
 svform of resocializar
 svfeminine plural of resocializado
@@ -521,8 +521,8 @@ svgerund of resorber combined with les
 svgerund of resorber combined with los
 svgerund of resorber combined with nos
 daform of resorbierbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of resorbierbar
+daform of resorbierbar
 daform of resorbierbar
 svgerund of respaldar combined with las
 safeminine plural of respaldatorio
@@ -537,8 +537,8 @@ svform of respectar
 fvform of respecter
 dnrespectable distance (large distance) between…
 daform of respektlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of respektlos
+daform of respektlos
 daform of respektlos
 svgerund of respingar combined with las
 svgerund of respingar combined with les
@@ -561,7 +561,7 @@ svform of resplandecer
 svform of resplandecer
 svform of resplandecer
 fvform of resplendir
-fvfirst-person plural present indicative
+fvform of resplendir
 svgerund of responder combined with lo
 svgerund of responder combined with os
 svform of responder
@@ -582,7 +582,7 @@ svinfinitive of resquebrajar combined with te
 svform of resquebrajar
 svform of resquebrajar
 svform of resquebrajar
-svfirst-person plural present subjunctive
+svform of resquebrajar
 svform of resquebrar
 svform of resquebrar
 svform of resquebrar
@@ -591,7 +591,7 @@ svform of resquebrar
 fvform of resquiller
 fvform of resquiller
 fvform of resquiller
-fvfirst-person plural imperfect indicative
+fvform of ressaisir
 fvform of ressasser
 fvform of ressasser
 fvform of resseller
@@ -605,7 +605,7 @@ fvform of resserrer
 fvform of resserrer
 fvform of resservir
 fvform of resservir
-fvfirst-person plural imperfect indicative
+fvform of ressortir
 fvform of ressouder
 fvform of ressouder
 fvform of ressouvenir
@@ -615,7 +615,7 @@ fvform of ressouvenir
 fvform of ressouvenir
 fvform of ressouvenir
 fvform of ressouvenir
-fvfirst-person plural imperfect indicative
+fvform of ressurgir
 fvform of ressusciter
 fvform of ressusciter
 svform of restablecer
@@ -632,7 +632,7 @@ svgerund of restaurar combined with nos
 snplural of restaurantera
 fvform of restaurer
 fvform of restaurer
-dvsecond-person singular preterite
+dvform of restaurieren
 fvform of restituer
 svform of restituir
 svgerund of restituir combined with la
@@ -653,12 +653,12 @@ fvform of restreindre
 fvform of restreindre
 fvform of restreindre
 daform of restriktiv
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of restriktiv
+daform of restriktiv
 daform of restriktiv
 daform of restriktiv
 dasuperlative degree of restriktiv
-dastrong/mixed nominative masculine singular…
+daform of restriktiv
 daform of restriktiv
 svform of restringir
 svform of restringir
@@ -689,22 +689,22 @@ svform of restructurar
 fvform of restructurer
 svform of restructurar
 fvform of restructurer
-svfirst-person plural present subjunctive
+svform of restructurar
 fvform of restructurer
 fvform of restructurer
 fvform of restructurer
-fvfirst-person plural imperfect indicative
+fvform of restructurer
 svgerund of resucitar combined with las
 svgerund of resucitar combined with les
 svgerund of resucitar combined with nos
-dastrong/mixed nominative/accusative feminine…
+daform of resultatlos
 daform of resultierend
 fvform of retailler
 fvform of retailler
 dnsustained release granule
 daform of retardierend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of retardierend
+daform of retardierend
 daform of retardierend
 dnsustained release preparation
 dnsustained release tablet
@@ -724,7 +724,7 @@ svform of retipificar
 svform of retipificar
 svform of retipificar
 svform of retipificar
-svfirst-person plural present subjunctive
+svform of retipificar
 svgerund of retitular combined with las
 svgerund of retitular combined with les
 svgerund of retitular combined with los
@@ -790,23 +790,23 @@ fvform of retranscrire
 fvform of retranscrire
 fvform of retranscrire
 fvform of retranscrire
-fvsecond-person plural imperfect indicative
+fvform of retranscrire
 fvform of retransférer
 fvform of retransférer
 fvform of retransférer
 fvform of retransférer
 fvform of retransférer
 fvform of retransférer
-fvfirst-person plural imperfect indicative
+fvform of retransférer
 dvform of retranslozieren
 fvform of retransmettre
-fvsecond-person plural imperfect indicative
 fvform of retransmettre
 fvform of retransmettre
 fvform of retransmettre
 fvform of retransmettre
 fvform of retransmettre
-svfirst-person plural present subjunctive
+fvform of retransmettre
+svform of retransmitir
 svform of retransmitir
 svform of retransmitir
 svform of retransmitir
@@ -863,7 +863,7 @@ snplural of retroacrónimo
 fnplural of rétroacronyme
 fnplural of rétroactivité
 svform of retroalimentar
-svthird-person plural present subjunctive
+svform of retroalimentar
 svform of retroalimentar
 snsynonym of retroexcavadora
 fvform of rétrocéder
@@ -877,8 +877,8 @@ fvform of rétrodiffuser
 fafeminine plural of rétrodiffusé
 fvform of rétrodiffuser
 fvform of rétrodiffuser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of rétrodiffuser
+fvform of rétrodiffuser
 fnback-formation
 snretrofuturism
 svform of retrogradar
@@ -904,13 +904,13 @@ fvform of rétropédaler
 fvform of rétropédaler
 fvform of rétropédaler
 fvform of rétropédaler
-fvfirst-person plural imperfect indicative
+fvform of rétropédaler
 saretrosynthetic
 daform of retrospektiv
-dastrong/mixed nominative masculine singular
+daform of retrospektiv
 daform of retrospektiv
 svform of retrotraer
-svfirst-person plural present subjunctive
+svform of retrotraer
 svform of retrotraer
 svform of retrotraer
 svform of retrotraer
@@ -940,7 +940,7 @@ dnplural of Rettungsgasse
 dndative plural of Rettungsring
 dnform of Rettungsring
 svform of retuitear
-dvsecond-person singular preterite
+dvform of retuschieren
 svform of retwitear
 svform of retwittear
 svform of retwittear
@@ -1029,7 +1029,7 @@ fvform of réveillonner
 fvform of réveillonner
 fvform of réveillonner
 fvform of réveillonner
-fvfirst-person plural imperfect indicative
+fvform of réveillonner
 fafeminine plural of revendicatif
 svgerund of revender combined with nos
 fvform of revendiquer
@@ -1073,7 +1073,7 @@ safeminine plural of reversionario
 saform of reversionario
 svform of reversionar
 fnplural of revêtissement
-svfirst-person plural present subjunctive
+svform of revictimizar
 svform of revictimizar
 svform of revictimizar
 svfeminine plural of revictimizado
@@ -1175,7 +1175,7 @@ svinfinitive of revivificar combined with los
 svinfinitive of revivificar combined with nos
 svform of revivificar
 fvform of revivifier
-svfirst-person plural present subjunctive
+svform of revivificar
 svform of revoletear
 svform of revoletear
 svform of revoletear
@@ -1197,8 +1197,8 @@ svinfinitive of revolucionar combined with la
 svinfinitive of revolucionar combined with te
 svform of revolucionar
 svform of revolucionar
-svfirst-person plural present subjunctive
-fvsecond-person plural imperfect indicative
+svform of revolucionar
+fvform of révolutionner
 svgerund of revolver combined with nos
 svgerund of rezurcir combined with las
 svgerund of rezurcir combined with les
@@ -1208,17 +1208,17 @@ faplural of rgyalrongique
 dnplural of Rhabdomyolyse
 fvform of rhabiller
 fvform of rhabiller
-dastrong/mixed nominative/accusative feminine…
+daform of rheinländisch
 dnmetropolis on the Rhine
 dnrhenium boride
 fnplural of rhétoricienne
 daform of rhetorisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of rhetorisch
+daform of rhetorisch
 daform of rhetorisch
 daform of rhetorisch
 dasuperlative degree of rhetorisch
-dastrong/mixed nominative masculine singular…
+daform of rhetorisch
 daform of rhetorisch
 fnrhinolaryngitis
 fnplural of rhinopithèque
@@ -1233,14 +1233,14 @@ dnform of Rhodiumsulfat
 dndative plural of Rhodochrosit
 fnrhombencephalon
 faplural of rhomboédrique
-dastrong/mixed nominative/accusative feminine…
+daform of rhomboedrisch
 fnrheumatologist
 daform of rhythmisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of rhythmisch
 daform of rhythmisch
-dastrong/mixed nominative masculine singular…
+daform of rhythmisch
+daform of rhythmisch
+daform of rhythmisch
 daform of rhythmisch
 snribonucleotide
 dnform of Ribonukleotid
@@ -1261,10 +1261,10 @@ svform of ridiculizar
 svform of ridiculizar
 svform of ridiculizar
 daform of riesenhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of riesenhaft
-dastrong/mixed nominative/accusative feminine…
+daform of riesenhaft
+daform of riesenhaft
+daform of riesenhaft
 dndative plural of Riesenkalmar
 dnform of Riesentorlauf
 fvform of rigidifier
@@ -1290,38 +1290,38 @@ fvform of ripailler
 fvform of ripoliner
 fvform of ripoliner
 daform of rippenförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rippenförmig
+daform of rippenförmig
 daform of rippenförmig
 srsuperlative degree of ricamente
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of risikoaffin
+daform of risikoaffin
+daform of risikoavers
 dndative plural of Risikogebiet
 dnform of Risikogebiet
 daform of risikolos
 dasuperlative degree of risikolos
-dastrong/mixed nominative masculine singular…
 daform of risikolos
-dastrong/mixed nominative/accusative feminine…
+daform of risikolos
+daform of risikoreich
 dnrisk provisioning, loan loss provisions (funds…
 daform of rispenförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rispenförmig
+daform of rispenförmig
 daform of rispenförmig
 fvform of ristourner
 fvform of ristourner
 fvform of ristourner
 daform of ritterbürtig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ritterbürtig
+daform of ritterbürtig
 daform of ritterbürtig
 daform of ritterlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ritterlich
 daform of ritterlich
-dastrong/mixed nominative masculine singular…
+daform of ritterlich
+daform of ritterlich
+daform of ritterlich
 daform of ritterlich
 dnform of Ritterschlag
 svform of ritualizar
@@ -1338,7 +1338,7 @@ svform of ritualizar
 svform of ritualizar
 svform of ritualizar
 fvform of rivaliser
-dvsecond-person singular preterite
+dvform of rivalisieren
 svform of rivalizar
 saplural of riverplatense
 fafeminine plural of robervalien
@@ -1376,7 +1376,7 @@ dnform of Rockspektakel
 fvform of rognonner
 fvform of rognonner
 daform of röhrenförmig
-dastrong/mixed nominative masculine singular
+daform of röhrenförmig
 daform of röhrenförmig
 dnform of Rohrkrepierer
 dndative plural of Rohrschneider
@@ -1388,19 +1388,19 @@ dnraw materials sector, commodity sector (the…
 saform of rojopastillado
 sared pilled
 daform of rollenförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rollenförmig
+daform of rollenförmig
 daform of rollenförmig
 svform of romancear
 frromantically
 daform of romanhaft
 dasuperlative degree of romanhaft
-dastrong/mixed nominative masculine singular…
+daform of romanhaft
 daform of romanhaft
 fvform of romaniser
 fvform of romaniser
 daform of romanistisch
-dastrong genitive masculine/neuter singular
+daform of romanistisch
 daform of romanistisch
 daform of romanistisch
 snplural of romanización
@@ -1411,11 +1411,11 @@ svgerund of romanizar combined with nos
 svform of romanizar
 daform of romantisch
 daform of romantisch
-dastrong/mixed nominative masculine singular…
+daform of romantisch
 daform of romantisch
 dvform of romantisieren
 dvform of romantisieren
-dvsecond-person plural preterite
+dvform of romantisieren
 svform of romantizar
 svgerund of romantizar combined with la
 svgerund of romantizar combined with le
@@ -1429,7 +1429,7 @@ svform of romantizar
 svform of romantizar
 svform of romantizar
 svform of romantizar
-dastrong/mixed nominative/accusative feminine…
+daform of romfreundlich
 dnplural of Römhilderin
 daof the Holy Roman Empire; Romano-Germanic
 srground-breakingly
@@ -1458,8 +1458,8 @@ dnplural of Rostockerin
 snplural of rosuvastatina
 srrevolvingly
 daform of rotbräunlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rotbräunlich
+daform of rotbräunlich
 daform of rotbräunlich
 dnform of Roteisenstein
 dnform of Roteisenstein
@@ -1467,8 +1467,8 @@ dndative plural of Rotgültigerz
 dna female native or inhabitant of Rothenburg
 daRothenburg (related to Rothenburg (in any of its…
 daform of rötlichbraun
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rötlichbraun
+daform of rötlichbraun
 daform of rötlichbraun
 dnPerson that goes through a red traffic light.
 snplural of rotohomotecia
@@ -1483,7 +1483,7 @@ dnchestnut-backed chickadee (Poecile rufescens)
 dnfemale equivalent of Rottenburger
 daRottenburg (related to Rottenburg (in any of its…
 daform of rotweißblau
-dastrong genitive masculine/neuter singular
+daform of rotweißblau
 daform of rotweißblau
 fvform of roucouler
 fvform of roucouler
@@ -1504,14 +1504,14 @@ safeminine plural of rousseauniano
 saform of rousseauniano
 frroutinely
 daform of routiniert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of routiniert
-dastrong/mixed nominative/accusative feminine…
+daform of routiniert
+daform of routiniert
+daform of routiniert
 fnplural of Rouynorandien
 daform of rovibronisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rovibronisch
+daform of rovibronisch
 daform of rovibronisch
 dnrubidium acetate
 dnrubidium bromate
@@ -1530,14 +1530,14 @@ svgerund of ruborizar combined with les
 svgerund of ruborizar combined with los
 svgerund of ruborizar combined with nos
 svform of ruborizar
-dastrong/mixed nominative/accusative feminine…
+daform of rückbezüglich
 daform of rückblickend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rückblickend
+daform of rückblickend
 daform of rückblickend
 dndative singular of Rückenschmerz
 dnerector spinae
-dastrong/mixed nominative/accusative feminine…
+daform of rückhaltlos
 dvto transfer back, to wire back
 dndative plural of Rückumschlag
 dnform of Rückumschlag
@@ -1546,21 +1546,21 @@ dnform of Rückwärtsgang
 dnplural of Rudelbildung
 dnrowing competition
 daform of rudimentär
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of rudimentär
 daform of rudimentär
-dastrong/mixed nominative masculine singular…
+daform of rudimentär
+daform of rudimentär
+daform of rudimentär
 daform of rudimentär
 daform of rügenswert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of rügenswert
-dastrong/mixed nominative/accusative feminine…
+daform of rügenswert
+daform of rügenswert
+daform of rügenswert
 dnform of Ruhepotential
 dnform of Ruhepotential
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ruhmsüchtig
+daform of ruhmsüchtig
 fvform of ruisseler
 fvform of ruisseler
 fvform of ruisseller
@@ -1574,11 +1574,11 @@ datotally refurbished
 dnform of Rundumschlag
 dnplural of Runenschrift
 svform of runrunear
-dastrong/mixed nominative/accusative feminine…
+daform of runtergerockt
 dvto pick (at) something in order to remove it, to…
 daform of rüpelhaft
 dasuperlative degree of rüpelhaft
-dastrong/mixed nominative masculine singular…
+daform of rüpelhaft
 daform of rüpelhaft
 snplural of rupestrología
 snplural of ruralización
@@ -1586,8 +1586,8 @@ svform of ruralizar
 snplural of rusificación
 svform of rusificar
 daform of rüsselförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rüsselförmig
+daform of rüsselförmig
 daform of rüsselförmig
 dnfemale equivalent of Russenhasser
 dnform of Russenmagazin
@@ -1596,14 +1596,14 @@ fvform of russifier
 fvform of russifier
 dnform of Russland-Hass
 daform of russländisch
-dastrong genitive masculine/neuter singular
+daform of russländisch
 daform of russländisch
 daform of russländisch
 fnplural of rutherfordium¦dnform of Rutherfordium
 dnrumble strip
 daform of saarländisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of saarländisch
+daform of saarländisch
 daform of saarländisch
 svfirst-person plural imperative of sabatizar…
 svfirst-person plural imperative of sabatizar…
@@ -1630,7 +1630,7 @@ svform of sacarificar
 svform of sacarificar
 svform of sacarificar
 svform of sacarificar
-svfirst-person plural present subjunctive
+svform of sacarificar
 fvform of saccager
 fvform of saccarifier
 fvform of saccarifier
@@ -1648,18 +1648,18 @@ fvform of saccharifier
 fvform of saccharifier
 fvform of saccharifier
 fvform of saccharifier
-fvfirst-person plural imperfect indicative
+fvform of saccharifier
 fnsaccharolipid, glycolipid
 fnsaccharomycosis
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sachbezogen
+daform of sachbezogen
 daform of sachdienlich
 daform of sachdienlich
 daform of sachgemäß
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of sachgemäß
-dastrong/mixed nominative/accusative feminine…
+daform of sachgemäß
+daform of sachgemäß
+daform of sachgemäß
 saof, from or relating to the town of Sagrada…
 fvform of sacraliser
 fvform of sacraliser
@@ -1693,14 +1693,14 @@ safeminine plural of sacrococcígeo
 saform of sacrococcígeo
 dnplural of Sadduzäerin
 daform of sadistisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of sadistisch
 daform of sadistisch
-dastrong/mixed nominative masculine singular…
+daform of sadistisch
+daform of sadistisch
+daform of sadistisch
 daform of sadistisch
 daform of sagenhaft
-dastrong/mixed nominative masculine singular…
+daform of sagenhaft
 daform of sagenhaft
 daform of sagenumwoben
 dnform of Sahnehäubchen
@@ -1717,14 +1717,14 @@ fvform of saisonnaliser
 fvfeminine plural of saisonnalisé
 fvform of saisonnaliser
 fvform of saisonnaliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of saisonnaliser
+fvform of saisonnaliser
 dvform of sakralisieren
 dvto secularize
 dasecularistic
 daform of salafistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of salafistisch
+daform of salafistisch
 daform of salafistisch
 fnplural of salaisonnerie
 fnplural of salaisonnière
@@ -1748,15 +1748,15 @@ svform of salmodiar
 snthe rearing of salmon
 snplural of salmueroducto
 dnWoodford's rail
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of salomonisch
+daform of salomonisch
 daform of salonfähig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of salonfähig
+daform of salonfähig
 daform of salonfähig
 daform of salonfähig
 dasuperlative degree of salonfähig
-dastrong/mixed nominative masculine singular…
+daform of salonfähig
 daform of salonfähig
 dnchampagne socialist
 danitrous (containing saltpeter or similar nitrate…
@@ -1792,22 +1792,22 @@ svform of salvequear
 faform of salzbourgeois
 daalternative form of salzburgisch
 daform of salzburgisch
-dastrong genitive masculine/neuter singular
+daform of salzburgisch
 daform of salzburgisch
 daform of salzburgisch
 dndative plural of Salzgletscher
 dnform of Salzgletscher
 daform of salzhaltig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of salzhaltig
+daform of salzhaltig
 daform of salzhaltig
 daform of salzhaltig
 dasuperlative degree of salzhaltig
-dastrong/mixed nominative masculine singular…
+daform of salzhaltig
 daform of salzhaltig
 daform of salztolerant
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of salztolerant
+daform of salztolerant
 daform of salztolerant
 svform of sambenitar
 svgerund of sambenitar combined with la
@@ -1859,7 +1859,7 @@ fvform of sanctuariser
 fvform of sanctuariser
 fvform of sanctuariser
 fvform of sanctuariser
-fvfirst-person plural imperfect indicative
+fvform of sanctuariser
 svform of sandunguear
 svform of sandunguear
 svform of sandunguear
@@ -1871,23 +1871,23 @@ saform of sanfernandino
 snfemale equivalent of sanfranciscano
 saSan Franciscan (of, from or relating to the city…
 daform of sanftmütig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of sanftmütig
 daform of sanftmütig
-dastrong/mixed nominative masculine singular…
+daform of sanftmütig
+daform of sanftmütig
+daform of sanftmütig
 dna native or inhabitant of Sangerhausen
 fvform of sangloter
 fvform of sangloter
 snbloodthirstiness, viciousness
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sanguinisch
+daform of sanguinisch
 dnform of Sanitätswagen
 snplural of sanitización
 svform of sanitizar
 dvform of sanktionieren
 dvform of sanktionieren
-dvsecond-person plural preterite
+dvform of sanktionieren
 dna package of sanctions
 daof San Marino; San Marinese
 saplural of sanmartinense
@@ -1898,8 +1898,8 @@ saof, from or relating to the city of San…
 snplural of sanscritóloga
 snplural of sanscritólogo
 daform of sanskritisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sanskritisch
+daform of sanskritisch
 daform of sanskritisch
 saplural of santaelenense
 safeminine plural of santandereano
@@ -1935,27 +1935,27 @@ svinfinitive of saponificar combined with les
 svinfinitive of saponificar combined with los
 svinfinitive of saponificar combined with nos
 svform of saponificar
-svfirst-person plural present subjunctive
+svform of saponificar
 fasaproxylophagous
 safeminine plural of sarcoplásmico
 saform of sarcoplásmico
 snplural of sarcopterigio
 daform of sardinisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sardinisch
+daform of sardinisch
 daform of sardinisch
 daform of sardinisch
 dasuperlative degree of sardinisch
-dastrong/mixed nominative masculine singular…
+daform of sardinisch
 daform of sardinisch
 frsardonically
 daform of sardonisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sardonisch
+daform of sardonisch
 daform of sardonisch
 daform of sardonisch
 dasuperlative degree of sardonisch
-dastrong/mixed nominative masculine singular…
+daform of sardonisch
 daform of sardonisch
 svform of sargentear
 svgerund of sargentear combined with la
@@ -1970,13 +1970,13 @@ svform of sargentear
 svform of sargentear
 svform of sargentear
 svform of sargentear
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sarkastisch
+daform of sarkastisch
 svform of sarmentar
 dna Saskatchewanian (native or inhabitant of…
 daform of sassanidisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sassanidisch
+daform of sassanidisch
 daform of sassanidisch
 snplural of satanización
 svgerund of satanizar combined with las

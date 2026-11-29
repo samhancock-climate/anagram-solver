@@ -296,7 +296,7 @@ enThe act of reapportioning; a second or subsequent apportionment.¦enReassignme
 erIn a sanctimonious manner.
 enplural of supernumerary — A person who works in a group, association, or public office without forming part of the regular staff…
 eaBeyond reproach; unimpeachable.
-evNon-Oxford British English standard spelling of intellectualize — To treat in an intellectual manner; to discuss or express…¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of intellectualize — To treat in an intellectual manner; to discuss or express…¦fvform of intellectualiser — to intellectualize
 enplural of bacteriologist — A microbiologist whose speciality is bacteriology.
 erIn a problematic manner.
 enplural of tyrannosaurus — Any large carnivorous dinosaur, of the genus Tyrannosaurus, found in North America during the late…
@@ -362,7 +362,7 @@ enplural of teletypewriter — Synonym of teletype (“telegraph that automatica
 enThe characteristic of being tendentious.
 evpresent participle and gerund of transliterate — To represent letters or words in the characters of another writing system.
 eaImpossible to implement.
-epA fairy tale about a dwarf who saves the miller’s daughter by spinning straw into gold in exchange for her…
+epA fairy tale about a dwarf who saves the miller’s daughter by spinning straw into gold in exchange for her…¦epGerman fairy tale
 enA highly addictive phenethylamine stimulant drug. Its systematic (IUPAC) name is…¦fnmethamphetamine
 enplural of countermeasure — Any action taken to counteract or correct another.
 erIn accordance with the science of physiology.¦erIn a manner pertaining to an organism's physiology.
@@ -684,10 +684,10 @@ enplural of valetudinarian — A person in poor health or sickly, especially one
 enThe degree or quality of being venturesome.
 enthe quality of being warmhearted
 evsimple past and past participle of weatherstrip — To apply such a strip.
-epAn inland county of England bounded by Northamptonshire, Bedfordshire, Hertfordshire, Greater London,…
-epA south western county of England bordered by the Severn estuary, Herefordshire, Worcestershire, Warwickshire…
-epA north-midland county of England bordered by South Yorkshire, Lincolnshire, Leicestershire and Derbyshire.
-epA city in North Rhine-Westphalia, Germany.¦dpan independent city in North Rhine-Westphalia,…
+epAn inland county of England bounded by Northamptonshire, Bedfordshire, Hertfordshire, Greater London,…¦epCounty of England
+epA south western county of England bordered by the Severn estuary, Herefordshire, Worcestershire, Warwickshire…¦epCounty of England
+epA north-midland county of England bordered by South Yorkshire, Lincolnshire, Leicestershire and Derbyshire.¦epCounty of England
+epA city in North Rhine-Westphalia, Germany.¦dpan independent city in North Rhine-Westphalia,…¦epCity in North Rhine-Westphalia, Germany
 fafeminine plural of international¦daform of international
 eaOf or pertaining to the former nation of Czechoslovakia.¦enA person from Czechoslovakia.
 enplural of divertissement — An entertaining diversion.¦fnplural of divertissement — entertainment
@@ -1746,38 +1746,38 @@ enplural of voluntariness — The condition of being voluntary.
 enplural of wearisomeness — The quality or state of being wearisome; tiresomeness; tediousness.
 erIn a xerographic way; by xerography.
 eaOf or relating to the family Zygophyllaceae of bean-capers, caltrops, and related plants.
-
-
-
-dpthe German national anthem, composed by August…
-
-
-
-
-
-
-
-epAn important god of the Mexica.
-dnparatrooper¦epWorld War II
-
-
-epA city in Tamil Nadu, India.
-
-
-
-
-
-
-
-
-
-
-
-
-
-dnmilitary rank of the Nazi SA, SS and NSFK,…
-
-
+epIndian actor and musician
+epDefunct American political website
+epExtinct genus of primate
+dpthe German national anthem, composed by August…¦epNational anthem of Germany
+epEmperor of Vijayanagara from 1509 to 1529
+epFamily of woodlice, a terrestrial crustacean group in the order Isopoda
+epExtinct genus of giant sauropod dinosaur
+epPuzzle platform video game series
+epHomeopathic product
+epFamily of flies commonly known as no see ums, or biting midges
+epFamily of theropod dinosaurs
+epAn important god of the Mexica.¦epAztec war and solar deity
+dnparatrooper¦epNazi German airborne forces
+epExtinct genus of hornless rhinocerotoids from Eurasia
+epAmerican government website
+epA city in Tamil Nadu, India.¦epCity in Tamil Nadu, India
+epFamily of dinosaurs
+epIndian Hindu spiritual leader and religious storyteller
+epChurch in Iceland
+epSemiconductor foundry company
+ep2026 Indian Kannda film by Ravi Saranga
+epTamil Hindu deity
+epDefunct file-sharing website
+epAncient Egyptian female ruler
+epAmerican rapper and record producer
+epAmerican video game developer
+ep2007 Indian Tamil film
+ep2008 Indian action drama film
+ep2002 film by K. S. Ravikumar
+dnmilitary rank of the Nazi SA, SS and NSFK,…¦epParamilitary officer's rank in Nazi Germany
+epComposite form of the Hindu deities Shiva and Parvati
+epExtinct subfamily of dinosaurs
 enThe state or property of being synchronized.¦enThe arrangement of military actions in time, space, and purpose to produce…
 epcounty or district in Ukraine
 enThe hospitalizing of a patient, the condition of being hospitalized, or the period a patient stays in…¦enInsurance that pays a patient's expenses.
@@ -1838,7 +1838,7 @@ enA neurosurgical procedure that involves creating a hole within a cerebral vent
 encardiothoracic medicine
 evpresent participle and gerund of conceptualize — To interpret a phenomenon by forming a concept.
 enThe act of making a previously legal activity illegal, the act of making something a criminal offence.¦enThe act of turning someone into a criminal by making their activities illegal.
-eaOf or relating to the institutions and practices that privilege or value heterosexuality, heterosexual…¦dastrong/mixed nominative/accusative feminine…
+eaOf or relating to the institutions and practices that privilege or value heterosexuality, heterosexual…¦daform of heteronormativ — heteronormative
 enThe commission of usually illegal but nonviolent acts of sabotage motivated by environmentalism.
 enAn act or process of reinvestigating: a repeat of an earlier investigation
 evsimple past and past participle of sensationalize — To glorify or inflate the importance of a piece of news; to artificially…

@@ -21,7 +21,6 @@
       <div class="top-actions">
         <button id="historyBtn" class="icon-btn" aria-label="History" title="History">&#x23F2;&#xFE0E;</button>
         <button id="settingsBtn" class="icon-btn" aria-label="Settings" title="Settings">&#x2699;&#xFE0E;</button>
-        <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode" title="Light / dark">&#x25D0;</button>
       </div>
     </header>
 
@@ -121,13 +120,20 @@
       <summary>Data sources</summary>
       <p>Word list: SCOWL / ESDB (British -ise spelling), &copy; 2000&ndash;2026 Kevin Atkinson, used under its permissive licence (https://wordlist.aspell.net).</p>
       <p>Obscure words, French, Spanish and German words, and definitions: English Wiktionary (CC BY-SA 4.0) via kaikki.org / wiktextract. How common a word is: FrequencyWords by Hermit Dave (CC BY-SA 4.0).</p>
-      <p>Phrases and names: Wikipedia article titles ranked by page views (Wikimedia, CC BY-SA 4.0), Wiktionary entry titles (CC BY-SA 4.0), and GeoNames cities, countries, states and counties (CC BY 4.0, https://www.geonames.org).</p>
+      <p>Phrases and names: Wikipedia article titles ranked by page views, and their short descriptions (Wikimedia, CC BY-SA 4.0), Wiktionary entry titles (CC BY-SA 4.0), and GeoNames cities, countries, states and counties (CC BY 4.0, https://www.geonames.org).</p>
     </details>
   </aside>
   <aside id="settings" class="drawer" hidden>
     <div class="drawer-head">
       <h2>Settings</h2>
       <button id="closeSettingsBtn" class="icon-btn" aria-label="Close settings">&times;</button>
+    </div>
+    <div class="setting" role="radiogroup" aria-labelledby="themeLabel">
+      <div id="themeLabel" class="setting-label">Appearance</div>
+      <div class="seg">
+        <button type="button" class="seg-btn" role="radio" data-theme-choice="dark" aria-checked="true">Dark</button>
+        <button type="button" class="seg-btn" role="radio" data-theme-choice="light" aria-checked="false">Light</button>
+      </div>
     </div>
     <div class="setting" role="radiogroup" aria-labelledby="sizeLabel">
       <div id="sizeLabel" class="setting-label">Size of results</div>

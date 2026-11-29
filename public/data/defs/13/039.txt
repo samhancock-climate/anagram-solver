@@ -413,9 +413,9 @@ svgerund of depositar combined with lo
 svpast participle of desabastecer
 svinfinitive of desabotonar combined with se
 svinfinitive of desabotonar combined with te
-svfirst-person plural present subjunctive
+svform of desabrochar
 svform of desacelerar
-svfirst-person plural present subjunctive
+svform of desacelerar
 svform of desacreditar
 svinfinitive of desactivar combined with nos
 svgerund of desanimar combined with te
@@ -431,7 +431,7 @@ svinfinitive of descarrilar combined with te
 svfeminine plural of descongelado
 svform of descongelar
 svform of descongelar
-svfirst-person plural present subjunctive
+svform of descongelar
 sndecongestion
 saform of desembarazado
 svfeminine plural of desembarcado
@@ -444,7 +444,7 @@ svform of desenfundar
 svinfinitive of desengañar combined with los
 svform of desenganchar
 svform of desenmascarar
-svthird-person plural present subjunctive
+svform of desenmascarar
 svmasculine plural of desentendido
 svform of desentrañar
 svform of desentrañar
@@ -464,7 +464,7 @@ svform of desinfectar
 svform of desinfectar
 svform of desintegrar
 svform of desintegrar
-svthird-person plural present subjunctive
+svform of desintoxicar
 svform of desmantelar
 svform of desmantelar
 snneck break
@@ -483,7 +483,7 @@ svinfinitive of despreciar combined with las
 svform of desprecintado
 svform of desprender
 svform of desprestigiar
-svthird-person plural present subjunctive
+svform of despresurizar
 svgerund of desquitar combined with me
 svform of desterrar
 svform of destrozar
@@ -618,7 +618,7 @@ svform of felicitar
 svform of finalizar
 snphysical chemistry
 svpast participle of flexibilizar
-svfirst-person plural present subjunctive
+svform of fortalecer
 snphosphorylation
 svinfinitive of fotografiar combined with os
 saform of fotosintético
@@ -698,7 +698,7 @@ svform of instrumentado
 svpast participle of instrumentar
 svgerund of instruir combined with lo
 snplural of insuflación
-svthird-person plural present subjunctive
+svform of interaccionar
 saform of interbancario
 sainterbank
 svform of interceder
@@ -733,7 +733,7 @@ svform of manipular
 svform of marginalizado
 svform of materializar
 svinfinitive of matricular combined with nos
-svthird-person plural present subjunctive
+svform of mecanografiar
 svform of mecanografiar
 fafeminine plural of médiastinal
 saform of medicamentoso
@@ -745,7 +745,7 @@ snplural of microcápsula
 svform of mimeografiado
 svform of miniaturizado
 svform of modificar
-svfirst-person plural present subjunctive
+svform of monitorizar
 snplural of monologuista
 svinfinitive of monopolizar combined with lo
 svinfinitive of monopolizar combined with te
@@ -804,7 +804,7 @@ saprepositional
 svinfinitive of presenciar combined with las
 srpresently; currently
 svform of presionar
-svfirst-person plural present subjunctive
+svform of presuponer
 svgerund of procesar combined with los
 svgerund of producir combined with la
 svform of programar
@@ -907,7 +907,7 @@ snsyringomyelia
 svform of sistematizado
 saplural of situacional
 sasituationist
-svthird-person singular present indicative
+svform of sobrealimentar
 svinfinitive of sobrecargar combined with me
 svform of sobrellevar
 svinfinitive of sobrellevar combined with se
@@ -984,13 +984,13 @@ fnplural of accoutumance
 fnplural of acheminement
 fnachromatopsia (Total color blindness; the total…
 faform of actionnarial
-fvfirst-person plural imperfect indicative
+fvform of administrer
 fvform of afficher
 fvform of affliger
 fnscouring (by running water)
 faform of agricultural
 fnplural of allergologue
-fvthird-person plural present indicative/subjunctive
+fvform of amoindrir
 faantimilitary, antimilitarist
 faantimalarial
 faaponeurotic
@@ -999,7 +999,7 @@ fvform of appareiller
 fnsimilarity, apparentness
 fvpresent participle of appauvrir
 fvform of appréhender
-fvfirst-person plural imperfect indicative
+fvform of appréhender
 fvform of approprier
 fnarboriculturist
 famasculine plural of ascensionnel
@@ -1007,7 +1007,7 @@ frasexually
 fvform of assaisonner
 fvform of assassiner
 fafeminine plural of astreignant
-fvfirst-person plural present indicative
+fvform of attendrir
 fvform of auditionner
 faplural of autocratique
 faplural of autoérotique
@@ -1020,7 +1020,7 @@ fabiomagnetic
 fvform of blasphémer
 fnbrachycephalic
 fafeminine plural of carotidien
-fvsecond-person plural present indicative
+fvform of cartographier
 fnplural of cartomancien
 fvform of cauchemarder
 fvform of chambouler
@@ -1028,7 +1028,7 @@ fvform of chantonner
 fnchloropicrin
 facholinergic
 fvfeminine plural of chronométré
-fvfirst-person plural present indicative
+fvform of chronométrer
 fvform of cicatriser
 fafeminine plural of cicatrisant
 fvform of cicatriser
@@ -1038,9 +1038,9 @@ frcognitively
 fvform of collaborer
 fnfemale equivalent of colonisateur
 fvform of comparaitre
-fvfirst-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
-fvsecond-person plural present indicative
+fvform of compatir
+fvform of complimenter
+fvform of comptabiliser
 fvform of concentrer
 fvform of concurrencer
 fvform of concurrencer
@@ -1078,7 +1078,7 @@ fvform of déchiffrer
 fndecompiler
 fvform of décomposer
 fvfeminine plural of décompressé
-fvfirst-person plural present indicative
+fvform of déconcentrer
 fvform of décongeler
 fvform of déconnecter
 fvform of déconseiller
@@ -1086,10 +1086,10 @@ fafeminine plural of décroissant
 fvform of dédommager
 fnplural of défenderesse
 fvform of défoncer
-fvthird-person plural present indicative/subjunctive
+fvform of dégourdir
 fvform of dégoûter
 fvform of déguerpir
-fvsecond-person plural imperfect indicative
+fvform of déguerpir
 fvform of dégueuler
 faform of démaquillant
 famasculine plural of démoralisant
@@ -1108,7 +1108,7 @@ fnfeminine plural of dessinateur
 fvform of détériorer
 fvform of détenir
 fnplural of dicotylédone
-fvfirst-person plural present indicative
+fvform of différencier
 fafeminine plural of dispendieux
 fvform of divorcer
 frdynamically
@@ -1125,7 +1125,7 @@ fnelectrochemistry
 fnplural of électromètre
 freulogistically; very favourably
 fnplural of émancipateur
-fvfirst-person plural imperfect indicative
+fvform of embellir
 fvform of embourgeoisé
 fvform of embrouiller
 fvform of emmerder
@@ -1164,7 +1164,7 @@ fvform of fonctionner
 fafeminine singular of fractionnel
 fvform of fragiliser
 fasurmountable, passable
-fvfirst-person plural imperfect indicative
+fvform of fraterniser
 fvform of fréquenter
 fvform of frissonner
 fafeminine plural of frissonnant
@@ -1224,7 +1224,7 @@ fafeminine plural of macédonien
 fvform of maltraiter
 fvform of maltraiter
 fvfeminine plural of manufacturé
-fvfirst-person plural present indicative
+fvform of manufacturer
 fvform of marchander
 fvform of martyriser
 fvform of matérialiser
@@ -1289,7 +1289,7 @@ fapropitiatory
 fvform of prosterner
 fvform of prosterner
 famasculine plural of provisionnel
-fvsecond-person plural present indicative
+fvform of psychanalyser
 fvform of pulluler
 fnfour-colour printing or print
 fnplural of questionneur
@@ -1303,7 +1303,7 @@ fnplural of radiologiste
 faradioscopic
 famasculine plural of rajeunissant
 fvform of rajouter
-fvfirst-person plural imperfect indicative
+fvform of ralentir
 fvform of ramasser
 fvform of rappliquer
 fvform of rationaliser
@@ -1313,7 +1313,7 @@ fvform of rebeller
 fvform of rebondir
 fvform of récolter
 fvform of recommander
-fvfirst-person plural imperfect indicative
+fvform of récompenser
 fvform of reconsidérer¦svform of reconsiderar
 fvform of recueillir
 fvform of rediffuser
@@ -1324,18 +1324,18 @@ fvform of refermer
 frregionally
 fvform of réintégrer
 fvform of réinterroger
-fvthird-person plural present indicative/subjunctive
+fvform of rejaillir
 fvform of renseigner
-fvfirst-person plural present indicative
+fvform of rentabiliser
 fvform of reparler
 fvform of repasser
 fvform of repositionné
 fvform of réserver
 fvform of ressaisir
 fvform of restructurer
-fvsecond-person plural present indicative
 fvform of retransmettre
-fvfirst-person plural present indicative
+fvform of retransmettre
+fvform of retravailler
 fvform of réveillonner
 fvform of revendiquer
 famasculine plural of revitalisant
@@ -1353,7 +1353,7 @@ fafeminine plural of souffreteux
 fvform of souiller
 fvform of soupçonner
 fnsporotrichosis
-fvfirst-person plural present indicative
+fvform of standardiser
 fvform of stationner
 fvform of stimuler
 fasubcellular
@@ -1366,7 +1366,7 @@ fvform of synchroniser
 fvform of taquiner
 fntechnicolor
 fvform of télécharger
-fvfirst-person plural imperfect indicative
+fvform of télécharger
 fvform of télégraphier
 fvform of téléporter
 fnteleprompter
@@ -1374,7 +1374,7 @@ fnupload
 fvform of terminer
 facardiotonic
 fntrampolinist
-fvsecond-person plural present indicative
+fvform of tranquilliser
 fafeminine plural of transexuel
 fntransfer
 fvform of transférer
@@ -1437,7 +1437,7 @@ saform of ajedrecístico
 svinfinitive of ajusticiar combined with los
 snplural of alargamiento
 snplural of alcahuetería
-svfirst-person plural present subjunctive
+svform of alcoholizar
 safeminine plural of alfabetizado
 svgerund of alfabetizar
 safeminine plural of alimentador
@@ -1500,7 +1500,7 @@ svform of atrincherar
 svform of atropellar
 svform of audicionar
 saform of austrohúngaro
-svthird-person plural present subjunctive
+svform of autentificar
 svto autocomplete
 svto evaluate oneself
 svform of autografiar
@@ -1567,7 +1567,7 @@ svpast participle of circunscribir
 sncytopathology
 samasculine plural of civilizador
 svform of civilizar
-svfirst-person plural present subjunctive
+svform of clarificar
 snplural of clarinetista
 snplural of coagulación
 sncodiscoverer
@@ -1595,7 +1595,7 @@ svform of comprender
 svform of comprobar
 sncompulsiveness
 snplural of comunicadora
-svfirst/third-person singular present subjunctive
+svform of conceptualizar
 svform of concertar
 svinfinitive of concienciar combined with se
 svform of concordar
@@ -1663,7 +1663,7 @@ sachromosomal
 svform of cronometrar
 svform of crucificar
 svinfinitive of crucificar combined with las
-svfirst-person plural present subjunctive
+svform of crucificar
 svform of cuadriplicar
 svfeminine plural of cuantificado
 svform of cuantificar
@@ -1711,7 +1711,7 @@ svform of descascarillar
 saform of descatalogado
 svform of descerebrar
 svform of descifrar
-svfirst/third-person singular present subjunctive
+svform of desclasificar
 svgerund of descolgar combined with se
 sauncomplicated
 svform of descomprimido
@@ -1740,7 +1740,7 @@ svinfinitive of desempeñar combined with las
 svform of desencallar
 svinfinitive of desencallar combined with lo
 svinfinitive of desencantar combined with lo
-svfirst-person plural present subjunctive
+svform of desenchufar
 svinfinitive of desenfundar combined with la
 svpast participle of desenmarañar
 svform of desenrollar
@@ -1769,7 +1769,7 @@ faplural of déshonorable
 svgerund of deshonrar combined with me
 svto disincentivize, to deter
 svinfinitive of desinfectar combined with le
-svfirst-person plural present subjunctive
+svform of desinfectar
 svgerund of desinflar combined with se
 svinfinitive of desinhibir combined with nos
 svgerund of desinstalar
@@ -1832,7 +1832,7 @@ samasculine plural of desvencijado
 svfeminine plural of desvinculado
 svform of desvincular
 svform of desvincular
-svgerund
+svgerund of desvivirse
 svfirst-person plural imperative of detener…
 svfirst-person plural imperative of detener…
 sadiaphragmatic
@@ -1846,7 +1846,7 @@ sadigitizing
 svgerund of direccionar
 svgerund of dirigir combined with les
 svinfinitive of disciplinar combined with se
-svfirst-person plural present subjunctive
+svform of disciplinar
 svgerund of discutir combined with se
 svinfinitive of diseccionar combined with le
 svform of diseminar
@@ -1922,7 +1922,7 @@ svinfinitive of entablillar combined with te
 svgerund of enterrar combined with les
 svform of entorpecer
 svform of entorpecer
-svfirst-person plural present subjunctive
+svform of entorpecer
 svgerund of entretejer
 svthird-person plural imperative of entretener…
 svinfinitive of entristecer combined with lo
@@ -1951,7 +1951,7 @@ svform of estabilizar
 svform of estabilizar
 snplural of estafilínido
 svgerund of estelarizar
-svfirst-person plural present subjunctive
+svform of esterilizar
 svform of estimular
 svgerund of estimular combined with la
 svgerund of estimular combined with se

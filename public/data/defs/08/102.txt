@@ -15,8 +15,8 @@ fvpresent participle of bisquer
 fvfeminine plural of bisqué
 fvform of bisquer
 fvform of bisquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bisquer
+fvform of bisquer
 fvform of bisser
 fvform of bisser
 fvform of bisser
@@ -25,7 +25,7 @@ fvform of bisser
 fvform of bisser
 fnmisfortune, woe, misery, misadventure
 fnleap day
-fvfirst-person plural imperfect indicative
+fvform of bisser
 dndiminutive of Biss
 dabistable
 fndarkening, blackening
@@ -34,8 +34,8 @@ fvform of bistrer
 fvpresent participle of bistrer
 fvform of bistrer
 fvform of bistrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bistrer
+fvform of bistrer
 dnform of Bistum
 faplural of bisulce
 facloven (foot of an animal)
@@ -53,9 +53,9 @@ fvpresent participle of bitumer
 fvform of bitumer
 fvform of bitumer
 fna ship used to transport bitumen
-fvsecond-person plural imperfect indicative
-fvfirst/third-person singular present…
-fvfirst-person plural present indicative
+fvform of bitumer
+fvform of bituminer
+fvform of bitumer
 fnBiturige (member of the Bituriges Cubi or…
 dabitwise
 fafeminine singular of bivarié
@@ -107,48 +107,48 @@ svinfinitive of bizmar combined with te
 svform of bizmar
 svform of bizmar
 svform of bizmar
-svfirst-person plural present subjunctive
+svform of bizmar
 svform of bizquear
-svthird-person plural present subjunctive
+svform of bizquear
 svform of bizquear
 svform of bizcar
 fvform of bizuter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bizuter
+fvform of bizuter
 fvform of blablater
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of blach
+daform of blach
 dvpresent participle of blaffen
 dvform of blaffen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of blaffen
+dvform of blaffen
 fvfeminine plural of blagué
-dvsecond-person singular preterite
+dvform of blähen
 dngenitive singular of Blähton
 fvpresent participle of blairer
 fvfeminine plural of blairé
 fvform of blairer
 fvform of blairer
 fnplural of blairie
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of blairer
+fvform of blairer
 daform of blakig
-dastrong genitive masculine/neuter singular
+daform of blakig
 dacomparative degree of blakig
 daform of blakig
-dvsecond-person singular preterite
+dvform of blaken
 fvform of blâmer
 fvform of blâmer
 fvform of blâmer
 fngreenhorn
 svform of blandir
 svform of blandear
-svthird-person plural present subjunctive
+svform of blandear
 svform of blandear
 fnblandishment
 svsecond-person singular voseo imperative of…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of blank
+daform of blank
 fvform of blaser
 fvform of blaser
 fvform of blaser
@@ -157,11 +157,11 @@ fvform of blaser
 fvform of blaser
 dnblow mould
 daform of blasig
-fvfirst-person plural imperfect indicative
+fvform of blaser
 svform of blasonar
 svto blazon
 svform of blasonar
-svthird-person plural present subjunctive
+svform of blasonar
 fvform of blasonner
 dapale red
 sablastic
@@ -171,16 +171,16 @@ fvform of blatérer
 fvfeminine singular of blatéré
 fvto bleat (of a sheep, to make a sound)
 fvform of blatérer
-fvsecond-person plural present indicative
+fvform of blatérer
 dvform of blättern
 dnblue-green alga
 daform of blau
-dastrong/mixed nominative masculine singular…
-dnred cabbage
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular…
 daform of blau
-dvsecond-person singular preterite
+dnred cabbage
+daform of blaurot
+daform of blau
+daform of blau
+dvform of blauen
 snplural of blazer
 fafeminine singular of blédard
 dastayable, remainable
@@ -190,7 +190,7 @@ fvform of blêmir
 fvform of blêmir
 fvform of blêmir
 fvform of blêmir
-fvfirst/third-person singular present subjunctive
+fvform of blêmir
 fvform of blêmir
 fvform of bléser
 fvform of bléser
@@ -198,7 +198,7 @@ fvform of bléser
 fvform of bléser
 fvform of bléser
 fvform of bléser
-fvfirst-person plural imperfect indicative
+fvform of bléser
 fnplural of blésité
 fafeminine singular of blésois
 fvfeminine plural of bletti
@@ -214,10 +214,10 @@ fvform of bleuter
 fvpresent participle of bleuter
 fvform of bleuter
 fvform of bleuter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bleuter
+fvform of bleuter
 dvform of bleichen
-dvsecond-person plural preterite
+dvform of blicken
 famasculine plural of blidéen
 svform of blindar
 fvform of blinder¦svform of blindar
@@ -226,14 +226,14 @@ svform of blindar
 svform of blindar
 svsecond-person singular voseo imperative of…
 svform of blindar
-dastrong/mixed nominative/accusative feminine…
-fvsecond-person plural imperfect indicative
+daform of blind
+fvform of blinder
 dnblind rage; fury so intense that it precludes…
-dvsecond-person plural preterite
+dvform of blinken
 dvform of blinzeln
 snblister machine
 dvform of blitzen
-dvsecond-person plural preterite
+dvform of blitzen
 svform of blocar
 svform of blocar
 svfeminine plural of blocado
@@ -265,34 +265,34 @@ svform of blofear
 svform of blofear
 dvpresent participle of bloggen
 dvform of bloggen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-svthird-person plural present subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-dvsecond-person singular preterite
+dvform of bloggen
+dvform of bloggen
+svform of bloguear
+fvform of bloguer
+fvform of bloguer
+dvform of blöken
 fvform of blondir
-dastrong/mixed nominative/accusative feminine…
+daform of blond
 fnbittern (bird of the family Ardeidae and genus…
 svform of blocar
 snsmall block of concrete
-dastrong/mixed nominative/accusative feminine…
+daform of bloß
 fvform of blouser
 fvform of blouser
 fvpresent participle of blouser
-fvsecond-person plural imperfect indicative
+fvform of blouser
 dvform of blubbern
 safeminine singular of bluesero
 dvpresent participle of bluffen
-dvsecond-person plural preterite
-dvsecond-person singular preterite
+dvform of bluffen
+dvform of blühen
 daform of blün
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of blün
+daform of blün
 daform of blün
 daform of blün
 dasuperlative degree of blün
-dastrong/mixed nominative masculine singular…
+daform of blün
 daform of blün
 fnplural of blutage
 fvform of bluter
@@ -301,10 +301,10 @@ fvform of bluter
 fvform of bluter
 fvform of bluter
 fvform of bluter
-fvfirst-person plural imperfect indicative
+fvform of bluter
 fnplural of blutoir
 dngenitive singular of Blutrot
-dastrong/mixed nominative/accusative feminine…
+daform of blutt
 snfemale equivalent of boaqueño
 saof, from or relating to Boaco
 svform of bobear
@@ -320,7 +320,7 @@ svform of bobear
 svform of bobear
 svform of bobear
 svform of bobear
-svfirst-person plural present subjunctive
+svform of bobear
 fnplural of bobeuse
 svform of bobinar
 svfeminine singular of bobinado
@@ -337,9 +337,9 @@ fvform of bobiner
 fvform of bobiner
 fnwinder (a person that winds cloth)
 dnA native or inhabitant of Bobingen
-fvsecond-person plural imperfect indicative
+fvform of bobiner
 fncoil winder
-fvfirst-person plural present indicative
+fvform of bobiner
 fnplural of bobinot
 faof Bobo-Dioulasso
 snplural of bocacha
@@ -358,7 +358,7 @@ svform of bocetar
 svform of bocetear
 svform of bocetear
 svform of bocetear
-svthird-person plural present subjunctive
+svform of bocetear
 svform of bocetear
 svform of bocetar
 svform of bochar
@@ -386,7 +386,7 @@ daform of bockig
 dnsoil type
 svform of bofetear
 svform of bofetear
-svthird-person plural present subjunctive
+svform of bofetear
 svform of bofetear
 svform of bogar
 snfemale equivalent of bogador
@@ -397,20 +397,20 @@ svform of bogar
 svform of bogar
 dnform of Bogatyr
 saBogotan
-svfirst-person plural present subjunctive
+svform of bogar
 dvform of bohnern
 dvpresent participle of bohnern
 dvform of bohnern
 dvform of bohnern
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of bohrsch
+dvform of bohren
 daform of böig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of böig
+daform of böig
 daform of böig
 daform of böig
 dasuperlative degree of böig
-dastrong/mixed nominative masculine singular…
+daform of böig
 daform of böig
 snplural of bóiler
 fnplural of boisage
@@ -421,12 +421,12 @@ saBoisean (of, from or relating to the city of…
 fvform of boiser
 fvform of boiser
 fvform of boiser
-fvfirst-person plural imperfect indicative
+fvform of boiser
 fvform of boiter
 fvform of boiter
 fvform of boiter
 fvform of boitiller
-fvfirst-person plural imperfect indicative
+fvform of boiter
 svform of bojar
 svform of bojar
 svform of bojar
@@ -455,7 +455,7 @@ svinfinitive of bojear combined with te
 svform of bojear
 svform of bojear
 svform of bojear
-svfirst-person plural present subjunctive
+svform of bojear
 svform of bolear
 svform of bolear
 svform of bolear
@@ -471,19 +471,19 @@ sndrunkenness
 svform of boletear
 svform of boletear
 svform of boletear
-svthird-person plural present subjunctive
 svform of boletear
-svthird-person singular present indicative
+svform of boletear
+svform of boletinar
 svform of boletinar
 snmarble (small ball, for games)
 saplural of bolinga
-dvsecond-person singular preterite
+dvform of bölken
 dna hard candy (usually round)
 svto be noisy
 dvform of bollern
 daloud; indiscreet; gruff
 dvpresent participle of bollern
-dvfirst/third-person singular preterite
+dvform of bollern
 dvform of bollern
 snplural of bolsada
 svform of bolsear
@@ -497,7 +497,7 @@ snplural of bolsera
 snbag making factory
 svform of boludear
 svform of boludear
-svfirst-person plural present subjunctive
+svform of bolver
 svform of bolver
 svform of bolver
 svform of bolver
@@ -527,7 +527,7 @@ safirefighting; fireman
 fnfemale equivalent of bombeur
 daform of bombig
 daform of bombig
-fvfirst-person plural imperfect indicative
+fvform of bomber
 fabombic
 snbass drum player
 fnplural of bombure
@@ -541,7 +541,7 @@ fvform of bonder
 fvform of bonder
 famasculine plural of bondien
 fvform of bondir
-fvfirst-person plural imperfect indicative
+fvform of bonder
 fvform of bondir
 fnplural of bondrée
 snThe plant spindle, Euonymus europaeus.
@@ -552,7 +552,7 @@ dvto enter an order or a purchase into the cash…
 fvform of bonifier
 fvform of bonifier
 fvform of bonifier
-svthird-person singular present indicative
+svform of bonificar
 svform of bonificar
 safeminine singular of bonitico
 sadiminutive of bonito
@@ -569,10 +569,10 @@ fvform of booker
 fvform of booker
 fvform of booker
 fvform of booker
-fvfirst-person plural imperfect indicative
+fvform of booker
 daBoolean
 fnplural of boomeur
-dvsecond-person singular preterite
+dvform of boomen
 svform of bootear
 svfeminine singular of booteado
 svpast participle of bootear
@@ -581,8 +581,8 @@ svform of bootear
 svform of bootear
 svform of bootear
 svform of bootear
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of booten
+dvform of booten
 svform of boquear
 svform of boquear
 svform of boquear
@@ -597,13 +597,13 @@ dnform of Boratom
 dngenitive singular of Boratom
 dngenitive singular of Borazin
 dngenitive singular of Borazol
-svthird-person singular present indicative
 svform of borbollar
 svform of borbollar
+svform of borbollar
 svform of borbotar
 svform of borbotar
 svform of borbotar
-svthird-person plural present subjunctive
+svform of borbotar
 svform of borbotar
 svform of bordar
 fvform of border
@@ -617,19 +617,19 @@ fvform of border
 svform of bordear
 svform of bordear
 fnfishweir, fishgarth
-fvfirst-person plural imperfect indicative
+fvform of border
 svform of bordonear
 svform of bordonear
 snplural of bordura
 daform of boreal
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of boreal
+daform of boreal
 dndated spelling of Borretsch
 safeminine singular of borgeano
 saBorgesian
 safeminine singular of borgiano
 saBorgesian
-dvsecond-person singular preterite
+dvform of borgen
 saboric
 dnboriding
 dnNative or inhabitant of Borkum
@@ -640,7 +640,7 @@ snplural of bornano
 fvform of borner
 fvform of borner
 fvform of borner
-fvfirst-person plural imperfect indicative
+fvform of borner
 snplural of bornita
 dndative plural of Bornit
 snplural of boroana
@@ -648,7 +648,7 @@ snplural of boroano
 snplural of borondo
 dngenitive singular of Boroxin
 svform of borrajear
-svfirst/third-person singular present subjunctive
+svform of borrajear
 svform of borrajear
 snplural of borraj
 svsecond-person singular imperative of borrar…
@@ -665,7 +665,7 @@ svform of bosar
 svform of bosar
 fnplural of boscard
 daform of böse
-dastrong/mixed nominative masculine singular…
+daform of böse
 daform of böse
 dngenitive singular of Bosnier
 sabosonic
@@ -676,8 +676,8 @@ fvform of bosser
 fvform of bosseler
 fvform of bosseler
 fvform of bosseler
-fvsecond-person plural present indicative
-dvsecond-person singular preterite
+fvform of bosseler
+dvform of boßen
 fafeminine plural of bossué
 samasculine plural of bostero
 svform of bostezar
@@ -710,7 +710,7 @@ svform of botear
 svform of botear
 svform of botear
 svform of botear
-svfirst-person plural present subjunctive
+svform of botear
 snplural of botillo
 saof a bull, mostly white but with black in its…
 safeminine singular of botiondo
@@ -728,7 +728,7 @@ svform of botonear
 svform of botonear
 svto rat on; to squeal on
 svform of botonear
-svthird-person plural present subjunctive
+svform of botonear
 svform of botonear
 svform of botonar
 safeminine singular of botonoso
@@ -737,8 +737,8 @@ fvform of botoxer
 fvpresent participle of botoxer
 fvform of botoxer
 fvform of botoxer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of botoxer
+fvform of botoxer
 saof Botswana; Botswanan (of, from or pertaining…
 fvform of botter
 fvform of botter
@@ -752,9 +752,9 @@ fvform of boucaner
 fvform of boucaner
 fvform of boucaner
 fvfeminine singular of boucané
-fvsecond-person plural present indicative
+fvform of boucaner
 fnplural of boucaud
-fvsecond-person plural imperfect indicative
+fvform of boucher
 fnplural of bouchot
 snplural of bouchri
 fnarchaic form of bouquetin
@@ -766,16 +766,16 @@ fvform of boudiner
 fvform of boudiner
 fvform of boudiner
 fvto contort into the shape of a sausage
-fvsecond-person plural present indicative
-fvfirst-person plural imperfect indicative
+fvform of boudiner
+fvform of bouder
 fnbelly button
 fvform of bouéler
 fvform of bouéler
 fvpresent participle of bouéler
 fvform of bouéler
 fvform of bouéler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bouéler
+fvform of bouéler
 fnplural of bouette
 fvform of bouffir
 fnbudget (purse for carrying coins)
@@ -789,7 +789,7 @@ fvform of bouler
 fvform of bouler
 fnbouleutes
 fnplural of bouline
-fvfirst-person plural imperfect indicative
+fvform of bouler
 fnThe playing of, or world of, boules
 fvform of boulocher
 fvform of boulonner
@@ -803,8 +803,8 @@ fvpresent participle of bourser
 fvfeminine plural of boursé
 fvform of bourser
 fvform of bourser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bourser
+fvform of bourser
 fnplural of bousard
 fvform of bouter
 fafeminine singular of boutant
@@ -812,14 +812,14 @@ famasculine plural of boutant
 fvform of bouter
 fvform of bouter
 fvform of bouter
-fvfirst-person plural imperfect indicative
+fvform of bouter
 fnplural of boutoir
 fvform of boutonner
 fvform of bouturer
 fvform of bouturer
 fvform of bouturer
 fvfeminine singular of bouturé
-fvsecond-person plural present indicative
+fvform of bouturer
 fnfemale equivalent of bouvier (“cowherd”)
 fvform of bouziller
 dngenitive singular of Bovist
@@ -856,7 +856,7 @@ svform of bracear
 svform of bracear
 dvform of brechen
 dnplural of Brachse
-dastrong/mixed nominative/accusative feminine…
+daform of brackig
 fvform of braconner
 fvform of brader
 fvform of brader
@@ -864,7 +864,7 @@ fvform of brader
 fvform of brader
 fvform of brader
 fnfemale equivalent of bradeur
-fvfirst-person plural imperfect indicative
+fvform of brader
 dvalternative spelling of bravieren
 safeminine plural of bragado
 fnBrahmin
@@ -883,8 +883,8 @@ fvform of braire
 fvform of braiser
 fvform of braiser
 fvform of braiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of braiser
+fvform of braiser
 svfeminine plural of bramado
 svmasculine plural of bramado
 fvform of bramer
@@ -898,18 +898,18 @@ svform of bramar
 fvform of bramer
 fvform of bramer
 dnpotatoes
-svfirst-person plural present subjunctive
+svform of bramar
 fvform of bramer
 fvform of bramer
 fvform of bramer
-fvfirst-person plural imperfect indicative
+fvform of bramer
 dvto utter displeasure in a dull fashion, to…
 fabrane
 fvform of brancher
 fvform of brancher
 fafeminine singular of branchu
 dvpresent participle of branden
-dvfirst/third-person singular preterite
+dvform of branden
 fna genericised trademark, or a design that has…
 dvform of brinnen
 fnplural of brasage
@@ -926,25 +926,25 @@ fvform of braser
 fvform of braser
 fvform of braser
 daform of bräsig
-dastrong genitive masculine/neuter singular
+daform of bräsig
 dacomparative degree of bräsig
 daform of bräsig
 snplural of brasil
-fvfirst-person plural imperfect indicative
+fvform of braser
 fnplural of brassal
 fnplural of brassar
 snplural of brasuca
 fnplural of brasure
-dvsecond-person plural present
+dvform of bratschen
 dvform of brauchen
 dnbrewer's yeast
-dastrong/mixed nominative/accusative feminine…
+daform of braun
 dnlimonite
 snbraunite
 dngenitive singular of Braunit
-dastrong/mixed nominative/accusative feminine…
+daform of braun
 dvform of brausen
-dvsecond-person plural preterite
+dvform of brausen
 fvform of braver
 fvform of braver
 fvform of braver
@@ -954,13 +954,13 @@ fvform of braver
 snplural of braveza
 dvalternative spelling of bravieren
 daform of brav
-dastrong/mixed nominative masculine singular…
+daform of brav
 daform of brav
 dnplural of Bravur
 fvform of brayer
 fvform of brayer
 fvform of brayer
-fvfirst-person plural imperfect indicative
+fvform of brayer
 snplural of brazado
 saplural of brazuca
 svform of brear
@@ -968,14 +968,14 @@ fvform of breaker
 fvpresent participle of breaker
 fvform of breaker
 fvform of breaker
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of breaker
+fvform of breaker
 svform of brear
 svform of brear
 svform of brear
 svform of brear
 svform of brear
-svfirst-person plural present subjunctive
+svform of brezar
 dvform of brechen
 svform of bregar
 svform of bregar
@@ -1002,7 +1002,7 @@ dngrolar bear (hybrid of polar bear and brown bear…
 dvpresent participle of bremsen
 dngenitive singular of Bremser
 dvform of bremsen
-dvsecond-person plural preterite
+dvform of bremsen
 dnbrake cable
 dvform of brennen
 fasoiled with feces
@@ -1047,7 +1047,7 @@ svform of brezar
 svform of brezar
 svform of brezar
 fnfeminine plural of briard
-svfirst-person plural present subjunctive
+svform of brizar
 snfemale equivalent of brichero
 sna person from the Andes, especially Peru, who…
 fvform of bricoler
@@ -1080,11 +1080,11 @@ fvfeminine plural of bridgé
 fvform of bridger
 fvform of bridger
 fnbridge player
-fvsecond-person plural imperfect indicative
-fvfirst-person plural imperfect indicative
+fvform of bridger
+fvform of brider
 snplural of bridón
 dndiminutive of Brief
-dvsecond-person singular preterite
+dvform of braten
 safeminine plural of brígido
 samasculine plural of brígido
 fvfeminine plural of brigué
@@ -1100,7 +1100,7 @@ fvform of brimer
 fvform of brimer
 fnplural of brimeur
 fnfemale equivalent of brimeur
-fvfirst-person plural imperfect indicative
+fvform of brimer
 dngenitive singular of Brimsen
 svfeminine singular of brincado
 snplural of brincao
@@ -1116,8 +1116,8 @@ fnbryonin
 snplural of briozoo
 fvform of briquer
 fvform of briquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of briquer
+fvform of briquer
 fabreakable (capable of being broken)
 fvform of briser
 fvform of briser
@@ -1155,9 +1155,9 @@ fnpaper binding
 fvform of brocher
 fvform of brocher
 fvform of brocher
-fvsecond-person plural imperfect indicative
+fvform of brocher
 sndiminutive of broche
-fvfirst-person plural present indicative
+fvform of brocher
 dngenitive singular of Brocken
 dndiminutive of Brocken
 dvform of bröckeln
@@ -1189,14 +1189,14 @@ dncyanogen bromide
 fvform of bromer
 fvform of bromer
 dndative plural of Bromid
-dvfirst-person singular present
+dvform of bromieren
 dvpast participle of bromieren
 daform of bromig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of bromig
+daform of bromig
 daform of bromig
 fafeminine singular of brominé
-fvfirst-person plural imperfect indicative
+fvform of bromer
 fabromic
 fnbromism
 svform of broncear
@@ -1204,12 +1204,12 @@ fvform of broncher
 fvform of broncher
 fvform of broncher
 fvfeminine singular of bronché
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bronzer
+fvform of bronzer
 dvform of bröseln
 dvpresent participle of bröseln
 dvform of bröseln
-dvfirst/third-person singular preterite
+dvform of bröseln
 dvform of bröseln
 fna person who makes or sells brushes, a brushmaker
 svform of brotar
@@ -1225,21 +1225,21 @@ dnprofessional jealousy
 snplural of brótola
 fvform of brouetter
 fnalternative spelling of broutard
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of brouter
+fvform of brouter
 fnunit of currency
 dvpresent participle of browsen
 dvform of browsen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of browsen
+dvform of browsen
 fnplural of broyage
 fvform of broyer
 fvform of broyer
-fvfirst-person plural imperfect indicative
+fvform of broyer
 fnplural of bruccio
 snplural of brucita
 faof Bruges
-dvsecond-person singular preterite
+dvform of brühen
 fvform of bruire
 fvform of bruire
 fvpresent participle of bruiner
@@ -1254,15 +1254,15 @@ fvform of bruisser
 fvform of bruisser
 fvfeminine singular of bruissé
 fvform of bruire
-fvsecond-person plural present indicative
+fvform of bruire
 fvform of bruiter
 fvform of bruiter
 fvpresent participle of bruiter
 fvfeminine plural of bruité
 fvform of bruiter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-svfirst/third-person singular present subjunctive
+fvform of bruiter
+fvform of bruiter
+svform of brujulear
 svform of brujulear
 fnplural of brûlage
 fvform of brûler
@@ -1273,8 +1273,8 @@ dvform of brüllen
 fafeminine plural of brumal
 dngenitive singular of Brummen
 dvform of brummen
-dvsecond-person plural preterite
-svfirst-person plural present subjunctive
+dvform of brummen
+svform of bruñir
 fvform of bruncher
 fvform of bruncher
 fvform of bruncher
@@ -1290,7 +1290,7 @@ svform of bruñir
 svform of bruñir
 svform of bruñir
 svform of bruñir
-dvfirst-person singular present
+dvform of brünieren
 fvform of brunir
 svform of bruñir
 fvform of brunir
@@ -1305,23 +1305,23 @@ svinfinitive of bruñir combined with me
 svinfinitive of bruñir combined with os
 svinfinitive of bruñir combined with se
 svinfinitive of bruñir combined with te
-fvfirst/third-person singular present subjunctive
+fvform of brunir
 svform of bruñir
 fvform of brunir
 snany plant of the genus Brunonia
-dastrong/mixed nominative/accusative feminine…
+daform of brüsk
 fvpresent participle of brusler
 fvform of brusler
 fvform of brusler
 fvform of brusler
-fvsecond-person plural imperfect indicative
 fvform of brusler
 fvform of brusler
-fvfirst-person plural present indicative
+fvform of brusler
+fvform of brusler
 fvform of brusquer
 fvform of brusquer
 fvform of brusquer
-dvsecond-person plural preterite
+dvform of brüten
 dvform of brutzeln
 fafeminine plural of bryacé
 fnlaundryman
@@ -1338,13 +1338,13 @@ dnbukhanka (UAZ-452 four-wheel drive van)
 fvform of bûcher
 fvform of bûcher
 daform of buchen
-dastrong genitive masculine/neuter singular
+daform of buchen
 daform of buchen
 fvform of bûcher
 fvform of bûcher
-fvfirst-person plural imperfect indicative
+fvform of bûcher
 sndisrespect
-dvsecond-person singular preterite
+dvform of bücken
 dnunder-the-counter goods
 dngenitive singular of Büdchen
 dvform of buddeln
@@ -1372,13 +1372,13 @@ dvpresent participle of büffeln
 dvform of büffeln
 svform of bufonear
 svform of bufonear
-svthird-person plural present subjunctive
+svform of bufonear
 svform of bufonear
 safeminine singular of bufónico
 sabuffoonic
 snbufonid
 dvform of bügeln
-dvsecond-person plural preterite
+dvform of bügeln
 dnfigurehead
 fnbugloss
 fnplural of bugrane
@@ -1389,7 +1389,7 @@ dngenitive of Buhmann
 dngenitive singular of Buhruf
 svform of buitrear
 svform of buitrear
-svthird-person plural present subjunctive
+svform of buitrear
 svform of buitrear
 savulture
 snplural of bujarda
@@ -1418,12 +1418,12 @@ svinfinitive of bulear combined with te
 svform of bulear
 svform of bulear
 svform of bulear
-svfirst-person plural present subjunctive
+svform of bulear
 snplural of bulgur
 safeminine plural of bullado
 samasculine plural of bullado
 fvform of buller
-svfirst-person plural present subjunctive
+svform of bullir
 snfuss
 fvform of buller
 fvform of buller
@@ -1447,10 +1447,10 @@ svform of bullir
 sanoisy; boisterous; rowdy
 snplural of bullón
 daform of bullös
-dastrong genitive masculine/neuter singular
+daform of bullös
 dacomparative degree of bullös
 daform of bullös
-dastrong/mixed nominative/accusative feminine…
+daform of bumfest
 fvform of bummer
 fvform of bummer
 fvform of bummer
@@ -1460,15 +1460,15 @@ dvpresent participle of bummeln
 fvform of bummer
 fvform of bummer
 fvform of bummer
-fvfirst-person plural imperfect indicative
+fvform of bummer
 dndative plural of Bummler
 dngenitive singular of Bummler
 dvform of bummeln
-dvsecond-person singular preterite
+dvform of bumsen
 dvform of bündeln
 dvpresent participle of bündeln
 daform of bündig
-dastrong genitive masculine/neuter singular
+daform of bündig
 daform of bündig
 dvform of bündeln
 dndative plural of Bündner
@@ -1478,10 +1478,10 @@ snplural of búngaro
 dnform of Bungert
 dngenitive singular of Bungert
 daform of bunt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bunt
+daform of bunt
 dncolor intensity
-dastrong/mixed nominative/accusative feminine…
+daform of bünzlig
 snbupleurum
 fnbupleurum
 sabarry
@@ -1490,7 +1490,7 @@ dnplural of Bürette
 saof, from or relating to Burgos (city and…
 safeminine plural of burgés
 samasculine plural of burgés
-dvsecond-person singular preterite
+dvform of bürgen
 safeminine plural of buriato
 svform of burilar
 svpast participle of burilar
@@ -1502,9 +1502,9 @@ svform of burilar
 fvform of buriner
 fvform of buriner
 fvform of buriner
-fvsecond-person plural imperfect indicative
+fvform of buriner
 dnplural of Burin
-fvfirst-person plural present indicative
+fvform of buriner
 dnplural of Burkane
 sndistillers grain
 svform of burlar
@@ -1529,20 +1529,20 @@ samasculine plural of buscón
 sndiminutive of buseta
 fnBushism
 snBushism
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of busig
+daform of busig
 fvform of busquer
 fvform of busquer
 fvpresent participle of busquer
 fafeminine plural of busqué
 fvform of busquer
 fvform of busquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of busquer
+fvform of busquer
 dnplural of Busserl
 dngenitive singular of Busserl
 fvform of boire
-dvsecond-person singular preterite
+dvform of büßen
 dngenitive singular of Butanal
 snfemale equivalent of butanero
 fnbutane tanker
@@ -1555,7 +1555,7 @@ fnfeminine plural of buteur
 sabutyl
 fvform of butiner
 fvfeminine plural of butiné
-fvsecond-person plural imperfect indicative
+fvform of butiner
 saalternative form of botiondo
 fvform of butter
 fvform of butter
@@ -1563,9 +1563,9 @@ fvform of butter
 fvform of butter
 fvform of butter
 dabuttery
-dastrong/mixed nominative/accusative feminine…
+daform of buttrig
 dngenitive singular of Butylen
-dvsecond-person singular preterite
+dvform of bützen
 fafeminine plural of buvant
 dnplural of Buvette
 svform of buzar
@@ -1578,14 +1578,14 @@ svform of buzonear
 svform of buzonear
 svto advertise by putting paper into letterboxes
 svform of buzonear
-svthird-person plural present subjunctive
+svform of buzonear
 svform of buzonear
 snplural of buzoneo
 famasculine plural of byblien
 svform of bypasear
 svform of bypasear
 svform of bypasear
-svthird-person plural present subjunctive
+svform of bypasear
 svform of bypasear
 snsavanna oak, rosy trumpet tree
 sncum, jizz, spunk, nut, splooge
@@ -1628,7 +1628,7 @@ fvform of câbler
 sncabling
 snplural of cablero
 fnplural of câblier
-fvfirst-person plural imperfect indicative
+fvform of câbler
 fncableperson
 fnplural of caborne
 fvform of cabosser
@@ -1639,8 +1639,8 @@ fvform of caboter
 fvfeminine plural of caboté
 fvform of caboter
 fvform of caboter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of caboter
+fvform of caboter
 fvform of cabrer
 fvform of cabrer
 fvform of cabrer
@@ -1648,17 +1648,17 @@ fvform of cabrer
 fvform of cabrer
 safeminine plural of cabrino
 samasculine plural of cabrino
-fvfirst-person plural imperfect indicative
+fvform of cabrer
 safeminine plural of cabruno
 samasculine plural of cabruno
-svthird-person plural present subjunctive
+svform of çabullir
 svform of çabullir
 svform of çabullir
 svform of çabullir
 svform of çabullir
 svform of çabullir
 svobsolete spelling of zabullir
-svsecond-person singular voseo present indicative
+svform of çabullir
 safeminine singular of caçador
 snraven
 sna grove of cacao trees
@@ -1702,7 +1702,7 @@ fnmuffler; scarf
 fnneckerchief
 svform of cachear
 snplural of cachelo
-svfirst-person plural present subjunctive
+svform of cachar
 snplural of cachené
 fnscarf, muffler¦snalternative form of cachené
 samasculine plural of cachero
@@ -1714,13 +1714,13 @@ snpipit
 safeminine plural of cachudo
 samasculine plural of cachudo
 svform of cachurear
-svfirst/third-person singular present subjunctive
+svform of cachurear
 snjunk (collectively)
 snabuse of authority
 snchieftainship (state of being a chieftain and…
 snplural of cacillo
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of caciquear
+svform of caciquear
 svform of caciquear
 sachieftain, cacique
 fncacodyl
@@ -1752,15 +1752,15 @@ fvpresent participle of cadmier
 fvfeminine plural of cadmié
 fvform of cadmier
 fvform of cadmier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cadmier
+fvform of cadmier
 fvform of cadrer
 fvform of cadrer
 fvform of cadrer
 fnem
 fvform of cadrer
 fvform of cadrer
-fvfirst-person plural imperfect indicative
+fvform of cadrer
 svform of caducar
 svform of caducar
 svsecond-person singular voseo imperative of…
@@ -1786,9 +1786,9 @@ svform of cafichar
 svform of cafichar
 svalternative form of cafichear
 svform of cafichar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
-svthird-person plural present subjunctive
+svform of cafichear
+svform of cafichear
+svform of cafichar
 svform of cafichear
 fna little shadowy nook
 fnplural of Cafrine
@@ -1796,7 +1796,7 @@ fvform of cafter
 fvform of cafter
 fvform of cafter
 fvform of cafter
-fvfirst-person plural imperfect indicative
+fvform of cafter
 svsecond-person plural imperative of cagar…
 svsecond-person plural imperative of cagar…
 svsecond-person plural imperative of cagar…
@@ -1810,7 +1810,7 @@ fnplural of cagnard
 fvform of cagouler
 fvform of cagouler
 fvform of cagouler
-fvsecond-person plural present indicative
+fvform of cagouler
 fvform of caguer
 fvform of caguer
 fvform of caguer
@@ -1825,26 +1825,26 @@ fvform of caguer
 fvform of caguer
 fvform of caguer
 snplural of cagüín
-fvfirst-person plural imperfect indicative
+fvform of caguer
 fvform of cahoter
 fvfeminine plural of cahoté
 fvform of cahoter
 fvform of cahoter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cahoter
+fvform of cahoter
 snplural of cahuín
 fnplural of cahutte
 fvfeminine plural of caillé
 fvform of cailleter
 fvpast participle of cailleter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cailler
+fvform of cailler
 fnfratricide, siblicide
 svform of cairelar
 svform of cairelar
 svto fringe
 svform of cairelar
-svthird-person plural present subjunctive
+svform of cairelar
 faplural of cairote
 safeminine plural of caitudo
 samasculine plural of caitudo
@@ -1852,18 +1852,18 @@ safeminine plural of cajeado
 samasculine plural of cajeado
 snplural of cajilla
 snplural of cajillo
-fvfirst-person plural present indicative
+fvform of cajoler
 svform of cajonear
 svform of cajonear
 svto shelve (postpone)
 svform of cajonear
-svthird-person plural present subjunctive
+svform of cajonear
 svform of cajonear
 sna box-seller
 snplural of cajuil
 fnsearocket or similar plant of the genus Cakile;;
 svform of calar
-svfirst/third-person singular present subjunctive
+svform of calabriar
 svform of calabriar
 svto chip or nick the blades of a cutting tool
 snplural of calafia
@@ -1884,7 +1884,7 @@ svform of calatear
 svform of calatear
 svto undress
 svform of calatear
-svthird-person plural present subjunctive
+svform of calatear
 svform of calatear
 svform of calcar
 svform of calcar
@@ -1901,11 +1901,11 @@ svinfinitive of calcar combined with se
 svinfinitive of calcar combined with te
 svform of calcar
 svform of calcar
-svfirst-person plural present subjunctive
+svform of calzar
 svthird-person plural imperative of calzar…
 svform of calcetar
 svform of calcetar
-svthird-person plural present subjunctive
+svform of calcetar
 sna shaggy sheeplike cryptid of Chilean legend.
 snfemale equivalent of calcideo
 saof, from or relating to Chalkidiki
@@ -1913,8 +1913,8 @@ svform of calcinar
 fvform of calciner
 fvform of calciner¦svform of calcinar
 fvform of calciner
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of calcinar
+fvform of calciner
 snplural of calcona
 fvform of calculer
 fvform of calculer
@@ -1961,7 +1961,7 @@ svsecond-person plural imperative of callar…
 svsecond-person singular imperative of callar…
 svform of callar
 svform of callar
-svfirst/third-person singular present subjunctive
+svform of callejear
 svthird-person singular imperative of callar…
 svthird-person singular imperative of callar…
 svthird-person singular imperative of callar…
@@ -1980,8 +1980,8 @@ fnfemale equivalent of caloyer
 sncalpain
 svform of calcar
 fvform of calquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of calquer
+fvform of calquer
 sna roof frame
 snaugmentative of calufa
 svform of calzar

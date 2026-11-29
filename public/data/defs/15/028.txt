@@ -1,40 +1,40 @@
 #14eb0fd
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ernüchternd
 daform of ernüchternd
 daform of ernüchternd
-dastrong/mixed nominative masculine singular…
+daform of ernüchternd
+daform of ernüchternd
+daform of ernüchternd
 daform of ernüchternd
 dnform of Eroberungszug
 svfirst-person plural imperative of erradicar…
 daform of erschöpfend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of erschöpfend
 daform of erschöpfend
 daform of erschöpfend
-dastrong/mixed nominative masculine singular…
+daform of erschöpfend
+daform of erschöpfend
+daform of erschöpfend
 daform of erschöpfend
 daform of erschröcklich
-dastrong genitive masculine/neuter singular
 daform of erschröcklich
 daform of erschröcklich
-daform of ersichtlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of erschröcklich
 daform of ersichtlich
 daform of ersichtlich
 daform of ersichtlich
-dastrong/mixed nominative masculine singular…
+daform of ersichtlich
+daform of ersichtlich
+daform of ersichtlich
+daform of ersichtlich
 daform of ersichtlich
 daform of ersprießlich
-dastrong genitive masculine/neuter singular
+daform of ersprießlich
 daform of ersprießlich
 daform of ersprießlich
 daform of erstaunlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of erstaunlich
+daform of erstaunlich
 daform of erstaunlich
 daform of erstaunlich
 dnfirst aid kit, first aid case
@@ -43,17 +43,17 @@ dnform of Eruptivgestein
 dnform of Erwägungsgrund
 dnform of Erwägungsgrund
 daform of erwähnenswert
-dastrong/mixed nominative/accusative feminine…
+daform of erwartungsfroh
 dnform of Erwartungswert
 dnextensibility
 daform of erwerbsmäßig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of erwerbsmäßig
+daform of erwerbsmäßig
 daform of erwerbsmäßig
 dvform of erwirtschaften
 daform of erzgebirgisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of erzgebirgisch
+daform of erzgebirgisch
 daform of erzgebirgisch
 dndative plural of Erzherzogshut
 dnform of Erzherzogshut
@@ -215,7 +215,7 @@ svform of escenografiar
 svform of escenografiar
 svform of escenografiar
 svform of escenografiar
-svfirst-person plural present subjunctive
+svform of escenografiar
 faplural of eschatologique
 dnplural of Eschbornerin
 dnplural of Eschweilerin
@@ -310,8 +310,8 @@ saplural of esfenomaxilar
 saform of esfenopalatino
 saform of esfenopalatino
 snplural of esfingomielina
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of eskapistisch
+daform of eskapistisch
 snplural of eslabonamiento
 saform of esofagogástrico
 sagastroesophageal
@@ -421,7 +421,7 @@ svform of esponsorizar
 svform of esponsorizar
 svform of esponsorizar
 svonly used in nos espontaneábamos, first-person…
-svgerund
+svgerund of espontanearse
 svonly used in nos espontaneáramos, first-person…
 svonly used in nos espontaneáremos, first-person…
 svonly used in os espontanearíais, second-person…
@@ -441,8 +441,8 @@ svinfinitive of esquematizar combined with los
 svinfinitive of esquematizar combined with nos
 svform of esquematizar
 daform of esslöffelweise
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of esslöffelweise
+daform of esslöffelweise
 daform of esslöffelweise
 fvform of essouffler
 fvform of essouffler
@@ -602,7 +602,7 @@ svinfinitive of estratificar combined with les
 svinfinitive of estratificar combined with los
 svinfinitive of estratificar combined with nos
 svform of estratificar
-svfirst-person plural present subjunctive
+svform of estratificar
 saform of estratigráfico
 saform of estratigráfico
 snplural of estratovolcán
@@ -654,7 +654,7 @@ fvform of ethnographier
 fvform of ethnographier
 fvform of ethnographier
 fvform of ethnographier
-fvfirst-person plural imperfect indicative
+fvform of ethnographier
 dnplural of Ethnophaulismus
 dnethnophaulism
 faplural of ethnopolitique
@@ -690,21 +690,21 @@ fvform of étronçonner
 faplural of étruscologique
 dvto etymologize
 dnagent noun of etymologisieren
-dvfirst/third-person singular preterite
+dvform of etymologisieren
 dnplural of Eudämonistin
 sneudicotyledon
 daform of eukaryontisch
-dastrong genitive masculine/neuter singular
+daform of eukaryontisch
 daform of eukaryontisch
 daform of euphemistisch
-dastrong genitive masculine/neuter singular
+daform of euphemistisch
 daform of euphemistisch
 daeuphotometric
 fnplural of eurocommunisme
 faplural of eurocommuniste
 snEurolinguistics
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of europäisieren
+daform of europatauglich
 daEurocentric
 fvform of européaniser
 fvform of européaniser
@@ -721,14 +721,14 @@ svgerund of europeizar combined with los
 svgerund of europeizar combined with nos
 svform of europeizar
 daform of euroskeptisch
-dastrong genitive masculine/neuter singular
 daform of euroskeptisch
 daform of euroskeptisch
+daform of euroskeptisch
 daform of eurozentrisch
-dastrong genitive masculine/neuter singular
 daform of eurozentrisch
 daform of eurozentrisch
-svfirst-person plural present subjunctive
+daform of eurozentrisch
+svform of euscaldunizar
 svform of euscaldunizar
 svform of euscaldunizar
 svform of euscaldunizado
@@ -744,7 +744,7 @@ svform of euscaldunizar
 svform of euscaldunizar
 svform of euscaldunizar
 svform of euscaldunizar
-svfirst-person plural present subjunctive
+svform of euskaldunizar
 svform of euskaldunizar
 svform of euskaldunizar
 svform of euskaldunizado
@@ -772,31 +772,31 @@ svgerund of evanescer combined with les
 svgerund of evanescer combined with los
 svgerund of evanescer combined with nos
 daform of evangelikal
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of evangelikal
 daform of evangelikal
 daform of evangelikal
-dastrong/mixed nominative masculine singular…
+daform of evangelikal
+daform of evangelikal
+daform of evangelikal
 daform of evangelikal
 frevangelically
 fvform of évangéliser
 fvform of évangéliser
 fnevangeliser
 daform of evangelisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of evangelisch
 daform of evangelisch
 daform of evangelisch
-dastrong/mixed nominative masculine singular…
+daform of evangelisch
+daform of evangelisch
+daform of evangelisch
 daform of evangelisch
 fvform of évangéliser
 dvform of evangelisieren
 dvform of evangelisieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dvsecond-person singular preterite
+dvform of evangelisieren
+dvform of evangelisieren
+dvform of evangelisiren
 dnform of Evangelistin
 svform of evangelizar
 svgerund of evangelizar combined with la
@@ -826,12 +826,12 @@ svgerund of evolucionar combined with se
 svgerund of evolucionar combined with te
 svform of evolucionar
 daform of evolutionär
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of evolutionär
 daform of evolutionär
 daform of evolutionär
-dastrong/mixed nominative masculine singular…
+daform of evolutionär
+daform of evolutionär
+daform of evolutionär
 daform of evolutionär
 fnplural of évolutionnisme
 dneternal costs, costs that will have to be paid…
@@ -892,22 +892,22 @@ snplural of exefemelenista
 dvto exemplify
 dvform of exemplifizieren
 dvform of exemplifizieren
-dvfirst/third-person singular preterite
+dvform of exemplifizieren
 dnform of Exerzierplatz
 fnplural of exhibitionisme
 dnform of Exilliteratur
 snformer international player
-dastrong/mixed nominative/accusative feminine…
+daform of existentiell
 dndative plural of Existenzangst
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of existenziell
+daform of existenziell
 dnexistential quantifier
 dndative plural of Existenzrecht
 dnform of Existenzrecht
 snplural of exkirchnerista
 dvform of exmatrikulieren
 dvform of exmatrikulieren
-dastrong/mixed nominative/accusative feminine…
+daform of exmatrikuliert
 dnplural of Exministerin
 snformer municipalist
 saform of exoesquelético
@@ -918,7 +918,7 @@ snexoplanetology
 fnexoplanetology
 daform of exorbitant
 dasuperlative degree of exorbitant
-dastrong/mixed nominative masculine singular…
+daform of exorbitant
 daform of exorbitant
 srexothermically
 svform of expansionar
@@ -1018,7 +1018,7 @@ snfemale equivalent of exsubsecretario
 snformer undersecretary
 snextemporaneousness
 frextemporaneously
-dvsecond-person singular preterite
+dvform of extemporieren
 saform of extensiométrico
 sastraining
 fvform of extérioriser
@@ -1105,7 +1105,7 @@ svgerund of extrapolar combined with nos
 svform of extrapolar
 fvform of extrapoler
 fvform of extrapoler
-dvsecond-person singular preterite
+dvform of extrapolieren
 saplural of extraprocesal
 saplural of extrapulmonar
 saform of extrasistólico
@@ -1114,7 +1114,7 @@ saform of extratelevisivo
 saout of TV
 saplural of extratropical
 daform of extravagant
-dastrong/mixed nominative masculine singular…
+daform of extravagant
 daform of extravagant
 fvform of extravaguer
 fvform of extravaguer
@@ -1126,8 +1126,8 @@ daform of extravertiert
 daform of extravertiert
 daform of extravertiert
 daform of extrazellulär
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of extrazellulär
+daform of extrazellulär
 daform of extrazellulär
 dnextreme condition(s)
 faFar Eastern
@@ -1143,18 +1143,18 @@ snplural of exvicerrector
 snplural of exwaterpolista
 daform of facettenreich
 dnmedical specialist center
-dastrong/mixed nominative/accusative feminine…
+daform of fachchinesisch
 dnform of Fachchinesisch
 dnplural of Fachexpertin
 daform of fachgerecht
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of fachgerecht
-dastrong/mixed nominative/accusative feminine…
+daform of fachgerecht
+daform of fachgerecht
+daform of fachgerecht
 dnplural of Fachliteratur
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fachsprachlich
+daform of fachunkundig
+daform of fachunkundig
 dndative plural of Fachwortlexikon
 dnplural of Fachwortlexikon
 dntechnical encyclopaedia
@@ -1167,7 +1167,7 @@ fvform of factorialiser
 fvform of factorialiser
 fvform of factorialiser
 fvform of factorialiser
-fvfirst-person plural imperfect indicative
+fvform of factorialiser
 fvform of factoriser
 fvform of factoriser
 snplural of factorización
@@ -1178,16 +1178,16 @@ svgerund of factorizar combined with nos
 svform of factorizar
 daform of fadenscheinig
 daform of fahrdynamisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of fahrdynamisch
+daform of fahrdynamisch
 daform of fahrdynamisch
 dnform of Fahrradständer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fahrtauglich
+daform of fahrtauglich
+daform of fahruntauglich
 daform of fahruntüchtig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of fahruntüchtig
+daform of fahruntüchtig
 fvform of fainéanter
 fvform of fainéanter
 dnplural of Falkenseerin
@@ -1237,10 +1237,10 @@ fvform of fanfrelucher
 fvform of fanfrelucher
 svform of fantasmear
 daform of fantastisch
-dastrong/mixed nominative masculine singular…
 daform of fantastisch
 daform of fantastisch
-dastrong/mixed nominative masculine singular…
+daform of fantastisch
+daform of fantastisch
 svform of farandulear
 svgerund of farandulear combined with la
 svgerund of farandulear combined with le
@@ -1268,21 +1268,21 @@ snpharmacogenetics
 sapharmacogenomic
 snplural of farmaconomista
 snplural of farmacoterapia
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of faschistisch
+daform of faschistisch
 daform of faschistoid
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of faschistoid
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of faschistoid
+daform of faschistoid
+daform of faschistoid
+daform of fassettenreich
 daform of fassungslos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of fassungslos
+daform of fassungslos
 daform of fassungslos
 frtiresomely; boringly
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fatalistisch
+daform of fatalistisch
 frfaunally, faunistically
 dnform of Fausthandschuh
 snplural of favorabilidad
@@ -1316,46 +1316,46 @@ dnflyweight (person of that weight class)
 dnform of Fehdehandschuh
 dnplural of Fehlbesetzung
 dnmisrepresentation
-dastrong/mixed nominative/accusative feminine…
+daform of fehleranfällig
 daform of fehlerhaft
 dasuperlative degree of fehlerhaft
-dastrong/mixed nominative masculine singular…
+daform of fehlerhaft
 daform of fehlerhaft
 dnplural of Fehlernährung
 daform of fehlsichtig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of fehlsichtig
 daform of fehlsichtig
 daform of fehlsichtig
-dastrong/mixed nominative masculine singular…
 daform of fehlsichtig
-dnnominative/genitive/accusative plural
+daform of fehlsichtig
+daform of fehlsichtig
+daform of fehlsichtig
+dnform of Feierabendbier
 dnform of Feierabendbier
 dndiminutive of Feigenblatt
 dnform of Feilbieterin
 dnplural of Feinbäckerin
 dnplural of Feinchemikalie
 daform of feinfühlend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of feinfühlend
 daform of feinfühlend
 daform of feinfühlend
-dastrong/mixed nominative masculine singular…
 daform of feinfühlend
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of feinfühlend
+daform of feinfühlend
+daform of feinfühlend
+daform of feingliedrig
+daform of feingliedrig
 daform of feinmaschig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of feinmaschig
 daform of feinmaschig
 daform of feinmaschig
-dastrong/mixed nominative masculine singular…
 daform of feinmaschig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of feinmaschig
+daform of feinmaschig
+daform of feinmaschig
+daform of feinstgemahlen
+daform of feinstverteilt
 dnplural of Feldbacherin
 dnplural of Feldhauserin
 dnAn acridid; a grasshopper in the family Acrididae.
@@ -1364,12 +1364,12 @@ dndative plural of Felsenpinguin
 dnform of Felsensittich
 dnrock wren (Salpinctes obsoletus)
 dngenitive of Felsvorsprung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of feministisch
+daform of feministisch
 snplural of fenilcetonuria
 snplural of feniletilamina
 snphenylpropanoid
-dastrong/mixed nominative/accusative feminine…
+daform of fennoskandisch
 saform of fenomenalísimo
 saform of fenomenalísimo
 saform of fenomenológico
@@ -1407,7 +1407,7 @@ dnform of Festelektrolyt
 dnform of Festelektrolyt
 daform of festgelegt
 dasuperlative degree of festgelegt
-dastrong/mixed nominative masculine singular…
+daform of festgelegt
 daform of festgelegt
 dnplural of Festkommazahl
 dnsolid-fuelled rocket
@@ -1424,12 +1424,12 @@ dnform of Fettdonnerstag
 dnform of Fettdonnerstag
 dndwarf lemur
 daform of fettsüchtig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of fettsüchtig
 daform of fettsüchtig
 daform of fettsüchtig
-dastrong/mixed nominative masculine singular…
+daform of fettsüchtig
+daform of fettsüchtig
+daform of fettsüchtig
 daform of fettsüchtig
 daform of feudalistisch
 daform of feudalistisch
@@ -1457,7 +1457,7 @@ dnfiberglass system
 dnplural of Fibonaccifolge
 dnplural of Fibonaccizahl
 snplural of fibrocartílago
-svfirst-person plural present subjunctive
+svform of ficcionalizar
 svform of ficcionalizar
 svform of ficcionalizar
 svform of ficcionalizado
@@ -1491,38 +1491,38 @@ fvform of fictionaliser
 fvform of fictionaliser
 fvform of fictionaliser
 fvform of fictionaliser
-fvfirst-person plural imperfect indicative
+fvform of fictionaliser
 saform of fideicomisario
 snplural of fideicomitente
 srsuperlative degree of fielmente
 daform of fidschianisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of fidschianisch
+daform of fidschianisch
 daform of fidschianisch
 dnform of Fieberbläschen
 daform of fieberhaft
 dasuperlative degree of fieberhaft
-dastrong/mixed nominative masculine singular…
+daform of fieberhaft
 daform of fieberhaft
 daform of fiebersenkend
-dastrong/mixed nominative masculine singular
+daform of fiebersenkend
 daform of fiebersenkend
 daform of figurbetont
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of figurbetont
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of figurbetont
+daform of figurbetont
+daform of figurbetont
+daform of figurbewusst
 daform of filamentartig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of filamentartig
+daform of filamentartig
 daform of filamentartig
 fvform of filialiser
 fvform of filialiser
 fvform of filigraner
 fvform of filigraner
 saplural of filiomaternal
-dastrong/mixed nominative/accusative feminine…
+daform of filmhistorisch
 dnfemale equivalent of Filmregisseur
 saplural of filogeográfico
 snplural of filosefardismo
@@ -1536,8 +1536,8 @@ daform of finanzschwach
 daform of finanzschwach
 dnform of Finanzvorstand
 dnform of Finanzvorstand
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fingerfertig
+daform of fingerfertig
 svgerund of finiquitar combined with las
 svgerund of finiquitar combined with les
 svgerund of finiquitar combined with los
@@ -1547,12 +1547,12 @@ fnplural of finlandisation
 dnplural of Finnländerin
 fafeminine plural of finno-ougrien
 daform of fintenreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of fintenreich
 daform of fintenreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of fintenreich
+daform of fintenreich
+daform of fintenreich
+daform of fintenreich
 daform of fintenreich
 dnform of Firmenleitung
 fvform of fiscaliser
@@ -1564,8 +1564,8 @@ svgerund of fiscalizar combined with los
 svgerund of fiscalizar combined with nos
 svform of fiscalizar
 daform of fischfressend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of fischfressend
+daform of fischfressend
 daform of fischfressend
 dnfishball; fishburger (meatball made of fish; a…
 dndative plural of Fischgeschäft
@@ -1585,15 +1585,15 @@ snplural of fitosociología
 saform of fitosociológico
 saphytosociological
 faform of fitzgeraldien
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of flachbrüstig
+daform of flachbrüstig
 daform of flächengleich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of flächengleich
+daform of flächengleich
 daform of flächengleich
 daform of flächengroß
 daform of flächengroß
-dastrong/mixed nominative masculine singular…
+daform of flächengroß
 daform of flächengroß
 dnplural of Flachkopfkatze
 fnplural of flagellantisme
@@ -1604,31 +1604,31 @@ dnform of Flaschenöffner
 dnform of Flaschenpfand
 dnform of Flaschenschiff
 daform of flatterhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of flatterhaft
-dastrong/mixed nominative/accusative feminine…
+daform of flatterhaft
+daform of flatterhaft
+daform of flatterhaft
 snphlebolymphology
 dalichen-forming
 dnrag rug, patchwork rug
 dnbatwing sleeve
 daform of flegelhaft
 dasuperlative degree of flegelhaft
-dastrong/mixed nominative masculine singular…
+daform of flegelhaft
 daform of flegelhaft
 frphlegmatically
 daform of flehentlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of flehentlich
 daform of flehentlich
 daform of flehentlich
-dastrong/mixed nominative masculine singular…
+daform of flehentlich
+daform of flehentlich
+daform of flehentlich
 daform of flehentlich
 dnform of Fleischextrakt
 dnform of Fleischextrakt
 daform of fleischfarben
-dastrong/mixed nominative masculine singular
+daform of fleischfarben
 dncarnality, sensuality
 daform of fleischlich
 dndative plural of Fleischpflanzl
@@ -1636,7 +1636,7 @@ dngenitive of Fleischpflanzl
 fnan Alsatian meat-stuffed noodle dish, typically…
 fvform of flemmarder
 fvform of flemmarder
-dastrong/mixed nominative masculine singular
+daform of flensburgisch
 fvform of fleurdeliser
 fvform of fleurdeliser
 fvform of fleurdeliser
@@ -1676,7 +1676,7 @@ daform of flexionsreich
 snflexitarianism
 dngenitive of Flickenteppich
 daform of fliederfarben
-dastrong/mixed nominative masculine singular
+daform of fliederfarben
 daform of fliederfarben
 dnflocculant
 dnnimbyism
@@ -1688,11 +1688,11 @@ dafree of refugees
 dnform of Flüchtlingzelt
 dngenitive of Flüchtlingzelt
 daform of fluchtunfähig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of fluchtunfähig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of fluchtunfähig
+daform of fluchtunfähig
+daform of fluchtwillig
+daform of fluchtwillig
 dnwingtop; the top of a wing.
 dnfemale equivalent of Flügelstürmer
 dnplural of Fluggastbrücke
@@ -1704,22 +1704,22 @@ fvform of fluidifier
 fvform of fluidifier
 dnfluoroacetic acid
 daform of fluorhaltig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of fluorhaltig
 daform of fluorhaltig
 daform of fluorhaltig
-dastrong/mixed nominative masculine singular…
+daform of fluorhaltig
+daform of fluorhaltig
+daform of fluorhaltig
 daform of fluorhaltig
 daform of fluoridhaltig
-dastrong genitive masculine/neuter singular
+daform of fluoridhaltig
 daform of fluoridhaltig
 daform of fluoridhaltig
 dnplural of Fluoridierung
 dnfluorite crystal
 dnfluoroplastic
 fnplural of fluoropolymère
-dastrong/mixed nominative/accusative feminine…
+daform of fluororganisch
 dnfluorine compound
 dnfluorine poisoning
 dncorridor lighting
@@ -1732,21 +1732,21 @@ dnFormerly standard spelling of Flussschifffahrt…
 dndative plural of Flusssediment
 dnform of Flusssediment
 daform of fluvioglazial
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of fluvioglazial
+daform of fluvioglazial
 daform of fluvioglazial
 dndeuteropathy (secondary disease)
 daform of folgenreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of folgenreich
 daform of folgenreich
 daform of folgenreich
-dastrong/mixed nominative masculine singular…
 daform of folgenreich
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of folgenreich
+daform of folgenreich
+daform of folgenreich
+daform of folgenschwer
+daform of folgerichtig
+daform of folgerichtig
 dnform of Folterwerkzeug
 fvform of fonctionnaliser
 fvform of fonctionnaliser
@@ -1754,7 +1754,7 @@ fvform of fonctionnaliser
 fvform of fonctionnalisé
 fvto functionalize
 fvform of fonctionnalisé
-fvsecond-person plural present indicative
+fvform of fonctionnaliser
 fafunctionalist
 fnplural of fonctionnariat
 fvform of fonctionnariser
@@ -1763,7 +1763,7 @@ fvform of fonctionnariser
 fvform of fonctionnarisé
 fvto establish as a civil servant
 fvform of fonctionnariser
-fvsecond-person plural present indicative
+fvform of fonctionnariser
 fvform of fonctionner
 fvform of fonctionner
 fvform of fonctionner
@@ -1777,7 +1777,7 @@ dndative plural of Forellenteich
 dnform of Forellenteich
 fvform of formaliser
 fvform of formaliser
-dvsecond-person singular preterite
+dvform of formalisieren
 snplural of formalización
 svgerund of formalizar combined with las
 svgerund of formalizar combined with les
@@ -1785,7 +1785,7 @@ svgerund of formalizar combined with los
 svgerund of formalizar combined with nos
 svform of formalizar
 daform of formbeständig
-dastrong genitive masculine/neuter singular
+daform of formbeständig
 daform of formbeständig
 daform of formbeständig
 dnplural of Formeleinheit
@@ -1840,13 +1840,13 @@ saphotostimulable
 svgerund of fotografiar combined with os
 svform of fotografiar
 svform of fotografiar
-dvsecond-person singular preterite
+dvform of fotografieren
 saform of fotogramétrico
 saform of fotogramétrico
 dvform of fotographieren
 dvform of fotographieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of fotographieren
+dvform of fotographieren
 snplural of fotolitografía
 dnphotoluminescence
 safeminine plural of fotoprotector
@@ -1896,8 +1896,8 @@ svform of fragmentar
 snfragmentariness
 fvform of fragmenter
 fvform of fragmenter
-dvstrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+dvform of fragmentierend
+dvform of fragmentieren
 dnparliamentary group strength (the number of…
 fafeminine plural of françafricain
 fvform of franchiser
@@ -1923,7 +1923,7 @@ dna female native or inhabitant of Frankenfeld
 dna female native or inhabitant of Frankenfels
 dnform of Frankensteiner
 dnA female person from Frankenthal or of…
-dastrong/mixed nominative/accusative feminine…
+daform of frankreichweit
 svform of franquiciar
 snplural of franquiciadora
 snplural of franquiciador
@@ -1935,22 +1935,22 @@ snfranchisee, franchisor
 snplural of franquincienso
 dnfemale equivalent of Franzensbader
 dnform of Franzensfester
-dastrong/mixed nominative/accusative feminine…
-daform of frappierend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of franziskanisch
 daform of frappierend
 daform of frappierend
 daform of frappierend
-dastrong/mixed nominative masculine singular…
+daform of frappierend
+daform of frappierend
+daform of frappierend
+daform of frappierend
 daform of frappierend
 fvform of fraterniser
 fvform of fraterniser
 fvform of fraterniser
 dvform of fraternisieren
 dvform of fraternisieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of fraternisieren
+dvform of fraternisieren
 svgerund of fraternizar combined with la
 svgerund of fraternizar combined with le
 svgerund of fraternizar combined with lo
@@ -1982,18 +1982,18 @@ dnform of Freibeuterin
 dnplural of Freiburgerin
 dnform of Freigeisterei
 daform of freigeistig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of freigeistig
 daform of freigeistig
 daform of freigeistig
-dastrong/mixed nominative masculine singular…
 daform of freigeistig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of freigeistig
+daform of freigeistig
+daform of freigeistig
+daform of freiheitlich
+daform of freiheitlich
 dnform of Freiheitsgrad
 daform of freikirchlich
-dastrong genitive masculine/neuter singular
+daform of freikirchlich
 dncountry road, rural road
 dnform of Freilichtbühne
 dnplural of Freilichtmuseum

@@ -58,7 +58,7 @@ enAn excess amount provided in one area in an effort to overcome a perceived lac
 enA form of government in which the governing body has absolute, or almost absolute, control. Typically this…
 enThe act of circumnavigating, or sailing round.¦fncircumnavigation
 evpresent participle and gerund of circumnavigate — To travel completely around somewhere or something (especially the Globe),…
-enplural of interconnection — A connection (physical or logical) between multiple things¦fvfirst-person plural imperfect indicative
+enplural of interconnection — A connection (physical or logical) between multiple things¦fvform of interconnecter — to interconnect (to connect to one another)
 enAlternative form of short-sightedness.
 enAlternative spelling of nonproliferation.¦fnnonproliferation
 enplural of undersecretary — An administrator immediately subordinate to a head of a government department or to a member of a…
@@ -112,11 +112,11 @@ enplural of microaggression — Any small-scale verbal or physical interaction b
 enplural of nonprofessional — One who is not a professional; an amateur.
 erIn a transcendental manner.
 enplural of cryptocurrency — A digital currency based on a cryptographic system, usually having no central issuing or regulating…
-evNon-Oxford British English standard spelling of institutionalize — To establish as a normal practice.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of institutionalize — To establish as a normal practice.¦fvform of institutionaliser
 enA person who is trained to assist a professional: for example, an assistant to an educator.¦eaOf or relating to this assistance.
 enThe reduction of the armed forces of a state or other political entity in its entire territory, usually at…¦enThe elimination of the armed forces of a state or other political entity from…¦fndemilitarization
 eaOf or pertaining to crystallography
-evNon-Oxford British English standard spelling of internationalize — To make something international; to involve multiple nations…¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of internationalize — To make something international; to involve multiple nations…¦fvform of internationaliser — to internationalize
 enThe characteristic of being multifarious.
 enplural of nationalisation — The act or process of making or becoming a nation.¦fnplural of nationalisation — nationalization
 enThe characteristic or state of being rambunctious, boisterous and unruly.
@@ -289,8 +289,8 @@ enplural of subprofessional — A person working at less than professional level
 enThe state or quality of being supercilious.
 erRegarding terminology.
 enThe state of being unresponsive.
-epA midland county of England. County town Northampton, bordered by Leicestershire, Rutland, Lincolnshire…
-epA city, the capital of KwaZulu-Natal, South Africa.
+epA midland county of England. County town Northampton, bordered by Leicestershire, Rutland, Lincolnshire…¦epCounty of England
+epA city, the capital of KwaZulu-Natal, South Africa.¦epCapital city of KwaZulu-Natal, South Africa
 erBy means of laparoscopy.
 eaIntended to combat terrorism¦enA person involved in counter-terrorism, who works against terrorists.
 enplural of organophosphate — Any ester of phosphoric acid or its derivatives, especially one used as an insecticide or herbicide.
@@ -895,22 +895,22 @@ enplural of vasoconstrictor — Any substance that causes vasoconstriction.
 
 
 enplural of weatherboarding — A type of wooden siding in which a house is sided with long, thin, overlapping boards.
-
-
-
-
-
-dnstick hand grenade
-
-dnnudism; naturism (naturist movement related to…
-
-epA male given name from Sanskrit.
-epA glacier and volcano in southern Iceland.
-dnmilitary rank of the Nazi SA and SS,…
-
-
-dna former military rank in the SS and SA in Nazi…
-
+ep2019 Indian film by Vivek Athreya
+ep1993 Indian film by Fazil
+epSuborder of fishes
+ep2024 Indian film by MC Jithin
+epFranco-Italian multinational corporation
+dnstick hand grenade¦epHand grenade
+epFamily of insects
+dnnudism; naturism (naturist movement related to…¦epMovement for social nudity and naked lifestyle
+epFootball stadium in Dortmund, Germany
+epA male given name from Sanskrit.¦epIndian television series
+epA glacier and volcano in southern Iceland.¦epGlacier and volcano in Iceland
+dnmilitary rank of the Nazi SA and SS,…¦epParamilitary officer's rank in Nazi Germany
+epSuborder of arboreal marsupials
+epExtinct subfamily of sabertooth cats
+dna former military rank in the SS and SA in Nazi…¦epOfficer's rank in the Schutzstaffel (SS)
+epExtinct superfamily of dinosaurs
 enA physician who specializes in anesthesiology and administers anesthesia.
 eaBetween dimensions.¦enA hypothetical being that can move between dimensions.¦sainterdimensional
 enThe act or process of characterizing.
@@ -1258,7 +1258,7 @@ srhopelessly
 dnbodily injury, bodily harm, battery (crime)
 fraccidentally (unexpectedly, unintentionally)
 dnanswering machine
-dastrong/mixed nominative/accusative feminine…
+daform of unterschiedlich
 dnhospitality
 dadownhearted, low-spirited
 dnfacial expression
@@ -1267,7 +1267,7 @@ daextraordinary (not ordinary), exceptional
 drOf an important or famous person, (jocularly of…
 dnarmistice (conclusive cessation of combat)
 dapassionate
-dastrong genitive masculine/neuter singular
+daform of verantwortlich
 fremotionally
 snconfidentiality
 daform of unverständlich
@@ -1286,7 +1286,7 @@ dvto restore
 dapromising (expected to have a positive result or…
 srprofessionally
 dnplural of Persönlichkeit
-dastrong/mixed nominative/accusative feminine…
+daform of stellvertretend
 snplural of identificación
 dna family member
 dndaughter-in-law

@@ -108,7 +108,7 @@ enThe quality or characteristic of being Prussian.
 enplural of psychograph
 enpsychomachy
 enThe realm of consciousness.
-enAn organism that can live and thrive at temperatures much lower than normal; a form of extremophile.¦fapsychrophilous¦dastrong/mixed nominative/accusative feminine…
+enAn organism that can live and thrive at temperatures much lower than normal; a form of extremophile.¦fapsychrophilous¦daform of psychrophil
 enA carcinogenic terpenoid glycoside, found in bracken, that is poisonous to cattle.
 enAlternative form of pterygoid muscle.
 eaAlternative form of pulmonocardiac.
@@ -181,7 +181,7 @@ evform of reharmonize
 enSecond or renewed herniation.
 evpresent participle and gerund of rehumanize
 enplural of reimagining
-enplural of reinjection¦fvfirst-person plural imperfect indicative
+enplural of reinjection¦fvform of réinjecter
 enThe act or result of innovating again.
 enThe act of interning again.
 enintubation again; reinsertion of a tube into an anatomical organ
@@ -421,7 +421,7 @@ enplural of stroopwafel
 enoxycarbonate
 eaUnder the epidermis
 enplural of subgrouping
-evAlternative form of subjectivize.¦fvfirst/third-person singular present…
+evAlternative form of subjectivize.¦fvform of subjectiviser
 eaRegarding subjective experience as fundamental.
 enplural of subjugation
 evpresent participle and gerund of sublicense
@@ -833,7 +833,7 @@ enThe process of exorcising; exorcism.¦fnexorcism
 enplural of explicative¦fafeminine plural of explicatif
 engeotechnical engineering, or any technique used in this branch¦fngeotechnique, geotechnics, geotechnology
 enplural of hybridation¦fnplural of hybridation
-enplural of improvision¦fvfirst-person plural imperfect indicative
+enplural of improvision¦fvform of improviser
 eaSynonym of undeformable¦faundeformable¦saundeformable
 enA small cassette for use with a tape player, cassette player, or dictation machine.¦fnminicassette
 enpoliticization¦fnpoliticization
@@ -1154,7 +1154,7 @@ evform of accowardize
 eaAble to be accredited.
 evsimple past and past participle of accreditate
 evform of accreditate¦fvform of accréditer
-enplural of accredition¦fvfirst-person plural imperfect indicative
+enplural of accredition¦fvform of accréditer
 enplural of accreditive
 enThe process of becoming accredited.
 enplural of accrescence

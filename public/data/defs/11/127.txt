@@ -20,7 +20,7 @@ svform of rechistar
 svform of rechistar
 svform of rechistar
 svform of rechistar
-svfirst-person plural present subjunctive
+svform of rechistar
 dncomputer mouse
 dvto veer; to shift in a clockwise direction
 dngenitive singular of Rechthaben
@@ -56,7 +56,7 @@ svform of reciclar
 fvform of récidiver
 fvform of récidiver
 fvform of récidiver
-fvfirst-person plural imperfect indicative
+fvform of récidiver
 snstrength
 svform of reciprocar
 svfeminine singular of reciprocado
@@ -64,7 +64,7 @@ svform of reciprocar
 svform of reciprocar
 svform of reciprocar
 svform of reciprocar
-svthird-person plural present subjunctive
+svform of reciprocar
 svform of recircular
 svfeminine singular of recirculado
 svform of recircular
@@ -93,7 +93,7 @@ fvform of reclasser
 fvform of reclasser
 fvform of reclasser
 fvform of reclasser
-fvfirst-person plural imperfect indicative
+fvform of reclasser
 svform of reclinar
 svform of reclinar
 svform of reclinar
@@ -141,7 +141,7 @@ svform of recocinar
 svform of recocinar
 svform of recocinar
 svform of recocinar
-svfirst-person plural present subjunctive
+svform of recocinar
 svform of recocer
 svform of recodar
 svgerund of recodar combined with la
@@ -165,7 +165,7 @@ fvform of recoiffer
 fvform of recoiffer
 fvform of recoiffer
 fvform of recoiffer
-fvfirst-person plural imperfect indicative
+fvform of recoiffer
 svform of recolar
 svgerund of recolar combined with la
 svgerund of recolar combined with le
@@ -190,7 +190,7 @@ svform of recolegir
 svform of recolegir
 svform of recolegir
 svform of recolegir
-svfirst-person plural present subjunctive
+svform of recolegir
 fvform of recoller
 fvform of recoller
 fvform of recoller
@@ -202,13 +202,13 @@ svform of recolocar
 svform of recolocar
 svform of recolocar
 svform of recolocar
-svthird-person plural present subjunctive
+svform of recolonizar
 svform of recolonizar
 fvform of recoloniser
 fvform of recoloniser
 fvform of recoloniser
 fvfeminine singular of recolonisé
-fvsecond-person plural present indicative
+fvform of recoloniser
 svform of recolonizar
 svform of recolonizar
 svform of recolonizar
@@ -223,9 +223,9 @@ svform of recombinar
 svform of recomenzar
 svfeminine singular of recomenzado
 svform of recomenzar
-svthird-person plural present subjunctive
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of recomenzar
+svform of recomisionar
+svform of recomisionar
 svform of recomisionar
 fvform of recommander
 fvform of recommander
@@ -246,8 +246,8 @@ svform of recomponer
 svform of recomponer
 fvform of recomposer
 fvpresent participle of recomposer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of recomposer
+fvform of recomposer
 svform of recomprar
 svform of recomprar
 svfeminine plural of recomprado
@@ -279,14 +279,14 @@ fvform of recondenser
 fvform of recondenser
 fvfeminine singular of recondensé
 fvto recondense
-fvsecond-person plural present indicative
+fvform of recondenser
 svform of reconducir
 svfeminine singular of reconducido
 fvform of reconduire
 svform of reconducir
 svform of reconducir
 svform of reconducir
-svthird-person plural present subjunctive
+svform of reconducir
 svform of reconectar
 svform of reconectar
 svform of reconectar
@@ -309,7 +309,7 @@ fvform of reconnaître
 svform of reconocer
 svform of reconocer
 svthird-person singular imperative of reconocer…
-fvsecond-person plural present indicative
+fvform of reconquérir
 fnplural of reconquête
 fvform of reconquérir
 fvform of reconquérir
@@ -318,11 +318,11 @@ fvform of reconsacrer
 fvform of reconsacrer
 fvform of reconsacrer
 fvmasculine plural of reconsacré
-fvsecond-person plural present indicative
+fvform of reconsacrer
 svform of reconsagrar
 svform of reconsagrar
 svform of reconsagrar
-svthird-person plural present subjunctive
+svform of reconsagrar
 svform of reconsagrar
 fvform of reconsolider
 svform of recontar
@@ -341,7 +341,7 @@ svform of recontar
 svform of recontratar
 svform of reconvenir
 svform of reconvenir
-svthird-person plural present subjunctive
+svform of reconvenir
 svform of reconvenir
 svform of reconvenir
 svform of reconvenir
@@ -365,8 +365,8 @@ fvform of reconvoluer
 fvfeminine singular of reconvolué
 fvto reconvolve
 fvmasculine plural of reconvolué
-fvsecond-person plural present indicative
-svthird-person plural present subjunctive
+fvform of reconvoluer
+svform of reconvocar
 fvform of recopier
 fvform of recopier
 fvform of recopier
@@ -429,7 +429,7 @@ fvform of recourber
 fvform of recourber
 fvform of recourber
 fvform of recourber
-fvfirst-person plural imperfect indicative
+fvform of recourber
 fvform of recourir
 fvform of recourir
 farecoverable
@@ -450,7 +450,7 @@ svform of recovar
 fvform of recracher
 fvform of recracher
 fvform of recracher
-fvfirst-person plural imperfect indicative
+fvform of recracher
 snplural of recreadora
 svgerund of recrear combined with la
 svgerund of recrear combined with le
@@ -483,7 +483,7 @@ fvpresent participle of recréditer
 fvfeminine plural of recrédité
 fvform of recréditer
 fvform of recréditer
-fvfirst-person plural present indicative
+fvform of recréditer
 fvform of recrépir
 fvform of recrépir
 fvform of recrépir
@@ -492,7 +492,7 @@ fvform of recrépir
 fvform of recrépir
 fvform of recrépir
 fvform of recrépir
-svfirst-person plural present subjunctive
+svform of recrecer
 svform of recriar
 svgerund of recriar combined with la
 svgerund of recriar combined with le
@@ -516,8 +516,8 @@ svform of recriminar
 fvfeminine plural of récriminé
 svform of recriminar
 fvform of récriminer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of récriminer
+fvform of récriminer
 fvform of récrire
 fvform of récrire
 fvform of récrire
@@ -530,7 +530,7 @@ sacrossleted
 svform of recrudecer
 svform of recrudecer
 svform of recrudecer
-svthird-person plural present subjunctive
+svform of recrudecer
 svform of recrudecer
 fvform of recruter
 fvform of rectifier
@@ -539,7 +539,7 @@ fvform of rectifier
 svform of rectificar
 svform of rectificar
 fvform of rectifier
-fvfirst-person plural imperfect indicative
+fvform of rectifier
 fanearly straight
 snplural of rectopexia
 svform of rectorar
@@ -572,7 +572,7 @@ svinfinitive of recuadrar combined with te
 svform of recuadrar
 svform of recuadrar
 svform of recuadrar
-svfirst-person plural present subjunctive
+svform of recuadrar
 svform of recubrir
 safeminine singular of recubridor
 svform of recubrir
@@ -640,7 +640,7 @@ fvform of récuser
 fvform of récuser
 svform of recusar
 fvform of récuser
-dvsecond-person singular preterite
+dvform of recyceln
 fvform of recycler
 fvform of recycler
 fvform of recycler
@@ -687,21 +687,21 @@ svform of redebutar
 svform of redebutar
 svform of redebutar
 svform of redebutar
-svfirst-person plural present subjunctive
+svform of redebutar
 fvform of redéchirer
 fvform of redéchirer
 fvpresent participle of redéchirer
 fvfeminine plural of redéchiré
 fvform of redéchirer
 fvform of redéchirer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of redéchirer
+fvform of redéchirer
 fvform of redécoller
 fvform of redécoller
 fvpresent participle of redécoller
 fvfeminine plural of redécollé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of redécoller
+fvform of redécoller
 svform of redecorar
 svform of redecorar
 svform of redecorar
@@ -714,8 +714,8 @@ fvform of redécouper
 fvpresent participle of redécouper
 fvform of redécouper
 fvform of redécouper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of redécouper
+fvform of redécouper
 fvform of redécouvrir
 svform of rededicar
 svform of rededicar
@@ -753,9 +753,9 @@ svform of redenominar
 svform of redenominar
 svto rename
 svform of redenominar
-svthird-person plural present subjunctive
 svform of redenominar
-svthird-person singular present indicative
+svform of redenominar
+svform of redensificar
 svform of redensificar
 fvform of redépecer
 fvform of redépecer
@@ -763,30 +763,30 @@ fvform of redépecer
 fvform of redépecer
 fvform of redépecer
 fvform of redépecer
-fvfirst-person plural imperfect indicative
+fvform of redépecer
 fvform of redéployer
-fvfirst-person plural present indicative
+fvform of redéployer
 fvform of redéposer
 fvform of redéposer
 fvform of redéposer
 fvform of redéposer
-fvfirst-person plural imperfect indicative
+fvform of redéposer
 fvform of redescendre
-svthird-person plural present subjunctive
+svform of redescribir
 svform of redescribir
 svform of redescribir
 svform of redescribir
 svform of redescribir
 svform of redescribir
 svto rename; rebrand
-svsecond-person singular voseo present indicative
+svform of redescribir
 svfeminine singular of redescripto
 svpast participle of redescribir
 svfeminine plural of redescrito
 svmasculine plural of redescrito
 svform of redescubrir
 svform of redescubrir
-svsecond-person singular voseo present indicative
+svform of redescubrir
 svform of redesignar
 svform of redesignar
 svform of redesignar
@@ -795,8 +795,8 @@ svform of redesignar
 svform of redesignar
 svto redeploy
 fvform of redessiner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of redessiner
+fvform of redessiner
 svform of redestinar
 svform of redestinar
 svform of redestinar
@@ -812,8 +812,8 @@ fvpresent participle of redevancer
 fvfeminine plural of redevancé
 fvform of redevancer
 fvform of redevancer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of redevancer
+fvform of redevancer
 fvform of redévelopper
 fvform of redevenir
 fvform of redevoir
@@ -836,11 +836,11 @@ svinfinitive of redibujar combined with te
 svform of redibujar
 svform of redibujar
 svform of redibujar
-svfirst-person plural present subjunctive
+svform of redibujar
 fvform of rediffuser
 fvpresent participle of rediffuser
 fvform of rediffuser
-fvfirst-person plural present indicative
+fvform of rediffuser
 svform of redifundir
 svform of redifundir
 svform of redifundir
@@ -852,7 +852,7 @@ fvform of rédiger
 fvform of rédiger
 dvpresent participle of redigieren
 dvform of redigieren
-dvsecond-person plural preterite
+dvform of redigieren
 svform of redecir
 svform of redecir
 svform of redecir
@@ -862,7 +862,7 @@ svform of redimir
 svform of redimir
 svform of redimir
 svform of redimir
-svthird-person plural present subjunctive
+svform of redinamizar
 svform of redinamizar
 svform of redinamizar
 svform of redinamizar
@@ -874,7 +874,7 @@ fvform of rediriger
 svform of redirigir
 svform of redirigir
 svform of redirigir
-fvfirst-person plural imperfect indicative
+fvform of rediriger
 svform of redirigir
 svinfinitive of redirigir combined with os
 svform of redirigir
@@ -886,7 +886,7 @@ svform of rediscutir
 svform of rediscutir
 svfeminine singular of rediscutido
 svpast participle of rediscutir
-fvsecond-person plural imperfect indicative
+fvform of rediscuter
 svform of rediscutir
 svform of rediscutir
 svform of rediseñar
@@ -920,12 +920,12 @@ fvform of rediviser
 fvform of rediviser
 fvform of rediviser
 daform of redlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of redlich
+daform of redlich
 daform of redlich
 dasuperlative degree of redlich
 daform of redlich
-dnnominative/genitive/accusative plural
+dnform of Rednerpult
 dngenitive singular of Rednerpult
 svform of redoblar
 sndrum roll
@@ -961,7 +961,7 @@ fvform of redormir
 fvform of redoubler
 fvform of redoubler
 fvform of redoubler
-fvfirst-person plural imperfect indicative
+fvform of redoubler
 fvform of redouter
 fvform of redouter
 fvform of redouter
@@ -969,7 +969,7 @@ fvform of redouter
 fvform of redresser
 fvform of redresser
 fvform of redresser
-dastrong/mixed nominative/accusative feminine…
+daform of redselig
 sareductional
 snplural of reducidora
 svform of reducir
@@ -978,8 +978,8 @@ fnshrinkflation
 fvform of réduire
 svform of reducir
 svform of reducir
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of reduktiv
+daform of reduktiv
 svform of redundar
 daform of redundant
 dacomparative degree of redundant
@@ -993,21 +993,21 @@ svinfinitive of redundar combined with los
 svinfinitive of redundar combined with nos
 svform of redundar
 dvform of reduzieren
-dvsecond-person plural preterite
+dvform of reduzieren
 fvform of redynamiser
 fvform of redynamiser
 fvform of redynamiser
 fvfeminine singular of redynamisé
-fvsecond-person plural present indicative
+fvform of redynamiser
 fvform of rééchelonner
 fvpast participle of rééchelonner
 fvform of réécouter
 fvform of réécouter
 fvform of réécouter
-fvfirst-person plural imperfect indicative
+fvform of réécouter
 fvform of réécrire
 fvform of réécrire
-fvfirst-person plural imperfect indicative
+fvform of réécrire
 fvform of réécrire
 fvform of réécrire
 svform of reedificar
@@ -1015,7 +1015,7 @@ svfeminine singular of reedificado
 svform of reedificar
 svform of reedificar
 svform of reedificar
-svthird-person plural present subjunctive
+svform of reedificar
 svform of reedificar
 svform of reeditar
 fvform of rééditer
@@ -1046,7 +1046,7 @@ fvform of rééduquer
 fvform of rééduquer
 fvform of rééduquer
 fvform of rééduquer
-fvfirst-person plural imperfect indicative
+fvform of rééduquer
 svform of reelaborar
 svform of reelaborar
 svform of reelaborar
@@ -1074,7 +1074,7 @@ svpast participle of reembarcar
 svform of reembarcar
 svform of reembarcar
 svform of reembarcar
-svthird-person plural present subjunctive
+svform of reembarcar
 svform of reembarcar
 fvform of réembaucher
 fvform of réembaucher
@@ -1104,8 +1104,8 @@ fvform of réemployer
 fvfeminine plural of réemployé
 fvform of réemployer
 fvform of réemployer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réemployer
+fvform of réemployer
 svform of reemprender
 svform of reemprender
 svform of reemprender
@@ -1119,7 +1119,7 @@ svform of reenamorar
 svform of reenamorar
 svform of reencaminar
 svform of reencaminar
-svthird-person plural present subjunctive
+svform of reencaminar
 svform of reencaminar
 svform of reencantar
 svfeminine singular of reencantado
@@ -1147,11 +1147,11 @@ svform of reencender
 svform of reencender
 fvfeminine plural of réenchéri
 fvform of réenchérir
-svthird-person plural present subjunctive
+svform of reencender
 svform of reencender
 svform of reencontrar
 svform of reencontrar
-svthird-person plural present subjunctive
+svform of reenergizar
 svform of reenergizar
 svform of reenergizar
 svform of reenergizar
@@ -1176,7 +1176,7 @@ fvpast participle of réenfourcher
 fvform of réengager
 fvpresent participle of réengager
 fvform of réengager
-fvfirst-person plural imperfect indicative
+fvform of réengager
 svform of reenganchar
 fvform of réengazonner
 fvpast participle of réengazonner
@@ -1184,14 +1184,14 @@ svform of reengendrar
 svform of reengendrar
 svto respawn
 svform of reengendrar
-svthird-person plural present subjunctive
+svform of reengendrar
 svform of reengendrar
 svform of reenmarcar
 svform of reenmarcar
 svform of reenmarcar
 svform of reenmarcar
 svform of reenmarcar
-svthird-person plural present subjunctive
+svform of reenmarcar
 svform of reenmarcar
 svform of reensamblar
 svform of reensamblar
@@ -1199,8 +1199,8 @@ svform of reensamblar
 fvform of réentendre
 fvform of réentendre
 fvpresent participle of réentendre
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réentendre
+fvform of réentendre
 svform of reenterrar
 svfeminine singular of reenterrado
 svpast participle of reenterrar
@@ -1213,8 +1213,8 @@ fvfeminine plural of réenterré
 svform of reenterrar
 fvform of réenterrer
 fvform of réenterrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réenterrer
+fvform of réenterrer
 svform of reenterrar
 svform of reenterrar
 svform of reenterrar
@@ -1224,8 +1224,8 @@ fvpresent participle of réentonner
 fvfeminine plural of réentonné
 fvform of réentonner
 fvform of réentonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réentonner
+fvform of réentonner
 svform of reentrar
 fafeminine plural of réentrant¦saplural of reentrante
 svform of reentrar
@@ -1258,14 +1258,14 @@ svinfinitive of reenvasar combined with te
 svform of reenvasar
 svform of reenvasar
 svform of reenvasar
-svfirst-person plural present subjunctive
+svform of reenvasar
 svform of reenviar
 svform of reenviar
 svform of reenviar
 svform of reenviar
 fvform of réenvisager
 fvfeminine singular of réenvisagé
-fvsecond-person plural present indicative
+fvform of réenvisager
 svform of reequilibrar
 svform of reequipar
 svform of reequipar
@@ -1289,11 +1289,11 @@ svform of reequipar
 fvform of rééquiper
 svform of reequipar
 fvform of rééquiper
-svfirst-person plural present subjunctive
+svform of reequipar
 fvform of rééquiper
 fvform of rééquiper
 fvform of rééquiper
-fvfirst-person plural imperfect indicative
+fvform of rééquiper
 svform of reescalar
 svform of reescalar
 svfeminine plural of reescalado
@@ -1309,7 +1309,7 @@ svform of reescalar
 svform of reescalar
 svform of reescalar
 svform of reescalar
-svfirst-person plural present subjunctive
+svform of reescalar
 fnplural of réescompte
 svform of reescribir
 svfeminine plural of reescripto
@@ -1317,14 +1317,14 @@ svmasculine plural of reescripto
 fvform of réessayer
 fvform of réessayer
 fvform of réessayer
-svthird-person plural present subjunctive
+svform of reestatizar
 svform of reestatizar
 svform of reestatizar
 svform of reestatizar
 svto renationalize
 svform of reestatizar
 snrestenosis
-svthird-person plural present subjunctive
+svform of reestilizar
 svform of reestilizar
 svform of reestilizar
 svform of reestilizar
@@ -1355,7 +1355,7 @@ fvform of réexciter
 fvform of réexciter
 fvform of réexciter
 fvform of réexciter
-fvfirst-person plural imperfect indicative
+fvform of réexciter
 svform of reexpandir
 svform of reexpandir
 svform of reexpandir
@@ -1365,13 +1365,13 @@ svform of reexpandir
 fvform of réexpédier¦svform of reexpedir
 svfeminine plural of reexpedido
 svmasculine plural of reexpedido
-fvsecond-person plural imperfect indicative
+fvform of réexpédier
 svform of reexpedir
-fvfirst-person plural present indicative
+fvform of réexpédier
 svform of reexpedir
 svform of reexpedir
 svform of reexpedir
-svfirst-person plural present subjunctive
+svform of reexpedir
 svform of reexpedir
 svform of reexpedir
 svform of reexpedir
@@ -1386,32 +1386,32 @@ svform of reexportar
 svform of reexportar
 fvform of réexporter
 fvform of réexporter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réexporter
+fvform of réexporter
 fvform of réexprimer
 fvform of réexprimer
 fvpresent participle of réexprimer
 fvfeminine plural of réexprimé
 fvform of réexprimer
 fvform of réexprimer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réexprimer
+fvform of réexprimer
 svform of refabricar
 svfeminine singular of refabricado
 svform of refabricar
 svform of refabricar
 svform of refabricar
 svform of refabricar
-svthird-person plural present subjunctive
+svform of refabricar
 svform of refabricar
 svform of refaccionar
 svform of refaccionar
-svthird-person plural present subjunctive
+svform of refaccionar
 fvform of refaçonner
 fvform of refaçonner
 fvpresent participle of refaçonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of refaçonner
+fvform of refaçonner
 fvform of refactoriser
 svform of refacturar
 svfeminine singular of refacturado
@@ -1436,7 +1436,7 @@ svform of referenciar
 fvform of référer
 dvpresent participle of referieren
 dvform of referieren
-dvsecond-person plural preterite
+dvform of referieren
 svform of referir
 svinfinitive of referir combined with indirect…
 svform of referir
@@ -1457,7 +1457,7 @@ svform of refigurar
 svform of refigurar
 svform of refigurar
 svform of refigurar
-svfirst-person plural present subjunctive
+svform of refigurar
 svform of refilar
 svform of refilar
 svform of refilar
@@ -1482,10 +1482,10 @@ fvform of refinancer
 fvpresent participle of refinancer
 fvform of refinancer
 svform of refinanciar
-svthird-person plural present subjunctive
 svform of refinanciar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+svform of refinanciar
+fvform of refinancer
+fvform of refinancer
 svgerund of refinar combined with le
 svgerund of refinar combined with me
 svgerund of refinar combined with os
@@ -1509,7 +1509,7 @@ fvform of reflageller
 fvfeminine singular of reflagellé
 fvto scourge or whip again
 fvmasculine plural of reflagellé
-fvsecond-person plural present indicative
+fvform of reflageller
 fvform of réfléchir
 fvform of réfléchir
 svform of reflectar
@@ -1530,7 +1530,7 @@ svinfinitive of reflectar combined with te
 svform of reflectar
 svform of reflectar
 svform of reflectar
-svfirst-person plural present subjunctive
+svform of reflectar
 fafeminine singular of réflecteur
 svform of reflejar
 svform of reflejar
@@ -1560,7 +1560,7 @@ svform of reflorecer
 svform of reflorecer
 svform of reflorecer
 svfeminine singular of reflorecido
-svthird-person plural present subjunctive
+svform of reflorecer
 svform of reflorecer
 svform of reflotar
 snreflotation
@@ -1602,7 +1602,7 @@ svinfinitive of refocilar combined with te
 svform of refocilar
 svform of refocilar
 svform of refocilar
-svfirst-person plural present subjunctive
+svform of refocilar
 fvform of refondre
 fvform of refonder
 fvform of refonder
@@ -1626,8 +1626,8 @@ fvfeminine plural of reforesté
 svform of reforestar
 fvform of reforester
 fvform of reforester
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of reforester
+fvform of reforester
 svform of reforjar
 svform of reforjar
 svform of reforjar
@@ -1639,7 +1639,7 @@ svinfinitive of reforjar combined with los
 svinfinitive of reforjar combined with nos
 svform of reforjar
 svform of reformar
-svfirst/third-person singular present subjunctive
+svform of reformalizar
 svform of reformalizar
 svform of reformalizar
 svform of reformar
@@ -1654,10 +1654,10 @@ fvpresent participle of reformater
 svform of reformatear
 svform of reformatear
 svform of reformatear
-svthird-person plural present subjunctive
+svform of reformatear
 fvfeminine plural of reformaté¦svform of reformatear
 fvform of reformater
-fvfirst-person plural present indicative
+fvform of reformater
 fvform of réformer
 fvform of réformer
 dvform of reformieren
@@ -1670,7 +1670,7 @@ fvfeminine plural of reformulé
 svform of reformular
 fvform of reformuler
 fvform of reformuler
-svthird-person singular present indicative
+svform of refortificar
 svform of refortificar
 svform of reforzar
 saplural of reforzante
@@ -1684,8 +1684,8 @@ fvpresent participle of refouetter
 fvfeminine plural of refouetté
 fvform of refouetter
 fvform of refouetter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of refouetter
+fvform of refouetter
 fvform of refouler
 fvform of refouler
 fvform of refouler
@@ -1708,7 +1708,7 @@ svform of refractar
 fvform of réfracter
 svform of refractar
 fvform of réfracter
-svfirst-person plural present subjunctive
+svform of refractar
 fvform of réfracter
 fvform of réfracter
 fvform of réfracter
@@ -1717,17 +1717,17 @@ fafeminine plural of réfractif
 samasculine plural of refractivo
 safeminine plural of refractor
 daform of refraktär
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of refraktär
+daform of refraktär
 daform of refraktär
 fvform of réfranger
 fvform of réfranger
 fvpresent participle of réfranger
-fvfirst-person plural present indicative
 fvform of réfranger
 fvform of réfranger
 fvform of réfranger
-fvfirst-person plural imperfect indicative
+fvform of réfranger
+fvform of réfranger
 svform of refregar
 svform of refregar
 svform of refregar
@@ -1766,7 +1766,7 @@ svinfinitive of refrendar combined with te
 svform of refrendar
 svform of refrendar
 svform of refrendar
-svfirst-person plural present subjunctive
+svform of refrendar
 fnrestraint; repression; restriction
 fvform of réfréner
 fvform of réfréner
@@ -1788,8 +1788,8 @@ svform of refrigerar
 svform of refrigerar
 svform of refrigerar
 fvform of réfrigérer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réfrigérer
+fvform of réfrigérer
 fafeminine singular of réfringent
 famasculine plural of réfringent
 svfeminine plural of refringido
@@ -1855,7 +1855,7 @@ fvform of refusionner
 fvform of refusionner
 fvfeminine singular of refusionné
 fvmasculine plural of refusionné
-fvsecond-person plural present indicative
+fvform of refusionner
 svform of refutar
 svgerund of refutar combined with le
 svgerund of refutar combined with lo
@@ -1900,7 +1900,7 @@ fvform of regarnir
 fvform of regarnir
 fvform of regarnir
 fvform of regarnir
-fvsecond-person plural present indicative
+fvform of regarnir
 svform of regatear
 svform of regatear
 svform of regatear
@@ -1933,7 +1933,7 @@ fvform of régénérer
 fvform of régénérer
 dngenitive singular of Regenfall
 daform of regennass
-dastrong/mixed nominative masculine singular
+daform of regennass
 svform of regentar
 fvform of régenter
 svform of regentar
@@ -1964,7 +1964,7 @@ svinfinitive of regentear combined with te
 svform of regentear
 svform of regentear
 svform of regentear
-svfirst-person plural present subjunctive
+svform of regentear
 fvform of régenter
 fvform of régenter
 fvform of régenter
@@ -1972,7 +1972,7 @@ fvform of régenter
 fvform of régenter
 dngenitive singular of Regenwurm
 snplural of reggaetón
-dngenitive singular
+dngenitive singular of Regiedebüt
 daform of regierend
 daform of regierend
 fvform of régimer
@@ -1993,9 +1993,9 @@ svform of regimentar
 svsecond-person singular voseo imperative of…
 svform of regimentar
 fvform of régimer
-dastrong/mixed nominative/accusative feminine…
+daform of regimetreu
 svform of regimentar
 svform of regimentar
-svthird-person plural present subjunctive
+svform of regimentar
 fnplural of régiolecte
 dndative plural of Regiolekt

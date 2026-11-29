@@ -2,7 +2,7 @@
 svthird-person plural imperative of usar combined…
 fvform of usiner
 fvform of usiner
-fvsecond-person plural present indicative
+fvform of usiner
 fafeminine singular of usité
 dausual
 sna young bull between three and four years old
@@ -26,17 +26,17 @@ svform of vadear
 svform of vadear
 snplural of vadeo
 fvform of vader
-fvfirst-person plural present indicative
+fvform of vader
 safeminine singular of vadoso
 savadose
 svsecond-person singular voseo imperative of vagar…
-dastrong/mixed nominative/accusative feminine…
+daform of vage
 fvfeminine plural of vagi
 fvform of vagir
 fvform of vaguer
 fvform of vaguer
 fvform of vaguer
-fvsecond-person plural present indicative
+fvform of vaguer
 svfeminine singular of vahado
 svpast participle of vahar
 svto emit vapor
@@ -50,14 +50,14 @@ samasculine plural of valgo
 snplural of valí
 fvform of valser
 fvform of valser
-svthird-person plural present subjunctive
+svform of valsar
 svform of valuar
 svform of valuar
 fnalternative spelling of valvate
 fvform of vamper
 fvform of vamper
 fvform of vamper
-fvsecond-person plural present indicative
+fvform of vamper
 fvform of vanner
 fvform of vanner
 fvform of vanter
@@ -65,7 +65,7 @@ fvform of vanter
 svform of vapear
 svform of vapear
 svform of vapear
-svthird-person plural present subjunctive
+svform of vapear
 svform of vapear
 fvform of vapoter
 svform of vapular
@@ -73,7 +73,7 @@ fvform of vaquer
 fvform of vaquer
 fvform of vaquer
 fvfeminine singular of vaqué
-svthird-person plural present subjunctive
+svform of vacar
 svform of varar
 svsecond-person singular voseo imperative of varar…
 svsecond-person singular voseo imperative of varar…
@@ -84,7 +84,7 @@ svform of varear
 svform of varear
 svform of varear
 fnplural of varec
-svthird-person plural present subjunctive
+svform of varear
 svform of varear
 snfemale equivalent of varego
 saVarangian
@@ -127,7 +127,7 @@ dnplural of Vehme
 fvform of veiner
 fvform of veiner
 fvform of veiner
-fvsecond-person plural present indicative
+fvform of veiner
 svform of vejar
 svform of vejar
 svform of vejar
@@ -144,9 +144,9 @@ svthird-person singular imperative of velar…
 svthird-person singular imperative of velar…
 svthird-person singular imperative of velar…
 svthird-person singular imperative of velar…
-svthird-person singular present indicative
 svform of velicar
-fvsecond-person plural imperfect indicative
+svform of velicar
+fvform of vêler
 fnplural of vélin
 fnplural of velle
 snplural of vendo
@@ -170,7 +170,7 @@ dvsingular imperative of verwesen
 fvform of vesser
 fvform of vesser
 fvform of vesser
-fvsecond-person plural present indicative
+fvform of vesser
 dnplural of Veste
 svsecond-person singular imperative of vetar…
 svsecond-person singular imperative of vetar…
@@ -179,7 +179,7 @@ svsecond-person singular voseo imperative of vetar…
 svform of vetear
 svform of vetear
 svform of vetear
-svthird-person plural present subjunctive
+svform of vetear
 svform of vetear
 svform of vetar
 svsecond-person singular imperative of ir combined…
@@ -187,7 +187,7 @@ svsecond-person singular imperative of ir combined…
 svsecond-person singular imperative of ir combined…
 svthird-person singular imperative of vetar…
 snfemale equivalent of vetón
-fvfirst-person plural present indicative
+fvform of vêtir
 snvane (of a feather)
 svform of vezar
 svpast participle of vezar
@@ -211,7 +211,7 @@ snplural of viche
 svform of viciar
 fvform of vicier
 fvform of vicier
-fvsecond-person plural present indicative
+fvform of vicier
 faVidian
 sna kind of grape or a certain quality of grape.
 dngenitive singular of Vieh
@@ -247,12 +247,12 @@ fnwhisky
 fvform of visser
 fvform of visser
 fvform of visser
-svfirst/third-person singular present subjunctive
+svform of vistear
 fvform of vitrer
 fvform of vitrer
 fvform of vitrer
 snvitrex
-fvsecond-person plural present indicative
+fvform of vitrer
 svform of vivar
 svfeminine singular of vivado
 svpast participle of vivar
@@ -286,11 +286,11 @@ svsecond-person plural imperative of volar…
 dngenitive of Volck
 svform of volear
 svform of volear
-svthird-person plural present subjunctive
+svform of volear
 fvform of voleter
 fnscantling, batten, lath
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of volitar
+svform of volitar
 svform of volitar
 dnplural of Volte
 saemetic (causing vomiting)
@@ -301,7 +301,7 @@ svform of vosear
 svform of vosear
 svto address someone with vos
 svform of vosear
-svthird-person plural present subjunctive
+svform of vosear
 svform of vosear
 svsecond-person plural imperative of votar…
 svsecond-person singular voseo imperative of votar…
@@ -317,13 +317,13 @@ svform of voznar
 svform of voznar
 svto croak, quack
 svform of voznar
-svthird-person plural present subjunctive
+svform of voznar
 svform of voznar
 soyour
 snplural of vulka
 sosecond person formal; you (singular)
 dngenitive singular of Waben
-dvfirst-person singular present
+dvform of wabern
 svalternative form of guachar
 snplural of wacho
 dndative plural of Wafer
@@ -349,7 +349,7 @@ dngenitive of Wasen
 dna timid and insecure or helpless person
 svalternative form of guachar
 fnalternative form of açaï
-dvfirst-person singular present
+dvform of wässern
 snalternative form of vataje
 dacotton wool
 saplural of wayú
@@ -357,28 +357,28 @@ saplural of wayúu
 svform of webear
 svform of webear
 svform of webear
-svthird-person plural present subjunctive
+svform of webear
 svform of webear
 dvform of weben
-dvsecond-person plural preterite
+dvform of weben
 dncornice (overhanging edge of snow)
 dvform of wecken
 dvform of wedeln
 dapathless
 dapassable, accessible
-dastrong/mixed nominative/accusative feminine…
+daform of weh
 dvform of wehen
 dngenitive of Wehr
 dabusy, bustling; restless
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person plural preterite
-dvfirst-person singular present
+daform of weh
+dvform of wehen
+dvform of weigern
 dvform of weihen
 daform of welk
 dvform of welken
 dvform of wellen
 dvform of wellen
-dvfirst/third-person singular preterite
+dvform of wellen
 snplural of wenda
 snplural of wendo
 snplural of weona
@@ -387,10 +387,10 @@ dvform of werben
 dnform of Werck
 dngenitive singular of Werck
 dahemp
-dvfirst-person singular present
-dnnominative/genitive/dative/accusative plural
+dvform of werkeln
+dnform of Werki
 daform of wert
-dnnominative/genitive/accusative plural
+dnform of Werth
 dahigh-quality
 daform of wett
 daform of wett
@@ -400,43 +400,43 @@ dnwh-question
 dvform of weichen
 dnwisp, strand of fibres
 dvform of wiegen
-dvfirst-person singular present
+dvform of wiehern
 dvform of weisen
 fawiki
-dvfirst-person singular present
+dvform of wildern
 dvform of wimmen
-dvfirst-person singular present
+dvform of wimmern
 dvform of wimmen
-dvfirst/third-person singular preterite
+dvform of wimmen
 snalternative form of vincha (“headband”)
 snwinch
 dngenitive singular of Wink
 svto wipe digital storage
 dvform of wirken
 dvform of wirren
-dvfirst/third-person singular preterite
+dvform of wirren
 dasurly, gruff, testy
 dngenitive of Wisch
-dvfirst-person singular present
+dvform of wispern
 sneyelash extension
-dvfirst-person singular present
+dvform of wispern
 snalternative form of whisky
 dndower
-dvfirst-person singular present
+dvform of witzeln
 dveye dialect spelling of wichsen (“to masturbate”)
 dvform of weben
 dndistaff
 dralternative form of worin
 dvform of wiegen
-dvsecond-person plural preterite
+dvform of wogen
 dnvoivode
 dvform of wölben
 dvform of wölben
-dvfirst/third/third-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of wölken
+daform of wollen
 fafeminine singular of wolof
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of worfeln
+dvform of worfeln
 dndative of Worms
 dnform of Wrack
 dvform of wringen
@@ -452,11 +452,11 @@ dvform of würgen
 dvform of wurmen
 dvform of wurmen
 dnplural of Wurt
-dvfirst-person singular present
+dvform of wurzeln
 dvform of waschen
 dnwüstite
 dvObsolete spelling of wüten which was deprecated…
-dvthird-person singular present
+dvform of wüthen
 snplural of xadre
 sna cultivar of Agave salmiana maguey
 snfemale equivalent of xatero
@@ -469,7 +469,7 @@ safeminine singular of xérico
 saxeric (related or adapted to a dry environment)
 faGrowing in a xeric environment
 fnplural of xette
-dastrong/mixed nominative/accusative feminine…
+daform of x-fach
 snobsolete spelling of jícara
 snxylan
 snxylose
@@ -496,7 +496,7 @@ snplural of yampú
 fnnandu
 svform of yantar
 svform of yantar
-svthird-person plural present subjunctive
+svform of yantar
 svform of yapar
 svfeminine singular of yapado
 svpast participle of yapar
@@ -533,7 +533,7 @@ svform of yerar
 svform of erguir
 svform of yermar
 svto lay waste
-svthird-person plural present subjunctive
+svform of yermar
 svform of yermar
 fnplural of yerni
 snplural of yersi
@@ -567,8 +567,8 @@ fvform of yodler
 fvform of yodler
 fvform of yodler
 fvfeminine singular of yodlé
-fvsecond-person plural present indicative
-svthird-person singular present indicative
+fvform of yodler
+svform of yodurar
 svform of yodurar
 snegotism, selfishness
 saegotist, selfish
@@ -583,7 +583,7 @@ fnplural of youle
 fnthug, hooligan
 dvto address someone using the English-language…
 dvform of youzen
-dvfirst/third-person singular preterite
+dvform of youzen
 snGalician
 snanus
 dnmustard gas (yperite)
@@ -593,8 +593,8 @@ fnplural of ysard
 dndative plural of Ysop
 dngenitive singular of Ysop
 fna compendium of medieval fables
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of yugular
+svform of yugular
 svform of yugular
 saplural of yukpa
 snplural of yunco
@@ -612,23 +612,23 @@ dndative plural of Zabel
 fnplural of zabre
 dvform of zacken
 dvform of zacken
-dvfirst/third-person singular preterite
+dvform of zacken
 svform of zafar
 svform of zafar
 svform of zafar
 saseasonal
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of zafrear
+svform of zafrear
 svform of zafrear
 dndative of Zagel
 dndative plural of Zagel
 dngenitive singular of Zagel
 dvform of zagen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of zagen
+dvform of zagen
 snplural of zagua
 fnbota bag
-svfirst-person singular preterite indicative
+svform of zaherir
 daform of zahm
 dvform of zähmen
 fnmercury (metal)
@@ -646,9 +646,9 @@ fnsynonym of zamia
 svform of zampar
 fnsurgeonfish etc (of the family Acanthuridae)
 saZengid
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
-svthird-person plural present subjunctive
+svform of zanjear
+svform of zanjear
+svform of zanjar
 svform of zanjear
 dvform of zanken
 fnplural of zanzi
@@ -661,15 +661,15 @@ svform of zapar
 svform of zapear
 svform of zapear
 svform of zapear
-svthird-person plural present subjunctive
+svform of zapear
 fvfeminine plural of zapé¦svform of zapear
 svform of zapar
 fvform of zaper
 snplural of zapeo
 fvform of zaper
 dvform of zapfen
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zaper
+fvform of zaper
 fvform of zapper
 fvform of zapper
 dvform of zappen
@@ -679,7 +679,7 @@ safeminine plural of zarco
 fnplural of zarfa
 snplural of zasca
 snstale bread
-dvfirst-person singular present
+dvform of zaubern
 dngenitive singular of Zaum
 fna variety of the Tamazight language of central…
 safeminine singular of zazoso
@@ -696,7 +696,7 @@ fnplural of zébib
 fvform of zébrer
 fvform of zébrer
 fvto stripe, to stripe like a zebra
-fvsecond-person plural present indicative
+fvform of zébrer
 fnplural of zébue
 fnsynonym of zébue
 dvform of zechen
@@ -724,11 +724,11 @@ dvform of zerren
 fvform of zester
 fvform of zester
 fvfeminine singular of zesté
-fvsecond-person plural present indicative
+fvform of zester
 fnalternative form of étage, floor, stage
 fna local toll road in French Morocco
 fnplural of zetat
-dvfirst-person singular present
+dvform of zetern
 fna commissioner, in Greece, elected to conduct an…
 fnplural of zetla
 dvform of zetern
@@ -748,7 +748,7 @@ snplural of zifio
 fna Basque dish of roasted leg of mutton cooked on…
 snzymase
 dnCimbrian (speaker of a Bavarian variety found in…
-dvfirst-person singular present
+dvform of zimmern
 dngenitive singular of Zimt
 fnsynonym of cousin
 fnthe fungicide zineb
@@ -757,7 +757,7 @@ fvform of zinguer
 dnzincate
 dvform of zinken
 dnzincite
-dvfirst/third-person singular preterite
+dvform of zinken
 dngenitive singular of Zinn
 dngenitive singular of Zins
 fvform of zipper
@@ -766,7 +766,7 @@ fvform of zipper
 dnalternative form of Zipfel
 dvform of zippen
 dvform of zippen
-dvfirst/third-person singular preterite
+dvform of zippen
 fnplural of zique
 fnziram
 dnarolla pine, stone pine, Swiss pine
@@ -788,8 +788,8 @@ fvfeminine plural of zobé
 dngenitive singular of Zobel
 fvform of zober
 fvform of zober
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zober
+fvform of zober
 safeminine singular of zocato
 dvform of zocken
 snplural of zoclo
@@ -809,15 +809,15 @@ fafeminine singular of zonal
 famasculine plural of zonal
 fvfeminine plural of zoné
 fazonal
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zoner
+fvform of zoner
 fnprison
 fnzooid¦snzooid
 fvform of zoomer
 fvform of zoomer
 fvform of zoomer
 dvform of zoomen
-dvfirst/third-person singular preterite
+dvform of zoomen
 fnany dipteran that attacks animals (typically for…
 dngenitive singular of Zopf
 fnsynonym of dzo
@@ -826,8 +826,8 @@ snalternative form of oreja, ear
 fna person of mixed French and Creole parentage…
 fnplural of zorey
 fnplural of zorna
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of zorrear
+svform of zorrear
 fvform of zouker
 fvform of zouker
 fvform of zouker
@@ -841,7 +841,7 @@ fnplural of zraga
 dngenitive singular of Zuber
 svform of zuzar
 dvform of zucken
-dvfirst-person singular present
+dvform of zuckern
 safeminine plural of zueco
 dvform of zugeben
 dngenitive singular of Zügel
@@ -858,34 +858,34 @@ sntop string (string on a spinning top)
 svform of zumbar
 safeminine singular of zumoso
 sajuicy (having lots of juice)
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of züngeln
+dvform of züngeln
 sastupid
 dvform of zupfen
 dvalternative form of zupfen (“to pluck”)
 dvform of zuppen
 dvform of zuppen
-dvfirst/third-person singular preterite
+dvform of zuppen
 dnalternative form of Zirbel (“Swiss pine”)
 svform of zurcir
 svform of zurcir
-svsecond-person singular voseo present indicative
+svform of zurcir
 svform of zurear
 svform of zurear
 svto coo
 svform of zurear
-svthird-person plural present subjunctive
+svform of zurear
 svform of zurear
 snplural of zureo
 dnhackberry, nettle tree (Celtis gen. et spp.)
 dvform of zürnen
 svform of zurrar
-svthird-person singular present indicative
+svform of zurriar
 svform of zurrir
-svfirst/third-person singular present subjunctive
+svform of zurriar
 svform of zurriar
 svto whir
-svsecond-person singular voseo present indicative
+svform of zurrir
 snalternative spelling of surubí
 dngenitive singular of Zuruf
 dvobsolete spelling of zu sein
@@ -910,8 +910,8 @@ fvpast participle of zwanzer
 dntowel
 daalternative form of quer (“crosswise”)
 dogenitive plural of zwey
-dvfirst-person singular present
-dvsecond-person plural present
+dvform of zwirnen
+dvform of zwirnen
 fnalternative form of zydéco
 fvform of zyeuter
 fnzygaenid moth

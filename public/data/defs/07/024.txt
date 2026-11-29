@@ -18,11 +18,11 @@ enplural of Wallon¦famasculine plural of wallon
 enA popular confection in South America usually made of flour, honey, and nuts and filled with a milk-based…¦snA popular confection in Andalusia usually made…
 enThe offspring of a European and a mestizo; someone of three quarters European and one quarter Amerindian…¦sapure-bred
 enThe loquat, Eriobotrya japonica.¦snmedlar (Mespilus germanica, now Crataegus…
-evsecond-person singular simple present indicative of bet¦dvsecond-person singular present
+evsecond-person singular simple present indicative of bet¦dvform of betten
 enOne who devotes or commits something to a cause, etc.¦dacomparative degree of devot
 evthird-person singular simple present indicative of futter¦dngenitive singular of Futter
 enplural of kanton¦dngenitive singular of Kanton
-evsecond-person singular simple present indicative of taste¦dvsecond-person singular present
+evsecond-person singular simple present indicative of taste¦dvform of tasten
 evthird-person singular simple present indicative of unhold¦dngenitive of Unhold
 enplural of untier¦dngenitive of Untier
 evpresent participle and gerund of zerg¦dvform of zergehen
@@ -37,7 +37,7 @@ enAlternative form of manioc¦dnalternative form of Manioka
 enrubble used in masonry¦fnrubblestone
 enplural of muguet¦fnplural of muguet
 enArchaic form of oxidase.¦fnoxidase
-enplural of radion¦fvfirst-person plural present indicative
+enplural of radion¦fvform of radier
 evthird-person singular simple present indicative of recure¦fvform of récurer
 enplural of alerce¦snplural of alerce
 enplural of arroz¦snplural of arroz
@@ -66,7 +66,7 @@ enplural of dunger¦dngenitive singular of Dünger
 enplural of fermata¦dnfermata
 eaOf, belonging to, or pertaining to ghosts; ghostly; spiritual.¦dvto ghost [with accusative] (to stop…
 enplural of helium¦dngenitive singular of Helium
-enplural of jetlag¦dnnominative/genitive/dative/accusative plural
+enplural of jetlag¦dnform of Jetlag
 enplural of kontor¦dngenitive singular of Kontor
 enplural of kranz¦dngenitive singular of Kranz
 eaOf or pertaining to the larch tree.¦dnplural of Lärche
@@ -75,7 +75,7 @@ enObsolete spelling of mouflon.¦dnmouflon (Ovis orientalis orientalis)
 enplural of pavian¦dngenitive singular of Pavian
 enplural of serene¦svform of serenar
 enplural of umlaut¦dnform of Umlaut
-enA graduate of the École nationale d'administration.¦fnénarque (graduate of the École nationale…¦svfirst/third-person singular present subjunctive
+enA graduate of the École nationale d'administration.¦fnénarque (graduate of the École nationale…¦svform of enarcar
 enAlternative form of fixative.¦fafixative
 enplural of foufou¦famasculine plural of foufou
 enchanterelle (mushroom)¦fnchanterelle (mushroom)
@@ -123,7 +123,7 @@ enplural of yacare¦fnplural of yacaré¦snplural of yacaré
 enA Tibetan stupa, typically spindle-shaped and white.¦fnchorten, Tibetan stupa
 enplural of Figaro¦fnplural of figaro¦snplural of fígaro
 evTo make or become glossy or like gloss¦dnform of Glosse
-evsecond-person singular simple present indicative of haste¦dvsecond-person singular present
+evsecond-person singular simple present indicative of haste¦dvform of hasten
 enObsolete spelling of hectare.¦dnform of Hektar
 enplural of kittel¦dngenitive singular of Kittel
 encanaster¦dnweed, cheap tobacco, canaster
@@ -138,9 +138,9 @@ enplural of callosum¦safeminine singular of calloso
 enAlternative form of chapatti.¦snciabatta
 enplural of ochavo¦samasculine plural of ochavo
 enplural of postea¦svform of postear
-evTo shine brightly; to be refulgent.¦svthird-person singular present indicative
+evTo shine brightly; to be refulgent.¦svform of refulgir
 enplural of sabalo¦snplural of sábalo
-evTo abominate.¦fvfirst/third-person singular present…¦svfirst/third-person singular present subjunctive
+evTo abominate.¦fvform of abominer¦svform of abominar
 eaSynonym of accolé.¦fvform of accoler
 enA rough, unfinished stone block, which is left projecting from the wall of a building to be later sculpted.¦fnbossage
 enAlternative spelling of Kanak.¦faKanak
@@ -148,7 +148,7 @@ enA cedilla.¦fncedilla¦dncedilla
 enAlternative spelling of coal tar.¦fncoal tar
 enA fabric which is woven figured like damask.¦fvpast participle of damasser
 enOne who deifies.¦fvto deify
-evAlternative spelling of ironize.¦fvfirst/third-person singular present…
+evAlternative spelling of ironize.¦fvform of ironiser
 enA traditional Basque symbol consisting of four comma-shaped arms arranged in a cross, resembling a swastika.¦snlauburu
 enA French male choral society.¦fnchoral society
 enA little bone.¦fnsmall bone; (of the ear) ossicle
@@ -963,7 +963,7 @@ enA kind of frieze-like fabric.¦svpast participle of frizar
 enDestruction of the bone and cartilage of the nose, associated with yaws.¦safeminine singular of gangoso
 enAlternative form of keffiyeh.¦snalternative form of kufiya
 eaOf or pertaining to a coast.¦svform of orar
-evObsolete form of reenter.¦svfirst/third-person singular present subjunctive
+evObsolete form of reenter.¦svform of reentrar
 enAlternative form of terrazzo.¦snland portrayed in a landscape
 enplural of trullo.¦snplural of trullo
 enA Basque white wine.¦snalternative spelling of chacolí
@@ -987,7 +987,7 @@ enAlternative spelling of accuser.
 enSynonym of Adjaran.
 enA rabbi-scholar of the modern period, starting from the 16th century.
 evTo impregnate with acid; acidify.
-enA tin-antimony-zinc alloy used in dentistry.¦svfirst/third-person singular present subjunctive
+enA tin-antimony-zinc alloy used in dentistry.¦svform of acolitar
 eaFurnished or loaded with acorns.
 eracross
 eaPertaining or proper to an actor.
@@ -1356,7 +1356,7 @@ enAlternative form of bothy.
 enplural of booyah
 eaIn the bop style
 enplural of borax
-enplural of bordon¦fvfirst-person plural present indicative
+enplural of bordon¦fvform of border
 enplural of borole
 enplural of borrel
 eacomparative form of bosky: more bosky
@@ -1402,7 +1402,7 @@ ensemen
 enAlternative form of brouhaha.
 enOne who is both an uncle and a brother.
 enA meal consisting of a fusion of breakfast (one’s first meal upon awakening) and supper.
-eacomparative form of brusk: more brusk¦dastrong/mixed nominative masculine singular
+eacomparative form of brusk: more brusk¦daform of brüsk
 evpresent participle and gerund of brute
 enA soft cheese made from sheep's milk, primarily made in Central and Eastern Europe.
 enAny stringy, hairlike lichenized fungus of the genus Bryoria.
@@ -1664,7 +1664,7 @@ enAs much (of something one dislikes) as one can accept.
 eaOf or pertaining to a creed.
 eaOf foods: prepared with cress.
 enA crested gecko (Correlophus ciliatus).
-eoAlternative form of criminy.¦svfirst/third-person singular present subjunctive
+eoAlternative form of criminy.¦svform of criminar
 enA dark brown edible mushroom, Agaricus bisporus, that has a rounded cap; called a portobello when mature
 eoAlternative form of criminy.
 evsimple past and past participle of croft
@@ -1950,7 +1950,7 @@ eaResponding to or acting to counteract something when it happens (rather than b
 evthird-person singular simple present indicative of enamor
 eaHaving horns, hoofs, etc. of a different colour from the body.
 evTo place in a chest.
-enplural of encomium (“praise”)¦svthird-person singular present indicative
+enplural of encomium (“praise”)¦svform of encomiar
 enplural of endcap
 eaOf, relating to, or pertaining to the end; final; terminal.
 enA village, or part of a village or parish, in England.

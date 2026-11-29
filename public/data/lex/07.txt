@@ -9600,6 +9600,7 @@
 3cameron	n
 3sanchez	n
 3coleman	n
+3rodrigo	n
 3chaplin	en
 3gardner	n
 3carroll	en
@@ -9636,6 +9637,7 @@
 3ballard	n
 3hepburn	n
 3germany	n
+3gabriel	n
 3hawkins	n
 3georgia	n
 3charlie	en
@@ -9690,12 +9692,12 @@
 3crowley	n
 3hancock	n
 3myanmar	en
+3richard	efn
 3clapton	n
 3armenia	sn
 3eritrea	sn
 3shelley	n
 3vaughan	n
-3richard	efn
 3everett	n
 3ferrell	n
 3mandela	en
@@ -9924,7 +9926,6 @@
 3dickson	n
 3ashanti	en
 3dreyfus	n
-3gabriel	n
 3scorpio	en
 3sankara	n
 3mcenroe	n
@@ -10016,6 +10017,7 @@
 3tuscany	n
 3gestapo	en
 3tiffany	en
+3mariano	sn
 3antwerp	n
 3erasmus	esn
 3reuters	n
@@ -10027,6 +10029,7 @@
 3couture	efn
 3suharto	n
 3swansea	n
+3jacques	efn
 3basques	efn
 3pierrot	efn
 3dresden	en
@@ -10182,7 +10185,6 @@
 3aguirre	n
 3bechtel	n
 3ezekiel	n
-3jacques	efn
 3procter	n
 3fourier	dn
 3eastman	n
@@ -10730,7 +10732,6 @@
 3slapper
 3tramway	ef
 3shiatsu	es
-3mariano	sn
 3wiseass
 3juliana	sn
 3gatling	en
@@ -12373,7 +12374,6 @@
 3roberto	n
 3rodolfo	n
 3rodrick	n
-3rodrigo	n
 3rogelio	n
 3rolaids	n
 3rolland	n
@@ -26705,9 +26705,6 @@
 5gokarna	n
 5ganguwa	n
 5swiecie	n
-5amizour	n
-5neapoli	n
-5susehri	n
 5lemoore	n
 5jarocin	n
 5reedley	n
@@ -26902,6 +26899,7 @@
 5tartufo	es
 5illapel	n
 5cariboo	en
+5chambly	n
 5yongjia	n
 5acworth	n
 5heredia	n
@@ -28951,6 +28949,7 @@
 5cochiti	en
 5cocosul	n
 5codegua	n
+5coimbre	n
 5cojasca	n
 5cojedes	n
 5cojocna	n
@@ -41142,6 +41141,9 @@
 6infulas	es
 6nuntius	ed
 6schanze	edn
+6amizour	n
+6neapoli	n
+6susehri	n
 6karkala	n
 6tatarka	n
 6breclav	n
@@ -41412,7 +41414,6 @@
 6lormont	n
 6zarautz	n
 6sarande	n
-6chambly	n
 6opoczno	n
 6camacan	n
 6naraura	n
@@ -43586,7 +43587,6 @@
 6codogno	n
 6coeburn	n
 6coggers	en
-6coimbre	n
 6colares	sn
 6colback	efn
 6colburn	n

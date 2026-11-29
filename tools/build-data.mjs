@@ -22,6 +22,8 @@
 import fs from "node:fs";
 import zlib from "node:zlib";
 import readline from "node:readline";
+import os from "node:os";
+import path from "node:path";
 import { blockHash, DEFS_BLOCK } from "../public/search.js";
 
 const [, , IN, OUT] = process.argv;
@@ -226,25 +228,70 @@ const countryName = new Map(); // ISO code -> country name
 
 // Wikipedia: pageviews averaged over several sample days (views-<yyyymmdd>.txt, lines "<Title> <count>").
 const viewsDays = fs.readdirSync(IN).filter((f) => /^views-\d+\.txt$/.test(f)).sort();
+const WIKI_DESC_MAX = 25000; // how many well-known names / people get a short description from Wikipedia
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** Short descriptions ("Irish-born British figurative painter (1909-1992)") from Wikipedia's public API, cached on disk. */
+async function wikiDescriptions(titles) {
+  const cacheFile = process.env.AW_WIKIDESC || `${os.homedir()}/.cache/a-ragman-solver/wikidesc.json`;
+  let cache = {};
+  try { cache = JSON.parse(fs.readFileSync(cacheFile, "utf8")); } catch { /* first run */ }
+  const missing = titles.filter((t) => !(t in cache));
+  const save = () => { fs.mkdirSync(path.dirname(cacheFile), { recursive: true }); fs.writeFileSync(cacheFile, JSON.stringify(cache)); };
+  if (missing.length && !process.env.AW_NO_WIKIDESC) {
+    console.log(`wikipedia descriptions: fetching ${missing.length} (${titles.length - missing.length} already cached)`);
+    let failed = 0;
+    const request = async (batch) => { // one API call for up to 50 titles; null if it keeps failing
+      const params = new URLSearchParams({ action: "query", format: "json", formatversion: "2", prop: "description", maxlag: "5", titles: batch.join("|") });
+      for (let attempt = 0; attempt < 4; attempt++) {
+        try {
+          const r = await fetch("https://en.wikipedia.org/w/api.php?" + params, { headers: { "User-Agent": "xword-helper-data-build/1.0" } });
+          const j = r.ok ? await r.json() : null;
+          if (j && !j.error) return j;
+        } catch { /* try again */ }
+        await sleep(2000 * (attempt + 1));
+      }
+      return null;
+    };
+    const record = (batch, data) => {
+      const normalized = new Map((data.query.normalized || []).map((n) => [n.from, n.to]));
+      const pages = new Map(data.query.pages.map((pg) => [pg.title, pg]));
+      for (const t of batch) { const pg = pages.get(normalized.get(t) || t); cache[t] = pg && !pg.missing && pg.description ? pg.description : ""; }
+    };
+    for (let i = 0; i < missing.length; i += 50) { // 50 titles per request; one request at a time, politely
+      const batch = missing.slice(i, i + 50);
+      const data = await request(batch);
+      if (data) record(batch, data);
+      else for (const t of batch) { // one odd title can sink a whole batch: go one by one, and give up on any title that still fails
+        const one = await request([t]);
+        if (one) record([t], one); else { cache[t] = ""; failed++; }
+      }
+      if (i % 1000 === 0) { save(); process.stdout.write(`  ${Math.min(i + 50, missing.length)}/${missing.length}\r`); }
+      await sleep(150);
+    }
+    save();
+    console.log(`  done${failed ? `, ${failed} titles skipped (no answer from the API)` : ""}`);
+  }
+  return cache;
+}
 {
   if (!viewsDays.length) throw new Error(`no views-<date>.txt files in ${IN}`);
-  const views = new Map();
-  const parens = new Map(); // "Title\ttype" -> views, e.g. "Titanic\t1997 film"
   const SKIP = /^(List|Lists|Index|Outline|Timeline|Deaths|Wikipedia|Main_Page|Portal|Template|Special|Help)(_|$)/;
-  for (const file of viewsDays) {
-    const rl = readline.createInterface({ input: fs.createReadStream(`${IN}/${file}`) });
-    for await (const line of rl) {
-      const sp = line.lastIndexOf(" ");
-      let t = line.slice(0, sp);
-      if (t.includes(":") || SKIP.test(t) || /[0-9]/.test(t)) continue;
-      try { t = decodeURIComponent(t); } catch { continue; }
-      const count = Number(line.slice(sp + 1));
-      const m = /_\((.*)\)$/.exec(t);
-      t = t.replace(/_\(.*\)$/, "").replace(/_/g, " ");
-      if (m && !/[\s\-]/.test(t)) parens.set(`${t}\t${m[1].replace(/_/g, " ")}`, (parens.get(`${t}\t${m[1].replace(/_/g, " ")}`) || 0) + count);
-      views.set(t, (views.get(t) || 0) + count);
+  /** "Francis_Bacon_(artist) 780" -> { t: "Francis Bacon", raw: "Francis Bacon (artist)", count: 780 } */
+  const parseViews = (line) => {
+    const sp = line.lastIndexOf(" ");
+    let t = line.slice(0, sp);
+    if (t.includes(":") || SKIP.test(t) || /[0-9]/.test(t)) return null;
+    try { t = decodeURIComponent(t); } catch { return null; }
+    return { t: t.replace(/_\(.*\)$/, "").replace(/_/g, " "), raw: t.replace(/_/g, " "), count: Number(line.slice(sp + 1)) };
+  };
+  const eachViewsLine = async (fn) => {
+    for (const file of viewsDays) {
+      const rl = readline.createInterface({ input: fs.createReadStream(`${IN}/${file}`) });
+      for await (const line of rl) { const v = parseViews(line); if (v) fn(v); }
     }
-  }
+  };
+  const views = new Map();
+  await eachViewsLine(({ t, count }) => views.set(t, (views.get(t) || 0) + count));
   const top = [...views].sort((a, b) => b[1] - a[1]).slice(0, WIKI_MAX);
   let surnames = 0;
   for (const [t, v] of top) {
@@ -257,11 +304,43 @@ const viewsDays = fs.readdirSync(IN).filter((f) => /^views-\d+\.txt$/.test(f)).s
       if (g && s && g.bits & GIVEN && s.bits & SURNAME) { s.fame += daily; surnames++; }
     }
   }
-  // "Titanic (1997 film)" tells us what a well-known name is: keep the most-viewed type for each one-word title.
-  const best = new Map();
-  for (const [kt, v] of parens) { const [t, type] = kt.split("\t"); if (!best.has(t) || v > best.get(t)[1]) best.set(t, [type, v]); }
-  for (const [t, [type]] of best) { const r = lex.get(keyOf(t)); if (r && r.bits & NAME) r.paren ||= type; }
   console.log(`wikipedia titles kept: ${top.length} (from ${viewsDays.length} days) | lowest avg daily views: ${Math.round(top.at(-1)[1] / viewsDays.length)} | famous-person surname credits: ${surnames}`);
+
+  // Titles with their bracketed type kept ("Titanic (1997 film)", "Francis Bacon (artist)"), for one- and two-word titles.
+  const topSet = new Set(top.map(([t]) => t));
+  const rawViews = new Map();
+  await eachViewsLine(({ t, raw, count }) => { if (topSet.has(t) && t.split(" ").length <= 2) rawViews.set(raw, (rawViews.get(raw) || 0) + count); });
+  const plain = (title) => title.replace(/ \(.*\)$/, "");
+  const singles = new Map(); // one-word name key -> its most-viewed title
+  const bearers = new Map(); // surname key -> the people who carry it
+  for (const [title, total] of rawViews) {
+    const daily = total / viewsDays.length;
+    const parts = plain(title).split(" ");
+    if (parts.length === 1) {
+      const k = keyOf(parts[0]);
+      const r = lex.get(k);
+      if (!r || !(r.bits & NAME) || (r.bits & E && title === parts[0])) continue; // "Bacon" the article is the food, which Wiktionary covers
+      if (!singles.has(k) || daily > singles.get(k).daily) singles.set(k, { title, daily });
+    } else {
+      const g = lex.get(keyOf(parts[0])), sk = keyOf(parts[1]), s = lex.get(sk);
+      if (g && s && g.bits & GIVEN && s.bits & SURNAME) (bearers.get(sk) || bearers.set(sk, []).get(sk)).push({ title, daily });
+    }
+  }
+  for (const list of bearers.values()) list.sort((a, b) => b.daily - a.daily).splice(3); // the three best-known people per surname
+  const wanted = new Map(); // title -> views
+  for (const { title, daily } of singles.values()) wanted.set(title, daily);
+  for (const list of bearers.values()) for (const { title, daily } of list) wanted.set(title, daily);
+  const chosen = [...wanted].sort((a, b) => b[1] - a[1]).slice(0, WIKI_DESC_MAX).map(([t]) => t);
+  const desc = await wikiDescriptions(chosen);
+  const chosenSet = new Set(chosen);
+  const tidy = (d) => d.replace(/\s*\([^()]*\d{3,4}[^()]*\)\s*$/, "").trim(); // drop "(born 1958)" and "(1909-1992)"
+  let described = 0, bearerWords = 0;
+  for (const [k, { title }] of singles) { const d = chosenSet.has(title) && desc[title]; if (d) { lex.get(k).wikidesc = tidy(d); described++; } }
+  for (const [k, list] of bearers) {
+    const people = list.filter(({ title }) => chosenSet.has(title) && desc[title]).map(({ title }) => `${plain(title)}, ${tidy(desc[title]).slice(0, 60)}`);
+    if (people.length) { lex.get(k).bearers = people; bearerWords++; }
+  }
+  console.log(`wikipedia descriptions used: ${described} names, ${bearerWords} surnames with famous bearers`);
 }
 
 // GeoNames: towns and cities with population >= 15,000.
@@ -356,8 +435,16 @@ for (let len = 1; len <= MAX_LEN; len++) {
     // Rare words (tiers 6-7) get one short sense per language: there are a million of them and they are looked at least.
     if (x.tier >= 6) defs = defs.filter((d, i) => defs.findIndex((e) => e[0] === d[0]) === i);
     // What a well-known name is: a Wikipedia type ("1997 film") if it's famous or Wiktionary has nothing, else where it is.
-    if (r.paren && defs.length < 3 && !defs.some((d) => d[1] === "p") && (!defs.length || r.fame >= 200)) defs.push("ep" + clip(r.paren, 60));
     if (!defs.length && r.geo) defs.push("ep" + clip(r.geo, 60));
+    // What a well-known name or surname is, from Wikipedia's short descriptions ("Francis Bacon, Irish-born British figurative painter").
+    if (r.wikidesc && !defs.some((d) => d.slice(2) === r.wikidesc) && (!defs.some((d) => d[1] === "p") || r.fame >= 200) && defs.length < 3) {
+      defs.push("ep" + clip(r.wikidesc, 100));
+    }
+    if (r.bearers) { // famous bearers of a surname replace Wiktionary's bare "A surname."
+      defs = defs.filter((d) => !(d[1] === "p" && /^(an? )?(surname|family name)\b/i.test(d.slice(2))));
+      defs.push("ep" + clip("Surname of " + r.bearers.join("; "), 190));
+      defs = defs.slice(-3);
+    }
     // "perro" is a Spanish word before it is someone's surname: ordinary meanings first, unless the name is famous.
     if (r.fame < 200) defs.sort((a, b) => (a[1] === "p") - (b[1] === "p"));
     if (defs.length) defCount++;

@@ -2,37 +2,37 @@
 dvform of entgegennehmen
 dvform of entgegenwirken
 dvform of entgegenwirken
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of entgeltlich
+daform of entgeltlich
 daform of enthaltsam
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of enthaltsam
+daform of enthaltsam
 daform of enthaltsam
 daform of enthaltsam
 dasuperlative degree of enthaltsam
-dastrong/mixed nominative masculine singular…
 daform of enthaltsam
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+daform of enthaltsam
+fvform of enthousiasmer
+fvform of enthousiasmer
 dvform of entionisieren
 dvform of entionisieren
 daform of entionisiert
-dvfirst/third-person plural preterite
-dastrong/mixed nominative masculine singular
+dvform of entionisieren
 daform of entionisiert
-dvsecond-person plural preterite
-dvfirst-person singular present
+daform of entionisiert
+dvform of entionisieren
+dvform of entkörperlichen
 dvform of entkörperlichen
 daform of entkräftet
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of entkräftet
+daform of entkräftet
 daform of entkräftet
 daform of entkräftet
 dasuperlative degree of entkräftet
-dastrong/mixed nominative masculine singular…
+daform of entkräftet
 daform of entkräftet
 dvform of entlangfahren
-dastrong/mixed nominative/accusative feminine…
+daform of entmutigend
 svform of entoletar
 svgerund of entomatar combined with las
 svgerund of entomatar combined with les
@@ -80,7 +80,7 @@ fvform of entourlouper
 fvform of entourlouper
 fvform of entourlouper
 fvform of entourlouper
-fvfirst-person plural imperfect indicative
+fvform of entourlouper
 fvform of entourner
 fvform of entourner
 fvform of entraccorder
@@ -89,7 +89,7 @@ fvform of entraccorder
 fvform of entraccorder
 fvform of entraccorder
 fvform of entraccorder
-fvfirst-person plural imperfect indicative
+fvform of entraccorder
 fvform of entraccuser
 fvform of entraccuser
 fvform of entraccuser
@@ -125,7 +125,7 @@ fvform of entrebâiller
 fvform of entrebâiller
 fvform of entrebâiller
 fvform of entrebâiller
-fvfirst-person plural imperfect indicative
+fvform of entrebâiller
 svform of entrecerrar
 svform of entrecerrar
 svform of entrecerrar
@@ -148,11 +148,11 @@ svform of entrechocar
 fvform of entrechoquer
 fvform of entrechoquer
 fvform of entrechoquer
-svfirst-person plural present subjunctive
+svform of entrechocar
 fvform of entrechoquer
 fvform of entrechoquer
 fvform of entrechoquer
-fvfirst-person plural imperfect indicative
+fvform of entrechoquer
 svform of entrecomillar
 svform of entrecomillar
 svform of entrecomillar
@@ -183,7 +183,7 @@ fvform of entrecroiser
 fvform of entrecroiser
 fvform of entrecroiser
 fvform of entrecroiser
-fvfirst-person plural imperfect indicative
+fvform of entrecroiser
 svform of entrecruzar
 svform of entrecruzar
 svform of entrecruzar
@@ -198,15 +198,15 @@ snplural of entrecubierta
 fvform of entre-déchirer
 fvfeminine plural of entredéchiré
 fvform of entre-déchirer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entre-déchirer
+fvform of entre-déchirer
 fvform of entre-dévorer
 fvform of entre-dévorer
 fvform of entre-dévorer
 fvform of entre-dévorer
 fvform of entre-dévorer
 fvform of entre-dévorer
-fvfirst-person plural imperfect indicative
+fvform of entre-dévorer
 svform of entredecir
 svform of entredecir
 svform of entredecir
@@ -217,14 +217,14 @@ fvform of entre-frapper
 fvform of entre-frapper
 fvform of entre-frapper
 fvform of entre-frapper
-fvfirst-person plural imperfect indicative
+fvform of entre-frapper
 fvform of entre-heurter
 fvform of entre-heurter
 fvform of entre-heurter
 fvform of entre-heurter
 fvform of entre-heurter
 fvform of entre-heurter
-fvfirst-person plural imperfect indicative
+fvform of entre-heurter
 fvform of entrelacer
 fvform of entrelacer
 fvform of entrelacer
@@ -273,7 +273,7 @@ svinfinitive of entremezclar combined with lo
 svinfinitive of entremezclar combined with os
 svform of entremezclar
 svform of entremezclar
-svfirst-person plural present subjunctive
+svform of entremezclar
 safeminine plural of entrepiernado
 saform of entrepiernado
 fvform of entreposer
@@ -286,8 +286,8 @@ fvform of entre-regarder
 fvform of entre-regarder
 fvform of entre-regarder
 fvform of entre-regarder
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entre-regarder
+fvform of entre-regarder
 svform of entresacar
 svgerund of entresacar combined with la
 svgerund of entresacar combined with le
@@ -307,7 +307,7 @@ fvform of entretailler
 fvform of entretailler
 fvform of entretailler
 fvform of entretailler
-fvfirst-person plural imperfect indicative
+fvform of entretailler
 svform of entretejer
 svform of entretejer
 svform of entretejer
@@ -367,7 +367,7 @@ svform of entristecer
 svform of entristecer
 svform of entristecer
 svform of entristecer
-svfirst-person plural present subjunctive
+svform of entristecer
 svform of entrometerse
 svonly used in os entrometeríais, second-person…
 svonly used in os entrometiereis, second-person…
@@ -399,27 +399,27 @@ fvform of entrouvrir
 fvform of entrouvrir
 fvform of entrouvrir
 dnplural of Entsatztruppe
-dvsecond-person singular preterite
+dvform of entschädigen
 dnplural of Entschärfung
-dastrong/mixed nominative/accusative feminine…
+daform of entschieden
 dvform of entschleiern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of entschleiern
+dvform of entschleiern
 dvform of entschleunigen
 dvform of entschleunigen
-dvfirst/third-person singular preterite
+dvform of entschleunigen
 dvform of entschließen
 dvform of entschließen
 dvform of entschlummern
-dvfirst/third-person singular preterite
-dvsecond-person singular preterite
+dvform of entschlummern
+dvform of entschlüpfen
 dvform of entschlüsseln
 dvform of entschlüsseln
 dvform of entschlüsseln
 dvform of entschuldigen
-dvsecond-person plural preterite
+dvform of entschuldigen
 dndesulfurization
-dastrong/mixed nominative/accusative feminine…
+daform of entsetzlich
 dvform of entsexualisieren
 dvto denationalize (to transfer the control and…
 daform of enttäuschend
@@ -451,11 +451,11 @@ dndesign pattern
 dnplural of Entwurzelung
 dnform of Entzauberung
 daform of entzückend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of entzückend
 daform of entzückend
-dastrong/mixed nominative masculine singular…
+daform of entzückend
+daform of entzückend
+daform of entzückend
 daform of entzückend
 fnplural of énumérabilité
 fnplural of envahissement
@@ -468,7 +468,7 @@ svinfinitive of envalentonar combined with le
 svinfinitive of envalentonar combined with os
 svform of envalentonar
 svform of envalentonar
-svfirst-person plural present subjunctive
+svform of envalentonar
 svform of envanecer
 svgerund of envanecer combined with la
 svgerund of envanecer combined with le
@@ -557,7 +557,7 @@ frepidemically
 fnepidermoycosis
 snplural of epigastralgia
 daform of epigastrisch
-dastrong/mixed nominative masculine singular
+daform of epigastrisch
 daform of epigastrisch
 daform of epigenetisch
 daform of epigenetisch
@@ -603,7 +603,7 @@ fvform of époustoufler
 fvform of époustoufler
 fvform of époustoufler
 fvform of époustoufler
-fvfirst-person plural imperfect indicative
+fvform of époustoufler
 fvform of épouvanter
 fvform of épouvanter
 fvform of épouvanter
@@ -661,9 +661,9 @@ svgerund of equivocar combined with los
 svfirst-person plural imperative of equivocar…
 fvform of éradiquer
 daform of erbärmlich
-dastrong/mixed nominative masculine singular…
 daform of erbärmlich
-dastrong/mixed nominative masculine singular…
+daform of erbärmlich
+daform of erbärmlich
 daform of erbärmlich
 dnblood feud
 dnplural of Erblasserin
@@ -672,33 +672,33 @@ dnalternative form of Erbobergespan
 dnform of Erbobergespan
 dndiminutive of Erbsensuppe
 daform of erdähnlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of erdähnlich
+daform of erdähnlich
 daform of erdähnlich
 daform of erdähnlich
 dasuperlative degree of erdähnlich
-dastrong/mixed nominative masculine singular…
+daform of erdähnlich
 daform of erdähnlich
 dnplural of Erderwärmung
 dnnatural gas storage tank; natural gas storage…
 dndative plural of Erdölprodukt
 dnform of Erdölprodukt
 daform of erdölreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of erdölreich
+daform of erdölreich
 daform of erdölreich
 daform of erdölreich
 dasuperlative degree of erdölreich
-dastrong/mixed nominative masculine singular…
+daform of erdölreich
 daform of erdölreich
 dncourse of events
 daform of eremitisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of eremitisch
+daform of eremitisch
 daform of eremitisch
 daform of eremitisch
 dasuperlative degree of eremitisch
-dastrong/mixed nominative masculine singular…
+daform of eremitisch
 daform of eremitisch
 dnplural of Erfahrenheit
 daform of erfinderisch
@@ -707,57 +707,57 @@ daform of erforderlich
 dngenitive of Erfordernis
 daform of erforscht
 dasuperlative degree of erforscht
-dastrong/mixed nominative masculine singular…
+daform of erforscht
 daform of erforscht
 daform of erfreulich
-dastrong/mixed nominative masculine singular…
 daform of erfreulich
-dastrong/mixed nominative/accusative feminine…
+daform of erfreulich
+daform of erfrischend
 dnA subordinate clause which replaces an object.
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ergebnislos
+daform of ergebnisoffen
+daform of ergonomisch
+daform of ergonomisch
 daform of ergreifend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ergreifend
-dastrong/mixed nominative masculine singular…
+daform of ergreifend
+daform of ergreifend
+daform of ergreifend
 daform of ergreifend
 safeminine plural of eritrocitario
 saform of eritrocitario
 saerythropoietic
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of erkenntlich
+daform of erkenntlich
 drdeclaredly, avowedly, professedly
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of erleuchtet
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of erklecklich
+daform of erklecklich
 daform of erleuchtet
 daform of erleuchtet
-dastrong/mixed nominative masculine singular…
+daform of erleuchtet
+daform of erleuchtet
+daform of erleuchtet
+daform of erleuchtet
 daform of erleuchtet
 dnplural of Ermöglichung
 daform of ermunternd
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ermunternd
+daform of ermunternd
 daform of ermunternd
 daform of ermunternd
 dasuperlative degree of ermunternd
-dastrong/mixed nominative masculine singular…
+daform of ermunternd
 daform of ermunternd
 daform of ermutigend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ermutigend
+daform of ermutigend
 daform of ermutigend
 daform of ermutigend
 dasuperlative degree of ermutigend
-dastrong/mixed nominative masculine singular…
+daform of ermutigend
 daform of ermutigend
 dnform of Erntedankfest
-dastrong/mixed nominative/accusative feminine…
+daform of ernüchternd
 dnplural of Ernüchterung
 svgerund of erosionar combined with las
 svgerund of erosionar combined with les
@@ -765,16 +765,16 @@ svgerund of erosionar combined with los
 svgerund of erosionar combined with nos
 svform of erosionar
 daform of erotomanisch
-dastrong/mixed nominative masculine singular
+daform of erotomanisch
 daform of erotomanisch
 dnform of Erpresserin
 daform of erquickend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of erquickend
+daform of erquickend
 daform of erquickend
 daform of erquickend
 dasuperlative degree of erquickend
-dastrong/mixed nominative masculine singular…
+daform of erquickend
 daform of erquickend
 snplural of erradicación
 svgerund of erradicar combined with las
@@ -783,25 +783,25 @@ svgerund of erradicar combined with nos
 dnreplacement schedule
 dngenitive of Ersatzspieler
 dnSwitzerland and Liechtenstein standard spelling…
-dastrong/mixed nominative/accusative feminine…
+daform of erschöpfend
 daform of erschöpft
 dasuperlative degree of erschöpft
-dastrong/mixed nominative masculine singular…
 daform of erschöpft
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of erschöpft
+daform of erschröcklich
+dvform of erschüttern
+daform of ersichtlich
+daform of ersichtlich
+daform of ersprießlich
 dnage at first birth
 daform of erstrangig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of erstrangig
+daform of erstrangig
 daform of erstrangig
 dnprimariness
 daform of erstrangig
 dasuperlative degree of erstrangig
-dastrong/mixed nominative masculine singular…
+daform of erstrangig
 daform of erstrangig
 dndative plural of Erstsprachler
 dnform of Erstsprachler
@@ -811,16 +811,16 @@ svform of erupcionar
 svform of erupcionar
 svform of erupcionar
 svform of erupcionar
-dastrong/mixed nominative/accusative feminine…
+daform of erwerbsmäßig
 dnplural of Erwerbsquelle
 dnsequence of (language) acquisition
 daform of erwünscht
 dasuperlative degree of erwünscht
-dastrong/mixed nominative masculine singular…
+daform of erwünscht
 daform of erwünscht
 fafeminine plural of érythémateux
 fnplural of érythroblaste
-dastrong/mixed nominative/accusative feminine…
+daform of erzgebirgisch
 dnplural of Erzherzogin
 dnform of Erzherzogshut
 dnform of Erzherzogshut
@@ -907,7 +907,7 @@ svgerund of escanciar combined with les
 svgerund of escanciar combined with los
 svgerund of escanciar combined with nos
 svform of escanciar
-svfirst-person plural present subjunctive
+svform of escandalizar
 svform of escandalizar
 svform of escandalizar
 svinfinitive of escandalizar combined with lo
@@ -936,7 +936,7 @@ svinfinitive of escarabajear combined with te
 svform of escarabajear
 svform of escarabajear
 svform of escarabajear
-svfirst-person plural present subjunctive
+svform of escarabajear
 svform of escaramuzar
 svform of escaramuzar
 svform of escaramuzar
@@ -968,7 +968,7 @@ svinfinitive of escarificar combined with les
 svinfinitive of escarificar combined with los
 svinfinitive of escarificar combined with nos
 svform of escarificar
-svfirst-person plural present subjunctive
+svform of escarificar
 svform of escarmenar
 svgerund of escarmenar combined with la
 svgerund of escarmenar combined with le
@@ -995,7 +995,7 @@ fvform of escarmoucher
 fvform of escarmoucher
 fvform of escarmoucher
 fvform of escarmoucher
-fvfirst-person plural imperfect indicative
+fvform of escarmoucher
 safeminine plural of escarnecedor
 svform of escarnecer
 svform of escarnecer
@@ -1061,7 +1061,7 @@ svform of esclerosar
 svform of esclerosar
 svform of esclerosar
 svform of esclerosar
-svfirst-person plural present subjunctive
+svform of esclerotizar
 svform of esclerotizar
 svform of esclerotizar
 safeminine plural of esclerotizado
@@ -1146,7 +1146,7 @@ svform of escrudiñar
 svform of escrudiñar
 svform of escrudiñar
 svform of escrudiñar
-svfirst-person plural present subjunctive
+svform of escrupulizar
 svform of escrupulizar
 svform of escrupulizar
 svfeminine plural of escrupulizado
@@ -1196,7 +1196,7 @@ svgerund of escurrir combined with les
 svgerund of escurrir combined with los
 dnstubbornness, foolishness
 dndative plural of Eselspinguin
-svfirst-person plural present subjunctive
+svform of esencializar
 snplural of esencialidad
 safeminine plural of esencialísimo
 saform of esencialísimo
@@ -1236,7 +1236,7 @@ svgerund of esgrimir combined with los
 svgerund of esgrimir combined with nos
 svform of esguinzar
 daform of eskapistisch
-dastrong genitive masculine/neuter singular
+daform of eskapistisch
 daform of eskapistisch
 snconnection
 svgerund of eslabonar combined with las
@@ -1261,12 +1261,12 @@ snplural of esofagectomía
 sresoterically
 fresoterically
 daform of esoterisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of esoterisch
+daform of esoterisch
 daform of esoterisch
 daform of esoterisch
 dasuperlative degree of esoterisch
-dastrong/mixed nominative masculine singular…
+daform of esoterisch
 daform of esoterisch
 svgerund of espabilar combined with las
 svgerund of espabilar combined with les
@@ -1279,7 +1279,7 @@ svform of espachurrar
 svform of espachurrar
 svform of espachurrar
 svform of espachurrar
-svfirst-person plural present subjunctive
+svform of espacializar
 snplural of espacialidad
 svform of espacializar
 svfeminine plural of espacializado
@@ -1316,7 +1316,7 @@ srcandidly; merrily
 svgerund of esparcir combined with les
 snplural of espasticidad
 snspatulamancy
-svfirst-person plural present subjunctive
+svform of especializar
 saform of especialísimo
 svform of especializar
 svform of especializar
@@ -1364,7 +1364,7 @@ fvform of espérantiser
 fvform of espérantiser
 fvform of espérantiser
 fvform of espérantiser
-fvfirst-person plural imperfect indicative
+fvform of espérantiser
 snplural of esperantóloga
 dnEsperantology
 snplural of esperantólogo
@@ -1391,7 +1391,7 @@ saform of espinotalámico
 saspinothalamic
 fvform of espionner
 fvform of espionner
-svthird-person plural present subjunctive
+svform of espiritualizar
 svform of espiritualizar
 svform of espiritualizar
 svform of espiritualizar
@@ -1417,7 +1417,7 @@ svinfinitive of espolvorear combined with les
 svinfinitive of espolvorear combined with nos
 svform of espolvorear
 srfluffily
-svfirst-person plural present subjunctive
+svform of esponsorizar
 svform of esponsorizar
 svform of esponsorizar
 svfeminine plural of esponsorizado
@@ -1442,7 +1442,7 @@ snplural of esporulación
 dnplural of Espressokanne
 svform of esprintar
 snskeletology
-svfirst-person plural present subjunctive
+svform of esquematizar
 svform of esquematizar
 svform of esquematizar
 svfeminine plural of esquematizado
@@ -1482,28 +1482,28 @@ snschizonticide
 safeminine plural of esquizotípico
 saform of esquizotípico
 daform of essayistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of essayistisch
+daform of essayistisch
 daform of essayistisch
 daform of essensmäßig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of essensmäßig
+daform of essensmäßig
 daform of essensmäßig
 fnplural of essentialisme
 daform of essentiell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of essentiell
 daform of essentiell
-dastrong/mixed nominative masculine singular…
+daform of essentiell
+daform of essentiell
+daform of essentiell
 daform of essentiell
 daform of essenziell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of essenziell
+daform of essenziell
 daform of essenziell
 daform of essenziell
 dasuperlative degree of essenziell
-dastrong/mixed nominative masculine singular…
+daform of essenziell
 daform of essenziell
 dnform of Esslingerin
 datablespoon
@@ -1523,7 +1523,7 @@ svform of establecer
 svform of establecer
 snplural of estabulación
 svform of estabular
-svthird-person plural present subjunctive
+svform of estacionalizar
 svform of estacionalizar
 svform of estacionalizar
 svform of estacionalizar
@@ -1551,7 +1551,7 @@ fvform of estampiller
 fvform of estampiller
 fvform of estampiller
 fvform of estampiller
-svfirst-person plural present subjunctive
+svform of estandarizar
 svform of estandarizar
 svform of estandarizar
 svgerund of estandarizar
@@ -1640,7 +1640,7 @@ svinfinitive of estereotipar combined with se
 svinfinitive of estereotipar combined with te
 svform of estereotipar
 svform of estereotipar
-svfirst-person plural present subjunctive
+svform of estereotipar
 safeminine plural of estereotípico
 fvform of estérifier
 fvform of estérifier
@@ -1656,7 +1656,7 @@ svinfinitive of esterificar combined with los
 svinfinitive of esterificar combined with nos
 svform of esterificar
 fvform of estérifier
-svfirst-person plural present subjunctive
+svform of esterificar
 svform of esterilizar
 saplural of esterilizable
 svform of esterilizar
@@ -1672,7 +1672,7 @@ svgerund of estetizar combined with les
 svgerund of estetizar combined with los
 svgerund of estetizar combined with nos
 svform of estetizar
-svfirst-person plural present subjunctive
+svform of estigmatizar
 svform of estigmatizar
 svform of estigmatizar
 sastigmatising
@@ -1725,7 +1725,7 @@ svform of estornudar
 svform of estornudar
 svform of estornudar
 fvform of estourbir
-fvfirst-person plural imperfect indicative
+fvform of estourbir
 svgerund of estozolar combined with las
 svgerund of estozolar combined with les
 svgerund of estozolar combined with los
@@ -1802,7 +1802,7 @@ snplural of estructurista
 snplural of estudiantillo
 daform of etabliert
 dasuperlative degree of etabliert
-dastrong/mixed nominative masculine singular…
+daform of etabliert
 daform of etabliert
 dnform of Etablissement
 fvform of étalonner
@@ -1813,7 +1813,7 @@ fvform of étanchéifier
 fvform of étanchéifier
 fvform of étanchéifier
 fvform of étanchéifier
-fvfirst-person plural imperfect indicative
+fvform of étanchéifier
 fvform of étançonner
 fvform of étançonner
 fvform of étançonner
@@ -1836,20 +1836,20 @@ fvform of ethnographier
 fvfeminine plural of ethnographié
 fvform of ethnographier
 fvform of ethnographier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ethnographier
+fvform of ethnographier
 daform of ethnologisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ethnologisch
+daform of ethnologisch
 daform of ethnologisch
 faethnopolitical
 fnplural of ethnozoologie
 dndative plural of Ethylalkohol
 dnform of Ethylendiamin
 fnethylvanillin
-dvsecond-person singular preterite
+dvform of etikettieren
 snplural of etilenglicol
-svfirst-person plural present subjunctive
+svform of etimologizar
 svform of etimologizar
 svform of etimologizar
 svfeminine plural of etimologizado
@@ -1912,20 +1912,20 @@ dvform of etymologisieren
 faplural of eucharistique
 daeudaemonistic
 faplural of eudiométrique
-dastrong/mixed nominative/accusative feminine…
+daform of eukaryontisch
 daform of eukaryotisch
-dastrong/mixed nominative masculine singular
+daform of eukaryotisch
 daform of eukaryotisch
 dnprank, trick (in the manner of Till Eulenspiegel)
-dastrong/mixed nominative/accusative feminine…
+daform of euphemistisch
 freuphonically
 daform of euphonisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of euphonisch
+daform of euphonisch
 daform of euphonisch
 daform of euphonisch
 dasuperlative degree of euphonisch
-dastrong/mixed nominative masculine singular…
+daform of euphonisch
 daform of euphonisch
 saform of euroamericano
 snplural of eurocentrismo
@@ -1935,21 +1935,21 @@ saplural of eurocomunista
 safeminine plural of euroescéptico
 saform of euroescéptico
 daform of europäisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of europäisch
+daform of europäisch
 daform of europäisch
 daform of europäisch
 dasuperlative degree of europäisch
-dastrong/mixed nominative masculine singular…
+daform of europäisch
 daform of europäisch
 dvform of europäisieren
 dvform of europäisieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of europäisieren
+dvform of europäisieren
 dndative plural of Europameister
 daform of europamüde
 dasuperlative degree of europamüde
-dastrong/mixed nominative masculine singular…
+daform of europamüde
 daform of europamüde
 snEuropean Parliament
 dasuited to or fit for Europe
@@ -1959,7 +1959,7 @@ fvform of européaniser
 fvform of européaniser
 fvform of européaniser
 fvform of européaniser
-fvfirst-person plural imperfect indicative
+fvform of européaniser
 svform of europeizar
 safeminine plural of europeizador
 samasculine plural of europeizador
@@ -1978,7 +1978,7 @@ svform of europeizar
 fnplural of eurosceptique
 safeminine plural of eurosiberiano
 saform of eurosiberiano
-dastrong/mixed nominative/accusative feminine…
+daform of euroskeptisch
 dnEurocentrism
 svform of euscaldunizar
 svform of euscaldunizar

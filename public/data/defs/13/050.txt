@@ -126,21 +126,21 @@ svinfinitive of avulsionar combined with los
 svinfinitive of avulsionar combined with nos
 svform of avulsionar
 daform of axiologisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of axiologisch
-svfirst-person plural present subjunctive
+daform of axiologisch
+daform of axiologisch
+svform of axiomatizar
 fvform of axiomatiser
 fvform of axiomatiser
 fvform of axiomatiser
 daform of axiomatisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of axiomatisch
+daform of axiomatisch
 daform of axiomatisch
 fvform of axiomatiser
 fvform of axiomatiser
 fvform of axiomatiser
-fvfirst-person plural imperfect indicative
+fvform of axiomatiser
 svform of axiomatizar
 svform of axiomatizar
 svfeminine plural of axiomatizado
@@ -163,10 +163,10 @@ daaxonometric
 snplural of ayahuasquera
 snplural of ayahuasquero
 daform of ayurvedisch
-dastrong genitive masculine/neuter singular
+daform of ayurvedisch
 daform of ayurwedisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ayurwedisch
+daform of ayurwedisch
 daform of ayurwedisch
 svform of azadonar
 svform of azafranar
@@ -182,10 +182,10 @@ svform of azafranar
 svform of azafranar
 svform of azafranar
 svform of azafranar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of azentrisch
+daform of azentrisch
 faplural of azéotropique
-dastrong/mixed nominative/accusative feminine…
+daform of azetonämisch
 dnform of Azetylcholin
 dnplural of Azetylgruppe
 fvform of azimuter
@@ -213,12 +213,12 @@ svgerund of babosear combined with nos
 svform of babosear
 faplural of babouinesque
 daform of babyeinfach
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of babyeinfach
+daform of babyeinfach
 daform of babyeinfach
 daform of babylonisch
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of babysitten
+daform of bacchantisch
 svform of bachaquear
 svform of bachaquear
 svform of bachaquear
@@ -247,10 +247,10 @@ svform of bachillerar
 svform of bachillerar
 svform of bachillerar
 svform of bachillerar
-svfirst-person plural present subjunctive
+svform of bachillerar
 daform of bachmutisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of bachmutisch
+daform of bachmutisch
 daform of bachmutisch
 fvform of bachoter
 fvform of bachoter
@@ -274,7 +274,7 @@ fvform of badigeonner
 fvform of badigeonner
 fnplural of badigeonneur
 fnfemale equivalent of badigeonneur
-fvfirst-person plural imperfect indicative
+fvform of badigeonner
 snbadminton player
 fvform of bafouiller
 fvform of bafouiller
@@ -298,16 +298,16 @@ famasculine plural of baguenaudeur
 faform of baguenaudeur
 fnfemale equivalent of baguenaudier
 fnplural of baguenaudier
-fvfirst-person plural imperfect indicative
+fvform of baguenauder
 fnplural of baguettisant
 daform of bahnhofsnah
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of bahnhofsnah
+daform of bahnhofsnah
 daform of bahnhofsnah
 dnplural of Bahnhofsuhr
 dntrack cyclist
 daform of bahrainisch
-dastrong/mixed nominative masculine singular
+daform of bahrainisch
 daform of bahrainisch
 fafeminine plural of bahreïnien
 fvform of bâillonner
@@ -347,7 +347,7 @@ svgerund of balancear combined with le
 svform of balancear
 svform of balancear
 svform of balancear
-dvsecond-person singular preterite
+dvform of balancieren
 snplural of balandronada
 fnplural of balanoglosse
 fnbalanoplasty
@@ -407,7 +407,7 @@ fvform of balkaniser
 fvform of balkaniser
 dvform of balkanisieren
 dvform of balkanisieren
-dvfirst/third-person singular preterite
+dvform of balkanisieren
 dnplural of Balkanstaat
 dnpelargonium (flowering plant of the genus…
 fafeminine singular of balladurien
@@ -418,8 +418,8 @@ dndative plural of Ballerspiel
 dngenitive singular of Ballerspiel
 fnplural of balletomanie
 fnalternative spelling of balletomanie¦dnballetomania
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ballförmig
+daform of ballförmig
 daform of ballistisch
 dndiminutive of Ballkleid
 faalternative form of ballonnistique
@@ -432,15 +432,15 @@ fvform of balloter
 fvform of ballotter
 fvform of ballotter
 fvform of ballotter
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ballsicher
+daform of ballsicher
 dnform of Ballungsraum
 saplural of balmacedista
 fvform of balocher
 fvform of balocher
 snplural of balonmanista
 snvolleyballer
-dvsecond-person singular preterite
+dvform of balsamieren
 safeminine plural of baltasariano
 samasculine plural of baltasariano
 daBalto-Slavic
@@ -474,8 +474,8 @@ fvform of banaliser
 dvform of banalisieren
 dngenitive of Banalisieren
 dvform of banalisieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of banalisieren
+dvform of banalisieren
 svform of banalizar
 safeminine plural of banalizador
 samasculine plural of banalizador
@@ -504,7 +504,7 @@ svinfinitive of bancarizar combined with los
 svinfinitive of bancarizar combined with nos
 svform of bancarizar
 dndative plural of Bandabstand
-dvsecond-person singular preterite
+dvform of bandagieren
 snbandoneonist
 snplural of banderillazo
 svform of banderillear
@@ -551,7 +551,7 @@ fvform of baragouiner
 fvform of baragouiner
 fnplural of baragouineur
 fnfemale equivalent of baragouineur
-fvfirst-person plural imperfect indicative
+fvform of baragouiner
 svform of barajear
 saplural of barakaldarra
 fvform of baraquer
@@ -562,8 +562,8 @@ fvform of baratiner
 fvform of baratter
 fvform of baratter
 fafeminine plural of barbaresque
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of barbarisch
+daform of barbarisch
 svform of barbarizar
 snbarbarization
 svform of barbarizar
@@ -577,8 +577,8 @@ fvform of barbarouffer
 fvfeminine plural of barbarouffé
 fvform of barbarouffer
 fvform of barbarouffer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of barbarouffer
+fvform of barbarouffer
 saplural of barbastrense
 svform of barbechar
 svform of barbechar
@@ -586,8 +586,8 @@ svform of barbechar
 svform of barbechar
 svform of barbechar
 svform of barbechar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of bärbeißig
+daform of bärbeißig
 fvform of barbeler
 fvform of barbeler
 fvform of barbifier
@@ -622,7 +622,7 @@ fvform of barbouiller
 fvform of barbouiller
 fvform of barbouiller
 fnfemale equivalent of barbouilleur
-fvfirst-person plural imperfect indicative
+fvform of barbouiller
 snplural of barcelonismo
 saplural of barcelonista
 saplural of barcinonense
@@ -664,7 +664,7 @@ svform of barloventear
 svform of barloventear
 safeminine plural of barloventeño
 samasculine plural of barloventeño
-dastrong/mixed nominative/accusative feminine…
+daform of barmherzig
 dnplural of Barmixerin
 svgerund of barnizar combined with las
 svgerund of barnizar combined with les
@@ -721,9 +721,9 @@ svform of barruntar
 fabarycentric
 faplural of barymétrique
 dnform of Basaltfelsen
-dastrong/mixed nominative/accusative feminine…
+daform of basalthaltig
 faplural of basaltiforme
-dastrong/mixed nominative/accusative feminine…
+daform of baschkirisch
 snplural of basculación
 snoscillation
 svgerund of bascular combined with las
@@ -806,35 +806,35 @@ faplural of battologique
 dndative singular of Bauchschmerz
 famasculine plural of baudelairien
 daform of bäuerlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bäuerlich
+daform of bäuerlich
 daform of bäuerlich
 daform of bäuerlich
 dasuperlative degree of bäuerlich
-dastrong/mixed nominative masculine singular…
+daform of bäuerlich
 daform of bäuerlich
 dnfolk art, rustic painting, rural painting, naive…
 dnpeasants' language
 dnplural of Bauerschaft
 daform of baufällig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of baufällig
+daform of baufällig
 daform of baufällig
 daform of baufällig
 dasuperlative degree of baufällig
-dastrong/mixed nominative masculine singular…
+daform of baufällig
 daform of baufällig
 dnplural of Bauindustrie
 snplural of baumanómetro
 datree-covered
 dnfemale equivalent of Baumkundler
 daform of baumreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of baumreich
+daform of baumreich
 daform of baumreich
 daform of baumreich
 dasuperlative degree of baumreich
-dastrong/mixed nominative masculine singular…
+daform of baumreich
 daform of baumreich
 dndative singular of Baumwollhemd
 dnform of Baumwollhemd
@@ -851,39 +851,39 @@ fvform of bavardocher
 fvform of bavardocher
 fvform of bavardocher
 fvform of bavardocher
-fvfirst-person plural imperfect indicative
+fvform of bavardocher
 fvform of bavasser
 fvform of bavasser
 daform of bayerisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bayerisch
+daform of bayerisch
 daform of bayerisch
 daform of bayerisch
 dasuperlative degree of bayerisch
-dastrong/mixed nominative masculine singular…
+daform of bayerisch
 daform of bayerisch
 fnplural of bayésianisme
 fvform of bazarder
 fvform of bazarder
 dvform of beabsichtigen
-dastrong/mixed nominative/accusative feminine…
+daform of beachtlich
 dvto treat in exercise of state authority
-dvperfect participle
+dvform of beamtshandeln
 dngenitive of Beanspruchen
 dvform of beanspruchen
 daform of beansprucht
 daform of beansprucht
-dvsecond-person plural preterite
-dvsecond-person plural preterite
+dvform of beanspruchen
+dvform of beanstanden
 daform of beantwortet
-dastrong/mixed nominative masculine singular
 daform of beantwortet
-dvsecond-person plural preterite
+daform of beantwortet
+dvform of beantworten
 daform of bearbeitbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of bearbeitbar
-dvsecond-person singular preterite
+daform of bearbeitbar
+daform of bearbeitbar
+dvform of bearbeiten
 fvform of béatifier
 fvform of béatifier
 svform of beatificar
@@ -897,7 +897,7 @@ svinfinitive of beatificar combined with los
 svinfinitive of beatificar combined with nos
 svform of beatificar
 fvform of béatifier
-svfirst-person plural present subjunctive
+svform of beatificar
 snfemale equivalent of beatlemaniaco
 dnfemale equivalent of Beauftragender
 fafeminine singular of beauvaisien
@@ -916,13 +916,13 @@ svform of becerrear
 svform of becerrear
 svform of becerrear
 svform of becerrear
-dastrong/mixed nominative/accusative feminine…
+daform of becherförmig
 fvform of bêcheveter
 fvform of bêcheveter
 fvform of bêcheveter
 dndative plural of Beckenbruch
 dngenitive singular of Beckenbruch
-dastrong/mixed nominative/accusative feminine…
+daform of beckenförmig
 fvform of becqueter
 fvform of becqueter
 fvform of becqueter
@@ -931,150 +931,150 @@ fvform of becqueter
 fvform of becqueter
 fvform of becqueter
 daform of bedächtig
-dastrong/mixed nominative masculine singular…
+daform of bedächtig
 daform of bedächtig
 daform of bedächtig
 dasuperlative degree of bedächtig
-dastrong/mixed nominative masculine singular…
+daform of bedächtig
 daform of bedächtig
 daform of bedenkenlos
-dastrong genitive masculine/neuter singular
 daform of bedenkenlos
 daform of bedenkenlos
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of bedenkenlos
+daform of bedenklich
+daform of bedenklich
 daform of bedeutend
-dastrong/mixed nominative masculine singular…
 daform of bedeutsam
-dastrong/mixed nominative masculine singular…
+daform of bedeutsam
+daform of bedeutsam
 daform of bedeutsam
 dncontrol element
 fvform of bedonner
 fvform of bedonner
 daform of bedonnert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bedonnert
+daform of bedonnert
 daform of bedonnert
 daform of bedonnert
 dasuperlative degree of bedonnert
-dastrong/mixed nominative masculine singular…
+daform of bedonnert
 daform of bedonnert
 dndative plural of Bedrängnis
 dngenitive singular of Bedrängnis
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of bedürftig
-dastrong/mixed nominative masculine singular…
+daform of bedröppelt
+daform of bedröppelt
 daform of bedürftig
 daform of bedürftig
-dastrong/mixed nominative masculine singular…
+daform of bedürftig
+daform of bedürftig
+daform of bedürftig
 dngenitive of Beeindrucken
 dvform of beeindrucken
-dvsecond-person plural preterite
+dvform of beeindrucken
 dngenitive of Beeinflussen
 dvform of beeinflussen
 daform of beeinflusst
 daform of beeinflusst
-dvsecond-person plural preterite
+dvform of beeinflussen
 dvto file a protest, to object to something
 dnBeerenauslese (lit.: selected harvest of…
 dacovered in berries
 famasculine plural of beethovénien
 dnplural of Befehlsform
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+daform of befleckbar
+daform of befleckbar
+dvform of befleißigen
+dvform of befleißigen
 daform of beflissen
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of beflissen
+daform of beflissen
 daform of beflissen
 daform of beflissen
 dasuperlative degree of beflissen
-dastrong/mixed nominative masculine singular…
 daform of beflissen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of beflissen
+daform of beflügelnd
+daform of beflügelnd
 daform of befremdlich
 daform of befremdlich
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dvsecond-person singular preterite
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+daform of befreundet
+dvform of befreunden
+daform of befreundet
+dvform of befriedigen
+dvform of befürchten
+dvform of befürworten
+daform of begeistert
+dvform of begeistern
+daform of begeistert
 dnplural of Begleichung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+daform of beglückend
+daform of beglückend
+dvform of begrabschen
+dvform of begrapschen
 daform of begrenzt
 dasuperlative degree of begrenzt
-dastrong/mixed nominative masculine singular…
+daform of begrenzt
 daform of begrenzt
 fvform of bégueter
 dnfemale equivalent of Begünstiger
-dvsecond-person singular preterite
+dvform of begünstigen
 daform of behaglich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of behaglich
+daform of behaglich
 daform of behaglich
 dasuperlative degree of behaglich
-dastrong/mixed nominative masculine singular…
+daform of behaglich
 daform of behaglich
 daform of behämmert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of behämmert
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of behämmert
+daform of behämmert
+daform of behämmert
+daform of beharrlich
 daform of beharrsam
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of beharrsam
+daform of beharrsam
 daform of beharrsam
 daform of beharrsam
 dasuperlative degree of beharrsam
-dastrong/mixed nominative masculine singular…
+daform of beharrsam
 daform of beharrsam
 fnplural of behaviorisme
 dnbehaviorism
 saplural of behaviorista
 faform of béhavioriste
-dvsecond-person singular preterite
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of beheimaten
+dvform of beherbergen
+daform of beherrschbar
+daform of beherrscht
+daform of behilflich
+daform of behilflich
 dnform of Behördenchef
 dnconfessional mirror, manual of confession
 dndative plural of Beidenhänder
 dnform of Beidenhänder
 daform of beifällig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of beifällig
+daform of beifällig
 daform of beifällig
 daform of beifällig
 dasuperlative degree of beifällig
-dastrong/mixed nominative masculine singular…
+daform of beifällig
 daform of beifällig
 daform of beigefarben
 dnform of Beigeschmack
 dnform of Beigeschmack
 dnwasher
 daform of beiläufig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of beiläufig
+daform of beiläufig
 daform of beiläufig
 daform of beiläufig
 dasuperlative degree of beiläufig
-dastrong/mixed nominative masculine singular…
+daform of beiläufig
 daform of beiläufig
 dna native or inhabitant of Beimerstetten
-dvsecond-person singular preterite
+dvform of beinhalten
 saform of beisbolístico
 dnpostcoital thief
 dnfemale equivalent of Beispringer
@@ -1083,66 +1083,66 @@ dngenitive of Beißreflex
 dnplural of Bekanntheit
 daform of bekloppt
 dasuperlative degree of bekloppt
-dastrong/mixed nominative masculine singular…
+daform of bekloppt
 daform of bekloppt
 daform of beknackt
 dasuperlative degree of beknackt
-dastrong/mixed nominative masculine singular…
 daform of beknackt
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+daform of beknackt
+daform of bekömmlich
+daform of bekömmlich
+dvform of bekräftigen
+dvform of bekreuzigen
 dnBektashism
 daform of belämmert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of belämmert
+daform of belämmert
 daform of belämmert
 daform of belämmert
 dasuperlative degree of belämmert
-dastrong/mixed nominative masculine singular…
+daform of belämmert
 daform of belämmert
 daform of belanglos
-dastrong genitive masculine/neuter singular…
 daform of belanglos
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of belanglos
+daform of belanglos
+daform of belangvoll
+daform of belangvoll
 dngenitive singular of Belarusisch
-dastrong/mixed nominative/accusative feminine…
-daform of belastend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of belarussisch
 daform of belastend
 daform of belastend
-dastrong/mixed nominative masculine singular…
+daform of belastend
+daform of belastend
+daform of belastend
+daform of belastend
 daform of belastend
 dnspecimen copy, authors's copy
 daform of belehrend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of belehrend
+daform of belehrend
 daform of belehrend
 daform of belehrend
 dasuperlative degree of belehrend
-dastrong/mixed nominative masculine singular…
+daform of belehrend
 daform of belehrend
 dvform of beleidigend
 daform of belemmert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of belemmert
+daform of belemmert
 daform of belemmert
 daform of belemmert
 dasuperlative degree of belemmert
-dastrong/mixed nominative masculine singular…
 daform of belemmert
-dvsecond-person singular preterite
+daform of belemmert
+dvform of beleuchten
 daform of beleumundet
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of beleumundet
+daform of beleumundet
 daform of beleumundet
 daform of belgienweit
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of belgienweit
+daform of belgienweit
 daform of belgienweit
 faof Belgium and Canada
 snplural of belicosidad
@@ -1150,26 +1150,26 @@ snplural of beligerancia
 fnplural of bélinogramme
 fnplural of bélinographe
 daform of belizisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of belizisch
+daform of belizisch
 daform of belizisch
 daform of belizisch
 dasuperlative degree of belizisch
-dastrong/mixed nominative masculine singular…
+daform of belizisch
 daform of belizisch
 faform of bellifontain
 famasculine plural of bellifontain
 fnplural of belligérance
 dabellicist, bellicistic
-dvsecond-person singular preterite
-dvsecond-person plural preterite
+dvform of bemächtigen
+dvform of bemitleiden
 daform of bemittelt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bemittelt
+daform of bemittelt
 daform of bemittelt
 daform of bemittelt
 dasuperlative degree of bemittelt
-dastrong/mixed nominative masculine singular…
+daform of bemittelt
 daform of bemittelt
 fvform of bémoliser
 fvform of bémoliser
@@ -1214,7 +1214,7 @@ fvform of benzoyler
 fvform of benzoyler
 fvform of benzoyler
 daform of beobachtbar
-dastrong/mixed nominative masculine singular
+daform of beobachtbar
 daform of beobachtbar
 frphilistinely, tastelessly
 fvform of béqueter
@@ -1224,11 +1224,11 @@ fvform of béquiller
 fnBerberization
 fnplural of berbérologue
 daform of berechenbar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+daform of berechnend
+daform of berechnend
+daform of berechtigt
+dvform of berechtigen
+daform of berechtigt
 dvform of bereithalten
 dnplural of Bergakademie
 daBergamask
@@ -1247,95 +1247,95 @@ fvform of berginiser
 dngreen-backed tit (Parus monticolus)
 dnmountain sickness
 dnform of Bergkristall
-dastrong/mixed nominative/accusative feminine…
+daform of bergmännisch
 fafeminine plural of bergsonien
 dnfemale equivalent of Bergsteiner
 dna dark-veined white or mountain green-veined…
 dnfemale equivalent of Berichtiger
-dvsecond-person singular preterite
+dvform of berichtigen
 dnreporting
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of berlinerisch
+daform of berlinisch
+daform of berlinisch
 snBerlusconism (Berlusconi's policies)
 dnplural of Bernauerin
 dndative plural of Bernhardiner
 dngenitive singular of Berninapass
 dnA female person from Bernsdorf or of Bernsdorf…
 daform of bernsteinen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of bernsteinen
+daform of bernsteinen
 daform of bernsteinen
 dnfemale equivalent of Bernsteiner: female person…
 saform of bernsteiniano
 saBernsteinian
 snthe art of singing bertsos
-dastrong/mixed nominative/accusative feminine…
+daform of berüchtigt
 daform of berückend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of berückend
+daform of berückend
 daform of berückend
 daform of berückend
 dasuperlative degree of berückend
-dastrong/mixed nominative masculine singular…
+daform of berückend
 daform of berückend
 dajob-related
 daform of berufstätig
 dnform of Berufsverbot
 dacontactless
-dastrong/mixed nominative/accusative feminine…
+daform of beryllhaltig
 dnform of Berylliumerz
 dnberyllium oxide
 dnberyllium salt
 dvto place under guardianship
-dvsecond-person singular preterite
+dvform of besänftigen
 dnplural of Besatzerin
-dvsecond-person singular preterite
+dvform of beschädigen
 dvform of beschaffend
-dvstrong/mixed nominative masculine singular
+dvform of beschaffend
 dvform of beschäftigen
-dvsecond-person plural preterite
+dvform of beschäftigen
 daform of beschämt
 dasuperlative degree of beschämt
-dastrong/mixed nominative masculine singular…
+daform of beschämt
 daform of beschämt
 daform of beschaulich
 dvform of bescheinigen
 dvform of bescheinigen
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of bescheinigen
+daform of bescheuert
 daform of beschichtet
-dvsecond-person plural preterite
+dvform of beschichten
 daform of beschickert
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of beschickert
-dvsecond-person singular preterite
+daform of beschickert
+daform of beschickert
+dvform of beschimpfen
 dvform of beschlagend
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
+dvform of beschlagend
+dvform of beschlagend
 dvform of beschlagend
 dvform of beschleunigen
 dvform of beschließen
 daform of beschlossen
 daform of beschlossen
 dnfeminine equivalent of Beschmierer m
-dvsecond-person singular preterite
+dvform of beschmieren
 dnfeminine equivalent of Beschmutzer m
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+dvform of beschmutzen
+dvform of beschönigen
 dvform of beschottern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+dvform of beschottern
+dvform of beschottern
+daform of beschränkt
+dvform of beschränken
 dnfemale equivalent of Beschreiber
 daform of beschrieben
-dastrong/mixed nominative masculine singular
-dvsecond-person plural preterite
+daform of beschrieben
+dvform of beschriften
 daform of beschritten
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of beschritten
+daform of beschritten
 daform of beschritten
 dvform of beschuldigen
 dngenitive of Beschuldigen
@@ -1343,53 +1343,53 @@ dvform of beschuldigen
 dvform of beschwindeln
 dvform of beschwindeln
 dvform of beschwindeln
-dastrong/mixed nominative/accusative feminine…
+daform of beschwipst
 dnplural of Besetzerin
 dnfemale equivalent of Besichtiger
-dvsecond-person singular preterite
+dvform of besichtigen
 dnplural of Besiedelung
 dnfemale equivalent of Besigheimer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of besinnlich
+daform of besinnlich
 daform of besitzlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of besitzlos
-dastrong/mixed nominative/accusative feminine…
+daform of besitzlos
+daform of besitzlos
+daform of besitzlos
 fvform of besogner
 fvform of besogner
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of bespielbar
+daform of bespielbar
 fvform of bessemériser
 fvform of bessemériser
 fvform of bessemériser
 fvfeminine plural of bessemérisé
 fvform of bessemériser
 fvform of bessemériser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bessemériser
+fvform of bessemériser
 dvto make (sombody) better off
 daform of beständig
 daform of beständig
 daform of beständig
 dngenitive singular of Bestandteil
-dnnominative/genitive/accusative plural
+dnform of Bestandtheil
 dnform of Bestandtheil
 daform of gutbesucht
 dasuperlative degree of gutbesucht
-dastrong/mixed nominative masculine singular…
+daform of gutbesucht
 daform of gutbesucht
 daform of bestbezahlt
 daform of bestbezahlt
 daform of bestechlich
 daform of besternährt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of besternährt
+daform of besternährt
 daform of besternährt
 dnplural of Besteuerung
 daform of gutgelaunt
 dasuperlative degree of gutgelaunt
-dastrong/mixed nominative masculine singular…
+daform of gutgelaunt
 daform of gutgelaunt
 fvform of bestialiser
 fvform of bestialiser
@@ -1397,26 +1397,26 @@ fvform of bestialiser
 fvform of bestialiser
 fvform of bestialiser
 fvform of bestialiser
-fvfirst-person plural imperfect indicative
+fvform of bestialiser
 svinfinitive of bestializar combined with se
 daform of bestirnt
 dasuperlative degree of bestirnt
-dastrong/mixed nominative masculine singular…
+daform of bestirnt
 daform of bestirnt
 daform of bestreitbar
 daform of bestreitbar
 daform of bestrickend
 daform of bestrickend
 daform of bestrickend
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of bestritten
+daform of bestritten
 daform of bestürzt
 dasuperlative degree of bestürzt
-dastrong/mixed nominative masculine singular…
+daform of bestürzt
 daform of bestürzt
 daform of bestusst
 dasuperlative degree of bestusst
-dastrong/mixed nominative masculine singular…
+daform of bestusst
 daform of bestusst
 svgerund of besuquear combined with le
 svgerund of besuquear combined with lo
@@ -1442,28 +1442,28 @@ dnplural of Betonstraße
 dn(general) conduct (grade obtained at school)
 dnalternative form of Betriebsleiter
 daform of betrieblich
-dastrong/mixed nominative masculine singular
+daform of betrieblich
 dncompany kitchen, factory kitchen
 dnform of Betriebswirt
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of betrunken
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of betrüblich
+daform of betrüblich
 daform of betrunken
 daform of betrunken
-dastrong/mixed nominative masculine singular…
+daform of betrunken
+daform of betrunken
+daform of betrunken
+daform of betrunken
 daform of betrunken
 dnform of Bettendorfer
 daBettendorf
 dninpatient department, ward unit
 dnfemale sexual partner
 daform of bettlägerig
-dastrong/mixed nominative masculine singular
 daform of bettlägerig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of bettlägerig
+daform of bettlägrig
+daform of bettlägrig
+dvform of beunruhigen
 dnform of Beutegreifer
 dndative plural of Beutelsäuger
 dnform of Beutelsäuger
@@ -1471,67 +1471,67 @@ dndative plural of Beutelteufel
 dnform of Beutelteufel
 dvform of bevollmächtigen
 daform of bewaffnet
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bewaffnet
+daform of bewaffnet
 daform of bewaffnet
 daform of bewaffnet
 dasuperlative degree of bewaffnet
-dastrong/mixed nominative masculine singular…
+daform of bewaffnet
 daform of bewaffnet
 dnform of Bewahrerin
 dvform of bewahrheiten
-dvsecond-person singular present
+dvform of bewahrheiten
 dnplural of Bewältigung
 daform of bewandert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of bewandert
-dastrong/mixed nominative/accusative feminine…
+daform of bewandert
+daform of bewandert
+daform of bewandert
 dnplural of Bewässerung
 daform of beweglich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of beweglich
 daform of beweglich
-dastrong/mixed nominative masculine singular…
+daform of beweglich
+daform of beweglich
+daform of beweglich
 daform of beweglich
 daform of beweisbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of beweisbar
+daform of beweisbar
 daform of beweisbar
 dnprovability
 daform of beweisbar
 dasuperlative degree of beweisbar
-dastrong/mixed nominative masculine singular…
+daform of beweisbar
 daform of beweisbar
 dngenitive singular of Beweisgrund
 dvform of bewerkstelligen
 dvto welcome
 daform of bewohnbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bewohnbar
+daform of bewohnbar
 daform of bewohnbar
 daform of bewohnbar
 dasuperlative degree of bewohnbar
-dastrong/mixed nominative masculine singular…
+daform of bewohnbar
 daform of bewohnbar
 dnplural of Bewunderung
 dnobsolete spelling of Beifallssturm
 daform of bezastert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bezastert
+daform of bezastert
 daform of bezastert
 daform of bezastert
 dasuperlative degree of bezastert
-dastrong/mixed nominative masculine singular…
 daform of bezastert
-dastrong/mixed nominative/accusative feminine…
+daform of bezastert
+daform of bezaubernd
 dnplural of Bezauberung
 daform of bezeichnend
-dvsecond-person singular preterite
+dvform of bezeichnen
 dnplural of Bezeugerin
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of bezichtigen
+daform of bezugnehmend
 dngenitive singular of Bezugspunkt
 dndative plural of Bezugswort
 safeminine plural of biarticulado
@@ -1539,10 +1539,10 @@ samasculine plural of biarticulado
 dnplural of Biathletin
 dnbiblical apologist
 daform of bibelfest
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of bibelfest
-dastrong/mixed nominative/accusative feminine…
+daform of bibelfest
+daform of bibelfest
+daform of bibelfest
 fvform of bibeloter
 fvform of bibeloter
 fvform of bibeloter
@@ -1557,8 +1557,8 @@ fvform of biberonner
 fnplural of bibliographe
 saform of bibliométrico
 sabibliometric
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of bibliophob
+daform of bibliophob
 snbicameralism
 snbicameralism
 snplural of bicampeonato
@@ -1570,8 +1570,8 @@ fvform of bicarbonater
 fvfeminine plural of bicarbonaté
 fvform of bicarbonater
 fvform of bicarbonater
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bicarbonater
+fvform of bicarbonater
 fvform of bichonner
 fvform of bichonner
 fvform of bichonner
@@ -1614,17 +1614,17 @@ svform of bienvivir
 svform of bienvivir
 svform of bienvivir
 daform of bierernst
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of bierernst
-dastrong/mixed nominative/accusative feminine…
+daform of bierernst
+daform of bierernst
+daform of bierernst
 daform of bierselig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bierselig
+daform of bierselig
 daform of bierselig
 daform of bierselig
 dasuperlative degree of bierselig
-dastrong/mixed nominative masculine singular…
+daform of bierselig
 daform of bierselig
 safeminine plural of biespecífico
 samasculine plural of biespecífico
@@ -1640,7 +1640,7 @@ fvform of bifurquer
 svfirst-person plural imperative of bifurcar…
 fvform of bifurquer
 dnform of Bigamistin
-dastrong/mixed nominative/accusative feminine…
+daform of bigamistisch
 fvform of bigarrer
 fvform of bigarrer
 faBig Brotherish
@@ -1650,7 +1650,7 @@ fvform of bigorner
 fvform of bigorner
 fvform of biguiner
 fvform of biguiner
-svthird-person plural present subjunctive
+svform of bilateralizar
 svform of bilateralizar
 snbilateralism
 fnplural of bilatéralité
@@ -1658,26 +1658,26 @@ svform of bilateralizar
 svform of bilateralizar
 svform of bilateralizar
 daform of bilderreich
-dastrong genitive masculine/neuter singular
+daform of bilderreich
 daform of bilderreich
 daform of bilderreich
 dndative plural of Bildersturm
 dngenitive of Bildersturm
-dastrong/mixed nominative/accusative feminine…
+daform of bildgewaltig
 daform of bildhaft
 dasuperlative degree of bildhaft
-dastrong/mixed nominative masculine singular…
+daform of bildhaft
 daform of bildhaft
 daform of bildschön
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of bildschön
+daform of bildschön
 daform of bildschön
 daform of bildschön
 dasuperlative degree of bildschön
-dastrong/mixed nominative masculine singular…
+daform of bildschön
 daform of bildschön
 dndative plural of Bildteppich
-dastrong/mixed nominative/accusative feminine…
+daform of bildungsfern
 fafeminine plural of bilharzien
 fvform of bilinéariser
 fvform of bilinéariser
@@ -1685,12 +1685,12 @@ fvform of bilinéariser
 fvfeminine plural of bilinéarisé
 fvform of bilinéariser
 fvform of bilinéariser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bilinéariser
+fvform of bilinéariser
 fvform of billeter
 daform of billionstel
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of billionstel
+daform of billionstel
 daform of billionstel
 fvform of billonner
 fvform of billonner
@@ -1722,8 +1722,8 @@ fvform of bioaccumuler
 fafeminine plural of bioaccumulé
 fvform of bioaccumuler
 fvform of bioaccumuler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of bioaccumuler
+fvform of bioaccumuler
 svform of bioacumular
 svform of bioacumular
 svfeminine plural of bioacumulado
@@ -1746,7 +1746,7 @@ svinfinitive of bioacumular combined with te
 svform of bioacumular
 svform of bioacumular
 svform of bioacumular
-svfirst-person plural present subjunctive
+svform of bioacumular
 fnastrobiology, exobiology
 snbioclogging
 faplural of biocentrique
@@ -1759,10 +1759,10 @@ svto bioconcentrate
 fvform of bioconcentrer¦svform of bioconcentrar
 fvform of bioconcentrer
 faform of bioconcentré
-svthird-person plural present subjunctive
+svform of bioconcentrar
 fvto bioconcentrate
 fvform of bioconcentrer¦svform of bioconcentrar
-fvsecond-person plural present indicative
+fvform of bioconcentrer
 snbiochronology
 faplural of biocumulable
 svform of biodegradar
@@ -1786,7 +1786,7 @@ svinfinitive of biodegradar combined with te
 svform of biodegradar
 svform of biodegradar
 svform of biodegradar
-svfirst-person plural present subjunctive
+svform of biodegradar
 snplural of biodigestor
 fabioavailable¦sabioavailable
 fnplural of biodiversité
@@ -1796,7 +1796,7 @@ svform of biofortificar
 svform of biofortificar
 svto biofortify
 svform of biofortificar
-svfirst/third-person singular present subjunctive
+svform of biofortificar
 saform of biogeográfico
 fnplural of biogéographe
 saform of biogeoquímico
@@ -1843,7 +1843,7 @@ snplural of biorreactor
 snbioretention
 saplural of biosaludable
 saalternative spelling of biopsicosocial
-svthird-person plural present subjunctive
+svform of biosintetizar
 svform of biosintetizar
 svform of biosintetizar
 svform of biosintetizar
@@ -1853,13 +1853,13 @@ snplural of biotecnóloga
 snbiographical soap opera
 fnbiotherapist
 fnplural of biotypologie
-dastrong/mixed nominative/accusative feminine…
+daform of bioverfügbar
 snplural of bipartición
 snplural of bipartidismo
 snalternative form of bipedalismo
 sabipinnatifid
 saplural of bipiramidal
-svfirst-person plural present subjunctive
+svform of bipolarizar
 snplural of bipolaridad
 svform of bipolarizar
 svform of bipolarizar
@@ -1893,7 +1893,7 @@ snfemale equivalent of bisauguineano
 saBissau-Guinean (of, from or relating to…
 svform of bisbisar
 daform of bischöflich
-dastrong/mixed nominative masculine singular
+daform of bischöflich
 daform of bischöflich
 dnbishop sleeve
 dnform of Bischofsstab
@@ -1908,7 +1908,7 @@ svform of bisectar
 snplural of bisfosfonato
 daform of bissfest
 dasuperlative degree of bissfest
-dastrong/mixed nominative masculine singular…
+daform of bissfest
 daform of bissfest
 fvform of bistouiller
 fvform of bistouiller
@@ -1916,17 +1916,17 @@ fvform of bistouiller
 fvform of bistouiller
 fvform of bistouiller
 fvform of bistouiller
-fvfirst-person plural imperfect indicative
+fvform of bistouiller
 faplural of bisyllabique
 snplural of bitonalidad
 daform of bitterböse
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of bitterböse
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of bitterböse
+daform of bitterböse
+daform of bitterböse
+daform of bitterlich
+daform of bitterlich
+daform of bittersüß
 fvform of bituminer
 fvform of bituminer
 fvform of bituminer
@@ -1936,12 +1936,12 @@ fvform of bituminiser
 fvform of bituminiser
 fvform of bituminiser
 fvform of bituminiser
-fvfirst-person plural imperfect indicative
+fvform of bituminiser
 daform of bituminös
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of bituminös
-dastrong/mixed nominative/accusative feminine…
+daform of bituminös
+daform of bituminös
+daform of bituminös
 fvform of bivouaquer
 fvform of bivouaquer
 fvform of bivouaquer
@@ -1966,16 +1966,16 @@ fvform of blackbouler
 fvform of blackbouler
 fvform of blackbouler
 fvform of blackbouler
-fvfirst-person plural imperfect indicative
+fvform of blackbouler
 fvform of blacklister
 fvform of blacklister
 fvform of blacklister
 fvform of blacklister
 fvform of blacklister
 fvform of blacklister
-fvfirst-person plural imperfect indicative
-dvsecond-person singular preterite
-fvfirst-person plural imperfect indicative
+fvform of blacklister
+dvform of blanchieren
+fvform of blanchir
 fnplural of blanc-manger
 svgerund of blandear combined with las
 svgerund of blandear combined with les
@@ -1986,7 +1986,7 @@ svgerund of blandir combined with les
 svgerund of blandir combined with los
 svgerund of blandir combined with nos
 dnNative or inhabitant of Blankenheim
-dastrong/mixed nominative/accusative feminine…
+daform of blankpoliert
 svgerund of blanquear combined with la
 svgerund of blanquear combined with lo
 svgerund of blanquear combined with os

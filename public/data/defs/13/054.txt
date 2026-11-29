@@ -183,7 +183,7 @@ svform of constringir
 svform of constringir
 svform of constringir
 svform of constringir
-svfirst-person plural present subjunctive
+svform of constringir
 fvform of construire
 fvform of construire
 svform of construir
@@ -240,7 +240,7 @@ snfemale equivalent of contemplador
 svform of contemplar
 fvform of contempler
 saform of contemporario
-svthird-person plural present subjunctive
+svform of contemporizar
 svform of contemporizar
 svform of contemporizar
 svform of contender
@@ -250,7 +250,7 @@ svform of contender
 svform of contender
 svform of contender
 svform of contenedorizar
-svthird-person singular present indicative
+svform of contenedorizar
 svform of contenedorizar
 fvform of conteneuriser
 fvform of conteneuriser
@@ -258,7 +258,7 @@ fvform of conteneuriser
 fvform of conteneurisé
 fvto containerize
 fvform of conteneuriser
-fvsecond-person plural present indicative
+fvform of conteneuriser
 svfirst-person plural imperative of contener…
 svfirst-person plural imperative of contener…
 svfirst-person plural imperative of contener…
@@ -283,7 +283,7 @@ fvform of contester
 fnplural of contestateur
 fvform of contester
 svform of contextuar
-svfirst/third-person singular present subjunctive
+svform of contextualizar
 fvform of contextualiser
 svform of contextualizar
 svform of contextuar
@@ -304,8 +304,8 @@ fvform of contingenter
 fvfeminine plural of contingenté
 fvform of contingenter
 fvform of contingenter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of contingenter
+fvform of contingenter
 safeminine plural of continuador
 svgerund of continuar combined with le
 svgerund of continuar combined with lo
@@ -343,7 +343,7 @@ svform of contorsionar
 fvform of contorsionner
 fvform of contorsionner
 fvform of contorsionner
-fvsecond-person plural present indicative
+fvform of contorsionner
 fvform of contourner
 fvform of contourner
 svform of contraatacado
@@ -360,7 +360,7 @@ fvform of contracter
 fncontractility
 svform of contradecir
 svform of contradecir
-svfirst/third-person singular present subjunctive
+svform of contrademandar
 svsecond-person singular imperative of contradecir…
 svsecond-person singular imperative of contradecir…
 svsecond-person singular imperative of contradecir…
@@ -389,10 +389,10 @@ snplural of contrafrente
 svform of contragolpear
 svform of contragolpear
 svform of contragolpear
-svthird-person plural present subjunctive
+svform of contragolpear
 svform of contrahacer
 svform of contrahacer
-svfirst-person plural present subjunctive
+svform of contrahacer
 svform of contrahacer
 svform of contrahacer
 sncounterfeiting
@@ -405,13 +405,13 @@ snplural of contrahierba
 saantihurricane
 svthird-person plural imperative of contraer…
 fvform of contraindre
-fvfirst-person plural imperfect indicative
+fvform of contraindre
 fvform of contraindre
 fvform of contraindre
 svform of contraindicar
 svto contraindicate
 svform of contraindicar
-svfirst/third-person singular present subjunctive
+svform of contraindicar
 fvform of contraindre
 svform of contraer
 svform of contraer
@@ -433,9 +433,9 @@ svform of contramarcar
 svform of contramarchar
 svform of contramarchar
 svto countermarch
-svthird-person plural present subjunctive
 svform of contramarchar
-svthird-person plural present subjunctive
+svform of contramarchar
+svform of contramarcar
 svform of contramarcar
 sncountermelody
 sncounter-report
@@ -460,7 +460,7 @@ svinfinitive of contrapesar combined with te
 svform of contrapesar
 svform of contrapesar
 svform of contrapesar
-svfirst-person plural present subjunctive
+svform of contrapesar
 snplural of contrapoder
 svform of contraponer
 svform of contraponer
@@ -478,12 +478,12 @@ fvform of contraposer
 fvform of contraposer
 fvform of contraposer
 fvform of contraposer
-fvfirst-person plural imperfect indicative
+fvform of contraposer
 svform of contrapuntear
 svform of contrapuntear
 svto go up against; compete
 svform of contrapuntear
-svthird-person plural present subjunctive
+svform of contrapuntear
 svform of contrapuntear
 snplural of contrapunteo
 svform of contraponer
@@ -574,23 +574,23 @@ fvform of contrebattre
 fvform of contrebattre
 fvform of contrebattre
 fvform of contrebattre
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of contrebattre
+fvform of contrebattre
 fvform of contrebattre
 fvform of contrebattre
 fvform of contrebattre
 fvfeminine plural of contrebattu
 fvform of contrecarrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of contrecarrer
+fvform of contrecarrer
 fncountercurrent
 fvform of contredire
-fvfirst-person plural imperfect indicative
+fvform of contredire
 fvform of contredire
 fvform of contredire
 fnplural of contre-emploi
 fncounterexample
-fvfirst-person plural present indicative
+fvform of contrefaire
 fvform of contrefaire
 fvform of contrefaire
 fna secondary window placed inside or outside of…
@@ -601,8 +601,8 @@ fnplural of contrepoison
 fvform of contresigner
 fvform of contresigner
 fvform of contresigner
-fvfirst-person plural present indicative
-fvfirst-person plural imperfect indicative
+fvform of contresigner
+fvform of contrevenir
 fvform of contrevenir
 fvform of contrevenir
 fvform of contrevenir
@@ -656,14 +656,14 @@ fvform of controverser
 fvform of controverser
 fvform of controverser
 fvform of controverser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of controverser
+fvform of controverser
 svform of controvertir
 svform of controvertir
 svform of controvertir
 svform of controvertir
 svsecond-person singular voseo imperative of…
-svthird-person plural present subjunctive
+svform of controvertir
 svform of controvertir
 svform of controvertir
 svform of controvertir
@@ -706,14 +706,14 @@ svinfinitive of contusionar combined with te
 svform of contusionar
 svform of contusionar
 svform of contusionar
-svfirst-person plural present subjunctive
+svform of contusionar
 fvform of contusionner
 fvform of contusionner
 fvform of contusionner
 fvform of contusionner
 fvform of contusionner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of contusionner
+fvform of contusionner
 svform of contener
 svform of contener
 snplural of conurbación
@@ -732,7 +732,7 @@ svform of convalecer
 svform of convalecer
 svform of convalecer
 svform of convalecer
-svfirst-person plural present subjunctive
+svform of convalecer
 svform of convalidar
 svform of convalidar
 svform of convalidar
@@ -754,7 +754,7 @@ fvform of conventionner
 fvform of conventionner
 fvform of conventionner
 fvto bring under a pay agreement
-fvsecond-person plural present indicative
+fvform of conventionner
 fafeminine plural of conventuel
 fvform of converger
 svform of converger
@@ -777,14 +777,14 @@ sntalk
 fvform of converser
 safeminine plural of convertidor
 snconvertiplane
-fvsecond-person plural imperfect indicative
+fvform of convertir
 fvform of convexifier
 fvform of convexifier
 fvform of convexifier
 fvform of convexifier
 fvform of convexifier
 fvform of convexifier
-fvfirst-person plural imperfect indicative
+fvform of convexifier
 snplural of convidación
 svgerund of convidar combined with las
 svgerund of convidar combined with les
@@ -843,7 +843,7 @@ svgerund of cooperar combined with les
 svgerund of cooperar combined with los
 svgerund of cooperar combined with nos
 fvform of coopérer
-svfirst/third-person singular present subjunctive
+svform of cooperativizar
 svform of cooperativizar
 svform of cooperativizar
 fnplural of coopératrice
@@ -858,14 +858,14 @@ fvform of coordonner
 fvform of coordonner
 fvform of coordonner
 fvform of coordonner
-svfirst-person plural present subjunctive
+svform of coorganizar
 fvform of coorganiser
 fvform of coorganiser
 fvform of coorganiser
 fvform of coorganiser
 fvform of coorganiser
 fvform of coorganiser
-fvfirst-person plural imperfect indicative
+fvform of coorganiser
 svform of coorganizar
 svform of coorganizar
 svfeminine plural of coorganizado
@@ -929,7 +929,7 @@ fvform of copolymériser
 fvform of copolymériser
 fvform of copolymérisé
 fvto copolymerize
-fvsecond-person plural present indicative
+fvform of copolymériser
 snplural of coportavocía
 dnA native or resident of Coppenbrügge
 fvform of coprécipiter
@@ -937,8 +937,8 @@ fvform of coprécipiter
 fvfeminine plural of coprécipité
 fvform of coprécipiter
 fvform of coprécipiter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of coprécipiter
+fvform of coprécipiter
 svform of copresentar
 svform of copresentar
 svfeminine plural of copresentado
@@ -959,7 +959,7 @@ svinfinitive of copresentar combined with te
 svform of copresentar
 svform of copresentar
 svform of copresentar
-svfirst-person plural present subjunctive
+svform of copresentar
 fvform of coprésider
 fvform of coprésider
 snco-presidency
@@ -994,17 +994,17 @@ svinfinitive of coproducir combined with nos
 svform of coproducir
 svform of coproducir
 svform of coproducir
-svfirst-person plural present subjunctive
+svform of coproducir
 snplural of copropiedad
 saform of coprotagónico
-svfirst/third-person singular present subjunctive
+svform of coprotagonizar
 svform of copublicar
 svform of copublicar
 svform of copublicar
 svform of copublicar
 svform of copublicar
 svform of copublicar
-svfirst-person plural present subjunctive
+svform of copublicar
 fvform of coqueter
 svgerund of coquetear combined with lo
 svgerund of coquetear combined with os
@@ -1020,7 +1020,7 @@ svform of coquificar
 svform of coquificar
 svform of coquificar
 svform of coquificar
-svfirst-person plural present subjunctive
+svform of coquificar
 faplural of coralliforme
 fvform of coraniser
 fvform of coraniser
@@ -1076,7 +1076,7 @@ fvform of corporifier
 fvform of corporifier
 fvform of corporifier
 fvform of corporifier
-fvfirst-person plural imperfect indicative
+fvform of corporifier
 svform of corporizar
 svform of corporizar
 svform of corporizar
@@ -1097,7 +1097,7 @@ sacorrectional
 svform of corregir
 svform of correlacionar
 svform of correlacionar
-svthird-person plural present subjunctive
+svform of correlacionar
 fvform of corréler
 fvform of corréler
 fncorrelogram
@@ -1156,7 +1156,7 @@ svform of cortejar
 snplural of corticotomía
 snshort-sightedness, short-termism
 fvform of cosaisir
-fvfirst-person plural imperfect indicative
+fvform of cosaisir
 svform of coscachear
 svform of coscachear
 svform of coscachear
@@ -1245,7 +1245,7 @@ svform of cosquillear
 svthird-person singular imperative of cosquillear…
 svthird-person singular imperative of cosquillear…
 svthird-person singular imperative of cosquillear…
-svfirst-person plural present subjunctive
+svform of cosquillear
 svthird-person plural imperative of cosquillear…
 svthird-person plural imperative of cosquillear…
 svthird-person plural imperative of cosquillear…
@@ -1291,7 +1291,7 @@ fvform of courbaturer
 fvform of courbaturer
 fvform of courbaturer
 fvform of courbaturer
-fvfirst-person plural imperfect indicative
+fvform of courbaturer
 fafeminine plural of courbetien
 fvform of couronner
 fvform of couronner
@@ -1302,7 +1302,7 @@ fvform of courrieller
 fvform of courrieller
 fvform of courrieller
 fvform of courrieller
-fvfirst-person plural imperfect indicative
+fvform of courrieller
 fvform of courroucer
 fvform of courroucer
 fvform of courroucer
@@ -1333,10 +1333,10 @@ fvform of cousiner
 dvform of coventrieren
 dnform of Coventrieren
 dvform of coventrieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of coventrieren
+dvform of coventrieren
 dnThe act of coventrating.
-dvfirst-person singular present
+dvform of coventrisieren
 dvform of coventrisieren
 fvform of covoiturer
 fvform of covoiturer
@@ -1356,8 +1356,8 @@ fvform of crachouiller
 fvfeminine plural of crachouillé
 fvform of crachouiller
 fvform of crachouiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crachouiller
+fvform of crachouiller
 svform of crackear
 svform of craftear
 fvform of craindre
@@ -1410,8 +1410,8 @@ fvform of crédibiliser
 fvform of crédibiliser
 fvfeminine plural of crédibilisé
 fvform of crédibiliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crédibiliser
+fvform of crédibiliser
 fvform of créditer
 fvform of créditer
 safeminine plural of cremastérico
@@ -1426,8 +1426,8 @@ fvform of crématiser
 fvform of crématiser
 samasculine plural of crematístico
 daform of cremefarbig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of cremefarbig
+daform of cremefarbig
 svform of crenchar
 fvform of créneler
 fvform of crèneler
@@ -1454,7 +1454,7 @@ svform of criminalizar
 fvform of criminaliser
 fvfeminine plural of criminalisé
 fvform of criminaliser
-fvsecond-person plural imperfect indicative
+fvform of criminaliser
 svform of criminalizar
 svform of criminalizar
 svform of criminalizar
@@ -1465,7 +1465,7 @@ svgerund of criminar combined with los
 svgerund of criminar combined with nos
 svform of criminar
 snplural of criminología
-svfirst-person plural present subjunctive
+svform of criogenizar
 svform of criogenizar
 svform of criogenizar
 svfeminine plural of criogenizado
@@ -1497,7 +1497,7 @@ svform of criopreservar
 svform of criopreservar
 svto cryopreserve
 svform of criopreservar
-svthird-person plural present subjunctive
+svform of criopreservar
 svform of criopreservar
 snplural of criptoactivo
 safeminine plural of criptogámico
@@ -1508,7 +1508,7 @@ sncryptojacking
 sncryptomining
 sncryptoporticus
 sncryptorchidism
-svfirst-person plural present subjunctive
+svform of cristalizar
 sncrystallinity
 svform of cristalizar
 svform of cristalizar
@@ -1526,7 +1526,7 @@ fasynonym of cristallin
 fncrystallinity
 fvform of cristalliser
 fvform of cristalliser
-fvsecond-person plural imperfect indicative
+fvform of cristalliser
 fncrystallizer
 fncrystallogen
 snfemale equivalent of cristalógrafo
@@ -1583,7 +1583,7 @@ svinfinitive of cronificar combined with les
 svinfinitive of cronificar combined with los
 svinfinitive of cronificar combined with nos
 svform of cronificar
-svfirst-person plural present subjunctive
+svform of cronificar
 snchronobiology
 snuphill time trial
 safeminine plural of cronográfico
@@ -1597,7 +1597,7 @@ svinfinitive of cronometrar combined with le
 svinfinitive of cronometrar combined with os
 svform of cronometrar
 svform of cronometrar
-svfirst-person plural present subjunctive
+svform of cronometrar
 fnobsolete spelling of croquembouche
 svform of crosspostear
 svform of crossposteado
@@ -1622,7 +1622,7 @@ fvform of croustiller
 fvform of croustiller
 fvform of croustiller
 faform of croustilleux
-fvfirst-person plural imperfect indicative
+fvform of croustiller
 fvform of crucifier
 fvform of crucifier
 svform of crucificar
@@ -1648,7 +1648,7 @@ svform of cruzazulear
 svform of cruzazulear
 svform of cruzazulear
 svform of cruzazulear
-svfirst-person plural present subjunctive
+svform of cruzazulear
 faplural of cryoscopique
 fnplural of cryptomnésie
 fncryptocurrency
@@ -1670,7 +1670,7 @@ svform of cuadricular
 svform of cuadricular
 svform of cuadricular
 svform of cuadricular
-svfirst-person plural present subjunctive
+svform of cuadricular
 safeminine plural of cuadrigémino
 samasculine plural of cuadrigémino
 safeminine plural of cuadrilátero
@@ -1679,7 +1679,7 @@ svform of cuadriplicado
 svform of cuadriplicar
 svform of cuadriplicar
 svform of cuadriplicar
-svthird-person plural present subjunctive
+svform of cuadriplicar
 svform of cuadriplicar
 snquadriporticus
 safeminine plural of cuadrisílabo
@@ -1687,7 +1687,7 @@ samasculine plural of cuadrisílabo
 sasynonym of cuadrúpedo
 svform of cuadruplicar
 svform of cuadruplicar
-svthird-person plural present subjunctive
+svform of cuadruplicar
 svform of cuadruplicar
 saplural of cuadrupolar
 snplural of cuajinicuil
@@ -1701,7 +1701,7 @@ svinfinitive of cualificar combined with les
 svinfinitive of cualificar combined with los
 svinfinitive of cualificar combined with nos
 svform of cualificar
-svfirst-person plural present subjunctive
+svform of cualificar
 svform of cuantificar
 svform of cuantificar
 svform of cuantificar
@@ -1762,7 +1762,7 @@ svform of cuatriplicar
 svform of cuatriplicar
 svform of cuatriplicar
 svform of cuatriplicar
-svthird-person plural present subjunctive
+svform of cuatriplicar
 svform of cuatriplicar
 safeminine plural of cuatrisílabo
 samasculine plural of cuatrisílabo
@@ -1802,7 +1802,7 @@ svform of cucharetear
 svform of cucharetear
 svform of cucharetear
 svform of cucharetear
-svfirst-person plural present subjunctive
+svform of cucharetear
 svform of cuchichear
 svform of cuchichear
 svform of cuchichear
@@ -1974,7 +1974,7 @@ dnform of Cytokinsturm
 faplural of cytométrique
 fnplural of cytomorphose
 dnform of Cytostatikum
-dastrong/mixed nominative/accusative feminine…
+daform of cytostatisch
 fnplural of cytotoxicité
 dvform of dabeistehen
 dvform of dabeistehen
@@ -1993,8 +1993,8 @@ dvto counteract or counter
 fvform of daguerréotyper
 sndaguerreotypy (art or technique of producing…
 daform of dahingehend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of dahingehend
+daform of dahingehend
 sndamascener
 snplural of damasquinado
 fnplural of damasquinage

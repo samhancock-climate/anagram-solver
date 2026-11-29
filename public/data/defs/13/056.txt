@@ -3,7 +3,7 @@ safeminine plural of denunciador
 saaccusatory; denouncing
 snplural of denunciólogo
 dnfemale equivalent of Denunzierer
-dvsecond-person singular preterite
+dvform of denunzieren
 fvform of déodoriser
 fvform of déodoriser
 fvform of déodoriser
@@ -16,7 +16,7 @@ safeminine plural of deontológico
 dadeontological
 fvform of dépanner
 fvform of dépanner
-fvfirst-person plural imperfect indicative
+fvform of déparasiter
 fvform of déparler
 fvform of déparler
 fvform of départager
@@ -32,7 +32,7 @@ svform of departir
 svform of departir
 fvform of départir
 svform of departir
-fvfirst-person plural imperfect indicative
+fvform of départir
 fvform of dépasser
 fvform of dépassionner
 fvform of dépassionner
@@ -40,7 +40,7 @@ fvform of dépassionner
 fafeminine plural of dépassionné
 fvform of dépassionner
 fvform of dépassionner
-fvsecond-person plural imperfect indicative
+fvform of dépassionner
 svform of depauperar
 sndepletion, impoverishment
 svform of depauperar
@@ -64,7 +64,7 @@ fvform of dépénaliser
 fvform of dépénaliser
 fvform of dépénaliser
 fvform of dépénaliser
-fvfirst-person plural imperfect indicative
+fvform of dépénaliser
 svgerund of depender combined with la
 svgerund of depender combined with le
 svgerund of depender combined with lo
@@ -92,11 +92,11 @@ fvform of dépiauter
 fvform of dépister
 fvform of dépister
 fvform of déplacer
-dastrong/mixed nominative/accusative feminine…
+daform of deplaciert
 frunpleasantly
 daform of deplatziert
 daform of deplatziert
-dastrong/mixed nominative/accusative feminine…
+daform of deplaziert
 svgerund of deplorar combined with las
 svgerund of deplorar combined with les
 svgerund of deplorar combined with los
@@ -123,7 +123,7 @@ fvform of dépolariser
 fvform of dépolariser
 fvform of dépolariser
 fvform of dépolariser
-fvfirst-person plural imperfect indicative
+fvform of dépolariser
 fvform of dépolluer
 fvform of dépolluer
 fvform of dépolluer
@@ -132,7 +132,7 @@ fvform of dépolymériser
 fvform of dépolymériser
 fvform of dépolymérisé
 fvto depolymerize
-fvsecond-person plural present indicative
+fvform of dépolymériser
 svgerund of deponer combined with las
 svgerund of deponer combined with les
 svgerund of deponer combined with los
@@ -195,22 +195,22 @@ fvform of déprépucer
 fvform of déprépucer
 fvform of déprépucer
 daform of depressiv
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of depressiv
-dastrong/mixed nominative masculine singular…
+daform of depressiv
+daform of depressiv
+daform of depressiv
 daform of depressiv
 daform of depretiativ
-dastrong genitive masculine/neuter singular
 daform of depretiativ
 daform of depretiativ
+daform of depretiativ
 fvform of déprêtriser
 fvform of déprêtriser
 fvform of déprêtriser
 fvform of déprêtriser
 fvform of déprêtriser
 fvform of déprêtriser
-fvfirst-person plural imperfect indicative
+fvform of déprêtriser
 fvform of déprimer
 fvform of déprimer
 svgerund of deprimir combined with la
@@ -218,7 +218,7 @@ svgerund of deprimir combined with le
 svgerund of deprimir combined with lo
 svgerund of deprimir combined with os
 svform of deprimir
-dastrong/mixed nominative/accusative feminine…
+daform of deprimiert
 svform of deprimir
 fvform of dépriser
 fvform of dépriser
@@ -226,7 +226,7 @@ fvform of dépriver
 fvform of dépriver
 fvform of déprogrammer
 fvform of déprogrammer
-fvfirst-person plural present indicative
+fvform of déprogrammer
 svform of deprotonar
 sndeprotonation
 svform of deprotonar
@@ -247,7 +247,7 @@ fvform of déracémiser
 fvform of déracémiser
 fvform of déracémiser
 fvform of déracémiser
-fvfirst-person plural imperfect indicative
+fvform of déracémiser
 fvform of déraciner
 fvform of déraciner
 fnplural of déracinement
@@ -257,7 +257,7 @@ fvform of déradicaliser
 fvform of déradicaliser
 fvform of déradicalisé
 fvderadicalize
-fvsecond-person plural present indicative
+fvform of déradicaliser
 fvform of dérailler
 fvform of dérailler
 fvform of dérailler
@@ -267,7 +267,7 @@ fvform of déraisonner
 fvform of déraisonner
 fvform of déraisonner
 fvform of déraisonner
-fvfirst-person plural imperfect indicative
+fvform of déraisonner
 fvform of déranger
 fvform of déranger
 fvform of dératiser
@@ -287,15 +287,15 @@ fvform of déréférencer
 fvfeminine plural of déréférencé
 fvform of déréférencer
 fvform of déréférencer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of déréférencer
+fvform of déréférencer
 fvform of dérégler
 fvform of déréglementer
 fvform of déréglementer
 fvform of déréglementer
 fvform of déréglementé
 fvform of déréglementer
-fvsecond-person plural present indicative
+fvform of déréglementer
 fvform of dérégler
 fvform of déréguler
 fvform of déréguler
@@ -304,8 +304,8 @@ faform of dérégulateur
 fvform of déréguler
 dvform of deregulieren
 dvform of deregulieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of deregulieren
+dvform of deregulieren
 svform of derelinquir
 svfeminine plural of derelinquido
 svmasculine plural of derelinquido
@@ -337,7 +337,7 @@ fvform of dérocher
 daderogatory (being or pertaining to a derogatory…
 fvform of déroger
 fvform of dérougir
-fvfirst-person plural imperfect indicative
+fvform of dérougir
 fvform of dérouiller
 fvform of dérouiller
 fvform of dérouiller
@@ -351,7 +351,7 @@ svgerund of derramar combined with les
 svgerund of derramar combined with los
 svgerund of derramar combined with nos
 svform of derrapar
-svfirst-person plural present subjunctive
+svform of derrelinquir
 svform of derrelinquir
 svform of derrelinquir
 svform of derrelinquido
@@ -406,7 +406,7 @@ svform of desabastecer
 svform of desabastecer
 svform of desabastecer
 svform of desabastecido
-svthird-person plural present subjunctive
+svform of desabastecer
 svform of desabastecer
 svform of desabejar
 svform of desabejar
@@ -434,7 +434,7 @@ svform of desabotonar
 svinfinitive of desabotonar combined with os
 svform of desabotonar
 svform of desabotonar
-svfirst-person plural present subjunctive
+svform of desabotonar
 svgerund of desabrir combined with la
 svgerund of desabrir combined with le
 svgerund of desabrir combined with lo
@@ -455,7 +455,7 @@ svinfinitive of desabrigar combined with les
 svinfinitive of desabrigar combined with los
 svinfinitive of desabrigar combined with nos
 svform of desabrigar
-svfirst-person plural present subjunctive
+svform of desabrigar
 svform of desabrir
 svform of desabrochar
 svform of desabrochar
@@ -485,21 +485,21 @@ fvform of désaccorder
 fvform of désaccorder
 fvform of désaccorder
 fvform of désaccorder
-fvfirst-person plural imperfect indicative
+fvform of désaccorder
 fvform of désaccoupler
 fvform of désaccoupler
 fvform of désaccoupler
 fvfeminine plural of désaccouplé
 fvform of désaccoupler
 fvform of désaccoupler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of désaccoupler
+fvform of désaccoupler
 fvform of désaccoutumer
 fvform of désaccoutumer
 fvform of désaccoutumer
 fvform of désaccoutumé
 fvform of désaccoutumer
-fvsecond-person plural present indicative
+fvform of désaccoutumer
 svform of desacelerar
 svfeminine plural of desacelerado
 svmasculine plural of desacelerado
@@ -524,8 +524,8 @@ fvform of désacidifier
 fvfeminine plural of désacidifié
 fvform of désacidifier
 fvform of désacidifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of désacidifier
+fvform of désacidifier
 svform of desacomodar
 svform of desacomodar
 svfeminine plural of desacomodado
@@ -546,7 +546,7 @@ svinfinitive of desacomodar combined with te
 svform of desacomodar
 svform of desacomodar
 svform of desacomodar
-svfirst-person plural present subjunctive
+svform of desacomodar
 svform of desaconsejar
 svform of desaconsejar
 svform of desaconsejar
@@ -570,15 +570,15 @@ svinfinitive of desacordar combined with les
 svinfinitive of desacordar combined with los
 svinfinitive of desacordar combined with nos
 svform of desacordar
-svthird-person singular present indicative
+svform of desacostumbrar
 svform of desacostumbrar
 svform of desacostumbrar
 svform of desacralizar
 fvform of désacraliser
 fvfeminine plural of désacralisé
 fvform of désacraliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of désacraliser
+fvform of désacraliser
 svform of desacralizar
 svform of desacralizar
 svform of desacralizar
@@ -596,7 +596,7 @@ fvform of désactiver
 fvform of désactiver
 fvform of désactiver
 fvform of désactiver
-svthird-person plural present subjunctive
+svform of desactualizar
 svform of desactualizar
 svform of desactualizar
 svform of desactualizar
@@ -698,7 +698,7 @@ svform of desagradecer
 svform of desagradecer
 svform of desagradecer
 svform of desagradecer
-svthird-person plural present subjunctive
+svform of desagradecer
 svform of desagradecer
 faplural of désagrafable
 fvform of désagrafer
@@ -750,7 +750,7 @@ fvform of désagréger
 fvform of désagréger
 fvform of désagréger
 fvform of désagréger
-svfirst-person plural present subjunctive
+svform of desagregar
 svgerund of desaguar combined with las
 svgerund of desaguar combined with les
 svgerund of desaguar combined with los
@@ -790,7 +790,7 @@ fvform of désaimanter
 fvform of désaimanter
 fvform of désaimanter
 fvform of désaimanter
-fvfirst-person plural imperfect indicative
+fvform of désaimanter
 fvform of désaimer
 fvform of désaimer
 svgerund of desainar combined with las
@@ -835,14 +835,14 @@ svinfinitive of desalinear combined with les
 svinfinitive of desalinear combined with los
 svinfinitive of desalinear combined with nos
 svform of desalinear
-svfirst-person plural present subjunctive
+svform of desalinizar
 fvform of désaliniser
 fvform of désaliniser
 fvform of désaliniser
 fvform of désaliniser
 fvform of désaliniser
 fvform of désaliniser
-fvfirst-person plural imperfect indicative
+fvform of désaliniser
 svform of desalinizar
 svfeminine plural of desalinizado
 svmasculine plural of desalinizado
@@ -896,7 +896,7 @@ svinfinitive of desalquilar combined with te
 svform of desalquilar
 svform of desalquilar
 svform of desalquilar
-svfirst-person plural present subjunctive
+svform of desalquilar
 fvform of désaltérer
 fafeminine plural of désaltérant
 fvform of désaltérer
@@ -948,20 +948,20 @@ svform of desambiguar
 svform of desambiguar
 svform of desambiguar
 svform of desambiguar
-svfirst-person plural present subjunctive
+svform of desambiguar
 fvform of désambiguïser
 fvform of désambiguïser
 fvform of désambiguïser
 fvform of désambiguïsé
 fvform of désambiguïser
-fvsecond-person plural present indicative
+fvform of désambiguïser
 fvform of désamianter
 fvform of désamianter
 fvform of désamianter
 fvform of désamianter
 fvform of désamianter
 fvform of désamianter
-fvfirst-person plural imperfect indicative
+fvform of désamianter
 fnplural of désamination
 svonly used in os desamistabais, second-person…
 svonly used in os desamistarais, second-person…
@@ -1048,7 +1048,7 @@ svform of desapalancar
 svform of desapalancar
 svform of desapalancar
 svform of desapalancar
-svthird-person plural present subjunctive
+svform of desapalancar
 svform of desapalancar
 svform of desaparear
 svform of desaparear
@@ -1095,7 +1095,7 @@ svform of desaplicar
 svform of desaplicar
 svform of desaplicar
 svform of desaplicar
-svfirst-person plural present subjunctive
+svform of desaplicar
 svform of desapoderar
 svform of desapoderar
 svfeminine plural of desapoderado
@@ -1111,20 +1111,20 @@ svform of desapoderar
 svform of desapoderar
 svform of desapoderar
 svform of desapoderar
-svfirst-person plural present subjunctive
+svform of desapoderar
 fvform of désappointer
 fvform of désappointer
 fvfeminine plural of désappointé
 fvform of désappointer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-fvform of désapprendre
-fvform of désapprendre
-fvfirst-person plural imperfect indicative
+fvform of désappointer
+fvform of désappointer
 fvform of désapprendre
 fvform of désapprendre
 fvform of désapprendre
-svfirst-person plural present subjunctive
+fvform of désapprendre
+fvform of désapprendre
+fvform of désapprendre
+svform of desaprender
 svform of desaprender
 svform of desaprender
 svform of desaprender
@@ -1173,14 +1173,14 @@ svinfinitive of desarchivar combined with te
 svform of desarchivar
 svform of desarchivar
 svform of desarchivar
-svfirst-person plural present subjunctive
+svform of desarchivar
 fvform of désarçonner
 fvform of désarçonner
 fvform of désarçonner
 fvform of désarçonner
 fvform of désarçonner
 fvform of désarçonner
-fvfirst-person plural imperfect indicative
+fvform of désarçonner
 svform of desarenar
 snplural of desarenador
 svform of desarenar
@@ -1220,7 +1220,7 @@ svinfinitive of desarreglar combined with os
 svinfinitive of desarreglar combined with se
 svform of desarreglar
 svform of desarreglar
-svfirst-person plural present subjunctive
+svform of desarreglar
 fvform of désarrimer
 fvform of désarrimer
 fvform of désarrimer
@@ -1250,7 +1250,7 @@ svinfinitive of desarrugar combined with les
 svinfinitive of desarrugar combined with los
 svinfinitive of desarrugar combined with nos
 svform of desarrugar
-svfirst-person plural present subjunctive
+svform of desarrugar
 svform of desarticular
 fvform of désarticuler¦svform of desarticular
 fvform of désarticuler
@@ -1259,8 +1259,8 @@ svform of desarticular
 svform of desarticular
 svform of desarticular
 fvform of désarticuler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of désarticuler
+fvform of désarticuler
 svform of desartillar
 svform of desartillar
 svfeminine plural of desartillado
@@ -1276,7 +1276,7 @@ svform of desartillar
 svform of desartillar
 svform of desartillar
 svform of desartillar
-svfirst-person plural present subjunctive
+svform of desartillar
 svgerund of desasir combined with las
 svgerund of desasir combined with les
 svgerund of desasir combined with los
@@ -1312,24 +1312,24 @@ svform of desasosegar
 svform of desasosegar
 svform of desasosegar
 svform of desasosegar
-svthird-person plural present subjunctive
+svform of desasosegar
 fvform of désassembler
 fvform of désassembler
 fndisassembler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of désassembler
+fvform of désassembler
 daform of desaströs
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of desaströs
-dastrong/mixed nominative/accusative feminine…
+daform of desaströs
+daform of desaströs
+daform of desaströs
 svform of desatacar
 svform of desatacar
 svform of desatacar
 svform of desatacar
 svform of desatacar
 svform of desatacar
-svfirst-person plural present subjunctive
+svform of desatanizar
 svform of desatanizar
 svform of desatanizar
 svfeminine plural of desatanizado
@@ -1447,7 +1447,7 @@ fvform of désavantager
 fvform of désavantager
 fvform of désavantager
 fvform of désavantager
-fvsecond-person plural imperfect indicative
+fvform of désavantager
 svform of desavenir
 svform of desavenir
 saform of desaventajado
@@ -1457,7 +1457,7 @@ fvform of désaveugler
 fvform of désaveugler
 fvform of désaveugler
 fvform of désaveugler
-fvfirst-person plural imperfect indicative
+fvform of désaveugler
 svform of desavenir
 svform of desavenir
 svform of desavenir
@@ -1467,8 +1467,8 @@ fvform of désavouer
 fvform of désavouer
 dvform of desavouieren
 dvform of desavouieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of desavouieren
+dvform of desavouieren
 safeminine plural of desayunador
 samasculine plural of desayunador
 svgerund of desayunar combined with la
@@ -1537,7 +1537,7 @@ svform of desbarajustar
 svform of desbarajustar
 svto jumble up, mess up, throw into disorder
 svform of desbarajustar
-svthird-person plural present subjunctive
+svform of desbarajustar
 svform of desbaratar
 svform of desbaratar
 svform of desbaratar
@@ -1551,7 +1551,7 @@ svform of desbarrancado
 svform of desbarrancar
 svform of desbarrancar
 svform of desbarrancar
-svthird-person plural present subjunctive
+svform of desbarrancar
 svform of desbarrancar
 svform of desbarrar
 svform of desbarrar
@@ -1648,7 +1648,7 @@ svinfinitive of descabellar combined with te
 svform of descabellar
 svform of descabellar
 svform of descabellar
-svfirst-person plural present subjunctive
+svform of descabellar
 svform of descabezar
 svform of descabezar
 svform of descabezar
@@ -1692,7 +1692,7 @@ svform of descafeinar
 svform of descafeinar
 svform of descafeinar
 svform of descafeinar
-svfirst-person plural present subjunctive
+svform of descafeinar
 svform of descalabrar
 svform of descalabrar
 svfeminine plural of descalabrado
@@ -1710,7 +1710,7 @@ svinfinitive of descalabrar combined with os
 svinfinitive of descalabrar combined with se
 svform of descalabrar
 svform of descalabrar
-svfirst-person plural present subjunctive
+svform of descalabrar
 svform of descalcificar
 svform of descalcificar
 svform of descalcificar
@@ -1733,7 +1733,7 @@ svinfinitive of descalibrar combined with te
 svform of descalibrar
 svform of descalibrar
 svform of descalibrar
-svfirst-person plural present subjunctive
+svform of descalibrar
 svform of descalificar
 svform of descalificar
 svgerund of descalzar combined with la
@@ -1782,8 +1782,8 @@ svgerund of descansar combined with te
 svform of descansar
 svform of descansar
 svform of descansar
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of descapitalizar
+svform of descapitalizar
 svform of descapitalizar
 svform of descarapelar
 svform of descarapelado
@@ -1798,9 +1798,9 @@ svform of descarbonatar
 svform of descarbonatar
 svto decarbonate
 svform of descarbonatar
-svthird-person plural present subjunctive
 svform of descarbonatar
-svthird-person plural present subjunctive
+svform of descarbonatar
+svform of descarbonizar
 svform of descarbonizar
 svform of descarbonizar
 svform of descarbonizar
@@ -1809,7 +1809,7 @@ svform of descarboxilar
 svform of descarboxilar
 svto decarboxylate
 svform of descarboxilar
-svthird-person plural present subjunctive
+svform of descarboxilar
 svform of descarboxilar
 safeminine plural of descargador
 svgerund of descargar combined with le
@@ -1847,7 +1847,7 @@ svinfinitive of descarrilar combined with le
 svinfinitive of descarrilar combined with os
 svform of descarrilar
 svform of descarrilar
-svfirst-person plural present subjunctive
+svform of descarrilar
 svgerund of descartar combined with le
 svgerund of descartar combined with os
 svgerund of descartar combined with te
@@ -1873,7 +1873,7 @@ svinfinitive of descascarar combined with os
 svinfinitive of descascarar combined with te
 svform of descascarar
 svform of descascarar
-svfirst-person plural present subjunctive
+svform of descascarar
 svform of descascarillar
 svform of descascarillar
 svform of descastar
@@ -1903,7 +1903,7 @@ svform of descatalogar
 svform of descatalogar
 svform of descatalogar
 svform of descatalogar
-svthird-person plural present subjunctive
+svform of descatalogar
 svform of descatalogar
 fvform of desceller
 fvform of desceller
@@ -1915,8 +1915,8 @@ fvform of descendre
 fvform of descendre
 svform of desceñir
 svform of descentrar
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of descentralizar
+svform of descentralizar
 svform of descentrar
 svform of descentrar
 svform of descentrar
@@ -1936,7 +1936,7 @@ svform of descerebrar
 svform of descerebrar
 svform of descerebrar
 svform of descerebrar
-svfirst-person plural present subjunctive
+svform of descerebrar
 svform of descerrajar
 svform of descerrajar
 svfeminine plural of descerrajado
@@ -1952,7 +1952,7 @@ svform of descerrajar
 svform of descerrajar
 svform of descerrajar
 svform of descerrajar
-svfirst-person plural present subjunctive
+svform of descerrajar
 svform of descertificar
 svform of descertificar
 svform of descertificar
@@ -1977,7 +1977,7 @@ svform of deschingar
 svform of deschingar
 svform of deschingar
 svform of deschingar
-svfirst-person plural present subjunctive
+svform of deschingar
 svform of deschongar
 svform of deschongar
 svform of deschongar
@@ -1988,7 +1988,7 @@ svinfinitive of deschongar combined with les
 svinfinitive of deschongar combined with los
 svinfinitive of deschongar combined with nos
 svform of deschongar
-svfirst-person plural present subjunctive
+svform of deschongar
 svgerund of descifrar combined with la
 svgerund of descifrar combined with le
 svgerund of descifrar combined with me

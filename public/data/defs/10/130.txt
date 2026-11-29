@@ -11,7 +11,7 @@ svform of implicar
 snimplicitness
 dnimplicature
 daform of implizit
-dastrong/mixed nominative masculine singular
+daform of implizit
 svfeminine plural of implorado
 svmasculine plural of implorado
 fvform of implorer
@@ -40,7 +40,7 @@ fvform of importer
 fvform of importer
 fvform of importer
 dngenitive singular of Importeur
-fvfirst-person plural imperfect indicative
+fvform of importer
 svform of importunar
 fvform of importuner
 fvform of importuner
@@ -60,7 +60,7 @@ svform of impostar
 svform of impostar
 svform of impostar
 svform of impostar
-svfirst-person plural present subjunctive
+svform of impostar
 svform of imprecar
 svform of imprecar
 svfeminine plural of imprecado
@@ -105,7 +105,7 @@ svform of imprimar
 fvform of imprimer
 fvform of imprimer
 svsecond-person singular imperative of imprimir…
-svfirst-person plural present subjunctive
+svform of imprimar
 svsecond-person singular imperative of imprimir…
 svform of imprimir
 svsecond-person plural imperative of imprimir…
@@ -126,7 +126,7 @@ svform of improbar
 svform of improbar
 svform of improbar
 svform of improbar
-svfirst-person plural present subjunctive
+svform of improbar
 safeminine plural of improlijo
 samasculine plural of improlijo
 svform of improntar
@@ -146,8 +146,8 @@ fvpresent participle of improuver
 fvfeminine plural of improuvé
 fvform of improuver
 fvform of improuver
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of improuver
+fvform of improuver
 fvform of improviser
 fvform of improviser
 svform of impugnar
@@ -158,7 +158,7 @@ svform of impugnar
 svinfinitive of impugnar combined with os
 svform of impugnar
 svform of impugnar
-svfirst-person plural present subjunctive
+svform of impugnar
 fnplural of impuissant
 fvform of impulser
 svform of impulsar
@@ -201,8 +201,8 @@ svform of inactivar
 fafeminine plural of inactivé
 svform of inactivar
 fvform of inactiver
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of inactiver
+fvform of inactiver
 fafeminine singular of inactuel
 snrefusal; non-admission
 svform of inadmitir
@@ -228,7 +228,7 @@ fvform of incanter
 fvform of incanter
 fvform of incanter
 fvform of incanter
-fvfirst-person plural imperfect indicative
+fvform of incanter
 fvform of incarcérer
 fvform of incarcérer
 fvform of incarcérer
@@ -236,13 +236,13 @@ svform of incardinar
 svform of incardinar
 svto include; to incorporate
 svform of incardinar
-svthird-person plural present subjunctive
+svform of incardinar
 svform of incardinar
 fvform of incarner
 fvform of incarner
 faincarnative
 fvform of incarner
-fvfirst-person plural imperfect indicative
+fvform of incarner
 svonly used in te incautabas, second-person…
 svonly used in te incautaras, second-person…
 svonly used in se incautaren, third-person plural…
@@ -250,7 +250,7 @@ svonly used in te incautares, second-person…
 svform of incautarse
 svonly used in se incautasen, third-person plural…
 svonly used in te incautases, second-person…
-fvsecond-person plural imperfect indicative
+fvform of incendier
 svform of incensar
 svform of incensar
 svfeminine plural of incensado
@@ -269,7 +269,7 @@ svform of incensar
 svform of incensar
 svform of incensar
 svform of incensar
-svfirst-person plural present subjunctive
+svform of incensar
 svform of incentivar
 snuncertainty
 saplural of incesable
@@ -283,7 +283,7 @@ svform of incidentar
 svform of incidentar
 svto show
 svform of incidentar
-svthird-person plural present subjunctive
+svform of incidentar
 svform of incidir
 svsecond-person plural imperative of incidir…
 svsecond-person plural imperative of incidir…
@@ -301,7 +301,7 @@ svinfinitive of incidir combined with las
 svinfinitive of incidir combined with les
 svinfinitive of incidir combined with los
 svinfinitive of incidir combined with nos
-fvsecond-person plural imperfect indicative
+fvform of incinérer
 snplural of incírculo
 fvform of inciser
 fvform of inciser
@@ -323,7 +323,7 @@ svform of inclinar
 svform of inclinar
 fvform of incliner
 fvform of incliner
-fvfirst-person plural imperfect indicative
+fvform of incliner
 fvform of inclure
 fafeminine plural of inclusif
 fvform of inclure
@@ -354,7 +354,7 @@ fvform of incomber
 fvform of incomber
 fvform of incomber
 fvform of incomber
-fvfirst-person plural imperfect indicative
+fvform of incomber
 fvform of incommoder
 fvform of incommoder
 fvform of incommoder
@@ -386,14 +386,14 @@ svinfinitive of increpar combined with os
 svinfinitive of increpar combined with se
 svform of increpar
 svform of increpar
-svfirst-person plural present subjunctive
+svform of increpar
 snplural of incretina
 fnplural of incrétine
 svform of incriminar
 fvform of incriminer
 fvform of incriminer
 svform of incrustar
-fvfirst-person plural present indicative
+fvform of incruster
 sauncrossable
 svform of incubar
 fvform of incuber
@@ -421,9 +421,9 @@ svform of inculpar
 svform of inculpar
 fvform of inculper
 svform of inculcar
-fvsecond-person plural imperfect indicative
+fvform of inculquer
 snplural of incultura
-svfirst-person plural present subjunctive
+svform of incumbir
 svform of incumbir
 svfeminine plural of incumbido
 svmasculine plural of incumbido
@@ -457,7 +457,7 @@ fvform of incurver
 fvform of incurver
 fvform of incurver
 fvform of incurver
-fvfirst-person plural imperfect indicative
+fvform of incurver
 svform of indagar
 snfemale equivalent of indagador
 svform of indagar
@@ -472,7 +472,7 @@ fvform of indaguer
 fvform of indaguer
 fvform of indaguer
 fvform of indaguer
-fvfirst-person plural imperfect indicative
+fvform of indaguer
 famasculine plural of indécisif
 faaccidental (not deliberate)
 fvform of indemniser
@@ -500,7 +500,7 @@ fvform of indexer
 fvform of indexer
 fvform of indexer
 daform of indezent
-dastrong genitive masculine/neuter singular
+daform of indezent
 dacomparative degree of indezent
 safeminine plural of indianés
 samasculine plural of indianés
@@ -528,15 +528,15 @@ svform of indiciar
 svform of indiciar
 svform of indiciar
 svform of indiciar
-svfirst-person plural present subjunctive
+svform of indiciar
 fvform of indifférer
 fvform of indifférer
 fvform of indifférer
 fvfeminine singular of indifféré
-fvsecond-person plural present indicative
+fvform of indifférer
 fnplural of indigénat
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of indigen
+daform of indigen
 svform of indigestar
 fvform of indigner
 svform of indignar
@@ -551,7 +551,7 @@ fvform of indigner
 fvform of indigner
 fvform of indigner
 fvform of indigner
-fvfirst-person plural imperfect indicative
+fvform of indigner
 dnform of Indikativ
 dngenitive singular of Indikativ
 fvform of indiquer
@@ -571,7 +571,7 @@ fvform of individuer
 fvform of individuer
 fvfeminine singular of individué
 fvto individuate
-fvsecond-person plural present indicative
+fvform of individuer
 svform of indizar
 saplural of indizable
 svform of indizar
@@ -606,8 +606,8 @@ svform of inducir
 svform of inducir
 svform of inducir
 daform of induktiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of induktiv
+daform of induktiv
 svform of indultar
 svform of indultar
 svform of indultar
@@ -618,7 +618,7 @@ svinfinitive of indultar combined with os
 svinfinitive of indultar combined with se
 svform of indultar
 svform of indultar
-svfirst-person plural present subjunctive
+svform of indultar
 faplural of indurable
 fvform of indurer
 fvform of indurer
@@ -641,7 +641,7 @@ svform of inejecutar
 svform of inejecutar
 svto unexecute; undo the act of executing (various…
 svform of inejecutar
-svthird-person plural present subjunctive
+svform of inejecutar
 svform of inejecutar
 fafeminine singular of inemployé
 fafeminine plural of inentamé
@@ -661,7 +661,7 @@ fvform of inerter
 fvform of inerter
 daform of inert
 dasuperlative degree of inert
-dastrong/mixed nominative masculine singular…
+daform of inert
 daform of inert
 dndative plural of Inertgas
 dngenitive singular of Inertgas
@@ -732,8 +732,8 @@ svinfinitive of infatuar combined with te
 svform of infatuar
 svform of infatuar
 svform of infatuar
-svfirst-person plural present subjunctive
-svfirst/third-person singular present subjunctive
+svform of infatuar
+svform of infeccionar
 svform of infeccionar
 fafeminine singular of infécondé
 svform of infectar
@@ -752,7 +752,7 @@ fvform of inféoder
 fvform of inféoder
 fvform of inféoder
 fvform of inféoder
-fvfirst-person plural imperfect indicative
+fvform of inféoder
 fvform of inférer
 fvform of inférer
 fvform of inférer
@@ -763,8 +763,8 @@ fvform of inférer
 fvform of inférer
 svform of inferir
 daform of inferior
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of inferior
+daform of inferior
 svform of inferir
 svform of inferir
 svinfinitive of inferir combined with las
@@ -772,7 +772,7 @@ svinfinitive of inferir combined with les
 svinfinitive of inferir combined with los
 svinfinitive of inferir combined with nos
 daform of infertil
-dastrong genitive masculine/neuter singular
+daform of infertil
 dacomparative degree of infertil
 svform of infestar
 fvform of infester
@@ -788,11 +788,11 @@ svform of infestar
 svform of infestar
 fvform of infester
 fvform of infester
-svfirst-person plural present subjunctive
+svform of infestar
 fvform of infester
 fvform of infester
 fvform of infester
-fvfirst-person plural imperfect indicative
+fvform of infester
 svform of infeudar
 svform of infeudar
 svfeminine plural of infeudado
@@ -808,13 +808,13 @@ svform of infeudar
 svform of infeudar
 svform of infeudar
 svform of infeudar
-svfirst-person plural present subjunctive
+svform of infeudar
 dvobsolete spelling of infizieren
 svform of inficionar
 svform of inficionar
 svto infect
 svform of inficionar
-svthird-person plural present subjunctive
+svform of inficionar
 svform of inficionar
 svform of inferir
 svform of inferir
@@ -827,7 +827,7 @@ fvform of infirmer
 fainfirmative
 fvform of infirmer
 fvform of infirmer
-fvfirst-person plural imperfect indicative
+fvform of infirmer
 fvform of infixer
 fvform of infixer
 fvform of infixer
@@ -837,7 +837,7 @@ fvform of infixer
 fvform of infixer
 fvform of infixer
 dvform of infizieren
-svfirst/third-person singular present subjunctive
+svform of inflacionar
 svform of inflamar
 svform of inflamar
 sainflammatory
@@ -850,7 +850,7 @@ svinfinitive of inflamar combined with te
 svform of inflamar
 svform of inflamar
 svform of inflamar
-svfirst-person plural present subjunctive
+svform of inflamar
 svgerund of inflar combined with le
 svgerund of inflar combined with me
 svgerund of inflar combined with os
@@ -859,7 +859,7 @@ svform of inflar
 svform of inflar
 fvfeminine plural of infléchi
 svform of infligir
-svfirst-person plural present subjunctive
+svform of infligir
 fvform of influer
 fvform of influencer
 fvform of influencer
@@ -894,7 +894,7 @@ svform of infradotar
 svform of infradotar
 svto underfund
 svform of infradotar
-svthird-person plural present subjunctive
+svform of infradotar
 svform of infradotar
 snplural of infrafilo
 sninfraorder
@@ -902,7 +902,7 @@ fninfraorder
 svform of infringir
 svsecond-person singular voseo imperative of…
 svform of infringir
-svfirst-person plural present subjunctive
+svform of infundir
 svform of infundir
 svform of infundir
 svform of infundir
@@ -935,7 +935,7 @@ svform of ingeniar
 fvform of ingénier
 fvform of ingénier
 fvform of ingénier
-fvfirst-person plural imperfect indicative
+fvform of ingénier
 daform of ingeniös
 dacomparative degree of ingeniös
 daform of ingeniös
@@ -967,9 +967,9 @@ svform of ingurgitar
 svto ingurgitate; swallow
 fvform of ingurgiter¦svform of ingurgitar
 fvform of ingurgiter
-svthird-person plural present subjunctive
+svform of ingurgitar
 safeminine plural of ingusetio
-dvfirst-person singular present
+dvform of inhaftieren
 svform of inhalar
 svform of inhalar
 svform of inhalar
@@ -984,7 +984,7 @@ fvform of inhaler
 dvform of inhalieren
 dalacking content or substance
 daform of inhärent
-dastrong/mixed nominative masculine singular
+daform of inhärent
 daform of inhärent
 fvform of inhiber
 fvform of inhiber
@@ -1002,10 +1002,10 @@ svform of inhibir
 svform of inhibir
 svform of inhibir
 svinfinitive of inhibir combined with les
-fainhomogeneous¦dastrong/mixed nominative/accusative feminine…
+fainhomogeneous¦daform of inhomogen
 svform of inhumar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of inhuman
+daform of inhuman
 svform of inhumar
 svform of inhumar
 svform of inhumar
@@ -1033,8 +1033,8 @@ fvform of injecter
 fvform of injecter
 fafeminine plural of injectif
 daform of injektiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of injektiv
+daform of injektiv
 daform of injektiv
 snobsolete spelling of ingeniería
 svform of injerir
@@ -1050,7 +1050,7 @@ svinfinitive of injertar combined with lo
 svinfinitive of injertar combined with os
 svform of injertar
 svform of injertar
-svfirst-person plural present subjunctive
+svform of injertar
 svthird-person plural imperative of injerir…
 svgerund of injerir
 svform of injerir
@@ -1077,24 +1077,24 @@ svform of injuriar
 svform of injuriar
 fvform of injurier
 fvform of injurier
-svfirst-person plural present subjunctive
+svform of injuriar
 fvform of injurier
 fvform of injurier
-fvfirst-person plural imperfect indicative
+fvform of injurier
 daform of inkarnat
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of inkarnat
+daform of inkarnat
 daform of inkarnat
 daform of inkommod
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of inkommod
+daform of inkommod
 daform of inkommod
 dninconstancy
 dngenitive singular of Inkubator
 dnfemale equivalent of Inländer (“native,…
 dvform of inlinern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of inlinern
+dvform of inlinern
 svform of inmigrar
 svform of inmigrar
 svfeminine plural of inmigrado
@@ -1131,7 +1131,7 @@ svinfinitive of inmutar combined with les
 svinfinitive of inmutar combined with los
 svinfinitive of inmutar combined with nos
 svform of inmutar
-dvsecond-person plural dependent present
+dvform of innehalten
 dvform of innehalten
 dngenitive of Innenhof
 dnsynonym of Tretlager (“bottom bracket”);…
@@ -1144,9 +1144,9 @@ fvform of innerver
 fvform of innerver
 fvform of innerver
 fvform of innerver
-fvfirst-person plural imperfect indicative
+fvform of innerver
 dvto become aware
-dastrong/mixed nominative/accusative feminine…
+daform of inniglich
 snsnowmaking, snow production
 fvform of innocenter
 fvform of innocenter
@@ -1176,7 +1176,7 @@ svform of inobservar
 svform of inobservar
 svto fail to observe
 svform of inobservar
-svthird-person plural present subjunctive
+svform of inobservar
 famasculine plural of inobservé¦svform of inobservar
 svform of inocular
 svform of inocular
@@ -1191,10 +1191,10 @@ svform of inocular
 fvform of inoculer
 fvform of inoculer
 fvform of inoculer
-fvfirst-person plural imperfect indicative
+fvform of inoculer
 faunofficial; not official
 sapointless
-dvfirst-person singular present
+dvform of inokulieren
 fvform of inonder
 fvform of inonder
 samasculine plural of inopinado
@@ -1218,8 +1218,8 @@ svform of inquinar
 svform of inquinar
 svform of inquinar
 svform of inquinar
-svfirst-person plural present subjunctive
-svfirst-person plural present subjunctive
+svform of inquinar
+svform of inquirir
 svform of inquirir
 svfeminine plural of inquirido
 svmasculine plural of inquirido
@@ -1258,7 +1258,7 @@ svform of inseminar
 svform of inseminar
 svform of inseminar
 fvform of inséminer
-fvsecond-person plural imperfect indicative
+fvform of inséminer
 fafeminine plural of inséparé
 safeminine plural of insepulto
 fvform of insérer
@@ -1301,7 +1301,7 @@ svform of insidiar
 svform of insidiar
 svform of insidiar
 svform of insidiar
-svfirst-person plural present subjunctive
+svform of insidiar
 fvform of insignifier
 fvpast participle of insignifier
 saugly
@@ -1309,9 +1309,9 @@ fvform of insinuer
 svform of insinuar
 svform of insinuar
 fvform of insinuer
-svfirst-person plural present subjunctive
+svform of insinuar
 fvform of insinuer
-fvfirst-person plural imperfect indicative
+fvform of insinuer
 fvform of insister
 fvform of insister
 fvform of insister
@@ -1324,7 +1324,7 @@ sncompact copier
 svform of insolentar
 svform of insolentar
 svform of insolentar
-svthird-person plural present subjunctive
+svform of insolentar
 dnplural of Insolenz
 fnplural of insoleuse
 fainsomnious
@@ -1336,15 +1336,15 @@ fvform of inspirer
 svform of inspirar
 svform of inspirar
 fvform of inspirer
-fvfirst-person plural imperfect indicative
+fvform of inspirer
 svform of instar
 sainstallable
 svform of instalar
 svform of instanciar
 svform of instanciar
 svto instantiate
-svthird-person plural present subjunctive
-dastrong/mixed nominative/accusative feminine…
+svform of instanciar
+daform of inständig
 svgerund of instar combined with os
 svgerund of instar combined with se
 svgerund of instar combined with te
@@ -1388,28 +1388,28 @@ svinfinitive of instilar combined with te
 svform of instilar
 svform of instilar
 svform of instilar
-svfirst-person plural present subjunctive
+svform of instilar
 fvform of instiller
 fvpresent participle of instiller
 fvform of instiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of instiller
+fvform of instiller
 fvform of instituer
 fvform of instituer
 fvform of instituer
 svform of instituir
 svform of instituir
-fvsecond-person plural imperfect indicative
+fvform of instituer
 svsecond-person singular voseo imperative of…
 fainstitutive
-svthird-person plural present subjunctive
 svform of instituir
 svform of instituir
+svform of instituir
 svform of instruir
 svform of instruir
 svform of instruir
 svform of instruir
-fvsecond-person plural imperfect indicative
+fvform of insuffler
 svform of insuflar
 svfeminine plural of insuflado
 svmasculine plural of insuflado
@@ -1425,7 +1425,7 @@ svinfinitive of insuflar combined with te
 svform of insuflar
 svform of insuflar
 svform of insuflar
-svfirst-person plural present subjunctive
+svform of insuflar
 dngenitive singular of Insulaner
 safeminine singular of insulínico
 snplural of insulsez
@@ -1460,17 +1460,17 @@ svform of insurgir
 svform of insurgir
 svform of insurgir
 svform of insurgir
-fvfirst-person plural imperfect indicative
+fvform of insurger
 svform of insurgir
 svform of insurgir
 svform of insurgir
 svform of insurgir
-svfirst-person plural present subjunctive
+svform of insurgir
 daform of intakt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of intakt
-dastrong/mixed nominative/accusative feminine…
+daform of intakt
+daform of intakt
+daform of intakt
 daintangible
 svform of intear
 svform of intear
@@ -1478,7 +1478,7 @@ svform of intear
 svform of intear
 svform of intear
 svform of intear
-dastrong/mixed nominative/accusative feminine…
+daform of integer
 svform of integrar
 fvform of intégrer
 svform of integrar
@@ -1487,10 +1487,10 @@ snplural of integrasa
 svform of integrar
 fvform of intégrer
 daform of integer
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of integer
-fvfirst-person plural imperfect indicative
+daform of integer
+daform of integer
+fvform of intégrer
 fnplural of intégrité
 svform of inteligir
 svform of inteligir
@@ -1502,10 +1502,10 @@ svform of inteligir
 fafeminine singular of intempéré
 famasculine plural of intempéré
 sadarkest (only used with the femenine noun noche,…
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
 svform of intencionar
-svfirst-person plural present subjunctive
+svform of intencionar
+svform of intencionar
+svform of intender
 svform of intender
 snfemale equivalent of intendente
 svform of intender
@@ -1538,7 +1538,7 @@ fvform of intercaler
 fvform of intercaler¦svform of intercalar
 fvform of intercaler
 fvfeminine singular of intercalé
-fvsecond-person plural present indicative
+fvform of intercaler
 fvform of intercéder
 fvform of intercéder
 fvfeminine singular of intercédé
@@ -1547,12 +1547,12 @@ sninterquel
 svform of interdecir
 svform of interdecir
 svto interdict; to ban
-svsecond-person singular voseo present indicative
+svform of interdecir
 svform of interdecir
 svform of interdecir
 svfeminine singular of interdicho
 svpast participle of interdecir
-svthird-person plural present subjunctive
+svform of interdecir
 svform of interdecir
 fvform of interdire
 svform of interdecir
@@ -1564,14 +1564,14 @@ fvform of interfacer
 fvform of interfacer
 fvform of interfacer
 fvfeminine singular of interfacé
-fvsecond-person plural present indicative
+fvform of interfacer
 fvform of interférer
 fvform of interférer
 snplural of interfijo
 svform of interferir
 dndative plural of Interfix
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of interfoliar
+svform of interfoliar
 svform of interfoliar
 snplural of interfón
 svform of intergradar
@@ -1594,12 +1594,12 @@ fvform of interner
 fvform of interner¦dngenitive singular of Internat
 fvform of interner
 fvform of interner
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of internieren
+fvform of interner
 sninternism
 sninternode
 snplural of internudo
-svthird-person singular present indicative
+svform of interoperar
 svform of interoperar
 svform of interoperar
 samasculine plural of interóseo
@@ -1607,7 +1607,7 @@ svform of interpelar
 fvform of interpeler
 fvform of interpeler¦svform of interpelar
 fvform of interpeler
-svthird-person plural present subjunctive
+svform of interpelar
 sainterplate
 sainterplane
 svform of interpolar
@@ -1615,8 +1615,8 @@ fvform of interpoler
 svform of interpolar
 fvform of interpoler¦svform of interpolar
 fvform of interpoler
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of interpolar
+fvform of interpoler
 fvform of interposer
 fvform of interposer
 fvform of interposer
@@ -1647,7 +1647,7 @@ svinfinitive of intestar combined with se
 svinfinitive of intestar combined with te
 svform of intestar
 svform of intestar
-svfirst-person plural present subjunctive
+svform of intestar
 snfemale equivalent of intibucano
 saof, from or relating to Intibucá
 fvform of intimer
@@ -1665,14 +1665,14 @@ fvform of intimer
 fvform of intimer
 fvform of intimer
 fvform of intimer
-fvfirst-person plural present indicative
+fvform of intimider
 fnplural of intimisme
 snplural of intimismo
 svform of intitular
 svform of intitular
 svform of intitular
 svform of intitular
-fvsecond-person plural imperfect indicative
+fvform of intituler
 fvform of intoxiquer
 fvform of intoxiquer
 fvform of intoxiquer
@@ -1715,7 +1715,7 @@ svform of intrincar
 svform of intrincar
 svform of intrincar
 svform of intrincar
-svthird-person plural present subjunctive
+svform of intrincar
 svform of intrincar
 svform of intricar
 sainstructed, dextrous
@@ -1724,7 +1724,7 @@ samasculine plural of intrónico
 fvform of introniser
 fvform of introniser
 fvform of introniser
-fvsecond-person plural present indicative
+fvform of introniser
 safeminine singular of introverso
 saintrovert
 svform of intrusar
@@ -1748,11 +1748,11 @@ svinfinitive of intrusar combined with te
 svform of intrusar
 svform of intrusar
 svform of intrusar
-svfirst-person plural present subjunctive
+svform of intrusar
 sninfiltrator
 daform of intrusiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of intrusiv
+daform of intrusiv
 svform of intubar
 fvform of intuber
 svform of intubar
@@ -1782,7 +1782,7 @@ fvform of inutiliser
 fvform of inutiliser
 fvform of inutiliser
 fvto make unusable
-fvsecond-person plural present indicative
+fvform of inutiliser
 svform of inutilizar
 svform of invadir
 svform of invadir
@@ -1798,15 +1798,15 @@ fvfeminine plural of invaginé
 svform of invaginar
 fvform of invaginer
 fvform of invaginer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of invaginer
+fvform of invaginer
 faplural of invalable
 fvform of invalider¦svform of invalidar
 fvform of invalider
 svform of invalidar
 fvform of invalider
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of invalider
+fvform of invalider
 safeminine plural of invariado
 samasculine plural of invariado
 fvform of invectiver
@@ -1815,7 +1815,7 @@ dnplural of Invektive
 svform of invenir
 svform of invenir
 svform of invenir
-svfirst-person plural present subjunctive
+svform of invenir
 svform of invenir
 svform of inventar¦dndative plural of Inventar
 fvform of inventer
@@ -1832,7 +1832,7 @@ svform of invernar
 svform of invernar
 svform of invernar
 svform of invernar
-svfirst-person plural present subjunctive
+svform of invernar
 safeminine plural of invernizo
 samasculine plural of invernizo
 fainvertible
@@ -1849,8 +1849,8 @@ svinfinitive of investir combined with se
 svform of investir
 fvform of investir
 daform of investiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of investiv
+daform of investiv
 daform of investiv
 svform of inviar
 svform of inviar
@@ -1869,7 +1869,7 @@ svform of invenir
 svform of invenir
 safeminine plural of inviolado
 svform of invertir
-svfirst-person plural present subjunctive
+svform of investir
 svform of investir
 svform of investir
 svform of investir
@@ -1891,7 +1891,7 @@ snplural of involucro
 fvform of involuer
 fvform of involuer
 fvform of involuer
-fvfirst-person plural imperfect indicative
+fvform of involuer
 famasculine plural of involutif
 safeminine singular of involutivo
 fvform of invoquer
@@ -1903,14 +1903,14 @@ svinfinitive of inyectar combined with os
 safeminine plural of inyectivo
 samasculine plural of inyectivo
 daform of inzident
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of inzident
+daform of inzident
 daform of inzident
 dnplural of Inzidenz
 dnform of Iodbromid
 dngenitive singular of Iodbromid
 dniodine chloride
-dastrong/mixed nominative/accusative feminine…
+daform of iodhaltig
 fvform of iodler
 fvform of iodler
 fvform of iodler
@@ -1941,8 +1941,8 @@ svinfinitive of ionizar combined with nos
 svform of ionizar
 snplural of ionosfera
 daform of ionotrop
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ionotrop
+daform of ionotrop
 daform of ionotrop
 sniotation
 dnplural of IP-Adresse
@@ -1956,8 +1956,8 @@ daform of irakisch
 fnIranologist
 fnfeminine plural of Iraqien
 dngenitive singular of Irdengut
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of irdisch
+daform of irdisch
 fnThe state or office of an irenarch
 svform of erguir
 svform of erguir
@@ -1978,15 +1978,15 @@ dnfemale equivalent of Irländer
 safeminine plural of irmandiño
 samasculine plural of irmandiño
 daIroquoian
-svfirst-person plural present subjunctive
+svform of ironizar
 dnfemale equivalent of Ironiker
 fvform of ironiser
 fvform of ironiser
 fvform of ironiser
 fvform of ironiser
 fvform of ironiser
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of ironisieren
+fvform of ironiser
 svform of ironizar
 svform of ironizar
 svfeminine plural of ironizado

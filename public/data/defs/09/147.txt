@@ -2,57 +2,57 @@
 fnplural of Zuanaise
 dndative plural of Zubehör
 dngenitive singular of Zubehör
-dvfirst-person singular dependent present
+dvform of zubilligen
 dvpresent participle of zubinden
-dvsecond-person singular dependent present
+dvform of zubinden
 dvform of zubringen
 dnsynonym of Zucchini
 dndative plural of Zucchini
 dngenitive singular of Zucchino
-dvsecond-person plural preterite
+dvform of züchten
 dvform of züchtigen
 dvform of zuckend
 dngenitive singular of Zuckerei
 dvform of zuckern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of zuckern
+dvform of zuckern
 dvpresent participle of zudecken
 dvform of zudecken
-dvsecond-person plural dependent preterite
+dvform of zudecken
 dvto approach, to come closer (perceived as…
 dvform of zudrücken
 dndedication
-dvsecond-person plural dependent present
+dvform of zuerkennen
 dvpresent participle of zufallen
 dvform of zufallen
 dvform of zufallen
 dngenitive singular of Zufluss
 dvform of zuflüstern
-dvfirst-person singular dependent present
+dvform of zuflüstern
 dvform of zufrieren
 dvform of zufrieren
 dvform of zufrieren
 dvpresent participle of zuführen
-dastrong/mixed nominative/accusative feminine…
+daform of zugängig
 daform of zugegen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of zugegen
-dvsecond-person singular preterite
+daform of zugegen
+daform of zugegen
+dvform of zügeln
 daform of zügig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of zügig
-dastrong/mixed nominative masculine singular…
+daform of zügig
+daform of zügig
+daform of zügig
 daform of zügig
 dvform of zugehen
 dngenitive singular of Zugriff
-dnnominative/genitive/accusative plural
+dnform of Zugstück
 dngenitive singular of Zugstück
 dngenitive singular of Zugvogel
 dvpresent participle of zukaufen
 dvpresent participle of zukehren
-dvsecond-person plural dependent preterite
+dvform of zukehren
 dvpresent participle of zukleben
 dvform of zuknöpfen
 dvform of zukommen
@@ -68,7 +68,7 @@ snplural of zumacal
 snplural of zumacar
 dvpresent participle of zumachen
 dvform of zumachen
-dvsecond-person plural dependent preterite
+dvform of zumachen
 saof, from or relating to Zumaia
 svform of zumbar
 svform of zumbar
@@ -86,14 +86,14 @@ dntinder, kindling
 dvform of zunehmen
 daform of zünftig
 dvform of züngeln
-dvsecond-person plural preterite
+dvform of züngeln
 dngenitive singular of Zünglein
 dvpresent participle of zunicken
 dvform of zunicken
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of zunicken
+dvform of zunicken
 dvpresent participle of zuordnen
-dvsecond-person singular dependent present
+dvform of zuordnen
 dvto block up something by cluttering, cluttering…
 dnfemale equivalent of Zürcher
 svform of zurcir
@@ -149,7 +149,7 @@ svinfinitive of zurriar combined with te
 svform of zurriar
 svform of zurriar
 svform of zurriar
-svfirst-person plural present subjunctive
+svform of zurriar
 svgerund of zurrir
 svform of zurrir
 svform of zurrir
@@ -179,7 +179,7 @@ dvform of zustoßen
 dvform of zustimmen
 dvform of zustopfen
 dvform of zustopfen
-dvfirst/third-person singular dependent preterite
+dvform of zustopfen
 dvform of zustoßen
 dvto head to, make for
 dvform of zustehen
@@ -187,14 +187,14 @@ dvform of zustehen
 dvto rush
 dvpresent participle of zuteilen
 dvform of zuteilen
-dvsecond-person plural dependent preterite
+dvform of zuteilen
 dvform of zutrinken
 dvform of zutrinken
 dvform of zutrinken
 dvform of zutreten
 dvpresent participle of zutrauen
 dvform of zutrauen
-dvsecond-person plural dependent preterite
+dvform of zutrauen
 dvpresent participle of zutreten
 dvform of zutreten
 dvform of zutrinken
@@ -204,16 +204,16 @@ dvform of zuvorkommen
 dvform of zuvorkommen
 dngenitive singular of Zuwachs
 dvform of zuwachsen
-dvfirst-person singular dependent present
-dvthird-person singular dependent present
 dvform of zuwandern
-dvsecond-person plural dependent preterite
+dvform of zuwandern
+dvform of zuwandern
+dvform of zuwenden
 dvpresent participle of zuweisen
 dvform of zuweisen
 dvpresent participle of zuwenden
 dvpresent participle of zuwerfen
 dvform of zuwerfen
-dvsecond-person singular dependent preterite
+dvform of zuweisen
 dvform of zuwachsen
 dvform of zuwachsen
 dvform of zuwerfen
@@ -227,7 +227,7 @@ dndative plural of Zuzügler
 dngenitive singular of Zuzügler
 dvto shut by pinching or squeezing
 doobsolete spelling of zwanzig
-dvsecond-person singular preterite
+dvform of zwängen
 fvform of zwanzer
 fvform of zwanzer
 fvform of zwanzer
@@ -237,7 +237,7 @@ fvform of zwanzer
 fnplural of zwanzeur
 fnfemale equivalent of zwanzeur
 dnplural of Zwanzig
-fvfirst-person plural imperfect indicative
+fvform of zwanzer
 doobsolete spelling of zwanzig
 dvform of zweifeln
 dvform of zweifeln
@@ -245,7 +245,7 @@ dnA dyad.
 doobsolete spelling of zwanzig
 dnbicorn (hat)
 datwo-day
-dvthird-person singular present
+dvform of zweiteilen
 dndative plural of Zweitor
 dngenitive of Zweitor
 dngenitive singular of Zwergara
@@ -254,8 +254,8 @@ dnplural of Zwetsche
 dnplum (fruit)
 dnalternative form of Zwetschge
 doobsolete spelling of zwanzig
-dvsecond-person singular preterite
-dvfirst/third-person singular preterite
+dvform of zwicken
+dvform of zwiebeln
 dnform of Zwielaut
 dngenitive singular of Zwielaut
 dnstronghold built for the purpose of suppressing…
@@ -264,11 +264,11 @@ faZwinglian
 dvform of zwinkern
 dvform of zwinkern
 daform of zwirnen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of zwirnen
-dvsecond-person singular preterite
-dvfirst-person singular present
+daform of zwirnen
+daform of zwirnen
+dvform of zwirnen
+dvform of zwitschern
 dnform of Zwölfeck
 dngenitive singular of Zwölfeck
 datwelvefold
@@ -279,7 +279,7 @@ fvform of zyeuter
 fvform of zyeuter
 fvform of zyeuter
 fvform of zyeuter
-fvfirst-person plural imperfect indicative
+fvform of zyeuter
 fnplural of zygadite
 fnplural of zygénidé
 fnplural of zygopode
@@ -287,7 +287,7 @@ fnzygopteran; damselfly
 fazygotic
 fnzymology
 fazymotic
-dastrong/mixed nominative/accusative feminine…
+daform of zyprisch
 fnplural of zyrcaloy
 fna drink composed of milk and beer
 fna drink composed of milk and beer

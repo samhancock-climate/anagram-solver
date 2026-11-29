@@ -164,7 +164,7 @@ svfeminine plural of patronizado
 svinfinitive of patrullar combined with las
 svform of pavimentar
 svform of pavimentar
-svfirst-person plural present subjunctive
+svform of pavimentar
 svform of pavonear
 svgerund of pavonear combined with os
 svform of payasear
@@ -175,7 +175,7 @@ samasculine plural of pedorriento
 snPelagianism
 snplural of pelirrojito
 svinfinitive of pellizcar combined with los
-svfirst-person plural present subjunctive
+svform of pellizcar
 svinfinitive of penalizar combined with nos
 srstupidly, foolishly
 samasculine plural of penetrador
@@ -226,7 +226,7 @@ svform of persistir
 svform of persistir
 svform of persistir
 svform of persistir
-svthird-person plural present subjunctive
+svform of personalizar
 snpersonalism
 svform of persuadir
 saplural of persuasible
@@ -237,7 +237,7 @@ svinfinitive of pervertir combined with los
 svform of pervertir
 sapescetarian
 svform of pestañear
-svfirst-person plural present subjunctive
+svform of peticionar
 svform of petrificar
 svinfinitive of petrificar combined with me
 svform of petrificar
@@ -336,7 +336,7 @@ svinfinitive of postergar combined with les
 svinfinitive of postergar combined with los
 sapost-Marxist
 svform of postponer
-svfirst-person plural present subjunctive
+svform of postponer
 svto postproduce
 svform of postponer
 snafterburner
@@ -356,7 +356,7 @@ svform of preaprobar
 svform of precalculado
 svform of precalentar
 svform of precalentar
-svthird-person plural present subjunctive
+svform of precalentar
 saform of precanceroso
 svform of precintar
 svinfinitive of precintar combined with los
@@ -406,7 +406,7 @@ sapre-Socratic
 svgerund of prestar combined with los
 svform of prestigiar
 svform of presuponer
-svfirst-person plural present subjunctive
+svform of presurizar
 svinfinitive of presurizar combined with lo
 svinfinitive of presurizar combined with os
 svinfinitive of presurizar combined with se
@@ -468,7 +468,7 @@ svinfinitive of prolongar combined with las
 svinfinitive of prolongar combined with los
 svinfinitive of promediar combined with los
 svform of promocionar
-svfirst-person plural present subjunctive
+svform of promulgar
 fafeminine plural of pronominal¦saplural of pronominal¦dngenitive singular of Pronominale
 snpronouncer (something which pronounces)
 svform of pronunciar
@@ -529,11 +529,11 @@ safeminine plural of publicador
 svform of publicitar
 svinfinitive of publicitar combined with me
 svform of publicitar
-svfirst-person plural present subjunctive
+svform of publicitar
 svgerund of poder combined with indirect object…
 snplural of pueblecillo
 snplural of puertecilla
-svfirst-person plural present subjunctive
+svform of pulverizar
 svform of pulverizar
 svinfinitive of pulverizar combined with os
 svinfinitive of pulverizar combined with se
@@ -542,7 +542,7 @@ svgerund of puntear combined with nos
 svform of puntualizar
 svgerund of puntuar combined with las
 svform of purificar
-svfirst-person plural present subjunctive
+svform of quebrantar
 snplural of quiromancia
 snplural of rabihorcado
 svgerund of racionar combined with se
@@ -550,7 +550,7 @@ svform of racionar
 snplural of radicación
 svform of radicalizar
 samasculine plural of radiogénico
-svfirst-person plural present subjunctive
+svform of ralentizar
 svfeminine plural of ralentizado
 svmasculine plural of ralentizado
 svform of ralentizar
@@ -580,7 +580,7 @@ sareacting
 svform of reaccionar
 svfeminine plural of reacomodado
 svform of reacomodar
-svfirst-person plural present subjunctive
+svform of reacomodar
 svto reupdate
 snreadaptation
 svgerund of readmitir
@@ -634,26 +634,26 @@ svinfinitive of rebuscar combined with indirect…
 svform of recalcar
 svfeminine plural of recalculado
 svinfinitive of recalcular combined with lo
-svfirst-person plural present subjunctive
+svform of recalcular
 svform of recalentar
 snreheater
 svform of recalentar
 svinfinitive of recalibrar combined with me
 svform of recalibrar
-svfirst-person plural present subjunctive
+svform of recalibrar
 svform of recalificar
 svform of recalificar
 svform of recalificar
 svform of recalificar
 svform of recapacitar
 svform of recapacitar
-svthird-person singular present indicative
+svform of recapitalizar
 svform of recapitular
 svform of recapitular
 svform of recapturar
 svform of recapturar
 svinfinitive of recapturar combined with te
-svfirst-person plural present subjunctive
+svform of recapturar
 svgerund of recargar combined with la
 svform of recaudar
 sacollection, tax collection
@@ -680,7 +680,7 @@ svinfinitive of recolocar combined with las
 svform of recolonizado
 svpast participle of recolonizar
 svform of recolonizar
-svfirst-person plural present subjunctive
+svform of recolocar
 svform of recombinar
 svinfinitive of recombinar combined with la
 svinfinitive of recombinar combined with lo
@@ -707,7 +707,7 @@ svform of reconfirmado
 svform of reconfirmar
 svform of reconquistar
 snplural of reconquista
-svthird-person plural present subjunctive
+svform of reconquistar
 svinfinitive of reconvenir combined with te
 svform of reconvertir
 svform of reconvertir
@@ -749,7 +749,7 @@ svform of redescubrir
 svform of redescubrir
 svform of redesignar
 svform of redimensionar
-svfirst/third-person singular present subjunctive
+svform of redimensionar
 svform of redirigir
 svform of redirigir
 svinfinitive of redirigir combined with las
@@ -772,7 +772,7 @@ snreemergence
 svform of reemprender
 svform of reemprender
 svform of reenamorar
-svfirst-person plural present subjunctive
+svform of reenamorar
 svform of reencaminado
 svform of reencauzar
 svinfinitive of reenfocar combined with los
@@ -789,7 +789,7 @@ svinfinitive of reescribir combined with te
 svform of reestablecer
 svform of reestablecer
 svinfinitive of reestrenar combined with se
-svfirst-person plural present subjunctive
+svform of reestrenar
 svinfinitive of reevaluar combined with los
 svinfinitive of reexaminar combined with se
 svform of reexpedir
@@ -860,7 +860,7 @@ svgerund of regular combined with las
 svform of regularizar
 svinfinitive of regurgitar combined with se
 svform of regurgitar
-svfirst-person plural present subjunctive
+svform of regurgitar
 fvform of réhabiliter¦svform of rehabilitar
 svgerund of rehacer combined with la
 svgerund of rehacer combined with me
@@ -869,13 +869,13 @@ svgerund of reimaginar
 svinfinitive of reimaginar combined with lo
 svform of reimaginar
 svinfinitive of reimaginar combined with se
-svfirst-person plural present subjunctive
+svform of reimprimir
 svform of reimpulsar
 svform of reincidir
 svform of reincidir
 svform of reingresar
 svform of reingresar
-svfirst-person plural present subjunctive
+svform of reingresar
 svform of reiniciar
 svinfinitive of reiniciar combined with les
 svfeminine plural of reinsertado
@@ -889,9 +889,9 @@ svform of reintegrar
 svform of reintegrar
 svform of reintegrar
 svinfinitive of reintegrar combined with os
-svfirst-person plural present subjunctive
+svform of reintegrar
 svform of reintentar
-svfirst-person plural present subjunctive
+svform of reintentar
 svform of reintroducir
 svfeminine plural of reinventado
 svinfinitive of reinventar combined with os
@@ -952,7 +952,7 @@ svinfinitive of reordenar combined with los
 svinfinitive of reordenar combined with nos
 svform of reorganizar
 svmasculine plural of reorientado
-svfirst-person plural present subjunctive
+svform of reorientar
 svform of reoxigenar
 svgerund of repagar combined with les
 svalternative form of repanchigarse
@@ -1034,7 +1034,7 @@ svform of residenciado
 svform of resignar
 svgerund of resignar combined with te
 svform of resignar
-svthird-person plural present subjunctive
+svform of resintonizar
 svform of resintonizar
 svform of resistir
 snresistivity
@@ -1045,7 +1045,7 @@ svform of respectar
 svgerund of respetar combined with le
 svinfinitive of respetar combined with indirect…
 svform of responder
-svthird-person plural present subjunctive
+svform of resquebrajar
 svform of restaurar
 svinfinitive of restaurar combined with nos
 svform of restituir
@@ -1073,7 +1073,7 @@ svform of retrabajar
 svform of retractar
 svinfinitive of retractar combined with las
 fvform of retransmettre¦svform of retransmitir
-svsecond-person singular voseo present indicative
+svform of retransmitir
 svgerund of retrasar combined with le
 svform of retrasar
 svform of retrasmitir
@@ -1091,7 +1091,7 @@ svform of retroceder
 svpast participle of retrogradar
 svinfinitive of retrotraer combined with me
 svinfinitive of retrotraer combined with os
-svthird-person plural present subjunctive
+svform of retrotraer
 svform of retrucar
 svgerund of retwittear
 svfeminine plural of reunificado
@@ -1250,7 +1250,7 @@ svform of singularizar
 svform of singularizar
 samasculine plural of siniestrado
 saform of sintagmático
-svfirst-person plural present subjunctive
+svform of sintetizar
 svform of sintetizar
 svform of sintetizar
 svform of sintetizar
@@ -1269,21 +1269,21 @@ svform of sobrecoger
 svform of sobrecoger
 svto overachieve
 svform of sobredemandar
-svthird-person singular present indicative
+svform of sobreescribir
 svform of sobreexcitar
-svthird-person plural present subjunctive
+svform of sobreexcitar
 svform of sobreexplotar
 svform of sobreexplotar
 svto overexpose
-svthird-person singular present indicative
+svform of sobreexpresar
 svform of sobregirar
 svgerund of sobregirar
 svpast participle of sobregrabar
 svform of sobreimponer
-svthird-person singular present indicative
+svform of sobreimprimir
 svform of sobrellevar
 svto overmedicate
-svfirst/third-person singular present subjunctive
+svform of sobremedicar
 svalternative form of sobreentender
 svform of sobrepasar
 svinfinitive of sobrepasar combined with le
@@ -1305,7 +1305,7 @@ svmasculine plural of sobrevolado
 svform of sobrevolar
 svinfinitive of sobrevolar combined with te
 svgerund of socavar combined with los
-svthird-person plural present subjunctive
+svform of sociabilizar
 svform of sociabilizar
 svform of socializar
 svform of socializar
@@ -1366,7 +1366,7 @@ svform of subministrar
 svform of subordinar
 svinfinitive of subordinar combined with la
 svinfinitive of subordinar combined with te
-svfirst-person plural present subjunctive
+svform of subordinar
 snsubpopulation
 svgerund of subrayar combined with la
 svform of subrayar
@@ -1560,20 +1560,20 @@ svinfinitive of transladar combined with le
 svinfinitive of transladar combined with lo
 svinfinitive of transladar combined with me
 svinfinitive of transladar combined with se
-svfirst-person plural present subjunctive
+svform of transladar
 sntranslucency
 svinfinitive of translucir combined with se
 svform of transmigrado
 svform of transmitir
 svmasculine plural of transmutado
 svinfinitive of transmutar combined with me
-svfirst-person plural present subjunctive
+svform of transmutar
 svform of transparentar
 svform of transpirar
 svform of transpirar
 svform of transpirar
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of transpirar
+svform of transplantar
 svform of transponer
 svform of transportar
 svfeminine plural of transpuesto
@@ -1604,14 +1604,14 @@ svform of trasladar
 svform of trasluchar
 svform of trasluchar
 svform of trasluchar
-svfirst-person plural present subjunctive
+svform of trasluchar
 svform of trasmitir
 svform of trasmitir
 svinfinitive of trasmitir combined with los
 svinfinitive of trasmitir combined with nos
 svform of trasnochar
 svform of trasnochar
-svfirst-person plural present subjunctive
+svform of trasnochar
 svform of traspapelado
 svform of traspapelar
 svinfinitive of traspasar combined with nos
@@ -1628,12 +1628,12 @@ svgerund of trasquilar
 svform of trasquilar
 svform of trasquilar
 svform of trastabillar
-svthird-person plural present subjunctive
+svform of trastabillar
 svform of trastear
 svform of trastear
 svform of trastornar
 svform of trastornar
-svfirst-person plural present subjunctive
+svform of trastornar
 svform of trasvasar
 saplural of trasversal
 svform of traumatizar
@@ -1647,7 +1647,7 @@ snplural of tricampeona
 snplural of trincherazo
 snTrinitarianism
 svinfinitive of triplicar combined with las
-svfirst-person plural present subjunctive
+svform of triplicar
 sntriptorelin
 svform of tripular
 snfirecracker
@@ -1675,7 +1675,7 @@ safeminine plural of ultramarino
 saultramontane
 saplural of unicameral
 svinfinitive of uniformar combined with las
-svthird-person singular present indicative
+svform of universalizar
 svform of universalizar
 safeminine plural of urgentísimo
 samasculine plural of urgentísimo
@@ -1700,7 +1700,7 @@ svform of vanagloriado
 svonly used in os vanagloriáis, second-person…
 svonly used in se vanagloriará, third-person…
 svonly used in se vanagloriare, third-person…
-svfirst-person plural present subjunctive
+svform of vandalizar
 svform of vandalizar
 svform of vandalizar
 svform of vaporizar
@@ -1781,28 +1781,28 @@ svmasculine plural of zombificado
 svgerund of zombificar
 samasculine plural of zoroástrico
 daform of aalähnlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of aalähnlich
+daform of aalähnlich
 daform of aalähnlich
 dnform of Aalenerin
 daform of aalglatt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of aalglatt
+daform of aalglatt
 daform of aalglatt
 dneel smokehouse, eel smokery
 dndative plural of Aalschwanz
 dngenitive singular of Aalschwanz
 daform of aargauisch
-dastrong genitive masculine/neuter singular
+daform of aargauisch
 dacomparative degree of aargauisch
 daform of aargauisch
 daform of aasfräßig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of aasfräßig
+daform of aasfräßig
 daform of aasfräßig
 daform of aasfressig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of aasfressig
+daform of aasfressig
 daform of aasfressig
 svonly used in os ababillabais, second-person…
 svonly used in os ababillarais, second-person…
@@ -1873,10 +1873,10 @@ fvform of abaisser
 fnplural of abaissement
 fvform of abaisser
 daform of abaissiert
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of abaissiert
-dastrong/mixed nominative/accusative feminine…
+daform of abaissiert
+daform of abaissiert
+daform of abakteriell
 svfirst-person plural imperative of abalanzar…
 svthird-person plural imperative of abalanzar…
 svthird-person plural imperative of abalanzar…
@@ -1934,7 +1934,7 @@ fvform of abaliéner
 dvto divest (oneself) (of something), to dispose…
 dvform of abalienieren
 dvform of abalienieren
-dvfirst/third-person singular preterite
+dvform of abalienieren
 fvform of abaloger
 fvform of abaloger
 fvform of abaloger
@@ -1953,7 +1953,7 @@ svform of abaluartar
 svform of abaluartar
 svform of abaluartar
 svform of abaluartar
-svfirst-person plural present subjunctive
+svform of abaluartar
 svform of abancalar
 svform of abancalar
 svform of abancalar
@@ -1972,8 +1972,8 @@ svinfinitive of abanderar combined with los
 svinfinitive of abanderar combined with nos
 svform of abanderar
 daform of abänderbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abänderbar
+daform of abänderbar
 daform of abänderbar
 svform of abanderizar
 svthird-person singular imperative of abanderizar…
@@ -1994,7 +1994,7 @@ svform of abanderizar
 svform of abanderizar
 svform of abanderizar
 svsecond-person singular imperative of abanderizar…
-dastrong/mixed nominative/accusative feminine…
+daform of abänderlich
 svform of abandonar
 svsecond-person plural imperative of abandonar…
 svsecond-person plural imperative of abandonar…

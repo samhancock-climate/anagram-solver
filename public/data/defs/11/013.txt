@@ -133,7 +133,7 @@ enplural of saludador¦snplural of saludador
 enAny of the genus Sideroxylon of tropical sapotaceous trees noted for their very hard wood; ironwood.¦fnsideroxylon
 enplural of acidophile¦daform of acidophil
 enplural of agitatrix¦fnplural of agitatrice
-enplural of audioguide¦dnnominative/genitive/dative/accusative plural
+enplural of audioguide¦dnform of Audioguide
 enplural of calorifere¦fnplural of calorifère
 enAlternative form of calorimeter.¦fncalorimeter
 enA cavernicolous organism¦facavernicolous, cave-dwelling
@@ -416,7 +416,7 @@ enplural of abscession
 enplural of abscission¦fnplural of abscission
 enThe act or fact of absconding, especially from the law.
 enplural of absconding
-enplural of absconsion¦fvfirst-person plural imperfect indicative
+enplural of absconsion¦fvform of absconser
 enThe act of absenting oneself.
 enA form of a noun or pronoun indicating that its referent is absent or dead.
 enOne who fails to show up when scheduled to.
@@ -1976,7 +1976,7 @@ enThe isomer of cholane 5α-cholane
 ena type of Garnet.
 eaoccurring in different geologic time periods
 eaChanged in color, as plumage after moulting
-enAlternative form of allochthon.¦dastrong/mixed nominative/accusative feminine…
+enAlternative form of allochthon.¦daform of allochthon
 enplural of allochthon
 enallochthonous biomass
 enAn antitussive drug.

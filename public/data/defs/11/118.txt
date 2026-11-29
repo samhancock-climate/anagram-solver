@@ -23,8 +23,8 @@ fvpresent participle of magyariser
 fvfeminine plural of magyarisé
 fvform of magyariser
 fvform of magyariser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of magyariser
+fvform of magyariser
 safeminine plural of mahleriano
 samasculine plural of mahleriano
 dngenitive singular of Mahlstrom
@@ -37,8 +37,8 @@ dngenitive singular of Mähnenwolf
 safeminine plural of mahometano
 fafeminine plural of mahométan
 fnMohammedanism
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of mährisch
+daform of mährisch
 svform of maicear
 svform of maicear
 svform of maicear
@@ -58,16 +58,16 @@ fvpresent participle of maillocher
 fvfeminine plural of mailloché
 fvform of maillocher
 fvform of maillocher
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of maillocher
+fvform of maillocher
 fnlabour, manpower
 fnplural of mainteneur
 fnfemale equivalent of mainteneur
 fvform of maintenir
 fvform of maintenir
 daform of mainzisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of mainzisch
+daform of mainzisch
 daform of mainzisch
 dnform of Maisgrieß
 dngenitive singular of Maiskolben
@@ -96,10 +96,10 @@ fnfemale equivalent of Majorquais
 fafeminine plural of majorquin
 daform of makaber
 dasuperlative degree of makaber
-dastrong/mixed nominative masculine singular…
+daform of makaber
 daform of makaber
 daMacedonian
-dastrong/mixed nominative/accusative feminine…
+daform of makellos
 dnfemale equivalent of Makkabäer
 dnplural of Makulatur
 svform of malabarear
@@ -120,7 +120,7 @@ fnmolluscivore
 famalacophilous
 snplural of malaguista
 daform of malaiisch
-dastrong/mixed nominative masculine singular
+daform of malaiisch
 daform of malaiisch
 fruneasily
 snplural of malandanza
@@ -197,7 +197,7 @@ fafeminine singular of malfaçonné
 famasculine plural of malfaçonné
 fnfemale equivalent of malfaiteur
 fnplural of malfortune
-svthird-person singular present indicative
+svform of malfuncionar
 svform of malfuncionar
 svform of malfuncionar
 svform of malgastar
@@ -233,9 +233,9 @@ sninfatuation with or preference for foreign…
 svform of malinformar
 svform of malinformar
 svform of malinformar
-svthird-person plural present subjunctive
 svform of malinformar
-dastrong/mixed nominative/accusative feminine…
+svform of malinformar
+daform of maliziös
 svgerund of mallar combined with las
 svgerund of mallar combined with les
 svgerund of mallar combined with los
@@ -292,7 +292,7 @@ famasculine plural of malpighien
 svform of malponer
 svform of malponer
 svform of malponer
-svfirst-person plural present subjunctive
+svform of malponer
 svform of malponer
 svgerund of malponer
 safeminine plural of malportado
@@ -305,7 +305,7 @@ svform of malponer
 svform of malponer
 svform of malponer
 svform of malponer
-svfirst-person plural present subjunctive
+svform of malquerer
 svform of malquerer
 svform of malquerer
 svfeminine plural of malquerido
@@ -370,7 +370,7 @@ svform of maltratar
 svgerund of maltraer
 saabusive, ill-treating
 faplural of malvalique
-svfirst-person plural present subjunctive
+svform of malvender
 svform of malvender
 svform of malvender
 svform of malvender
@@ -394,7 +394,7 @@ svform of malversar
 svform of malversar
 svform of malversar
 svform of malversar
-svfirst-person plural present subjunctive
+svform of malversar
 saplural of malvinense
 svform of malvivir
 svform of malvivir
@@ -462,7 +462,7 @@ svform of mancillar
 svform of mancillar
 svform of mancillar
 svform of mancillar
-svfirst-person plural present subjunctive
+svform of mancillar
 svform of mancomunar
 svform of mancomunar
 svform of mancomunar
@@ -492,7 +492,7 @@ svinfinitive of mancornar combined with te
 svform of mancornar
 svform of mancornar
 svform of mancornar
-svfirst-person plural present subjunctive
+svform of mancornar
 safeminine plural of mancuniano
 samasculine plural of mancuniano
 fnplural of mandarinat
@@ -531,7 +531,7 @@ svform of mandonear
 svform of mandonear
 svform of mandonear
 svform of mandonear
-svfirst-person plural present subjunctive
+svform of mandonear
 svform of mandrilar
 svform of mandrilar
 svfeminine plural of mandrilado
@@ -554,7 +554,7 @@ svinfinitive of mandrilar combined with te
 svform of mandrilar
 svform of mandrilar
 svform of mandrilar
-svfirst-person plural present subjunctive
+svform of mandrilar
 svform of manducar
 svform of manducar
 svform of manducar
@@ -565,7 +565,7 @@ svinfinitive of manducar combined with les
 svinfinitive of manducar combined with los
 svinfinitive of manducar combined with nos
 svform of manducar
-svfirst-person plural present subjunctive
+svform of manducar
 svgerund of manear combined with las
 svgerund of manear combined with les
 svgerund of manear combined with los
@@ -596,7 +596,7 @@ svform of mangonear
 svform of mangonear
 svform of mangonear
 svform of mangonear
-svfirst-person plural present subjunctive
+svform of mangonear
 dnplural of Mangostane
 snplural of mangostán
 snplural of mangostín
@@ -620,10 +620,10 @@ svform of maniatar
 dnfemale equivalent of Manichäer
 fnalternative form of manichéisme
 fnManichaean
-dastrong/mixed nominative/accusative feminine…
+daform of manieriert
 snplural of manierista
 fnplural of maniériste
-dastrong/mixed nominative/accusative feminine…
+daform of manifest
 fvfeminine plural of manigancé
 fnplural of maniguette
 svmasculine plural of maniobrado
@@ -649,18 +649,18 @@ dnform of Männerbund
 dngenitive singular of Männerbund
 dnform of Männerchor
 dngenitive singular of Männerchor
-dastrong/mixed nominative/accusative feminine…
+daform of mannhaft
 dndative plural of Mannheimer
 daobsolete spelling of mannigfach
 dngenitive singular of Mannsbild
 daform of mannshoch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of mannshoch
+daform of mannshoch
 daform of mannshoch
 dnany plant of the genus Androsace
 daform of mannstoll
 fvform of manœuvrer
-fvsecond-person plural imperfect indicative
+fvform of manœuvrer
 fnplural of manographe
 saBasque pelota
 safeminine singular of manométrico
@@ -716,38 +716,38 @@ fvpresent participle of manualiser
 fvfeminine plural of manualisé
 fvform of manualiser
 fvform of manualiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of manualiser
+fvform of manualiser
 fvform of manuéliser
 fvform of manuéliser
 fvpresent participle of manuéliser
 fvfeminine plural of manuélisé
 fvform of manuéliser
 fvform of manuéliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of manuéliser
+fvform of manuéliser
 daform of manuell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of manuell
+daform of manuell
 daform of manuell
 fvalternative form of manualiser
 daform of manuell
 dasuperlative degree of manuell
-dastrong/mixed nominative masculine singular…
+daform of manuell
 daform of manuell
 fvform of manumettre
 fvform of manumettre
 fvpresent participle of manumettre
 fvform of manumettre
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of manumettre
+fvform of manumettre
 fvform of manumettre
 fvform of manumettre
 fvform of manumettre
 fvform of manumettre
 fnmanumitter (emancipator from slavery or serfdom)
 fvform of manumettre
-svfirst-person plural present subjunctive
+svform of manumitir
 svform of manumitir
 svfeminine plural of manumitido
 svmasculine plural of manumitido
@@ -766,14 +766,14 @@ svinfinitive of manumitir combined with os
 svinfinitive of manumitir combined with se
 svinfinitive of manumitir combined with te
 svform of manumitir
-svthird-person plural present subjunctive
+svform of manuscribir
 svform of manuscribir
 svform of manuscribir
 svform of manuscribir
 svform of manuscribir
 svform of manuscribir
 svto handwrite; autograph
-svsecond-person singular voseo present indicative
+svform of manuscribir
 svfeminine singular of manuscripto
 svform of manutener
 svform of manutener
@@ -847,7 +847,7 @@ svform of maquillar
 fvform of maquiller
 fvform of maquiller
 svthird-person plural imperative of maquillar…
-fvfirst-person plural imperfect indicative
+fvform of maquiller
 svform of maquinar
 svform of maquinar
 svform of maquinar
@@ -863,8 +863,8 @@ fvpresent participle of marabouter
 fvfeminine plural of marabouté
 fvform of marabouter
 fvform of marabouter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of marabouter
+fvform of marabouter
 snplural of marabuzal
 snfemale equivalent of maracaibero
 snnative or inhabitant of Maracaibo (usually male)
@@ -877,7 +877,7 @@ saMaradonaesque
 fnplural of maraîchage
 fafeminine plural of maraîchin
 saplural of maraquilla
-dastrong/mixed nominative/accusative feminine…
+daform of marastisch
 samasculine plural of maratónico
 fvform of marauder
 fvform of marauder
@@ -923,7 +923,7 @@ fvform of marcotter
 fvform of marcotter
 fvform of marcotter
 fvform of marcotter
-fvfirst-person plural imperfect indicative
+fvform of marcotter
 sndizziness
 svgerund of marear combined with las
 svgerund of marear combined with les
@@ -941,9 +941,9 @@ fvform of marger
 dndiminutive of Margell
 fvform of marger
 svform of marginar
-svfirst/third-person singular present subjunctive
+svform of marginalizar
 fvform of marginaliser
-svthird-person singular present indicative
+svform of marginalizar
 svform of marginalizar
 svform of marginar
 svform of marginar
@@ -997,7 +997,7 @@ sndiminutive of marinero
 fvform of mariner
 dvpresent participle of marinieren
 dvform of marinieren
-dvsecond-person plural preterite
+dvform of marinieren
 faplural of mariolâtre
 fnplural of mariologue
 svfeminine singular of mariposeado
@@ -1020,14 +1020,14 @@ svinfinitive of mariscar combined with les
 svinfinitive of mariscar combined with los
 svinfinitive of mariscar combined with nos
 svform of mariscar
-svfirst-person plural present subjunctive
+svform of mariscar
 safeminine plural of marisquero
 samasculine plural of marisquero
 dndiminutive of Marjell
 fnplural of marjolaine
 daform of markant
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of markant
+daform of markant
 dnsutler
 svalternative form of marketear
 dngenitive singular of Markstein
@@ -1051,7 +1051,7 @@ svform of marmolear
 svform of marmolear
 svform of marmolear
 svform of marmolear
-svfirst-person plural present subjunctive
+svform of marmolear
 snplural of marmolería
 fvform of marmonner
 fvform of marmonner
@@ -1059,7 +1059,7 @@ fvform of marmonner
 fvform of marmonner
 fvform of marmonner
 fvform of marmonner
-fvfirst-person plural imperfect indicative
+fvform of marmonner
 dnmarbled cat (Pardofelis marmorata)
 fvform of marmotter
 fvform of marmotter
@@ -1068,14 +1068,14 @@ fvform of marmotter
 fvform of marmotter
 fvform of marmotter
 fnfemale equivalent of marmotteur
-fvfirst-person plural imperfect indicative
+fvform of marmotter
 fvform of marner
 fvform of marner
 fvto Moroccanize
 dvpresent participle of marodieren
 dvform of marodieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of marodieren
+dvform of marodieren
 daMaronite, Maronitic
 fnMoroccanness
 saof, from or relating to Mar del Plata
@@ -1121,7 +1121,7 @@ svfeminine singular of martilleado
 svform of martillear
 svform of martillear
 svform of martillear
-svfirst-person plural present subjunctive
+svform of martillar
 snplural of martillera
 snplural of martillete
 snhammer thrower
@@ -1173,9 +1173,9 @@ svinfinitive of mascujar combined with les
 svinfinitive of mascujar combined with los
 svinfinitive of mascujar combined with nos
 svform of mascujar
-svfirst/third-person singular present subjunctive
+svform of masculinizar
 fvform of masculiniser
-svthird-person singular present indicative
+svform of masculinizar
 svform of mascullar
 svmasculine plural of mascullado
 svform of mascullar
@@ -1194,7 +1194,7 @@ svinfinitive of mascullar combined with se
 svinfinitive of mascullar combined with te
 svform of mascullar
 svform of mascullar
-svfirst-person plural present subjunctive
+svform of mascullar
 svform of masificar
 svform of masificar
 svform of masificar
@@ -1217,7 +1217,7 @@ svform of masificar
 svform of masificar
 snplural of masividad
 dnmandatory wearing of face masks
-dvsecond-person singular preterite
+dvform of maskieren
 dnmasculinist (male or of unspecified gender)
 dngenitive singular of Maskulinum
 fnplural of masochisme
@@ -1234,18 +1234,18 @@ fnfemale equivalent of massacreur
 dngenitive singular of Maßanzug
 fvform of masser
 dngenitive singular of Massengrab
-dastrong/mixed nominative/accusative feminine…
+daform of massereich
 dvpresent participle of maßhalten
 fnguillotine operator (in printing)
-dvsecond-person singular preterite
+dvform of massieren
 dngenitive singular of Maßkolben
 daform of maßlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of maßlos
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of maßlos
+daform of maßlos
+daform of maßlos
+daform of maßvoll
+daform of maßvoll
 svform of masterizar
 fvform of mastériser
 fvform of mastériser
@@ -1253,8 +1253,8 @@ fvpresent participle of mastériser
 fvfeminine plural of mastérisé
 fvform of mastériser
 fvform of mastériser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of mastériser
+fvform of mastériser
 svform of masterizar
 svform of masterizar
 svform of masterizar
@@ -1271,7 +1271,7 @@ svthird-person plural imperative of masticar…
 svthird-person plural imperative of masticar…
 fvform of mastiquer
 fvform of mastiquer
-fvfirst-person plural imperfect indicative
+fvform of mastiquer
 snmastocytoma
 dnform of Mastodon
 fnplural of mastodynie
@@ -1325,8 +1325,8 @@ fvform of matelasser
 fvpresent participle of matelasser
 fvform of matelasser
 fvform of matelasser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of matelasser
+fvform of matelasser
 fvform of materner
 fvform of maternaliser
 fvform of materner
@@ -1400,7 +1400,7 @@ fvform of matraquer¦safeminine plural of matraquero
 fvform of matraquer
 samasculine plural of matraquero
 fafeminine singular of matraqueur
-fvfirst-person plural imperfect indicative
+fvform of matraquer
 famasculine plural of matriarcal
 fvform of matricer
 fnplural of matricaire
@@ -1419,8 +1419,8 @@ fvfeminine plural of matriculé
 svform of matricular
 fvform of matriculer
 fvform of matriculer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of matriculer
+fvform of matriculer
 snmatrilineage
 svform of matrimoniar
 svform of matrimoniar
@@ -1434,11 +1434,11 @@ svform of matrizar
 svform of matrizar
 fvform of matter
 fvform of matter
-dastrong/mixed nominative/accusative feminine…
+daform of mattgolden
 fvform of maturer
 fvform of maturer
 fvform of maturer
-fvfirst-person plural imperfect indicative
+fvform of maudire
 dngenitive singular of Maueranker
 dnplural of Mauerassel
 dngenitive singular of Mauerfall
@@ -1454,8 +1454,8 @@ fvform of maugréer
 fvform of maugréer
 fvform of maugréer
 fvform of maugréer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of maulfaul
+daform of maulfaul
 svform of maullar
 svform of maullar
 svform of maullar
@@ -1466,12 +1466,12 @@ safeminine plural of mauriciano
 samasculine plural of mauriciano
 fnfemale equivalent of Mauricien (“someone from…
 faMauritanian
-dastrong/mixed nominative/accusative feminine…
+daform of mauritisch
 saMaurrassian
 faMaurrassian
 dvform of mauscheln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of mauscheln
+dvform of mauscheln
 dngenitive singular of Mauseloch
 dnform of Mäusenest
 dngenitive singular of Mäusenest
@@ -1487,20 +1487,20 @@ fvform of maximaliser
 fvform of maximaliser
 fvfeminine singular of maximalisé
 fvform of maximaliser
-fvsecond-person plural present indicative
+fvform of maximaliser
 fnmaximalism
 fnmaximalist
 dvpresent participle of maximieren
 dvform of maximieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of maximieren
+dvform of maximieren
 fvform of maximiser
 fvform of maximiser
 fvform of maximiser
 fvform of maximiser
 fvform of maximiser
 fvform of maximiser
-fvfirst-person plural imperfect indicative
+fvform of maximiser
 svform of maximizar
 svform of maximizar
 svform of maximizar
@@ -1515,7 +1515,7 @@ snlong dress
 snfemale equivalent of mayagüezano
 saof, from or relating to Mayagüez
 daform of mayanisch
-dastrong genitive masculine/neuter singular
+daform of mayanisch
 daform of mayanisch
 fnfeminine plural of Mayennais
 safeminine singular of mayestático
@@ -1532,7 +1532,7 @@ fvform of méandrer
 fvform of méandrer
 fvform of méandrer
 fvform of méandrer
-svfirst-person plural present subjunctive
+svform of mecanizar
 famechanisable
 fvform of mécaniser
 fvform of mécaniser
@@ -1540,7 +1540,7 @@ fvform of mécaniser
 fvform of mécaniser
 fvform of mécaniser
 fvform of mécaniser
-fvfirst-person plural imperfect indicative
+fvform of mécaniser
 safeminine singular of mecanístico
 samechanistic
 svform of mecanizar
@@ -1592,7 +1592,7 @@ fvform of médailler
 fvform of médailler
 fnplural of médailleur
 fnfemale equivalent of médailleur
-fvfirst-person plural imperfect indicative
+fvform of médailler
 fnmedal-maker
 dngenitive singular of Medebacher
 fvform of médeciner
@@ -1601,9 +1601,9 @@ fvform of médeciner
 fvform of médeciner
 fvform of médeciner
 fvform of médeciner
-fvfirst-person plural imperfect indicative
+fvform of médeciner
 svform of medellinizar
-svthird-person singular present indicative
+svform of medellinizar
 svform of medellinizar
 snhalfway line
 svgerund of mediar combined with las
@@ -1624,20 +1624,20 @@ fvform of médiatiser
 fvform of médiatiser
 fvpresent participle of médiatiser
 fvform of médiatiser
-fvsecond-person plural imperfect indicative
+fvform of médiatiser
 svform of mediatizar
 svform of mediatizar
 svform of mediatizar
 svform of mediatizar
 svform of mediatizar
-dngenitive/dative/accusative singular
+dnform of Mediävist
 svform of medicar
-svthird-person plural present subjunctive
+svform of medicalizar
 svform of medicalizar
 fvform of médicaliser
 fvform of médicaliser
 fvform of médicaliser
-fvsecond-person plural present indicative
+fvform of médicaliser
 svform of medicalizar
 svform of medicalizar
 svto make medical (to provide something, such as a…
@@ -1670,7 +1670,7 @@ svinfinitive of medicinar combined with te
 svform of medicinar
 svform of medicinar
 svform of medicinar
-svfirst-person plural present subjunctive
+svform of medicinar
 damedia-shy; low-profile
 fvform of médier
 fnplural of médiéviste
@@ -1683,7 +1683,7 @@ fvform of médiocriser
 fvfeminine singular of médiocrisé
 fvto make mediocre
 fvform of médiocriser
-fvsecond-person plural present indicative
+fvform of médiocriser
 saplural of medioeval
 snplural of mediofondo
 safeminine singular of mediopesado
@@ -1701,7 +1701,7 @@ fvform of méditer
 fvform of méditer
 svform of meditar
 dvform of meditieren
-dvsecond-person plural preterite
+dvform of meditieren
 svform of medrar
 fvform of méduser
 fvform of méduser
@@ -1735,7 +1735,7 @@ famasculine plural of mégalésien
 snmegalithism
 snOne who produces works of megalography; one who…
 daform of megaloman
-dastrong genitive masculine/neuter singular
+daform of megaloman
 dacomparative degree of megaloman
 snmegalopteran
 snlarge-scale insulting
@@ -1754,18 +1754,18 @@ fnmegohmmeter
 fvform of mégoter
 fvform of mégoter
 fvform of mégoter
-dastrong/mixed nominative/accusative feminine…
+daform of mehratomig
 drto the larger part
 dndative plural of Mehrkampf
 dngenitive singular of Mehrkampf
-dastrong genitive masculine/neuter singular
+daform of mehrmalig
 dalasting several minutes
 daseveral-months-long; lasting several months
 damulti-engine
-dastrong/mixed nominative/accusative feminine…
+daform of mehrreihig
 damulticolumn
 damulti-stemmed
-dastrong/mixed nominative/accusative feminine…
+daform of mehrstufig
 dalasting several hours
 daform of mehrtägig
 dnreusable glass jars
@@ -1774,10 +1774,10 @@ dndative plural of Mehrzeller
 dngenitive singular of Mehrzeller
 dnmilestone (a milepost)
 dnA female person from Meiningen or of Meiningen…
-dvsecond-person singular preterite
+dvform of meißeln
 daof Meissen
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of meißnisch
+dvform of meistern
 saof, from or relating to Mejicanos
 snalternative spelling of mexicanismo
 snplural of mejichango
@@ -1802,7 +1802,7 @@ fvform of mélaniser
 fvform of mélaniser
 fvform of mélaniser
 fvform of mélaniser
-fvfirst-person plural imperfect indicative
+fvform of mélaniser
 snplural of melanóforo
 snmelanopsin
 dngenitive singular of Melanterit
@@ -1833,7 +1833,7 @@ svinfinitive of melezinar combined with te
 svform of melezinar
 svform of melezinar
 svform of melezinar
-svfirst-person plural present subjunctive
+svform of melezinar
 svgerund of melgar combined with las
 svgerund of melgar combined with les
 svgerund of melgar combined with los
@@ -1854,7 +1854,7 @@ svgerund of mellar combined with los
 svgerund of mellar combined with nos
 svform of mellar
 dnmellitic acid
-dastrong/mixed nominative/accusative feminine…
+daform of melodiös
 daform of melodisch
 famasculine plural of melvillien
 safeminine singular of membranáceo
@@ -1886,7 +1886,7 @@ svinfinitive of membretar combined with te
 svform of membretar
 svform of membretar
 svform of membretar
-svfirst-person plural present subjunctive
+svform of membretar
 saMemphian (of, from or relating to the city of…
 svform of memorar
 svgerund of memorar combined with la
@@ -1907,7 +1907,7 @@ svform of memorializar
 fvform of mémoriser
 fvform of mémoriser
 fvform of mémoriser
-fvfirst-person plural imperfect indicative
+fvform of mémoriser
 svform of memorizar
 svform of memorizar
 svinfinitive of memorizar combined with le
@@ -1943,7 +1943,7 @@ svform of mendigar
 svform of menear
 safeminine singular of menesteroso
 snplural of menestrala
-dvfirst/third-person singular preterite
+dvform of menetekeln
 fnplural of ménétrière
 dnform of Mengentext
 svform of menguar
@@ -1980,7 +1980,7 @@ svform of mensajear
 svinfinitive of mensajear combined with os
 svform of mensajear
 svform of mensajear
-svfirst-person plural present subjunctive
+svform of mensajear
 dngenitive singular of Menschchen
 dnform of Menschin
 dngenitive singular of Menschlein
@@ -1995,7 +1995,7 @@ svform of menstruar
 svform of menstruar
 svform of menstruar
 fvform of menstruer
-svfirst-person plural present subjunctive
+svform of menstruar
 fvform of menstruer
 fvform of menstruer
 fvform of menstruer

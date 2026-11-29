@@ -5,12 +5,12 @@ fvform of prérégler
 fvform of prérégler
 fvpresent participle of prérégler
 fvform of prérégler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of prérégler
+fvform of prérégler
 fafeminine singular of préromain
 famasculine plural of préromain
 safeminine singular of prerromano
-fvfirst-person plural present indicative
+fvform of présager
 fvform of présager
 fvform of présager
 fvform of présager
@@ -19,12 +19,12 @@ svform of presagiar
 svform of presagiar
 svsecond-person singular voseo imperative of…
 svform of presagiar
-fvfirst-person plural imperfect indicative
+fvform of présager
 fnpresalary
 snplural of presbicia
 fnplural of presbytie
 svform of prescribir
-svsecond-person singular voseo present indicative
+svform of prescribir
 fvform of prescrire
 fvform of prescrire
 faface-to-face, onsite, in person (as opposed to…
@@ -40,7 +40,7 @@ fafeminine singular of présidial
 famasculine plural of présidial
 svform of presidir
 svform of presidir
-fvfirst-person plural imperfect indicative
+fvform of présider
 svinfinitive of presidir combined with le
 svinfinitive of presidir combined with me
 svinfinitive of presidir combined with os
@@ -58,12 +58,12 @@ fvform of presser
 fnplural of pressière
 dvform of pressieren
 dvform of pressieren
-dvfirst/third-person singular preterite
+dvform of pressieren
 fnpressure switch
 fvform of pressurer
 fafeminine plural of pressuré
 fvform of pressurer
-fvsecond-person plural imperfect indicative
+fvform of pressurer
 fvform of pressuriser
 dnpress tool, radical press
 svsecond-person plural imperative of prestar…
@@ -74,7 +74,7 @@ svthird-person plural imperative of prestar…
 svthird-person plural imperative of prestar…
 svform of prestigiar
 svform of prestigiar
-svthird-person plural present subjunctive
+svform of prestigiar
 svform of prestigiar
 snplural of prestreno
 fnarchaic form of prêtresse
@@ -121,9 +121,9 @@ snpreterism
 svform of preterir
 safeminine singular of pretérmino
 sapreterm
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
-svfirst-person singular preterite indicative
+svform of pretermitir
+svform of pretermitir
+svform of pretermitir
 svform of pretermitir
 svform of pretextar
 svfeminine singular of pretextado
@@ -159,7 +159,7 @@ svform of prevaler
 svform of prevaler
 svform of prevaler
 svform of prevaler
-fvfirst-person plural imperfect indicative
+fvform of prévaloir
 svform of prevaler
 fvform of prévaloir
 fvform of prévaloir
@@ -167,7 +167,7 @@ fvform of prévaloir
 svform of prevaricar
 svform of prevaricar
 svform of prevaricar
-svfirst/third-person singular present subjunctive
+svform of prevaricar
 svform of prevenir
 svform of prever
 svform of prever
@@ -177,8 +177,8 @@ svform of prever
 svform of prevenir
 fvform of prévenir
 fvform of prévenir
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of previsionar
+svform of previsionar
 svform of previsionar
 safeminine plural of previsivo
 samasculine plural of previsivo
@@ -189,11 +189,11 @@ faPrévostian
 fafeminine plural of prévôtal
 daof Priapus
 faplural of priapique
-dastrong/mixed nominative/accusative feminine…
+daform of priapisch
 dnpenis worm
 fvform of prier
 dvform of prickeln
-dvsecond-person plural preterite
+dvform of prickeln
 saof, from or relating to Priego de Córdoba
 svform of primar
 snprimality
@@ -207,13 +207,13 @@ svgerund of primar combined with te
 svform of primar
 svform of primar
 daform of primär
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of primär
+daform of primär
 daform of primär
 svform of primar
 daform of primär
 dasuperlative degree of primär
-dastrong/mixed nominative masculine singular…
+daform of primär
 daform of primär
 svform of primar
 fvform of primer
@@ -254,7 +254,7 @@ svform of pringar
 svinfinitive of pringar combined with les
 svinfinitive of pringar combined with los
 svform of pringar
-svfirst-person plural present subjunctive
+svform of pringar
 svform of printear
 svform of printear
 svfeminine plural of printeado
@@ -270,12 +270,12 @@ svform of printear
 svform of printear
 svform of printear
 svform of printear
-svfirst-person plural present subjunctive
+svform of printear
 svform of priorizar
 fvform of prioriser
 fvform of prioriser
-fvfirst-person plural present indicative
-dastrong/mixed nominative/accusative feminine…
+fvform of prioriser
+daform of prioritär
 svform of priorizar
 svform of priorizar
 fvform of priser
@@ -297,11 +297,11 @@ snprivatist
 svform of privatizar
 daform of privat
 dasuperlative degree of privat
-dastrong/mixed nominative masculine singular…
+daform of privat
 daform of privat
 fvform of priver
 daform of proaktiv
-dastrong genitive masculine/neuter singular
+daform of proaktiv
 sapro-Albanian
 safeminine singular of proalemán
 snplural of probadita
@@ -357,7 +357,7 @@ fvform of procréer
 fvform of procréer
 fvform of procréer
 fvform of procréer
-fvfirst-person plural imperfect indicative
+fvform of procréer
 fnproctalgia
 fvform of procurer
 svform of procurar
@@ -385,11 +385,11 @@ svform of prodigar
 svform of prodigar
 svform of prodigar
 svform of prodigar
-dastrong/mixed nominative/accusative feminine…
+daform of prodromal
 safeminine singular of prodrómico
 saprodromic
 svform of producir
-dvfirst-person singular present
+dvform of producieren
 dvpast participle of producieren
 dvObsolete spelling of produzieren which was…
 svobsolete spelling of produjeron
@@ -410,15 +410,15 @@ svinfinitive of profanar combined with os
 svinfinitive of profanar combined with te
 svform of profanar
 fvform of profaner
-svfirst-person plural present subjunctive
-fvfirst-person plural imperfect indicative
+svform of profanar
+fvform of profaner
 snprodrug
 fvform of proférer
 fvform of proférer
 fvform of proférer
 svform of proferir
 svform of proferir
-fvfirst-person plural imperfect indicative
+fvform of proférer
 svform of proferir
 svform of proferir
 svform of proferir
@@ -448,7 +448,7 @@ fvform of profiler
 fvform of profiler
 fvform of profiler
 fvform of profiler
-fvfirst-person plural imperfect indicative
+fvform of profiler
 svform of proferir
 svform of proferir
 svform of proferir
@@ -488,12 +488,12 @@ svform of profundar
 svform of profundar
 svform of profundar
 svform of profundar
-dastrong/mixed nominative/accusative feminine…
+daform of profund
 snproglottid
 snproglottid
 daform of prognath
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of prognath
+daform of prognath
 svform of programar
 svthird-person singular imperative of programar…
 fvform of programmer
@@ -514,7 +514,7 @@ fvform of prohiber
 fvform of prohiber
 svform of prohibir
 svform of prohibir
-fvfirst-person plural imperfect indicative
+fvform of prohiber
 svform of prohijar
 svform of prohijar
 svfeminine plural of prohijado
@@ -537,7 +537,7 @@ svinfinitive of prohijar combined with te
 svform of prohijar
 svform of prohijar
 svform of prohijar
-svfirst-person plural present subjunctive
+svform of prohijar
 snthe quality of being a great or honorable man.
 snprohormone
 dngenitive singular of Prohormon
@@ -545,7 +545,7 @@ famasculine plural of projectif
 fvform of projeter
 fvform of projeter
 fvform of projeter
-dvfirst-person singular present
+dvform of projicieren
 dvpast participle of projicieren
 dnprocurator (agent or attorney)
 svform of prolapsar
@@ -560,11 +560,11 @@ fvform of proliférer¦svform of proliferar
 fvform of proliférer
 fvfeminine singular of proliféré
 fvform of proliférer¦svform of proliferar
-fvsecond-person plural present indicative
+fvform of proliférer
 safeminine plural of prolijito
 fnplural of prolixité
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of prollig
+daform of prollig
 svform of prologar
 svfeminine plural of prologado
 saplural of prologal
@@ -589,7 +589,7 @@ svform of prologar
 fvform of prolonger
 fvform of prolonger
 fvform of prolonger
-fvsecond-person plural imperfect indicative
+fvform of prolonger
 snplural of proloquio
 saplural of promaucae
 svform of promediar
@@ -621,19 +621,19 @@ svinfinitive of promesar combined with te
 svform of promesar
 svform of promesar
 svform of promesar
-svfirst-person plural present subjunctive
+svform of promesar
 snplural of promesero
 svform of prometer
 svform of promiscuar
 svform of promiscuar
 svto eat meat and fish for the same meal during Lent
-svthird-person plural present subjunctive
+svform of promiscuar
 fafeminine plural of promiscu¦svform of promiscuar
-dastrong/mixed nominative/accusative feminine…
+daform of promisk
 safeminine plural of promisor
 samasculine plural of promisor
 fvform of promettre
-dvfirst-person singular present
+dvform of promotieren
 dvpast participle of promotieren
 fvform of promouvoir
 snsynonym of promotor
@@ -646,7 +646,7 @@ svform of promulgar
 fvform of promulguer
 fvform of promulguer
 fvform of promulguer
-fvsecond-person plural present indicative
+fvform of promulguer
 fvform of promouvoir
 fvform of promouvoir
 safeminine plural of pronador
@@ -665,7 +665,7 @@ svinfinitive of propagar combined with me
 svinfinitive of propagar combined with te
 svform of propagar
 fvform of propager
-fvfirst-person plural imperfect indicative
+fvform of propager
 svform of propagar
 snplural of propágulo
 svform of propalar
@@ -687,7 +687,7 @@ svinfinitive of propalar combined with se
 svinfinitive of propalar combined with te
 svform of propalar
 svform of propalar
-svfirst-person plural present subjunctive
+svform of propalar
 safeminine singular of propanoico
 sapropanoic
 dndative plural of Propanol
@@ -704,7 +704,7 @@ svinfinitive of propasar combined with le
 svinfinitive of propasar combined with lo
 svform of propasar
 svform of propasar
-svfirst-person plural present subjunctive
+svform of propasar
 svform of propender
 svform of propender
 svform of propender
@@ -716,11 +716,11 @@ svfeminine singular of propendido
 svpast participle of propender
 fnproperdin
 daform of proper
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of proper
 daform of proper
-dastrong/mixed nominative masculine singular…
+daform of proper
+daform of proper
+daform of proper
 daform of proper
 svform of propiciar
 svform of propiciar
@@ -743,7 +743,7 @@ svform of propinar
 svform of propinar
 safeminine plural of propincuo
 samasculine plural of propincuo
-svfirst-person plural present subjunctive
+svform of propinar
 snplural of propinilo
 dngenitive singular of Propionat
 safeminine singular of propiónico
@@ -759,40 +759,40 @@ svsecond-person singular voseo imperative of…
 svform of propugnar
 svform of propulsar
 svform of propulsar
-fvsecond-person plural imperfect indicative
+fvform of propulser
 svform of proponer
 fapropylic
 fadelaying
 fvform of proroger
 fvform of proroger
 fvpresent participle of proroger
-fvfirst-person plural present indicative
 fvform of proroger
 fvform of proroger
 fvform of proroger
-fvfirst-person plural imperfect indicative
+fvform of proroger
+fvform of proroger
 svform of prorratear
 svform of prorratear
 svform of prorratear
-svthird-person plural present subjunctive
+svform of prorratear
 svform of prorratear
 sndeputy rector
 svform of prorrogar
 svform of prorrogar
 svform of prorrogar
 svform of prorrogar
-svthird-person plural present subjunctive
+svform of prorrogar
 svform of prorrogar
 safeminine singular of prorromano
 sapro-Roman
-svthird-person plural present subjunctive
 svform of prorrumpir
 svform of prorrumpir
 svform of prorrumpir
 svform of prorrumpir
 svform of prorrumpir
 svform of prorrumpir
-svsecond-person singular voseo present indicative
+svform of prorrumpir
+svform of prorrumpir
 fnplural of prosaïsme
 snplural of prosaísmo
 fnfemale equivalent of prosateur
@@ -825,7 +825,7 @@ svform of prospectar
 fvform of prospecter¦svform of prospectar
 fvform of prospecter
 fvfeminine singular of prospecté
-svthird-person plural present subjunctive
+svform of prospectar
 daprospective
 svfeminine singular of prosperado
 svsecond-person singular voseo imperative of…
@@ -836,7 +836,7 @@ svonly used in se ... prosternar, syntactic…
 fvform of prosterner¦svonly used in te prosternas, second-person…
 fvform of prosterner
 svonly used in se ... prosternen, syntactic…
-dvsecond-person singular preterite
+dvform of prosten
 dnform of Prosthese
 fvform of prostituer
 fvform of prostituer
@@ -858,8 +858,8 @@ fvpresent participle of protéiner
 snproteinase
 fvform of protéiner
 fvform of protéiner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of protéiner
+fvform of protéiner
 sapro tempore
 saplural of proteoide
 saproteomic
@@ -896,7 +896,7 @@ svinfinitive of protonar combined with te
 svform of protonar
 svform of protonar
 svform of protonar
-svfirst-person plural present subjunctive
+svform of protonar
 samasculine plural of protónico
 snplural of protónimo
 fvform of protoniser
@@ -905,7 +905,7 @@ fvform of protoniser
 fvfeminine singular of protonisé
 fvto protonate
 fvmasculine plural of protonisé
-fvsecond-person plural present indicative
+fvform of protoniser
 snprotofeather
 fnprotopterid
 snprotostele
@@ -914,7 +914,7 @@ svform of prototipar
 svform of prototipar
 svto prototype
 svform of prototipar
-svthird-person plural present subjunctive
+svform of prototipar
 svform of prototipar
 snProto-Basque
 fnplural of protoxyde
@@ -939,7 +939,7 @@ svform of protruir
 svform of protruir
 svform of protruir
 svform of protruir
-dastrong/mixed nominative/accusative feminine…
+daform of protzig
 snplural of prouincia
 dndative plural of Proustit
 faplural of prouvable
@@ -950,7 +950,7 @@ svform of provenir
 svform of provenir
 svfeminine plural of provenido
 svmasculine plural of provenido
-fvfirst-person plural imperfect indicative
+fvform of provenir
 svinfinitive of provenir combined with la
 svinfinitive of provenir combined with le
 svinfinitive of provenir combined with lo
@@ -970,7 +970,7 @@ svform of provenir
 fvform of provenir
 fvform of provenir
 fnfemale equivalent of proviseur
-svfirst/third-person singular present subjunctive
+svform of provisionar
 svform of provisionar
 snplural of provisor
 svform of provocar
@@ -985,15 +985,15 @@ dndative singular of Prüfstand
 dngenitive singular of Prüfstand
 dngenitive singular of Prüfstein
 dnform of Prüfsumme
-dvsecond-person singular preterite
+dvform of prügeln
 fnpruinescence
 fnplural of prunelier
 dndative of Prunksaal
 dngenitive singular of Prunksaal
 dndative plural of Prunksaal
 faplural of prussique
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of prußisch
+dvform of prusten
 faplural of psalmique
 fvform of psalmodier
 fvform of psalmodier
@@ -1037,9 +1037,9 @@ svform of puchar
 svform of puchar
 snplural of pucherazo
 sndiminutive of puchero
-dvsecond-person singular preterite
+dvform of puddeln
 snpuddling
-dastrong/mixed nominative/accusative feminine…
+daform of pudelnass
 safeminine plural of pudibundo
 snprudery, prudishness
 samasculine plural of pudibundo
@@ -1060,15 +1060,15 @@ svform of puentear
 svform of puentear
 svform of puentear
 svform of puentear
-svfirst-person plural present subjunctive
+svform of puentear
 daform of pueril
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of pueril
+daform of pueril
 daform of pueril
 fnpuerilism
 daform of pueril
 dasuperlative degree of pueril
-dastrong/mixed nominative masculine singular…
+daform of pueril
 daform of pueril
 snplural of puerperio
 snplural of puerquita
@@ -1111,7 +1111,7 @@ svform of pulimentar
 svform of pulimentar
 svto polish
 svform of pulimentar
-svthird-person plural present subjunctive
+svform of pulimentar
 svform of pulimentar
 snplural of pulimento
 svform of pulir
@@ -1120,7 +1120,7 @@ fvform of pulluler
 fvform of pulluler
 fvform of pulluler
 fvform of pulluler
-fvfirst-person plural imperfect indicative
+fvform of pulluler
 dndative plural of Pullunder
 fapulmonic
 snpulpotomy
@@ -1141,7 +1141,7 @@ svform of pulsear
 svform of pulsear
 svform of pulsear
 dvform of pulsieren
-dvsecond-person plural preterite
+dvform of pulsieren
 dnform of Pultdach
 dngenitive singular of Pultdach
 svform of pulular
@@ -1152,7 +1152,7 @@ svform of pulular
 svform of pulular
 svform of pulular
 daform of pulverig
-dastrong/mixed nominative masculine singular
+daform of pulverig
 fvform of pulvériser
 fvform of pulvériser
 fvform of pulvériser
@@ -1160,15 +1160,15 @@ snplural of pulvinar
 snplural of pulvínulo
 safeminine singular of pumanquino
 safrom the Chilean city of Pumanque
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of pummlig
+daform of pummlig
 dnpumpellyite
 fvform of punaiser
 fvform of punaiser
 fvform of punaiser
 fvform of punaiser
 fvform of punaiser
-fvfirst-person plural imperfect indicative
+fvform of punaiser
 snplural of puñalillo
 svform of puñar
 svform of punchar
@@ -1209,7 +1209,7 @@ svinfinitive of puñetear combined with te
 svform of puñetear
 svform of puñetear
 svform of puñetear
-svfirst-person plural present subjunctive
+svform of puñetear
 snplural of pungencia
 svform of pungir
 svform of pungir
@@ -1228,7 +1228,7 @@ svform of punir
 svform of punir
 svform of punir
 svform of punir
-dvsecond-person singular preterite
+dvform of punkten
 svform of puntar
 svform of puntar
 svform of puntar
@@ -1289,7 +1289,7 @@ svinfinitive of punzonar combined with te
 svform of punzonar
 svform of punzonar
 svform of punzonar
-svfirst-person plural present subjunctive
+svform of punzonar
 snplural of pupación
 dnrent boy, male prostitute
 fnplural of pupitreur
@@ -1316,10 +1316,10 @@ fvform of purger
 fvform of purger
 dvpresent participle of purgieren
 dvform of purgieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of purgieren
+dvform of purgieren
 dnimmersion blender
-dvsecond-person singular preterite
+dvform of pürieren
 fvform of purifier
 fvform of purifier
 fvform of purifier
@@ -1340,7 +1340,7 @@ svform of purpurar
 svform of purpurar
 svform of purpurar
 svform of purpurar
-svfirst-person plural present subjunctive
+svform of purpurar
 fapurpuric
 svform of poner
 safeminine plural of pustulado
@@ -1370,7 +1370,7 @@ svinfinitive of putañear combined with te
 svform of putañear
 svform of putañear
 svform of putañear
-svfirst-person plural present subjunctive
+svform of putañear
 fnplural of putanisme
 snshitload; fuckton
 svform of putear
@@ -1390,11 +1390,11 @@ fafeminine singular of putréfait
 famasculine plural of putréfait
 fvform of putréfier
 fvform of putréfier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of putréfier
+fvform of putréfier
 snputschism
 saputschist
-dvsecond-person singular preterite
+dvform of putschen
 fvform of putter
 fvform of putter
 fvform of putter
@@ -1402,12 +1402,12 @@ dnA native or inhabitant of Püttlingen
 dnplural of Putzerei
 dncleaning cloth, dustcloth
 daform of putzig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of putzig
+daform of putzig
 daform of putzig
 daform of putzig
 dasuperlative degree of putzig
-dastrong/mixed nominative masculine singular…
+daform of putzig
 daform of putzig
 dngenitive singular of Putzmann
 dngenitive singular of Putztuch
@@ -1427,8 +1427,8 @@ fvpresent participle of pyritiser
 fvfeminine plural of pyritisé
 fvform of pyritiser
 fvform of pyritiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of pyritiser
+fvform of pyritiser
 dngenitive singular of Pyrochlor
 fnpyroclast, tephra
 fnpyrograph
@@ -1439,34 +1439,34 @@ fvpresent participle of pyrolyser
 fvfeminine plural of pyrolysé
 fvform of pyrolyser
 fvform of pyrolyser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of pyrolyser
+fvform of pyrolyser
 fnpyromancy
 fnplural of pyromètre
 fnpyrometry
 daform of pyrophor
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of pyrophor
+daform of pyrophor
 dndative plural of Pyroskop
 dngenitive singular of Pyroskop
 dnpyrosulfite, metabisulfite
 faplural of pyrotique
 faplural of pyrrhique
-dastrong/mixed nominative/accusative feminine…
+daform of pyrrhisch
 faPyrrhonic
 dngenitive singular of Pyrrhotin
 fapyrrolic
 faplural of pyruvique
-dastrong/mixed nominative/accusative feminine…
+daform of pythonesk
 fnplural of Qatariote
 faQiangic
 dnform of QRS-Gruppe
 dnQRS complex
-dastrong/mixed nominative/accusative feminine…
+daform of quabbelig
 snobsolete spelling of cuadratura
 fnplural of quadrette
 dvform of quadrieren
-dvfirst/third-person singular preterite
+dvform of quadrieren
 faquadrifid
 fvform of quadriller
 fvform of quadriller
@@ -1486,7 +1486,7 @@ faplural of quantième
 fvform of quantifier
 fvform of quantifier
 fvform of quantifier
-fvsecond-person plural present indicative
+fvform of quantifier
 safeminine singular of quantizado
 saquantized
 dndative plural of Quarkonium
@@ -1501,11 +1501,11 @@ dnplural of Quarzuhr
 fnstepbrother
 fnstepsister
 dvform of quasseln
-dvsecond-person plural preterite
+dvform of quasseln
 fafeminine plural of quaterné
 faobsolete spelling of quatrième
 dvform of quatschen
-dvsecond-person plural preterite
+dvform of quatschen
 dna Quebecer (a female native or inhabitant of…
 fnQuebecism
 svform of quebrar
@@ -1546,7 +1546,7 @@ fvfeminine plural of quémandé
 fvform of quémander
 svgerund of quemar combined with os
 dvform of quengeln
-dvsecond-person plural preterite
+dvform of quengeln
 safeminine singular of quenístico
 saquena
 fntooth-drawer
@@ -1601,7 +1601,7 @@ fvform of quêter
 fvform of quêter
 snchaetognath, arrow worm
 dvform of quetschen
-dvsecond-person plural preterite
+dvform of quetschen
 fntailcoat (formal evening jacket)
 fvform of queuter
 fvform of queuter
@@ -1626,7 +1626,7 @@ fvform of quicher
 fvform of quicher
 fvform of quicher
 fvform of quicher
-dnnominative/genitive/accusative plural
+dnform of Quickborn
 dahealthy, lively
 svsecond-person singular imperative of quebrar…
 svsecond-person singular imperative of quebrar…
@@ -1676,7 +1676,7 @@ svinfinitive of quilatar combined with te
 svform of quilatar
 svform of quilatar
 svform of quilatar
-svfirst-person plural present subjunctive
+svform of quilatar
 snplural of quiliarca
 snplural of quillango
 fnplural of quillette
@@ -1726,10 +1726,10 @@ fnalternative form of quintillion
 fvform of quintupler
 fvform of quintupler¦safeminine plural of quíntuplo
 fvform of quintupler
-fvsecond-person plural present indicative
+fvform of quintupler
 frtwenty-fifthly
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of quirlig
+daform of quirlig
 dnChinese mallow (Malva verticillata)
 snsynonym of quiromancia (“palmistry”)
 safeminine singular of quiróptero
@@ -1744,7 +1744,7 @@ fvform of quittancer
 fvform of quittancer
 fvfeminine singular of quittancé
 fvto receipt, to release
-fvsecond-person plural present indicative
+fvform of quittancer
 fvform of quitter
 foMeaningless response to "quoi?".
 fvform of rabâcher
@@ -1752,11 +1752,11 @@ fvform of rabâcher
 fvform of rabâcher
 fvform of rabâcher
 fvform of rabâcher
-fvfirst-person plural imperfect indicative
+fvform of rabâcher
 snplural of rabadilla
 fnplural of rabat-joie
 fvform of rabattre
-fvfirst-person plural imperfect indicative
+fvform of rabattre
 fvform of rabattre
 fvform of rabattre
 fvform of rabattre
@@ -1783,8 +1783,8 @@ svform of rabiar
 svform of rabiar
 svform of rabiar
 daform of rabiat
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of rabiat
+daform of rabiat
 daform of rabiat
 sna rich person, normally of European descent
 fvform of rabibocher
@@ -1810,7 +1810,7 @@ fvform of rabrouer
 fvform of rabrouer
 fvform of rabrouer
 fvform of rabrouer
-fvfirst-person plural imperfect indicative
+fvform of rabrouer
 fathuggish, ghetto-like
 svform of racanear
 svform of racanear
@@ -1835,8 +1835,8 @@ fvpresent participle of racémiser
 fvfeminine plural of racémisé
 fvform of racémiser
 fvform of racémiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of racémiser
+fvform of racémiser
 dngenitive singular of Rachemord
 dnpharyngeal
 fvform of racheter
@@ -1845,7 +1845,7 @@ fvform of racheter
 fnfemale equivalent of racheteur
 fnrachialgia
 dnform of Rachsucht
-svthird-person plural present subjunctive
+svform of racializar
 svform of racializar
 faracialist
 svform of racializar
@@ -1863,7 +1863,7 @@ fvform of raciner
 svform of raciocinar
 svform of raciocinar
 svform of raciocinar
-svthird-person plural present subjunctive
+svform of raciocinar
 svform of raciocinar
 fnraciology
 svform of racionar
@@ -1895,18 +1895,18 @@ fvform of racornir
 fvform of racornir
 fvform of racornir
 fvform of racornir
-fvfirst/third-person singular present subjunctive
+fvform of racornir
 fvform of racornir
 fvto curl up
 dnradar tube (microwave generator)
 dnA native or resident of Radebeul
 dvform of radebrechen
 dvform of radebrechen
-dvthird-person singular present
+dvform of radebrechen
 dvform of radebrechen
 dnA native or resident of Radeburg
 dvpresent participle of Rad fahren
-dastrong/mixed nominative/accusative feminine…
+daform of radförmig
 svform of radiar
 snradio presenter
 snplural of radiancia
@@ -1935,7 +1935,7 @@ svinfinitive of radicar combined with los
 svform of radicar
 sa(of an animal or plant) radicicolous (which…
 fvform of radier
-dvsecond-person singular preterite
+dvform of radieren
 faradiant
 dnradical ion
 snradionavigation
@@ -1956,8 +1956,8 @@ fvform of radioscoper
 snradiosity
 fnplural of radiosité
 snplural of radioyodo
-svfirst-person plural present subjunctive
-dastrong/mixed nominative/accusative feminine…
+svform of radicar
+daform of radiziert
 dnone-litre mug/amount of shandy (beer mixed with…
 fvform of radoter
 fvform of radoter
@@ -1972,12 +1972,12 @@ fvform of radouber
 fvform of radouber
 fvform of radouber
 fnplural of radoubeur
-fvfirst-person plural imperfect indicative
+fvform of radouber
 fvform of radoucir
 fvform of radoucir
 fvform of radoucir
 fvform of radoucir
-fvfirst/third-person singular present subjunctive
+fvform of radoucir
 fvform of radoucir
 dndative plural of Radsport
 dngenitive of Radsport

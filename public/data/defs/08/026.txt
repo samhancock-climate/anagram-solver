@@ -1196,7 +1196,7 @@ enObsolete form of platysma.¦snplatysma
 enplural of roscón¦snplural of roscón
 enAlternative form of simarouba.¦snA plant in the genus Simarouba.
 enplural of zingara¦safeminine plural of zíngaro
-enplural of abusion¦fvfirst-person plural imperfect indicative
+enplural of abusion¦fvform of abuser
 enAn honorable mention in an academic contest.¦fn≈ merit certificate
 enAn officer of the law in Spain or Latin America.¦fnalguazil; loosely law officer, constable
 eaSynonym of allogenic.¦farecently immigrated and still noticeably…
@@ -1240,7 +1240,7 @@ enA member of a group, typically composed of volunteers, that helps support a ho
 enA fast flamenco dance¦snplural of bulería
 enA worker who gathers rubber.¦sarubber
 enA device for making churros by extruding dough under pressure.¦snchurrera (device for making churros)
-evTo make barren.¦svthird-person plural present subjunctive
+evTo make barren.¦svform of embarrar
 enplural of idioticon¦safeminine singular of idiótico
 enplural of larvarium¦safeminine singular of larvario
 eaOf, or pertaining to, a matron.¦samatronal
@@ -1256,10 +1256,10 @@ enAn analogue.¦fnthe other
 enArchaic form of anhydride.¦dnanhydride
 enplural of atlas¦dngenitive singular of Atlas
 enplural of auflauf¦dngenitive singular of Auflauf
-enA test of a strategy, model, etc. using data from a previous time.¦dvsecond-person singular preterite
+enA test of a strategy, model, etc. using data from a previous time.¦dvform of backen
 enplural of bariton¦dngenitive singular of Bariton
 evAlternative form of cytolyze.¦fncytolysis
-evsecond-person singular simple past indicative of deal¦dvsecond-person singular preterite
+evsecond-person singular simple past indicative of deal¦dvform of dealen
 enAlternative spelling of digipak.¦sndigipak
 enA native or inhabitant of the city of Erfurt, capital of Thuringia, Germany.¦dnErfurter (native or inhabitant of the city of…
 enAlternative spelling of ex libris.¦fnex libris
@@ -1273,7 +1273,7 @@ evAlternative form of catalyse.¦dncatalysis (chemistry: the increase of the rat
 enplural of knuller¦dngenitive singular of Knüller
 enplural of kölsch¦daform of kölsch
 enplural of krapfen¦dngenitive singular of Krapfen
-enA monomaniac.¦famonomaniacal¦dastrong/mixed nominative/accusative feminine…
+enA monomaniac.¦famonomaniacal¦daform of monoman
 enplural of panisse¦fnplural of panisse
 enA snack made of cornmeal filled with meat, all wrapped in a banana leaf.¦dnform of Pastell
 enplural of Paulina¦safeminine plural of paulino
@@ -1282,7 +1282,7 @@ enObsolete form of phosphine.¦dnphosphine
 enplural of propine¦svform of propinar
 enA circular rampart.¦dncircular rampart.
 eaAlternative spelling of Sahrawi.¦fnSahrawi
-enplural of schmock¦dnnominative/genitive/dative/accusative plural
+enplural of schmock¦dnform of Schmock
 enAlternative form of estafette.¦dncourier
 enplural of strich¦dngenitive singular of Strich
 enArchaic form of tetroxide.¦dntetroxide
@@ -1298,7 +1298,7 @@ enA dough made of mostly butter, used in French cuisine¦fna buttering, a smeari
 enplural of bicorne¦faplural of bicorne¦saplural of bicorne
 enplural of coffree¦fvfeminine plural of coffré
 eathinking, that thinks¦fvpresent participle of cogiter
-enplural of coloron¦fvfirst-person plural present indicative
+enplural of coloron¦fvform of colorer
 evthird-person singular simple present indicative of conspue¦fvform of conspuer
 eaAlternative form of crénelé.¦fvfeminine singular of crénelé
 enOne who or that which denudes.¦fvpresent participle of dénuder
@@ -1315,14 +1315,14 @@ eaNot apt or fit; inappropriate; unsuitable.¦faunskilful; maladroit
 enone who practices levitation¦fvpresent participle of léviter
 enplural of lynchee¦fvfeminine plural of lynché
 enObsolete spelling of mafioso.¦fnalternative spelling of mafioso
-enThe menstrual cycle; menses; menstrual flow.¦fvpast participle of menstruer¦svfirst/third-person singular present subjunctive
+enThe menstrual cycle; menses; menstrual flow.¦fvpast participle of menstruer¦svform of menstruar
 enplural of naivete¦fnplural of naïveté
 enplural of opacite¦fnplural of opacité
 enA person who orgasms¦fvto orgasm
 enA member of the Parti Québécois.¦fna member or supporter of the Parti Québécois
 enA pleuron.¦fnpleuritis
 enA type of sauce (generally a vinaigrette) with pepper as a main ingredient.¦fnpoivrade
-enplural of pompion¦fvfirst-person plural imperfect indicative
+enplural of pompion¦fvform of pomper
 enA black grape variety from Jura.¦fna black grape variety form Jura
 evTo assort again¦fnrestocking, replenishment
 evTo supply with a new border; to change the borders of (regions, countries etc.).¦fvto add a new border to, to add a new trim to
@@ -1337,7 +1337,7 @@ enA style of play characterised by short passing and movement, working the ball 
 enAlternative spelling of torchiere.¦fnstandard lamp
 eaOf or relating to vaccine or vaccination¦favaccinal
 enplural of verrine¦fnplural of verrine
-enplural of vibrion¦fvfirst-person plural imperfect indicative
+enplural of vibrion¦fvform of vibrer
 eaInducing vomiting¦fafeminine singular of vomitif
 enplural of Zaghawa.¦fnplural of Zaghawa
 enplural of bractea¦snplural of bráctea
@@ -1570,7 +1570,7 @@ evsimple past and past participle of absist
 eaObsolete form of obsolete.
 eaDiscordant; inharmonious; incongruous.
 evsimple past and past participle of absorp
-evTo make clean by wiping; to wipe away.¦svthird-person singular present indicative
+evTo make clean by wiping; to wipe away.¦svform of absterger
 evTo absterge; to cleanse; to purge away.
 evthird-person singular simple present indicative of abstort
 evTo cut off, as in abstriction; abjoint

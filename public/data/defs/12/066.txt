@@ -13,9 +13,9 @@ fvform of aguerrir
 fvform of aguerrir
 fvform of aguerrir
 fvpresent participle of aguerrir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of aguerrir
+fvform of aguerrir
+fvform of aguerrir
 svform of agüevar
 fvform of aguicher
 fvform of aguicher
@@ -39,7 +39,7 @@ svinfinitive of aguijonear combined with os
 svinfinitive of aguijonear combined with se
 svform of aguijonear
 svform of aguijonear
-svfirst-person plural present subjunctive
+svform of aguijonear
 saplural of aguilarense
 svform of aguisar
 svonly used in nos agüitaríamos, first-person…
@@ -56,7 +56,7 @@ svform of agujerear
 svonly used in nos agusanábamos, first-person…
 svform of agusanarse
 svform of agusanarse
-svgerund
+svgerund of agusanarse
 svform of agusanarse
 svonly used in nos agusanáramos, first-person…
 svonly used in nos agusanáremos, first-person…
@@ -97,7 +97,7 @@ svform of ahinojar
 svform of ahinojar
 svform of ahinojar
 faplural of ahistorique
-dastrong/mixed nominative/accusative feminine…
+daform of ahistorisch
 dnform of Ahlenerin
 dnform of Ahnenschein
 dngenitive singular of Ahnenschein
@@ -155,13 +155,13 @@ fvform of aiguilleter
 fvform of aiguilleter
 fvform of aiguilleter
 fvfeminine plural of aiguilleté
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of aiguilleter
+fvform of aiguilleter
 fnplural of aiguilleuse
 fvform of aiguillonner
 fvform of aiguillonner
 fvform of aiguillonner
-fvsecond-person plural present indicative
+fvform of aiguillonner
 fvform of aiguiser
 fvform of aiguiser
 fnplural of aiguisement
@@ -173,7 +173,7 @@ fnplural of aimantation
 fvform of aimanter
 sna sport from the Basque country consisting of…
 svonly used in nos ajamonábamos, first-person…
-svgerund
+svgerund of ajamonarse
 svonly used in nos ajamonáramos, first-person…
 svonly used in nos ajamonáremos, first-person…
 svonly used in os ajamonaríais, second-person…
@@ -223,29 +223,29 @@ svinfinitive of ajusticiar combined with se
 svform of ajusticiar
 svform of ajusticiar
 svform of ajusticiar
-svfirst-person plural present subjunctive
+svform of ajusticiar
 daform of akalorisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of akalorisch
+daform of akalorisch
 daform of akalorisch
 faplural of akathisique
 fnAkkadogram (an Akkadian word used as a logogram…
 daform of akkordisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of akkordisch
-dvfirst-person singular present
-dastrong/mixed nominative/accusative feminine…
+daform of akkordisch
+daform of akkordisch
+dvform of akkreditieren
+daform of akkumulativ
 dngenitive singular of Akkumulator
 dvform of akkumulieren
 dvform of akkumulieren
-dvfirst/third-person singular preterite
+dvform of akkumulieren
 dvform of akquirieren
 dngenitive of Akquirieren
 dvform of akquirieren
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of akquirieren
+daform of akribisch
+daform of akribisch
 dnplural of Akrozyanose
 dngenitive singular of Aktenordner
 dnform of Aktienindex
@@ -260,18 +260,18 @@ dngenitive of Akupunkteur
 dnplural of Akupunktur
 dvto accelerate
 daform of akzentfrei
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of akzentfrei
+daform of akzentfrei
 daform of akzentfrei
 dvform of akzeptieren
-dvsecond-person plural preterite
+dvform of akzeptieren
 fnplural of Alabamienne
 saplural of alabamiense
 safeminine plural of alabancioso
 samasculine plural of alabancioso
 daform of alabastern
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of alabastern
+daform of alabastern
 daform of alabastern
 fnplural of alabastrite
 svgerund of alabear combined with las
@@ -294,11 +294,11 @@ svform of alambicar
 fvform of alambiquer
 fvform of alambiquer
 fvform of alambiquer
-svfirst-person plural present subjunctive
+svform of alambicar
 fvform of alambiquer
 fvform of alambiquer
 fvform of alambiquer
-fvfirst-person plural imperfect indicative
+fvform of alambiquer
 svform of alambrar
 svgerund of alambrar combined with la
 svgerund of alambrar combined with le
@@ -333,9 +333,9 @@ svform of alancear
 fvform of alanguir
 fvform of alanguir
 fvpresent participle of alanguir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of alanguir
+fvform of alanguir
+fvform of alanguir
 svform of alardear
 svform of alardear
 svform of alardear
@@ -350,18 +350,18 @@ svgerund of alarmar combined with les
 svgerund of alarmar combined with los
 svgerund of alarmar combined with nos
 fvform of alarmer
-dvsecond-person singular preterite
+dvform of alarmieren
 dngenitive singular of Alarmsignal
-dastrong/mixed nominative/accusative feminine…
+daform of alaunhaltig
 dngenitive singular of Alaunstein
 saplural of albacetense
 dnplural of Albanerin
 dnform of Albanesin
-dastrong/mixed nominative/accusative feminine…
+daform of albanesisch
 dngenitive singular of Albanesisch
 snplural of albañilería
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of albanisch
+daform of albanisch
 dnAlbanophilia
 dnAlbanophobia (fear, dislike of Albanians;…
 faplural of albanophone
@@ -382,7 +382,7 @@ snplural of alberguería
 dnan Albertan (a female native or inhabitant of…
 faplural of albicéleste¦saplural of albiceleste
 saplural of albinaranja
-dastrong/mixed nominative/accusative feminine…
+daform of albinotisch
 faplural of albionesque
 svform of alborear
 svform of alborear
@@ -446,7 +446,7 @@ fvform of alcalifier
 fvform of alcalifier
 fvform of alcalifier
 fvform of alcalifier
-fvfirst-person plural imperfect indicative
+fvform of alcalifier
 fnplural of alcalimètre
 snalkalimetry (process of determining the strength…
 fnalkalimetry
@@ -458,8 +458,8 @@ fvform of alcaliniser
 fvfeminine plural of alcalinisé
 fvform of alcaliniser
 fvform of alcaliniser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of alcaliniser
+fvform of alcaliniser
 svform of alcalinizar
 svform of alcalinizar
 svform of alcalinizar
@@ -491,7 +491,7 @@ svform of alcanforar
 svform of alcanforar
 svform of alcanforar
 svform of alcanforar
-svfirst-person plural present subjunctive
+svform of alcanforar
 svform of alcantarillar
 svform of alcantarillar
 safeminine plural of alcantarino
@@ -524,9 +524,9 @@ fvform of alcoholiser
 fvfeminine plural of alcoholisé
 fvform of alcoholiser
 fvform of alcoholiser
-fvsecond-person plural imperfect indicative
+fvform of alcoholiser
 snplural of alcoholismo
-fvfirst-person plural present indicative
+fvform of alcoholiser
 saplural of alcoholista
 svform of alcoholizar
 svform of alcoholizar
@@ -540,7 +540,7 @@ fvform of alcooliser
 fvform of alcooliser
 fvform of alcooliser
 fvform of alcooliser
-fvfirst-person plural imperfect indicative
+fvform of alcooliser
 fnplural of alcoométrie
 safeminine plural of alcorconero
 samasculine plural of alcorconero
@@ -573,7 +573,7 @@ fnaldolization
 snplural of aldopentosa
 snplural of aldosterona
 svform of aleatorizar
-dastrong/mixed nominative/accusative feminine…
+daform of aleatorisch
 svform of aleatorizar
 svform of aleatorizado
 svform of aleatorizar
@@ -614,16 +614,16 @@ svinfinitive of aleccionar combined with os
 svinfinitive of aleccionar combined with se
 svform of aleccionar
 svform of aleccionar
-svfirst-person plural present subjunctive
+svform of aleccionar
 svform of alechugar
 svform of alechugar
 svform of alechugar
 svform of alechugar
 svform of alechugar
 svform of alechugar
-svfirst-person plural present subjunctive
+svform of alechugar
 snalectryomancy
-svfirst-person plural present subjunctive
+svform of alegorizar
 svform of alegorizar
 svform of alegorizar
 svfeminine plural of alegorizado
@@ -652,9 +652,9 @@ snplural of alelamiento
 snallelochemical
 svform of alentar
 fvform of alentir
-fvfirst-person plural imperfect indicative
+fvform of alentir
 faplural of aléphangine
-dastrong/mixed nominative/accusative feminine…
+daform of aleppinisch
 snplural of alergología
 svgerund of alertar combined with las
 fvform of alerter
@@ -668,7 +668,7 @@ svinfinitive of aletargar combined with les
 svinfinitive of aletargar combined with los
 svinfinitive of aletargar combined with nos
 svform of aletargar
-svfirst-person plural present subjunctive
+svform of aletargar
 svgerund of aletear combined with las
 svgerund of aletear combined with les
 svgerund of aletear combined with los
@@ -723,8 +723,8 @@ snany of a number of plants: See Wikipedia
 faplural of algédonique
 dnphycologist (expert in phycology)
 fvto Algerianize
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of algerisch
+daform of algerisch
 svform of algodonar
 svform of algodonar
 svform of algodonar
@@ -795,7 +795,7 @@ fvform of alimenter
 fvform of alimenter
 dvform of alimentieren
 dvform of alimentieren
-dvfirst/third-person singular preterite
+dvform of alimentieren
 svgerund of alindar combined with las
 svgerund of alindar combined with les
 svgerund of alindar combined with los
@@ -803,7 +803,7 @@ svgerund of alindar combined with nos
 svform of alindar
 svgerund of alinear combined with les
 fafeminine plural of aliovalent
-dastrong/mixed nominative/accusative feminine…
+daform of aliphatisch
 dvto prorate, to proportionate something
 svgerund of alistar combined with les
 svgerund of alistar combined with los
@@ -826,8 +826,8 @@ svgerund of aliviar combined with nos
 svform of aliviar
 dngenitive singular of Alizarinrot
 dnplural of Alkalilauge
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of alkalisch
+daform of alkalisch
 fnplural of alkékengère
 daform of alkoholarm
 dacomparative degree of alkoholarm
@@ -853,7 +853,7 @@ faplural of allantoïque
 dnform of Allargentum
 dngenitive singular of Allargentum
 daform of allbekannt
-dastrong/mixed nominative masculine singular
+daform of allbekannt
 daform of allbekannt
 fvform of allécher
 fvform of allécher
@@ -873,8 +873,8 @@ fvform of allégoriser
 fvfeminine plural of allégorisé
 fvform of allégoriser
 fvform of allégoriser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of allégoriser
+fvform of allégoriser
 fvform of alléguer
 fvform of alléguer
 fvform of alléguer
@@ -886,20 +886,20 @@ daoccurring under certain circumstances
 fafeminine singular of allergisant
 famasculine plural of allergisant
 daform of allergisch
-dastrong/mixed nominative masculine singular
+daform of allermeist
 daform of allermeist
 fnplural of aller-retour
 fvform of alléser
 fvform of alléser
 dndative plural of Alleskönner
 dngenitive of Alleskönner
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular
+daform of allgemein
+daform of allgemein
+daform of allmählich
 fafeminine plural of allocentré
 daform of allochthon
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of allochthon
+daform of allochthon
 fnplural of allocutaire
 fnfeminine plural of allocuteur
 faallocyclic
@@ -915,7 +915,7 @@ fafeminine singular of allosexuel
 faplural of allosomique
 faallostatic
 fvform of allotir
-fvfirst-person plural imperfect indicative
+fvform of allotir
 dasynonym of allotrop
 fvform of allouer
 fvform of allouer
@@ -934,8 +934,8 @@ fvform of alluvionner
 fvfeminine plural of alluvionné
 fvform of alluvionner
 fvform of alluvionner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of alluvionner
+fvform of alluvionner
 daform of allwissend
 dnallyl alcohol
 fvform of allyler
@@ -984,7 +984,7 @@ faAlmodovarian
 svform of almohadillar
 svform of almohadillar
 svto pad
-svthird-person plural present subjunctive
+svform of almohadillar
 svform of almohadillar
 svform of almohazar
 svform of almohazar
@@ -1015,8 +1015,8 @@ snplural of alopurinol
 saalloreactive
 fvform of alourdir
 fvform of alourdir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of alourdir
+fvform of alourdir
 fvform of alpaguer
 fvform of alpaguer
 fvform of alpaguer
@@ -1029,7 +1029,7 @@ fvform of alphabétiser
 fvform of alphabétiser
 fvform of alphabétiser
 fvfeminine singular of alphabétisé
-fvsecond-person plural present indicative
+fvform of alphabétiser
 dngenitive singular of Alphastrahl
 dnalpha version
 dnalpha decay
@@ -1066,7 +1066,7 @@ svinfinitive of alquitarar combined with te
 svform of alquitarar
 svform of alquitarar
 svform of alquitarar
-svfirst-person plural present subjunctive
+svform of alquitarar
 svform of alquitranar
 svform of alquitranar
 svform of alquitranar
@@ -1077,16 +1077,16 @@ dnfemale equivalent of Alslebener
 dnretable
 dndative plural of Altarbild
 dnretable
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of altbacken
+daform of altbacken
 daform of altbewährt
 dacomparative degree of altbewährt
 daform of altdänisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altdänisch
+daform of altdänisch
 daform of altdänisch
 daform of altdeutsch
-dastrong/mixed nominative masculine singular
+daform of altdeutsch
 daform of altdeutsch
 dndative plural of Altenberger
 dndative plural of Altenburger
@@ -1124,8 +1124,8 @@ safeminine plural of altimétrico
 samasculine plural of altimétrico
 faaltimetric
 daform of altindisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altindisch
+daform of altindisch
 daform of altindisch
 safeminine plural of altiplánico
 samasculine plural of altiplánico
@@ -1134,7 +1134,7 @@ fnplural of altisurface
 fafeminine singular of altitonnant
 famasculine plural of altitonnant
 famasculine plural of altitudinal
-dastrong/mixed nominative/accusative feminine…
+daform of altjiddisch
 dnfemale equivalent of Altkanzler
 daold church
 dnNative or inhabitant of Altleiningen
@@ -1146,19 +1146,19 @@ safeminine plural of altoperuano
 samasculine plural of altoperuano
 snhigh relief
 dngenitive singular of Altöttinger
-dastrong/mixed nominative/accusative feminine…
+daform of altpersisch
 daOld Polabian
 daform of altrömisch
 daform of altrömisch
 dngenitive singular of Altschliff
 dnviola clef, alto clef
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of altslawisch
+daform of altsorbisch
+daform of altspanisch
+daform of alttürkisch
 daold-fashioned, old-world
 dnform of Altweltaffe
-dastrong/mixed nominative/accusative feminine…
+daform of altweltlich
 svform of aluciflipar
 svform of aluciflipado
 svpast participle of aluciflipar
@@ -1190,12 +1190,12 @@ svfirst-person plural imperative of alumbrar…
 fvform of aluminer
 fvform of aluminer
 fvform of aluminer
-svfirst-person plural present subjunctive
+svform of aluminizar
 dvform of aluminieren
 dngenitive of Aluminieren
 dvform of aluminieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of aluminieren
+dvform of aluminieren
 svform of aluminizar
 svform of aluminizar
 svfeminine plural of aluminizado
@@ -1256,8 +1256,8 @@ faplural of amagnétique
 fvform of amaigrir
 fvform of amaigrir
 fvform of amaigrir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of amaigrir
+fvform of amaigrir
 svgerund of amainar combined with las
 svgerund of amainar combined with les
 svgerund of amainar combined with los
@@ -1295,7 +1295,7 @@ fvform of amalgamer
 fvform of amalgamer
 fvform of amalgamer
 fvform of amalgamer
-dastrong/mixed nominative/accusative feminine…
+daform of amalgamiert
 svform of amamantar
 svform of amamantar
 svform of amamantar
@@ -1332,7 +1332,7 @@ svinfinitive of amancillar combined with te
 svform of amancillar
 svform of amancillar
 svform of amancillar
-svfirst-person plural present subjunctive
+svform of amancillar
 svform of amanecer
 svform of amanecer
 svform of amanecer
@@ -1379,7 +1379,7 @@ svform of amariconar
 svinfinitive of amariconar combined with os
 svform of amariconar
 svform of amariconar
-svfirst-person plural present subjunctive
+svform of amariconar
 snamaryllid
 svform of amarillear
 svfeminine plural of amarilleado
@@ -1407,8 +1407,8 @@ svform of amarillecer
 svform of amarillecer
 svform of amarillecido
 svpast participle of amarillecer
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of amarillear
+svform of amarillecer
 svform of amarillecer
 fvform of amariner
 fvform of amariner
@@ -1432,10 +1432,10 @@ svform of amarrocar
 svform of amarrocar
 svform of amarrocar
 svform of amarrocar
-svfirst-person plural present subjunctive
+svform of amarrocar
 fvform of amarsir
 fnplural of amarsissage
-fvfirst-person plural imperfect indicative
+fvform of amarsir
 svform of amartelar
 svform of amartelar
 svform of amartelar
@@ -1463,7 +1463,7 @@ svinfinitive of amartillar combined with se
 svinfinitive of amartillar combined with te
 svform of amartillar
 svform of amartillar
-svfirst-person plural present subjunctive
+svform of amartillar
 svform of amartizar
 svform of amartizar
 svform of amartizar
@@ -1532,18 +1532,18 @@ fvform of ambiguïser
 fvform of ambiguïser
 fvform of ambiguïser
 fvform of ambiguïser
-fvfirst-person plural imperfect indicative
+fvform of ambiguïser
 fnplural of ambiophonie
 fafeminine singular of ambisexuel
 fvform of ambitionner
 fvfeminine plural of ambitionné
 fvform of ambitionner
-fvsecond-person plural imperfect indicative
+fvform of ambitionner
 daform of ambitiös
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ambitiös
-dastrong/mixed nominative/accusative feminine…
+daform of ambitiös
+daform of ambitiös
+daform of ambitiös
 daform of ambivalent
 dnplural of Ambivalenz
 dndative plural of Amblygonit
@@ -1562,7 +1562,7 @@ svform of amedrentar
 svinfinitive of amedrentar combined with os
 svform of amedrentar
 svform of amedrentar
-svfirst-person plural present subjunctive
+svform of amedrentar
 dngenitive singular of Ameisenigel
 dnant spider, zodariid
 dnform of Ameisenlöwe
@@ -1588,7 +1588,7 @@ svinfinitive of amelcochar combined with te
 svform of amelcochar
 svform of amelcochar
 svform of amelcochar
-svfirst-person plural present subjunctive
+svform of amelcochar
 fafeminine plural of améliorant
 fvform of améliorer
 famasculine plural of amélioratif
@@ -1603,8 +1603,8 @@ fvform of aménager
 dvform of amenagieren
 dngenitive of Amenagieren
 dvform of amenagieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of amenagieren
+dvform of amenagieren
 svform of amenazar
 fvform of amender
 fvform of amender
@@ -1650,14 +1650,14 @@ fvform of amenuiser
 fvform of amenuiser
 fvform of amenuiser
 fvform of amenuiser
-fvfirst-person plural imperfect indicative
+fvform of amenuir
 fna form of the French language incorporating an…
-svthird-person plural present subjunctive
+svform of americanizar
 snAmericanness (the quality of being from the…
 fvform of américaniser
 fvform of américaniser
 fvform of américaniser
-fvsecond-person plural present indicative
+fvform of américaniser
 fnplural of américanité
 svform of americanizar
 svform of americanizar
@@ -1681,11 +1681,11 @@ svform of amerizar
 svform of amerizar
 svform of amerizar
 fvform of amerrir
-fvfirst-person plural imperfect indicative
+fvform of amerrir
 faplural of améthodique
 daform of amethysten
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of amethysten
+daform of amethysten
 daform of amethysten
 svform of ametrallar
 svform of ametrallar
@@ -1702,19 +1702,19 @@ svinfinitive of ametrallar combined with te
 svform of ametrallar
 svform of ametrallar
 svform of ametrallar
-svfirst-person plural present subjunctive
+svform of ametrallar
 fvform of ameublir
 fvform of ameublir
 fvform of ameublir
 fvpresent participle of ameublir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ameublir
+fvform of ameublir
+fvform of ameublir
 fvform of ameuter
 fvform of ameuter
 saplural of amezketarra
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of amharisch
+daform of amharisch
 fvform of amidonner
 fvform of amidonner
 fvform of amidonner
@@ -1748,7 +1748,7 @@ svform of amillarar
 snamylopectin
 snplural of amiloplasto
 fvform of amincir
-fvfirst-person plural imperfect indicative
+fvform of amincir
 saform of aminoacídico
 saaminoacidic
 fnplural of aminoalcool
@@ -1775,8 +1775,8 @@ svgerund of amistar combined with los
 svgerund of amistar combined with nos
 svform of amistar
 daform of amitotisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of amitotisch
+daform of amitotisch
 daform of amitotisch
 dnbaby talk, parentese
 dndative plural of Ammoniakat
@@ -1786,8 +1786,8 @@ fvform of ammoniaquer
 fvfeminine plural of ammoniaqué
 fvform of ammoniaquer
 fvform of ammoniaquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ammoniaquer
+fvform of ammoniaquer
 faplural of ammonitique
 dngenitive singular of Ammoniumion
 dnammonium salt
@@ -1837,7 +1837,7 @@ svform of amochiguar
 svform of amochiguar
 svform of amochiguar
 svform of amochiguar
-svfirst-person plural present subjunctive
+svform of amochiguar
 fvform of amodier
 fnplural of amodiataire
 fvform of amodier
@@ -1898,7 +1898,7 @@ svform of amoldar
 fvform of amollir
 fafeminine singular of amollissant
 famasculine plural of amollissant
-fvfirst-person plural imperfect indicative
+fvform of amollir
 fvform of amonceler
 fnpost-1990 spelling of amoncellement
 fvform of amonceler
@@ -1935,7 +1935,7 @@ svform of amontonar
 svform of amontonar
 svinfinitive of amontonar combined with les
 svform of amontonar
-svgerund
+svgerund of amoratarse
 svonly used in nos amoratáramos, first-person…
 svonly used in nos amoratáremos, first-person…
 svonly used in os amorataríais, second-person…
@@ -1950,7 +1950,7 @@ fvform of amordancer
 fvform of amordancer
 fvform of amordancer
 fvform of amordancer
-fvfirst-person plural imperfect indicative
+fvform of amordancer
 svform of amordazar
 svform of amordazar
 svform of amordazar
@@ -1987,10 +1987,10 @@ svinfinitive of amortiguar combined with se
 svinfinitive of amortiguar combined with te
 svform of amortiguar
 svform of amortiguar
-svfirst-person plural present subjunctive
+svform of amortiguar
 fvform of amortir
 fadepreciable
-fvfirst-person plural imperfect indicative
+fvform of amortir
 svform of amortizar
 saplural of amortizable
 svform of amortizar

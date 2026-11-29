@@ -22,6 +22,7 @@ previous data (`tools/diff-data.mjs`) and bumps the service worker cache version
 - Wiktionary words: **~6 GB streamed the first time** (English 3.4 GB, Spanish 1.1 GB, German 1.1 GB, French 0.6 GB) by
   `tools/fetch-kaikki.sh`, which trims each to one line per entry (`tools/reduce-kaikki.mjs`) and keeps only that
   (~190 MB) in `~/.cache/a-ragman-solver/kaikki`. Later runs reuse it; `AW_REFETCH_WIKT=1 tools/refresh-data.sh` downloads it again.
+- Wikipedia short descriptions: ~25,000 titles (one-word names and the best-known bearers of each surname) are looked up through the public API, 50 per request (about 500 requests, 3-5 minutes the first time). Answers are cached in `~/.cache/a-ragman-solver/wikidesc.json`, so later builds only ask for titles they haven't seen; `AW_NO_WIKIDESC=1` builds from the cache without any requests.
 - Smaller downloads each run: SCOWL, GeoNames, the Wiktionary title list and FrequencyWords (~100 MB).
 
 Add answers that must always be found to `tools/extra-phrases.txt`; they survive every refresh.

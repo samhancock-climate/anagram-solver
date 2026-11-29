@@ -1,7 +1,7 @@
 #1n4q581
 svform of converger
 svfeminine singular of convergido
-fvsecond-person plural imperfect indicative
+fvform of converger
 svform of convergir
 svform of convergir
 svsecond-person singular voseo imperative of…
@@ -20,7 +20,7 @@ svform of convidar
 svinfinitive of convidar combined with se
 svform of convidar
 svform of convidar
-svfirst-person plural present subjunctive
+svform of convidar
 fvform of convier
 fvform of convier
 svform of convenir
@@ -48,8 +48,8 @@ fvpresent participle of convoluer
 fvfeminine plural of convolué
 fvform of convoluer
 fvform of convoluer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of convoluer
+fvform of convoluer
 safeminine plural of convoluto
 samasculine plural of convoluto
 svform of convoyar
@@ -70,14 +70,14 @@ svform of convoyar
 fvform of convoyer
 svform of convoyar
 fvform of convoyer
-svfirst-person plural present subjunctive
-fvfirst-person plural imperfect indicative
+svform of convoyar
+fvform of convoyer
 fafeminine plural of convulsé
 svform of conzederar
 svform of conzederar
 svobsolete spelling of considerar
 svform of conzederar
-svthird-person plural present subjunctive
+svform of conzederar
 svform of conzederar
 faco-official
 svfeminine plural of cooperado
@@ -116,7 +116,7 @@ fnplural of coordinat
 fvform of coordonner
 fvform of coordonner
 fvform of coordonner
-svfirst/third-person singular present subjunctive
+svform of coorganizar
 fvform of coorganiser
 svform of coorganizar
 svform of coorganizar
@@ -150,7 +150,7 @@ svform of copetear
 svform of copetear
 svform of copetear
 svform of copetear
-svfirst-person plural present subjunctive
+svform of copetear
 svgerund of copiar combined with os
 safeminine plural of copiapino
 samasculine plural of copiapino
@@ -171,8 +171,8 @@ fvfeminine plural of copiloté
 svform of copilotar
 fvform of copiloter
 fvform of copiloter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of copiloter
+fvform of copiloter
 svform of copipegar
 svfeminine singular of copipegado
 svpast participle of copipegar
@@ -180,17 +180,17 @@ svform of copipegar
 svform of copipegar
 svform of copipegar
 svform of copipegar
-svthird-person plural present subjunctive
+svform of copipegar
 svform of copipegar
 facoplanar
 safeminine singular of coplanario
 sacoplanar (within the same plane)
 fnplural of coponnier
 snco-spokesperson
-svthird-person singular present indicative
+svform of copresentar
 svform of copresentar
 fvform of coprésider
-svthird-person plural present subjunctive
+svform of copresidir
 fvform of coprésider¦svform of copresidir
 fvform of coprésider
 fvfeminine singular of coprésidé
@@ -200,14 +200,14 @@ fvform of coprésider¦svform of copresidir
 svform of copresidir
 svform of copresidir
 svform of copresidir
-svsecond-person singular voseo present indicative
+svform of copresidir
 sncoprince
 svform of coproducir
 svform of coproducir
 svform of coproducir
-svsecond-person singular voseo present indicative
+svform of coproducir
 sncoproduct
-svfirst/third-person singular present subjunctive
+svform of coproducir
 svform of coproducir
 safeminine plural of coprófago
 fncoprology
@@ -215,7 +215,7 @@ svform of copublicar
 svform of copublicar
 svto copublish
 svform of copublicar
-svfirst/third-person singular present subjunctive
+svform of copublicar
 sngossip
 svform of copular
 svform of copular
@@ -239,7 +239,7 @@ fvform of coqueter
 fvform of coqueter
 svform of coquetear
 saplural of coquetil
-fvfirst-person plural imperfect indicative
+fvform of coqueter
 fncoquetry
 fvform of coqueter
 fvform of coqueter
@@ -247,7 +247,7 @@ svform of coquificar
 svform of coquificar
 svto use heat to decompose high molecular weight…
 svform of coquificar
-svfirst/third-person singular present subjunctive
+svform of coquificar
 fncockling boat
 snfemale equivalent of coquimbano
 saof, from or relating to Coquimbo
@@ -265,8 +265,8 @@ fvpresent participle of coraniser
 fvfeminine plural of coranisé
 fvform of coraniser
 fvform of coraniser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of coraniser
+fvform of coraniser
 snplural of coranista
 dngenitive singular of Corbacher
 fnplural of corbillat
@@ -354,12 +354,12 @@ fvform of cornériser
 fvfeminine singular of cornérisé
 fvto corner (a financial market)
 fvmasculine plural of cornérisé
-fvsecond-person plural present indicative
+fvform of cornériser
 fvform of corneter
 fvform of corneter
 fvform of corneter
 snplural of cornetín
-fvfirst-person plural imperfect indicative
+fvform of corneter
 sncornflakes (breakfast cereal)
 snfield gromwell (Buglossoides arvensis)
 sashort-horned
@@ -394,7 +394,7 @@ saof, from or relating to Corozal
 dndiminutive of Cörper
 snplural of corporado
 fncorporeality (state of being or having a body)
-svthird-person plural present subjunctive
+svform of corporizar
 svform of corporizar
 fvform of corporifier
 fvpast participle of corporifier
@@ -417,7 +417,7 @@ snplural of correlato
 fvform of corréler
 fvform of corréler
 fvform of corréler
-fvfirst-person plural imperfect indicative
+fvform of corréler
 safeminine plural of correntío
 samasculine plural of correntío
 svform of corretear
@@ -435,7 +435,7 @@ fvform of corroder
 fvform of corroder
 fvform of corroder
 fvform of corroder
-fvfirst-person plural imperfect indicative
+fvform of corroder
 svform of corroer
 svform of corroer
 svform of corroer
@@ -451,7 +451,7 @@ svform of corromper
 safeminine plural of corroncho
 samasculine plural of corroncho
 fnplural of corroyage
-svfirst-person plural present subjunctive
+svform of corroer
 svform of corroer
 svform of corroer
 svform of corroer
@@ -484,7 +484,7 @@ fvform of corseter
 fvform of corseter
 fvform of corseter
 fvform of corseter
-fvfirst-person plural imperfect indicative
+fvform of corseter
 fnplural of corsitude
 snwalkway, especially one used during a carnival
 sna kind of beef and potato stow from Mexico
@@ -513,16 +513,16 @@ fvform of cosaisir
 fvform of cosaisir
 fvform of cosaisir
 fvform of cosaisir
-fvfirst/third-person singular present subjunctive
+fvform of cosaisir
 fvform of cosaisir
 svonly used in nos coscábamos, first-person plural…
 svform of coscachear
 svform of coscachear
 svTo give blows to the head with the knuckles of…
 svform of coscachear
-svthird-person plural present subjunctive
 svform of coscachear
-svgerund
+svform of coscachear
+svgerund of coscarse
 svonly used in nos coscáramos, first-person plural…
 svonly used in nos coscaremos, first-person plural…
 svonly used in os coscaríais, second-person plural…
@@ -545,16 +545,16 @@ svform of cosificar
 svform of cosificar
 svform of cosificar
 svform of cosificar
-svthird-person plural present subjunctive
+svform of cosificar
 fvform of cosigner
 fvform of cosigner
 fvform of cosigner
 fvform of cosigner
 fvform of cosigner
-fvfirst-person plural imperfect indicative
+fvform of cosigner
 safeminine singular of cosmatesco
 saCosmatesque
-svthird-person plural present subjunctive
+svform of cosmetizar
 svform of cosmetizar
 svform of cosmetizar
 svform of cosmetizar
@@ -602,7 +602,7 @@ fvform of costumer
 fvform of costumer
 fvform of costumer
 fvform of costumer
-fvfirst-person plural imperfect indicative
+fvform of costumer
 snplural of cotarrera
 fvform of coter
 svform of cotejar
@@ -624,7 +624,7 @@ fvform of cotiser
 fvform of cotiser
 fvform of cotiser
 fvform of cotiser
-fvfirst-person plural imperfect indicative
+fvform of cotir
 svform of cotizar
 snplural of cotizante
 svform of cotizar
@@ -665,7 +665,7 @@ fvform of coudoyer
 fvform of coudoyer
 fvform of coudoyer
 fvform of coudoyer
-fvfirst-person plural imperfect indicative
+fvform of coudoyer
 fvform of couiner
 fvform of couiner
 fvform of couiner
@@ -677,8 +677,8 @@ fnplural of coulement
 fvform of coulisser
 fvfeminine plural of coulissé
 fnstockbroker
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of coulisser
+fvform of coulisser
 facoulombic, electric
 daCoulomb
 fnwarfarin
@@ -710,7 +710,7 @@ fvform of courrieller
 fvform of courroucer
 fvform of courroucer
 fvform of courroucer
-fvsecond-person plural present indicative
+fvform of courroucer
 fvform of courser
 fvform of courser
 fvform of courser
@@ -721,7 +721,7 @@ fvform of courtauder
 fvform of courtauder
 fvfeminine singular of courtaudé
 fvto dock (cut the tail of an animal)
-fvsecond-person plural present indicative
+fvform of courtauder
 frshortly
 fvform of courir
 fvform of courir
@@ -734,7 +734,7 @@ fvform of cousiner
 fvform of cousiner
 fvform of cousiner
 fna cranefly or mosquito net
-fvfirst-person plural imperfect indicative
+fvform of cousiner
 fvform of coudre
 fvform of coudre
 fnplural of coussiège
@@ -762,7 +762,7 @@ fvform of covoiturer
 fvform of covoiturer
 fvfeminine singular of covoituré
 fvform of covoiturer
-fvsecond-person plural present indicative
+fvform of covoiturer
 facoxalgic
 snplural of coyopacle
 fvform of cracher
@@ -771,8 +771,8 @@ fvpresent participle of crachoter
 fvfeminine plural of crachoté
 fvform of crachoter
 fvform of crachoter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crachoter
+fvform of crachoter
 svform of crackear
 svform of crackear
 svfeminine plural of crackeado
@@ -784,7 +784,7 @@ svform of crackear
 svform of crackear
 svform of crackear
 svform of crackear
-svfirst-person plural present subjunctive
+svform of crackear
 snfemale equivalent of cracoviano
 saCracovian (of, from or relating to the Krakow,…
 famasculine plural of cracovien
@@ -803,7 +803,7 @@ svform of craftear
 svform of craftear
 svform of craftear
 svform of craftear
-svfirst-person plural present subjunctive
+svform of craftear
 fvform of craindre
 fvform of craindre
 fvform of cramer
@@ -832,7 +832,7 @@ fvform of crapoter
 fvform of crapoter
 fvform of crapoter
 fvform of crapoter
-fvfirst-person plural imperfect indicative
+fvform of crapoter
 samasculine plural of crapuloso
 fvform of craquer
 svform of craquear
@@ -846,20 +846,20 @@ svform of craquear
 svform of craquear
 svform of craquear
 svform of craquear
-svfirst-person plural present subjunctive
+svform of craquear
 fvform of craqueler
 fvform of craqueler
-fvsecond-person plural imperfect indicative
 fvform of craqueler
-fvfirst-person plural present indicative
+fvform of craqueler
+fvform of craqueler
 fvform of craqueter
 fvform of craqueter
 fvpresent participle of craqueter
 fvfeminine plural of craqueté
 fvform of craqueter
 fvform of craqueter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of craqueter
+fvform of craqueter
 fvform of crasher
 fvform of crasher
 svform of crashear
@@ -876,7 +876,7 @@ svform of crashear
 svform of crashear
 svform of crashear
 svform of crashear
-svfirst-person plural present subjunctive
+svform of crashear
 fvform of crasher
 fvform of crasher
 fvform of crasher
@@ -891,16 +891,16 @@ fvform of cratériser
 fvfeminine singular of cratérisé
 fvto crater (form craters in a surface)
 fvmasculine plural of cratérisé
-fvsecond-person plural present indicative
+fvform of cratériser
 fvfeminine plural of cravaché
-fvsecond-person plural imperfect indicative
+fvform of cravacher
 fvform of cravater
 fvform of cravater
 fvform of cravater
 fvform of cravater
 fvform of cravater
 fvform of cravater
-fvfirst-person plural imperfect indicative
+fvform of cravater
 fvform of crawler
 fvform of crawler
 fvform of crawler
@@ -914,8 +914,8 @@ fvfeminine plural of crayonné
 fvform of crayonner
 fvform of crayonner
 fnsketcher; scribbler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crayonner
+fvform of crayonner
 fvform of créer
 safeminine plural of crecedero
 samasculine plural of crecedero
@@ -933,7 +933,7 @@ fvform of créditer
 fvform of créditer
 fvform of créditer
 fvform of créditer
-fvfirst-person plural imperfect indicative
+fvform of créditer
 fna Socred — a member of the Social Credit Party…
 fnplural of crédulité
 svform of cremar
@@ -956,15 +956,15 @@ fvform of crématiser
 fvfeminine singular of crématisé
 fvto cremate
 fvform of crématiser
-fvsecond-person plural present indicative
+fvform of crématiser
 dacreamlike, creamy
 fvform of crémer
 daform of cremig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of cremig
 daform of cremig
-dastrong/mixed nominative masculine singular…
+daform of cremig
+daform of cremig
+daform of cremig
 daform of cremig
 sncreamometer
 saof, from or relating to the city of Cremona or…
@@ -983,13 +983,13 @@ svform of crenchar
 svform of crenchar
 svform of crenchar
 svform of crenchar
-svfirst-person plural present subjunctive
+svform of crenchar
 fvform of créneler
 fvform of créneler
 fvform of crèneler
 fvform of crèneler
 fvform of crèneler
-fvfirst-person plural imperfect indicative
+fvform of créneler
 fvform of créneler
 fvform of créneler
 safeminine plural of crenulado
@@ -1016,9 +1016,9 @@ fnroughcast
 fvform of crépir
 fvform of crépir
 fvpresent participle of crépir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crépir
+fvform of crépir
+fvform of crépir
 svform of crepitar
 svfeminine plural of crepitado
 svmasculine plural of crepitado
@@ -1033,10 +1033,10 @@ svform of crepitar
 svform of crepitar
 fvform of crépiter
 svform of crepitar
-svfirst-person plural present subjunctive
+svform of crepitar
 fvform of crépiter
 fvform of crépiter
-fvfirst-person plural imperfect indicative
+fvform of crépiter
 svform of crespar
 svform of crespar
 svform of crespar
@@ -1071,7 +1071,7 @@ fvpresent participle of crevasser
 fvform of crever
 fvform of crevasser
 fvform of crever
-fvfirst-person plural present indicative
+fvform of crevasser
 svform of crevar
 svgerund of creer combined with os
 svform of creer
@@ -1115,7 +1115,7 @@ svinfinitive of criminar combined with te
 svform of criminar
 svform of criminar
 svform of criminar
-svfirst-person plural present subjunctive
+svform of criminar
 svform of crimpar
 sncrimping tool, crimper, crimping pliers
 svform of crimpar
@@ -1137,11 +1137,11 @@ svform of crinar
 svform of crinar
 svform of crinar
 svform of crinar
-svthird-person singular present indicative
+svform of criogenizar
 svform of criogenizar
 snplural of criollada
 snplural of criollazo
-svthird-person plural present subjunctive
+svform of criollizar
 svform of criollizar
 snCreoleness
 snCreole word; creolism
@@ -1187,7 +1187,7 @@ fvform of crisser
 snsmashing of windows
 svform of cristianar
 svform of cristianar
-svthird-person plural present subjunctive
+svform of cristianar
 saplural of cristiane
 safeminine singular of cristífero
 saof Christ; Christ's
@@ -1195,7 +1195,7 @@ svform of cristinear
 svform of cristinear
 svto smoke marijuana
 svform of cristinear
-svthird-person plural present subjunctive
+svform of cristinear
 svform of cristinear
 snpuppet (in a puppet show)
 snplural of cristofué
@@ -1210,10 +1210,10 @@ fvform of croasser
 fvform of croasser
 fvform of croasser
 fvform of croasser
-fvfirst-person plural imperfect indicative
+fvform of croasser
 fntrip (action of tripping someone)
 fvform of crocheter
-fvfirst-person plural present indicative
+fvform of crocheter
 fnAn ophthalmic drug produced from crocodiles
 sncrocodilian
 facroconic
@@ -1287,7 +1287,7 @@ svform of crotorear
 svform of crotorear
 svform of crotorear
 svform of crotorear
-svfirst-person plural present subjunctive
+svform of crotorar
 snplural of crotoxina
 fvform of crouler
 fncollapse
@@ -1310,7 +1310,7 @@ snthe state of being from Santa Cruz de la Sierra
 sncruise passenger
 snplural of crucerito
 fvform of crucifier
-fvsecond-person plural imperfect indicative
+fvform of crucifier
 safeminine plural of crudísimo
 samasculine plural of crudísimo
 safeminine plural of crudívoro
@@ -1335,8 +1335,8 @@ sncrurotarsan
 snthe football philosophy espoused by Johan Cruyff…
 sapertaining to or resembling characteristics of…
 sncrusader
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of cruzazulear
+svform of cruzazulear
 svform of cruzazulear
 fnplural of cryogénie
 fnplural of cryolithe
@@ -1365,7 +1365,7 @@ svinfinitive of cuadrar combined with les
 svform of cuadrar
 snquad bike
 snquadratix
-svfirst/third-person singular present subjunctive
+svform of cuadricular
 svform of cuadricular
 snquadrennium, four-year period
 snplural of cuadrillo
@@ -1418,7 +1418,7 @@ svinfinitive of cuartear combined with te
 svform of cuartear
 svform of cuartear
 svform of cuartear
-svfirst-person plural present subjunctive
+svform of cuartear
 svform of cuartelar
 svfeminine singular of cuartelado
 svpast participle of cuartelar
@@ -1464,7 +1464,7 @@ svinfinitive of cubijar combined with les
 svinfinitive of cubijar combined with los
 svinfinitive of cubijar combined with nos
 svform of cubijar
-svfirst-person plural present subjunctive
+svform of cubicar
 fncubitainer
 famasculine plural of cuboïdien
 sna garment worn over the corset
@@ -1491,7 +1491,7 @@ svform of cucharear
 svform of cuchar
 snplural of cucharero
 svform of cucharetear
-svfirst/third-person singular present subjunctive
+svform of cucharetear
 svform of cucharetear
 svform of cuchar
 svform of cuchar
@@ -1501,7 +1501,7 @@ svform of cuchuchear
 svform of cuchuchear
 svto whisper
 svform of cuchuchear
-svthird-person plural present subjunctive
+svform of cuchuchear
 svform of cuchuchear
 snplural of cuchuflí
 svform of cuckear
@@ -1544,7 +1544,7 @@ svform of cuerpear
 svform of cuerpear
 svform of cuerpear
 svform of cuerpear
-svfirst-person plural present subjunctive
+svform of cuerpear
 snplural of cuervillo
 svform of cuetear
 svform of cuetear
@@ -1565,7 +1565,7 @@ fvpresent participle of cuirasser
 fvform of cuirer
 fvform of cuirasser
 fvform of cuirer
-fvfirst-person plural present indicative
+fvform of cuirasser
 fvform of cuirer
 frstingingly, burningly
 fvform of cuisiner
@@ -1600,7 +1600,7 @@ fvform of culbuter
 fvform of culbuter
 fvform of culbuter
 fvform of culbuter
-fvfirst-person plural imperfect indicative
+fvform of culbuter
 fnlegless cripple, someone with both legs amputated
 fnmixing bowl
 svform of culear
@@ -1651,7 +1651,7 @@ fvform of culminer
 fvform of culminer
 fvform of culminer
 fvform of culminer
-fvfirst-person plural imperfect indicative
+fvform of culminer
 safeminine plural of culoncito
 samasculine plural of culoncito
 safeminine plural of culterano
@@ -1684,8 +1684,8 @@ svform of culturar
 svform of culturar
 svform of culturar
 svform of culturar
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of culturar
+svform of culturizar
 svform of culturizar
 svform of culturizar
 snplural of culturosa
@@ -1803,7 +1803,7 @@ svform of currelar
 svform of currelar
 svform of currelar
 svform of currelar
-svfirst-person plural present subjunctive
+svform of currelar
 samasculine plural of currutaco
 dncurry sauce
 svgerund of cursar combined with le
@@ -1852,7 +1852,7 @@ svform of customizar
 fvform of customiser
 fvform of customiser
 fvform of customiser
-fvsecond-person plural present indicative
+fvform of customiser
 svform of customizar
 svform of customizar
 svform of customizar
@@ -1874,7 +1874,7 @@ fvform of cyanurer
 fvform of cyanurer
 fvform of cyanurer
 fvform of cyanurer
-fvfirst-person plural imperfect indicative
+fvform of cyanurer
 facyanuric
 fnCyber Monday (the Monday after U.S.…
 fvform of cycliser
@@ -1883,13 +1883,13 @@ famasculine plural of cyclisant
 fvform of cycliser
 fvform of cycliser
 daform of cyclisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of cyclisch
+daform of cyclisch
 daform of cyclisch
 fvform of cycliser
 fvform of cycliser
 fvform of cycliser
-fvfirst-person plural imperfect indicative
+fvform of cycliser
 dncycloalkane
 dncyclobutane
 fafeminine singular of cycloïdal
@@ -1897,8 +1897,8 @@ famasculine plural of cycloïdal
 fncyclometer
 fafeminine plural of cyclonal
 daform of cyklisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of cyklisch
+daform of cyklisch
 daform of cyklisch
 facylindraceous
 fvform of cylindrer
@@ -1906,8 +1906,8 @@ fvform of cylindrer
 fvpresent participle of cylindrer
 fvform of cylindrer
 fvform of cylindrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cylindrer
+fvform of cylindrer
 fntoadflax
 fnplural of cymbalion
 fnsynonym of mercuriale vivace (“dog's mercury”)…
@@ -1965,11 +1965,11 @@ samasculine plural of dalmático
 saDál Riatan
 fndaltonist
 samasculine plural of damasceno
-fvfirst/third-person singular present…
+fvform of damasquiner
 fvform of damer
 daform of damasten
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of damasten
+daform of damasten
 daform of damasten
 dndative singular of Damebrett
 dngenitive singular of Damebrett
@@ -1977,8 +1977,8 @@ fndemijohn (bottle)
 dnqueen's pawn
 fvform of damer
 dngenitive singular of Damespiel
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of damisch
+daform of damisch
 dnform of Dammbruch
 dngenitive singular of Dammbruch
 dnnebria (Nebria)
@@ -1989,7 +1989,7 @@ svform of damnificar
 svform of damnificar
 svto injure, harm
 svform of damnificar
-svfirst/third-person singular present subjunctive
+svform of damnificar
 dnvapor/vapour phase
 dnform of Dampfross
 dnplural of Dämpfung

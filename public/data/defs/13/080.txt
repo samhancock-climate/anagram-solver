@@ -1,20 +1,20 @@
 #593srp
 svform of rubricar
 daform of ruckartig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ruckartig
+daform of ruckartig
 daform of ruckartig
 daform of ruckartig
 dasuperlative degree of ruckartig
-dastrong/mixed nominative masculine singular…
+daform of ruckartig
 daform of ruckartig
 dareflexive
-dastrong/mixed nominative/accusative feminine…
+daform of rückblickend
 daform of rückhaltlos
 daform of rückhaltlos
 daform of rücklaufend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rücklaufend
+daform of rücklaufend
 daform of rücklaufend
 dnback-pass rule
 dndative plural of Rückschluss
@@ -32,25 +32,25 @@ daform of rückwirkend
 dngenitive singular of Rückzugsort
 dngenitive singular of Ruderfrosch
 dnfemale equivalent of Rüdesheimer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rudimentär
+daform of rudimentär
+daform of rügenswert
 dnresting potential
 dnfemale equivalent of Ruhestifter
 dndative plural of Ruhezustand
 dngenitive of Ruhezustand
 daform of ruhmsüchtig
-dastrong genitive masculine/neuter singular
+daform of ruhmsüchtig
 daform of ruhmsüchtig
 daform of ruhmsüchtig
 dnform of Rührmaschine
 daform of rührselig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of rührselig
+daform of rührselig
 daform of rührselig
 daform of rührselig
 dasuperlative degree of rührselig
-dastrong/mixed nominative masculine singular…
+daform of rührselig
 daform of rührselig
 fvform of ruisseler
 fvform of ruisseler
@@ -63,7 +63,7 @@ fvform of ruisseller
 fvform of ruisseller
 fvform of ruisseller
 fvform of ruisseller
-dvsecond-person singular dependent preterite
+dvform of rumkümmeln
 svgerund of rumorear combined with las
 svgerund of rumorear combined with les
 svgerund of rumorear combined with los
@@ -83,8 +83,8 @@ svform of runrunear
 svform of runrunear
 svform of runrunear
 daform of rüpelhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of rüpelhaft
+daform of rüpelhaft
 daform of rüpelhaft
 snthe study of cave art
 fnplural of ruralisation
@@ -102,7 +102,7 @@ svform of rusificar
 svform of rusificar
 svform of rusificar
 saplural of rusohablante
-dastrong/mixed nominative/accusative feminine…
+daform of rüsselförmig
 dngrass moth, crambid (Crambidae)
 dngenitive singular of Russenfeind
 dnfemale equivalent of Russenfeind
@@ -112,7 +112,7 @@ dnsomeone who holds pro-Russian views (according…
 fvform of russifier
 fvform of russifier
 fvform of russifier
-dastrong/mixed nominative/accusative feminine…
+daform of russländisch
 dngenitive singular of Rußpartikel
 svgerund of rusticar combined with las
 svgerund of rusticar combined with les
@@ -157,12 +157,12 @@ fvform of sabbatiser
 fvform of sabbatiser
 fvform of sabbatiser
 daform of säbelbeinig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of säbelbeinig
+daform of säbelbeinig
 daform of säbelbeinig
 daform of säbelförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of säbelförmig
+daform of säbelförmig
 daform of säbelförmig
 fnSabellianism
 fvform of sablonner
@@ -216,7 +216,7 @@ fvform of saccarifier
 fvform of saccarifier
 fvform of saccarifier
 fvform of saccarifier
-fvfirst-person plural imperfect indicative
+fvform of saccarifier
 fasaccharidic
 fvform of saccharifier
 fvform of saccharifier
@@ -224,27 +224,27 @@ fvform of saccharifier
 fvfeminine plural of saccharifié
 fvform of saccharifier
 fvform of saccharifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of saccharifier
+fvform of saccharifier
 dndative plural of Sachbegriff
 dngenitive singular of Sachbegriff
 daform of sachbezogen
-dastrong genitive masculine/neuter singular
+daform of sachbezogen
 daform of sachbezogen
 daform of sachbezogen
 dndividend in kind, property dividend (a dividend…
-dastrong/mixed nominative/accusative feminine…
+daform of sachgemäß
 daform of sachgerecht
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sachgerecht
+daform of sachgerecht
 daform of sachgerecht
 daform of sackartig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sackartig
+daform of sackartig
 daform of sackartig
 daform of sackartig
 dasuperlative degree of sackartig
-dastrong/mixed nominative masculine singular…
+daform of sackartig
 daform of sackartig
 dnform of Sackbahnhof
 dngenitive singular of Sackgesicht
@@ -294,7 +294,7 @@ svinfinitive of sacramentar combined with te
 svform of sacramentar
 svform of sacramentar
 svform of sacramentar
-svfirst-person plural present subjunctive
+svform of sacramentar
 fvform of sacrifier
 fvform of sacrifier
 svform of sacrificar
@@ -306,12 +306,12 @@ safeminine plural of sacrouterino
 samasculine plural of sacrouterino
 svgerund of sacudir combined with les
 snplural of sacudimiento
-dastrong/mixed nominative/accusative feminine…
+daform of sadistisch
 daform of sagenhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of sagenhaft
-dastrong/mixed nominative/accusative feminine…
+daform of sagenhaft
+daform of sagenhaft
+daform of sagenhaft
 fnplural of saint-bernard
 faform of saint-cyrien
 fnplural of sainte-barbe
@@ -327,12 +327,12 @@ fvform of saisonnaliser
 fvform of saisonnalisé
 fvto seasonalize
 fvmasculine plural of saisonnalisé
-fvsecond-person plural present indicative
+fvform of saisonnaliser
 dndative plural of Saitenspiel
 dngenitive singular of Saitenspiel
 dvto sacralize
 fnplural of salafasciste
-dastrong/mixed nominative/accusative feminine…
+daform of salafistisch
 fna place where meat is salted / cured
 fnfemale equivalent of salaisonnier
 fnplural of salaisonnier
@@ -392,9 +392,9 @@ svform of salmodiar
 dnplural of Salmonellose
 sna brine conveyor
 daform of salomonisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of salomonisch
+daform of salonfähig
+daform of salonfähig
 dnplural of Salpetererde
 svgerund of salpicar combined with las
 svgerund of salpicar combined with les
@@ -420,7 +420,7 @@ svinfinitive of salpimentar combined with se
 svform of salpimentar
 svform of salpimentar
 svform of salpimentar
-svfirst-person plural present subjunctive
+svform of salpimentar
 fnsalpingotomy
 svform of salpresar
 svform of salpresar
@@ -441,18 +441,18 @@ svform of salvequear
 svform of salvequear
 dnplural of Salzbildung
 faSalzburgian (of, from or relating to the state…
-dastrong/mixed nominative/accusative feminine…
+daform of salzburgisch
 safeminine plural of salzburgués
 dnform of Salzfässchen
 dndative plural of Salzgestein
 dnsalt glacier
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of salzhaltig
+daform of salzhaltig
 dnboiled potato
 dngenitive of Salzkörnchen
 dnplural of Salzschmelze
 dnform of Salzstangerl
-dastrong/mixed nominative/accusative feminine…
+daform of salztolerant
 dnfemale equivalent of Sambatänzer (“samba dancer”)
 svform of sambenitar
 svform of sambenitar
@@ -477,7 +477,7 @@ svgerund of samplear combined with los
 svgerund of samplear combined with nos
 svform of samplear
 daform of samstäglich
-dastrong/mixed nominative masculine singular
+daform of samstäglich
 daform of samstäglich
 dnform of Samtpfötchen
 dngenitive singular of Samtvorhang
@@ -523,15 +523,15 @@ fvform of sanctionner
 fvform of sanctionner
 fvform of sanctionner
 fvform of sanctionner
-fvfirst-person plural imperfect indicative
+fvform of sanctionner
 fvform of sanctuariser
 fvform of sanctuariser
 fvform of sanctuariser
 fvfeminine plural of sanctuarisé
 fvform of sanctuariser
 fvform of sanctuariser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of sanctuariser
+fvform of sanctuariser
 dnplural of Sandschicht
 svform of sandunguear
 svform of sandunguear
@@ -548,7 +548,7 @@ svform of sandunguear
 svform of sandunguear
 svform of sandunguear
 svform of sandunguear
-svfirst-person plural present subjunctive
+svform of sandunguear
 snplural of sandwichería
 safeminine plural of sanferminero
 samasculine plural of sanferminero
@@ -558,7 +558,7 @@ fvform of sangloter
 fvform of sangloter
 fvform of sangloter
 daform of sanguinisch
-dastrong genitive masculine/neuter singular
+daform of sanguinisch
 daform of sanguinisch
 daform of sanguinisch
 saplural of sanisidrense
@@ -628,8 +628,8 @@ svform of santiguar
 svform of santiguar
 svform of santiguar
 daform of santomeisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of santomeisch
+daform of santomeisch
 daform of santomeisch
 saplural of santotomense
 saof, from or relating to Santurtzi
@@ -640,8 +640,8 @@ samasculine plural of sanvicentero
 safeminine plural of sanvicentino
 samasculine plural of sanvicentino
 daform of são-toméisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of são-toméisch
+daform of são-toméisch
 daform of são-toméisch
 fnfireman, firefighter
 safeminine plural of sapientísimo
@@ -673,10 +673,10 @@ daform of sarazenisch
 saform of sarcoplásmico
 sasarcoplasmic
 snsarcopterygian
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sardinisch
+daform of sardinisch
+daform of sardonisch
+daform of sardonisch
 svform of sargentear
 svform of sargentear
 svform of sargentear
@@ -695,19 +695,19 @@ svform of sarmentar
 svform of sarmentar
 fnSarmizegetusa (the capital and the military,…
 daform of sasanidisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of sasanidisch
-dastrong/mixed nominative/accusative feminine…
+daform of sasanidisch
+daform of sasanidisch
+daform of sassanidisch
 frsatanically
 fnplural of satanisation
 daform of satanisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of satanisch
+daform of satanisch
 daform of satanisch
 daform of satanisch
 dasuperlative degree of satanisch
-dastrong/mixed nominative masculine singular…
+daform of satanisch
 daform of satanisch
 svform of satanizar
 svgerund of satanizar combined with la
@@ -732,12 +732,12 @@ fvform of satelliser
 fvform of satiriser
 fvform of satiriser
 daform of satirisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of satirisch
+daform of satirisch
 daform of satirisch
 daform of satirisch
 dasuperlative degree of satirisch
-dastrong/mixed nominative masculine singular…
+daform of satirisch
 daform of satirisch
 fvform of satiriser
 svform of satirizar
@@ -769,11 +769,11 @@ dngenitive of Sattelpunkt
 fnplural of saturabilité
 frsatyrically
 daform of satzinitial
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of satzinitial
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of satzinitial
+daform of satzinitial
+daform of säuberlich
+daform of säuberlich
 dvform of saubermachen
 fnchopping up, interrupting, salami slicing
 fvform of saucissonner
@@ -781,8 +781,8 @@ fvform of saucissonner
 fvform of saucissonner
 fvform of saucissonner
 fvform of saucissonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of saucissonner
+fvform of saucissonner
 dnfemale Saudi Arabian
 daof Saudi Arabia; Saudi Arabian
 dnfemale equivalent of Sauerländer
@@ -790,17 +790,17 @@ dnthe Low German dialect(s) of the Sauerland
 daanaerobic (having little oxygen)
 dnoxygen ion
 dapillar-like
-dastrong/mixed nominative/accusative feminine…
+daform of säulenförmig
 dnform of Säulenschaft
 dnform of Säulenschaft
 dndefault judgement (binding legal judgment in…
 daform of saumselig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of saumselig
+daform of saumselig
 daform of saumselig
 daform of saumselig
 dasuperlative degree of saumselig
-dastrong/mixed nominative masculine singular…
+daform of saumselig
 daform of saumselig
 fvform of saumurer
 fvform of saumurer
@@ -813,11 +813,11 @@ fnplural of saupoudreuse
 dndative plural of Säurebildner
 dnform of Säurebildner
 daform of säurefest
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of säurefest
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of säurefest
+daform of säurefest
+daform of säurefest
+daform of säurelöslich
 snsauropterygian
 fnskip-kennel
 fvform of sautiller
@@ -827,7 +827,7 @@ fvform of sauvegarder
 fvform of sauvegarder
 fvform of sauvegarder
 fvform of sauvegarder
-fvfirst-person plural imperfect indicative
+fvform of sauvegarder
 fvform of savonner
 fvform of savonner
 fvform of savourer
@@ -848,7 +848,7 @@ fvform of scandaliser
 fvform of scandaliser
 fvform of scandaliser
 fvform of scandaliser
-fvfirst-person plural imperfect indicative
+fvform of scandaliser
 dnscandium iodide
 dnform of Scandiumoxid
 fvform of scannériser
@@ -857,7 +857,7 @@ fvform of scannériser
 fvform of scannériser
 fvform of scannériser
 fvform of scannériser
-fvfirst-person plural imperfect indicative
+fvform of scannériser
 fvform of scarifier
 fvform of scarifier
 fvform of scarifier
@@ -884,183 +884,183 @@ dna takeout fast food restaurant selling food in…
 dnform of Schädelbruch
 daform of schadenfroh
 daform of schädlich
-dastrong/mixed nominative masculine singular…
 daform of schädlich
-dastrong/mixed nominative masculine singular…
+daform of schädlich
+daform of schädlich
 daform of schädlich
 dalow-pollutant
 dndative of Schaffleisch
 dngenitive of Schaffleisch
-dastrong/mixed nominative/accusative feminine…
+daform of schaffnerlos
 dadished (in the shape of a dish)
 dngenitive of Schalentier
-dastrong/mixed nominative/accusative feminine…
+daform of schalkhaft
 daform of schalldicht
 dndative plural of Schaltbild
 dnleap second
 dnform of Schamgegend
 daform of schamhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of schamhaft
-dastrong/mixed nominative/accusative feminine…
+daform of schamhaft
+daform of schamhaft
+daform of schamhaft
 daform of schamlos
-dastrong/mixed nominative masculine singular…
+daform of schamlos
 dnform of Schandblatt
 dngenitive singular of Schandblatt
 dngenitive singular of Schandfleck
-dastrong/mixed nominative/accusative feminine…
+daform of schändlich
 dndative plural of Schandmaul
 dndative plural of Schandpfahl
 dngenitive singular of Schandpfahl
 dnshame treaty (a treaty that is considered as…
 dnstigma, badge of shame, mark of shame
-dvsecond-person singular preterite
+dvform of schanghaien
 dndative plural of Schanktisch
 dngenitive singular of Schanktisch
 dnfemale equivalent of Schärdinger
 dnform of Scharfmacher
 dnform of Scharlachara
 daform of scharlachen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of scharlachen
+daform of scharlachen
 daform of scharlachen
 daform of scharmant
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of scharmant
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of scharmant
+daform of scharmant
+daform of scharmant
+daform of schätzomativ
 daform of schauerlich
 dngenitive of Schäufelchen
 dnseat of a swing, plank of a seesaw
 dnfoamability
 dndative plural of Schaumlöffel
 dnform of Schaumlöffel
-dvfirst-person singular dependent present
-dvsecond-person plural dependent present
+dvform of scheckiglachen
+dvform of scheckiglachen
 daresentful, jealous, envious
 dnplural of Scheherazade
 dnplural of Scheidemünze
 dnform of Scheinfrucht
 dndative of Scheißdreck
 daform of scheißegal
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of scheißegal
+daform of scheißegal
 daform of scheißegal
 dnhuman feces with the approximate shape of a…
 dngenitive of Scheißkind
 dndative plural of Scheitholz
 dngenitive singular of Schellfisch
 dnpicaresque (novel)
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schelmisch
+daform of schelmisch
 dndative plural of Scheltwort
 fvform of schématiser
 fvform of schématiser
 fvform of schématiser
 daform of schematisch
-dastrong/mixed nominative masculine singular
+daform of schematisch
 fvform of schématiser
 fvform of schématiser
 fvform of schématiser
-fvfirst-person plural imperfect indicative
+fvform of schématiser
 daform of schemenhaft
 dnform of Scherbenbild
 dna malformation of e.g. chicken where the primary…
 dnshear stress
-dastrong/mixed nominative/accusative feminine…
+daform of scherzhaft
 dndative plural of Scheunentor
 dngenitive singular of Scheunentor
 dnplural of Schichtdicke
 dnstratovolcano
 daform of schichtweise
-dastrong/mixed nominative masculine singular
+daform of schichtweise
 daform of schichtweise
 dngenitive of Schiebedach
 dnslider
 dnplural of Schieberin
 dngenitive singular of Schiefergas
-dastrong/mixed nominative/accusative feminine…
+daform of schiefergrau
 dnform of Schienenwolf
 dngenitive singular of Schießwesen
 daform of schiffbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schiffbar
+daform of schiffbar
 daform of schiffbar
 dnnavigability
 daform of schiffbar
 dasuperlative degree of schiffbar
-dastrong/mixed nominative masculine singular…
+daform of schiffbar
 daform of schiffbar
 dngenitive singular of Schiffbruch
 dnform of Schiffsrumpf
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schiitisch
+daform of schiitisch
 dvform of schikanieren
 dvform of schikanieren
-dvsecond-person plural preterite
+dvform of schikanieren
 daform of schikanös
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of schikanös
-dastrong/mixed nominative/accusative feminine…
+daform of schikanös
+daform of schikanös
+daform of schikanös
 dndative plural of Schildbürger
 dnform of Schildbürger
-dastrong/mixed nominative/accusative feminine…
+daform of schildförmig
 dnform of Schildknecht
 dndative plural of Schildkrebs
 dngenitive of Schildkrebs
-dastrong/mixed nominative/accusative feminine…
+daform of schilfleinen
 daform of schimärisch
-dastrong genitive masculine/neuter singular
+daform of schimärisch
 daform of schimärisch
 daform of schimärisch
 dnform of Schimmelchen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schimmelig
+daform of schimmelig
 dndative plural of Schimmelkäse
 dnform of Schimmelkäse
 daform of schimmlig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schimmlig
+daform of schimmlig
 daform of schimmlig
 daform of schimmlig
 dasuperlative degree of schimmlig
-dastrong/mixed nominative masculine singular…
+daform of schimmlig
 daform of schimmlig
 daform of schimpflich
 daform of schimpflich
 daform of schimpflich
 dnA Jew saved by Oskar Schindler.
 dnform of Schinkenbrot
-dastrong/mixed nominative/accusative feminine…
+daform of schirmförmig
 dnform of Schismatiker
 faschizencephalic
 fnschizoneurosis
 daform of schizophren
 fnschizotrichia
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+dvform of schlabbern
+dvform of schlachten
 dndative of Schlachthaus
 dnform of Schladminger
 dnsidelock, payot
 dndative of Schlafentzug
 dndative singular of Schlafgemach
 dnform of Schlafmangel
-dastrong/mixed nominative/accusative feminine…
+daform of schlafmützig
 daform of schläfrig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schläfrig
+daform of schläfrig
 daform of schläfrig
 daform of schläfrig
 dasuperlative degree of schläfrig
-dastrong/mixed nominative masculine singular…
+daform of schläfrig
 daform of schläfrig
 dngenitive singular of Schlaftrunk
 dvform of schlafwandeln
 daform of schlagartig
-dastrong genitive masculine/neuter singular
+daform of schlagartig
 daform of schlagartig
 daform of schlagartig
 dnschlager musician
@@ -1069,41 +1069,41 @@ dnform of Schlägerkopf
 dngenitive singular of Schlagstock
 dnstroke volume
 daform of schlaksig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schlaksig
+daform of schlaksig
 daform of schlaksig
 daform of schlaksig
 dasuperlative degree of schlaksig
-dastrong/mixed nominative masculine singular…
 daform of schlaksig
-dastrong/mixed nominative/accusative feminine…
+daform of schlaksig
+daform of schlammartig
 daform of schlammig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schlammig
+daform of schlammig
 daform of schlammig
 daform of schlammig
 dasuperlative degree of schlammig
-dastrong/mixed nominative masculine singular…
+daform of schlammig
 daform of schlammig
 dnhellbender
 dnform of Schlampensau
 daform of schlampig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of schlampig
 daform of schlampig
-dastrong/mixed nominative masculine singular…
-dvsecond-person singular preterite
+daform of schlampig
+daform of schlampig
+daform of schlampig
+dvform of schlängeln
 dntube sock
 daform of schlecht
 dnagent noun of schlechtreden
 daform of schleckig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schleckig
+daform of schleckig
 daform of schleckig
 daform of schleckig
 dasuperlative degree of schleckig
-dastrong/mixed nominative masculine singular…
+daform of schleckig
 daform of schleckig
 dndative plural of Schleifring
 dnform of Schleifstaub
@@ -1113,17 +1113,17 @@ dnform of Schleifstein
 dnform of Schleimfisch
 dnform of Schleimfisch
 daform of schleimig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of schleimig
 daform of schleimig
-dastrong/mixed nominative masculine singular…
 daform of schleimig
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+daform of schleimig
+daform of schleimig
+daform of schleimig
+dvform of schlendern
+dvform of schleudern
 daform of schleunig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schleunig
+daform of schleunig
 daform of schleunig
 daform of schleunig
 dasuperlative degree of schleunig
@@ -1131,21 +1131,21 @@ daform of schleunig
 dnObsolete spelling of Schleusentor which was…
 dnform of Schleusentor
 daform of schlicht
-dastrong/mixed nominative masculine singular…
 daform of schlicht
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+daform of schlicht
+dvform of schlichten
+dvform of schliddern
 daform of schliefig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schliefig
+daform of schliefig
 daform of schliefig
 daform of schliefig
 dasuperlative degree of schliefig
-dastrong/mixed nominative masculine singular…
+daform of schliefig
 daform of schliefig
 daform of schließbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schließbar
+daform of schließbar
 daform of schließbar
 dndative of Schließfach
 fvform of schlinguer
@@ -1157,81 +1157,81 @@ fvform of schlinguer
 fvform of schlinguer
 fvform of schlinguer
 daform of schlohweiß
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schlohweiß
+daform of schlohweiß
 daform of schlohweiß
 dnplural of Schlosserei
-dvsecond-person singular preterite
+dvform of schlossern
 dngenitive singular of Schlosspark
 dvform of schlotternd
-dvstrong/mixed nominative masculine singular
 dvform of schlotternd
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of schlotternd
+dvform of schlottern
+daform of schluderig
+daform of schluderig
 dnform of Schludernser
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of schlummern
+daform of schlüpfrig
+daform of schlüpfrig
 dnplural of Schlupfwespe
 dnconcluding opinion / final remarks and request…
 daform of schlüssig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schlüssig
+daform of schlüssig
 daform of schlüssig
 dasuperlative degree of schlüssig
-dastrong/mixed nominative masculine singular…
+daform of schlüssig
 daform of schlüssig
 dnform of Schlusslicht
 dnform of Schlusspfiff
 dnform of Schlusspfiff
 dnform of Schlusspunkt
 dngenitive singular of Schlusswort
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of schmachten
+daform of schmächtig
+daform of schmächtig
+daform of schmählich
 danarrow-chested
-dastrong/mixed nominative/accusative feminine…
+daform of schmallippig
 dninmate (a person confined to a prison)
 daform of schmalzig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schmalzig
+daform of schmalzig
 daform of schmalzig
 daform of schmalzig
 dasuperlative degree of schmalzig
-dastrong/mixed nominative masculine singular…
+daform of schmalzig
 daform of schmalzig
 dvform of schmeicheln
-dvsecond-person plural preterite
+dvform of schmeicheln
 dndative plural of Schmelzbad
 dnform of Schmelzfluss
 dnform of Schmelzpunkt
 dngenitive singular of Schmerbauch
 dapotbellied
-dastrong/mixed nominative/accusative feminine…
+daform of schmerzarm
 dnalternative form of Schmerzensgeld
 daalternative form of schmerzvoll
 daform of schmerzfrei
 daform of schmerzfrei
-dastrong/mixed nominative/accusative feminine…
+daform of schmerzlos
 daform of schmerzvoll
-dvsecond-person singular preterite
+dvform of schmettern
 dndative of Schmierblatt
 dnform of Schmierblatt
 dndative plural of Schmierfett
 dngenitive singular of Schmierfett
 daform of schmierig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of schmierig
 daform of schmierig
-dastrong/mixed nominative masculine singular…
+daform of schmierig
+daform of schmierig
+daform of schmierig
 daform of schmierig
 dnplural of Schmierseife
 dnform of Schmierstoff
 dnform of Schmierstoff
-dvsecond-person singular preterite
+dvform of schmirgeln
 dnform of Schmollmund
 dngenitive singular of Schmollmund
 dndative of Schmorbraten
@@ -1240,63 +1240,63 @@ dnform of Schmuckstein
 daform of schmuddelig
 dnpariah, outsider
 dnform of Schmuggelgut
-dvsecond-person singular preterite
-dnnominative plural
+dvform of schmunzeln
+dnform of Schmusebarde
 dndative plural of Schmusekater
 dnform of Schmusekater
 dnform of Schmuserin
 daform of schmutzig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of schmutzig
-dastrong/mixed nominative masculine singular…
+daform of schmutzig
+daform of schmutzig
+daform of schmutzig
 daform of schmutzig
 dnform of Schnabeltier
 dndative plural of Schnabelwal
 dngenitive singular of Schnabelwal
 dvform of schnabulieren
 dvform of schnabulieren
-dvfirst/third-person singular preterite
+dvform of schnabulieren
 dndative plural of Schnalzlaut
 dngenitive singular of Schnalzlaut
 dndative plural of Schnapphahn
 dnsnoring rail
 dngadwall
-dvsecond-person singular preterite
+dvform of schnattern
 daform of schnäukig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schnäukig
+daform of schnäukig
 daform of schnäukig
 daform of schnäukig
 dasuperlative degree of schnäukig
-dastrong/mixed nominative masculine singular…
+daform of schnäukig
 daform of schnäukig
 daform of schneeblind
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schneeblind
+daform of schneeblind
 daform of schneeblind
 dngenitive singular of Schneefuchs
 dasnow-crowned, snow-capped
 dngenitive singular of Schneepflug
 dnform of Schneeräumer
 daform of schneereich
-dastrong genitive masculine/neuter singular
+daform of schneereich
 daform of schneereich
 daform of schneereich
 dndative plural of Schneeschaf
 dngenitive singular of Schneeschaf
-dastrong/mixed nominative/accusative feminine…
+daform of schneesicher
 dnsynonym of Schneestange
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schneidbar
+daform of schneidbar
 dndative of Schneidbrett
 dncutting edge
 dnFacility for cutting lumber using wind or water,…
 daform of schneidig
-dastrong/mixed nominative masculine singular…
 daform of schneidig
 daform of schneidig
-dastrong/mixed nominative masculine singular…
+daform of schneidig
+daform of schneidig
 daform of schneidig
 dngenitive of Schnellboot
 dnform of Schnellfeuer
@@ -1310,32 +1310,32 @@ dngenitive of Schnittlauch
 dndative plural of Schnitzwerk
 dngenitive singular of Schnitzwerk
 daform of schnodderig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schnodderig
+daform of schnodderig
 daform of schnodderig
 dvform of schnorcheln
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of schnorcheln
+daform of schnörkellos
 dnform of Schnupftabak
 dnform of Schnupftabak
-dnnominative/accusative/genitive plural
+dnform of Schnuppertag
 dnform of Schnuppertag
 damustachioed
 dngenitive singular of Schnurrhaar
 dnform of Schnürsenkel
-dvsecond-person singular preterite
+dvform of schockieren
 daform of schofelig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schofelig
+daform of schofelig
 daform of schofelig
 daform of schofelig
 dasuperlative degree of schofelig
-dastrong/mixed nominative masculine singular…
+daform of schofelig
 daform of schofelig
 dnform of Schofförin
 dnchocolate icecream
 daform of schokoladen
-dastrong genitive masculine/neuter singular
+daform of schokoladen
 daform of schokoladen
 daform of schokoladig
 daform of schokoladig
@@ -1358,18 +1358,18 @@ dnform of Schöpflöffel
 dncrested penguin
 dnone of the seven days of creation
 dngenitive singular of Schornstein
-dastrong/mixed nominative/accusative feminine…
+daform of schossfest
 dapodlike
 dvform of schraffieren
 dvform of schraffieren
-dvsecond-person plural preterite
+dvform of schraffieren
 dnform of Schrägbalken
 dngenitive of Schrägstrich
 dnlining paper, shelf paper
 dnscrew terminal
 daform of schreckhaft
 daform of schreibfaul
-dastrong genitive masculine/neuter singular
+daform of schreibfaul
 daform of schreibfaul
 daform of schreibfaul
 dndative plural of Schreibstil
@@ -1381,32 +1381,32 @@ dnform of Schroffheit
 daform of schrottreif
 dnscrubber
 daform of schrullig
-dastrong/mixed nominative masculine singular…
+daform of schrullig
 daform of schrullig
 daform of schrullig
 dasuperlative degree of schrullig
-dastrong/mixed nominative masculine singular…
+daform of schrullig
 daform of schrullig
 dnform of Schrumpfkopf
 daform of schrundig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schrundig
+daform of schrundig
 daform of schrundig
 daform of schrundig
 dasuperlative degree of schrundig
-dastrong/mixed nominative masculine singular…
+daform of schrundig
 daform of schrundig
 fvform of schtroumpfer
 fvfeminine plural of schtroumpfé
 fvform of schtroumpfer
-fvsecond-person plural imperfect indicative
+fvform of schtroumpfer
 dnform of Schuhflicker
 dndative plural of Schuhspanner
 dnform of Schuhspanner
 dndative plural of Schulabgang
 dngenitive of Schulabgang
 dnschool starter; first grader
-dastrong/mixed nominative/accusative feminine…
+daform of schulautonom
 dngenitive of Schulbeginn
 dndebt carousal, a situation where one (usually a…
 dnschool use
@@ -1415,19 +1415,19 @@ dnplural of Schulsprache
 dnfemale equivalent of Schultheiß
 dnform of Schuppentier
 daform of schurwollen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schurwollen
+daform of schurwollen
 daform of schurwollen
 dnform of Schüsselchen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schusselig
+daform of schussfertig
 daform of schusslig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schusslig
+daform of schusslig
 daform of schusslig
 daform of schusslig
 dasuperlative degree of schusslig
-dastrong/mixed nominative masculine singular…
+daform of schusslig
 daform of schusslig
 dnform of Schusterin
 dnform of Schüttelreim
@@ -1439,41 +1439,41 @@ dnarcherfish, specifically banded archerfish
 dnplural of Schützerin
 dnplural of Schutzgruppe
 daform of schutzlos
-dastrong/mixed nominative masculine singular…
 daform of schutzlos
-dastrong/mixed nominative/accusative feminine…
+daform of schutzlos
+daform of schutzlos
 dndative plural of Schutzmann
 dnplural of Schutzplanke
 dnform of Schutzschirm
-dvsecond-person singular preterite
+dvform of schwächeln
 daform of schwächlich
 dngenitive of Schwächling
 dnform of Schwachpunkt
 dngenitive singular of Schwachsinn
 dnSabine's gull
 daform of schwammig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schwammig
+daform of schwammig
 daform of schwammig
 daform of schwammig
 dasuperlative degree of schwammig
-dastrong/mixed nominative masculine singular…
+daform of schwammig
 daform of schwammig
 dnform of Schwanenhals
-dnstrong nominative/accusative plural
+dnform of Schwanenjunges
 dnswannery, swan lake
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of schwängern
+daform of schwankend
+daform of schwankend
 dnperiod, menstruation
-dvsecond-person singular preterite
+dvform of schwänzeln
 dnform of Schwanzstück
 dnform of Schwanzstück
 dnform of Schwarmstadt
-dastrong/mixed nominative/accusative feminine…
+daform of schwarzbraun
 daform of schwarzbunt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schwarzbunt
+daform of schwarzbunt
 daform of schwarzbunt
 dna native or inhabitant of Schwarzenau
 dngenitive singular of Schwarzgeld
@@ -1483,7 +1483,7 @@ dngenitive singular of Schwarzkopf
 dnform of Schwarzkopie
 dnblack copper
 daform of schwärzlich
-dastrong genitive masculine/neuter singular
+daform of schwärzlich
 daform of schwärzlich
 dvform of schwarzmalen
 dvform of schwarzsehen
@@ -1491,16 +1491,16 @@ dngenitive of Schwarzseher
 dnblack woodpecker (Dryocopus martius)
 daform of schwatzhaft
 daform of schwätzicht
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schwätzicht
+daform of schwätzicht
 daform of schwätzicht
 dnchocolate teacake (type of dessert)
 dna kitchen built according to the Swedish kitchen…
 dnplumber wrench, Swedish wrench
 daform of schwefelarm
-dastrong genitive masculine/neuter singular
 daform of schwefelarm
-dastrong/mixed nominative/accusative feminine…
+daform of schwefelarm
+daform of schwefelgelb
 dnform of Schwefeloxid
 dnform of Schwefeloxid
 dasulfur-rich
@@ -1509,11 +1509,11 @@ dnplural of Schwefelung
 dnform of Schweifstern
 dnform of Schweifstern
 dnform of Schweigegeld
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schweigsam
+daform of schweigsam
 dnform of Schweinefett
 dnswineherd, hogherd
-dastrong/mixed nominative/accusative feminine…
+daform of schweinekalt
 dngenitive singular of Schweineohr
 dndative plural of Schweinhund
 dngenitive singular of Schweinhund
@@ -1521,13 +1521,13 @@ daform of schweinisch
 dngenitive singular of Schweinsohr
 dngenitive singular of Schweinswal
 daform of schweißbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schweißbar
+daform of schweißbar
 daform of schweißbar
 dnSwissness
 daform of schweizweit
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schweizweit
+daform of schweizweit
 daform of schweizweit
 dntransitional period
 dndative plural of Schwenkbügel
@@ -1538,8 +1538,8 @@ dvform of schwerfallen
 daform of schwerhörig
 daslightly soluble (soluble with difficulty)
 daform of schwerlötig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of schwerlötig
+daform of schwerlötig
 daform of schwerlötig
 daform of schwermütig
 dngenitive singular of Schwerpunkt
@@ -1548,31 +1548,31 @@ dasword-shaped
 dnschwertmannite
 dnform of Schwerwasser
 daform of schwielig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of schwielig
+daform of schwielig
 daform of schwielig
 daform of schwielig
 dasuperlative degree of schwielig
-dastrong/mixed nominative masculine singular…
+daform of schwielig
 daform of schwielig
 daform of schwierig
 daform of schwierig
-dastrong/mixed nominative/accusative feminine…
+daform of schwimmfähig
 dngenitive singular of Schwimmfarn
 dnplural of Schwimmnudel
 daform of schwindelig
-dastrong genitive masculine/neuter singular
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schwindelig
+dvform of schwindeln
+daform of schwindlig
+daform of schwindlig
 dnform of Schwirrgerät
 dnform of Schwirrgerät
 dnnominative plural of Schwirrholz
 dngenitive singular of Schwirrholz
 dndative plural of Schwirrvogel
 dnform of Schwirrvogel
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of schwülstig
+daform of schwülstig
 dnplural of Schwundstufe
 dndative plural of Schwungrad
 fnplural of sciaccarellu
@@ -1590,7 +1590,7 @@ fvform of scissionner
 fvform of scissionner
 fvform of scissionner
 fvform of scissionner
-fvfirst-person plural imperfect indicative
+fvform of scissionner
 fnplural of scissiparité
 fvform of scolariser
 fvform of scolariser
@@ -1640,30 +1640,30 @@ svform of secesionar
 snplural of secesionismo
 dnhexagonal number
 dngenitive singular of Sechserpack
-dastrong/mixed nominative/accusative feminine…
+daform of sechsflächig
 dnhexahedron
-dastrong/mixed nominative/accusative feminine…
+daform of sechsflüglig
 daform of sechsköpfig
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative masculine singular
+daform of sechssaitig
+daform of sechsseitig
 daform of sechssilbig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sechssilbig
+daform of sechssilbig
 dahexalingual
 dasix-(jet)-engine
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sechstältest
+daform of sechstjüngst
+daform of sechswertig
+daform of sechswertig
 daform of sechswertig
 daform of sechswöchig
 dngenitive singular of Sechzehneck
 dahexadecagonal
-dastrong/mixed nominative/accusative feminine…
+daform of sechzehnfach
 dasixteen-day, lasting sixteen days
-dastrong/mixed nominative masculine singular
+daform of sechzigfach
 dasixty-year-old, sixty-year
-dastrong/mixed nominative/accusative feminine…
+daform of sechzigtägig
 dasixty-week
 fvform of seconder
 fvform of seconder
@@ -1722,7 +1722,7 @@ svform of secuenciar
 svform of secuestrar
 svform of secuestrar
 franciently, timelessly
-svfirst-person plural present subjunctive
+svform of secularizar
 snplural of secularidad
 fvform of séculariser
 fvform of séculariser
@@ -1730,7 +1730,7 @@ fvform of séculariser
 fvform of séculariser
 fvform of séculariser
 fvform of séculariser
-fvfirst-person plural imperfect indicative
+fvform of séculariser
 svform of secularizar
 svform of secularizar
 svfeminine plural of secularizado
@@ -1769,9 +1769,9 @@ fvform of sédentariser
 fvfeminine plural of sédentarisé
 fvform of sédentariser
 fvform of sédentariser
-fvsecond-person plural imperfect indicative
+fvform of sédentariser
 snplural of sedentarismo
-fvfirst-person plural present indicative
+fvform of sédentariser
 svform of sedentarizar
 svform of sedentarizado
 svpast participle of sedentarizar
@@ -1801,7 +1801,7 @@ fvform of sédimenter
 dvto sediment
 dvform of sedimentieren
 dvform of sedimentieren
-dvfirst/third-person singular preterite
+dvform of sedimentieren
 snsedoheptulose
 svgerund of seducir combined with les
 fvform of séduire
@@ -1809,16 +1809,16 @@ dnbatfish (anglerfish of the family Ogcocephalidae)
 dnform of Seehandbuch
 dngenitive singular of Seehandbuch
 daform of seelenlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of seelenlos
-dastrong/mixed nominative/accusative feminine…
+daform of seelenlos
+daform of seelenlos
+daform of seelenlos
 daform of seelenruhig
-dastrong genitive masculine/neuter singular
 daform of seelenruhig
 daform of seelenruhig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of seelenruhig
+daform of seelenvoll
+daform of seelenvoll
 dnform of Seepferdchen
 dnfemale maritime law expert
 daSwabian from Lake Constance
@@ -1842,8 +1842,8 @@ svform of segmentar
 fvform of segmenter
 dvform of segmentieren
 dvform of segmentieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of segmentieren
+dvform of segmentieren
 dnsegmentation
 snplural of segregación
 svgerund of segregar combined with las
@@ -1857,15 +1857,15 @@ svgerund of segundar combined with los
 svgerund of segundar combined with nos
 svform of segundar
 snfemale equivalent of segundogénito
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sehenswert
+daform of sehenswürdig
 daform of seherisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of seherisch
+daform of seherisch
 daform of seherisch
 daform of seherisch
 dasuperlative degree of seherisch
-dastrong/mixed nominative masculine singular…
+daform of seherisch
 daform of seherisch
 daform of sehnsüchtig
 dndative plural of Seidenreiher
@@ -1888,21 +1888,21 @@ fvform of séjourner
 fvform of séjourner
 dndative plural of Sekretariat
 dngenitive of Sekretariat
-dastrong/mixed nominative/accusative feminine…
+daform of sekundenlang
 dnmeter per second
 dndative singular of Selbstbetrug
 dndative plural of Selbstfahrer
 dnform of Selbstfahrer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of selbstisch
+daform of selbstisch
 daself-adhesive
 daform of selbstlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of selbstlos
+daform of selbstlos
 daform of selbstlos
 daself-empowered
 daform of selbsttätig
-dastrong genitive masculine/neuter singular
+daform of selbsttätig
 daform of selbsttätig
 dnObsolete spelling of Selbsttötung which was…
 daself-standing
@@ -1916,8 +1916,8 @@ dnform of Selendefizit
 dnselenium disulfide
 dndative plural of Selengehalt
 daform of selenhaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of selenhaltig
+daform of selenhaltig
 daform of selenhaltig
 dnform of Selenmineral
 dnform of Selenmineral
@@ -1925,11 +1925,11 @@ dnform of Selenmonoxid
 saform of selenográfico
 saselenographic
 fnselenography
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of selenreich
+daform of selenreich
 dndative plural of Selensulfid
 dnform of Selentrioxid
-svfirst-person plural present subjunctive
+svform of semaforizar
 svform of semaforizar
 svform of semaforizar
 svfeminine plural of semaforizado

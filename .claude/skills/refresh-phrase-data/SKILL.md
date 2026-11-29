@@ -24,7 +24,7 @@ If the user just wants specific answers to be findable (e.g. "hot dog stand"):
 1. **Ask first.** Tell the user it downloads roughly 700 MB x the number of sample days (default 3, so ~2 GB;
    plus ~6 GB of Wiktionary data the first time, which is then cached trimmed in `~/.cache/a-ragman-solver/kaikki`,
    streamed, only a ~20 MB per-day summary is cached in `~/.cache/a-ragman-solver`) and takes about 4-5 minutes on a normal connection
-   (days already in the cache are skipped; `tools/refresh-data.sh 5` averages more days but takes longer). Wait for a yes. Do not run it silently.
+   (days already in the cache are skipped; the build also makes ~500 polite requests to Wikipedia's API for short descriptions, cached in `~/.cache/a-ragman-solver/wikidesc.json`; `tools/refresh-data.sh 5` averages more days but takes longer). Wait for a yes. Do not run it silently.
 2. Check the working tree is clean enough to review (`git status`). Note `public/data/meta.json` for the old build date.
 3. Run it in the background and wait for completion rather than polling:
    `tools/refresh-data.sh` (optionally `AW_WORK=/tmp/aw-refresh` to keep the scratch inputs).

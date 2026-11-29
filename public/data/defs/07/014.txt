@@ -1,6 +1,4 @@
-#3miwsu
-eaSynonym of baroque.
-enAny of the birds in the genus Actinodura, found in South and Southeast Asia.
+#2prix6
 eaRelating to the Bass Strait
 enplural of bezzie — A best friend.¦enplural of bezzy — best friend
 enAlternative form of bhaji — Any of various Indian dishes of fried vegetables.
@@ -263,7 +261,7 @@ eaWithout a zip fastener.¦eaWithout complications and hindrances.
 enA person with zits on the face.¦enA term of abuse.
 enA cocktail consisting of tequila, coke and lime juice, traditionally mixed with a knife. Usually also…¦snoutrigger
 enplural of pickel¦dngenitive singular of Pickel — pickaxe, icepick
-evTo stagger; totter; stumble¦dvfirst-person singular present
+evTo stagger; totter; stumble¦dvform of stottern — to stutter
 enOne who is coached (receives training).¦fvfeminine singular of coaché
 enplural of fedayi — An Armenian partisan fighter in the Ottoman Empire in the late nineteenth and early twentieth centuries.¦fnfedayeen¦snfedayeen
 eoAn expression of surprise or wonder. Wow! Awesome!¦safeminine plural of chingo — snub-nosed
@@ -347,7 +345,7 @@ ev3rd person singular present of envy — To feel displeasure or hatred towards 
 enArchaic form of epidemic — A widespread disease that affects many humans in a population.
 enAbbreviation of Euro Interbank Offered Rate.¦snEuribor
 enSynonym of exoticism.
-evObsolete form of explain — To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.¦svfirst/third-person singular present subjunctive
+evObsolete form of explain — To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.¦svform of explanar — to flatten; level
 enAlternative form of eyedrop.
 eaAlternative spelling of verkakte — shitty, crappy
 enA fado singer.¦snfadista
@@ -553,7 +551,7 @@ evTo remove from a stack.
 eaNot wiped.
 enA flexible plastic cannula.
 enAlternative form of voivode — A local ruler or official in various parts of central and eastern Europe, especially early…
-enplural of vulnus — A wound.¦svthird-person singular present indicative
+enplural of vulnus — A wound.¦svform of vulnerar — to damage or injure
 enA person who pretends to be a member of an urban gang or affects hip-hop styles and attitudes; a gangster…
 enAlternative form of whoomp — A dull, powerful thudding sound.¦evAlternative form of whoomp — To produce a dull, powerful thudding sound.
 evpresent participle and gerund of wiss — To know; to understand.¦epA surname.
@@ -922,7 +920,7 @@ epA village and commune of Mureș County, Romania.
 epA commune and village in Ilfov County, Romania.
 fpa city in Mayotte department, France
 enAlternative form of chimney — A vertical tube or hollow column used to emit environmentally polluting gaseous and solid matter…¦epObsolete form of Chulmleigh — A village in Devon, England.
-svthird-person singular present indicative¦epA native people of Peru.
+svform of chinchar — to pester, bother¦epA native people of Peru.
 epA village and commune of Buzău County, Romania.
 epA city, the county seat of Washington County, Florida, United States, named after William Dudley Chipley.
 epA village and commune of Sibiu County, Romania.
@@ -952,6 +950,7 @@ epA commune of Constanța County, Romania.
 enA people and federally recognized tribe of Pueblo Native Americans in northern New Mexico, speaking a…¦epA census-designated place and pueblo inhabited by the Cochiti people located…
 epThe name of two rivers in Romania.
 epA city in Chile.¦spCodegua
+fpCoimbra (a district of Portugal)
 epA village and commune of Dâmbovița County, Romania.
 epA state of Venezuela.¦spa state of Venezuela
 epA village and commune of Cluj County, Romania.
@@ -1133,7 +1132,7 @@ epA village and commune of Mureș County, Romania.
 epA river in Nottinghamshire and Derbyshire, England, which flows into the River Trent.
 dpErie
 epAn island and community council area in Western Isles council area, Outer Hebrides, Scotland, between South…
-svthird-person singular present indicative
+svform of escaldar — to scald
 spScania (a former province, historical region,…
 spSmyrna (an ancient city in Asia Minor, in modern…
 fpSpain (a country in Southern Europe, including…
@@ -1694,7 +1693,7 @@ epstate or region of Tanzania
 epA local government area in south-west Queensland, Australia, with its seat in Roma; in full, Maranoa Region.
 epA town, the administrative seat of Marburg-Biedenkopf district, Hesse, Germany.¦dpa town, the administrative seat of…
 epA county of Liberia. Capital: Kakata.
-svthird-person singular present indicative¦epA commune of Timiș County, Romania.
+svform of marginar — to exclude¦epA commune of Timiș County, Romania.
 epstate or region of Puerto Rico
 epA brackish lake in northern Egypt near the city of Alexandria.
 epA river in southeastern Europe that flows through Bulgaria and down the border between Greece and Turkey…
@@ -1999,3 +1998,4 @@ epA county of Chaozhou, Guangdong, China.
 epA county of Hengshui, Hebei, China.
 epA river in Virginia, United States, which flows into the Rappahannock.
 fnRatahan (Austronesian language)¦epA district, a town, the capital of Southeast Minahasa Regency, North Sulawesi, Indonesia.
+epA commune of Argeș County, Romania.

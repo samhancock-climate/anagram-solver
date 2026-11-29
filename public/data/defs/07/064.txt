@@ -671,7 +671,7 @@ fpa surname from Occitan
 epA surname from Italian.
 epA barangay of Hermosa, Bataan, Philippines.
 epA barangay of Kabasalan, Zamboanga Sibugay, Philippines.
-fvfirst/third-person singular present subjunctive
+fvform of pâlir
 fpa surname
 epplural of Palix
 epA municipality of Pirkanmaa, Finland.
@@ -1008,7 +1008,7 @@ epA community (civil parish) on the coast of north Pembrokeshire, Wales.
 epA transliteration of the Bulgarian surname Пе́нчев (Pénčev).
 epA small village and civil parish (served by Llanwarne and District Group Parish Council) in south…
 fpa surname from Occitan
-svsecond-person singular voseo imperative of…¦dvfirst-person singular present¦fpa surname from Occitan
+svsecond-person singular voseo imperative of…¦dvform of pendeln¦fpa surname from Occitan
 epA surname¦fpPendeli: a surname
 epA surname.
 epplural of Pender
@@ -1129,7 +1129,7 @@ epA surname from Slovene.
 epA surname transferred from the given name.
 epA surname from German.
 epA surname.
-fvfirst-person plural imperfect indicative¦epplural of Petion
+fvform of péter¦epplural of Petion
 fpa surname from Occitan
 epplural of Petito
 fpa surname from Occitan
@@ -1559,7 +1559,7 @@ snabscess; aposteme¦epA surname from West Frisian.
 epplural of Postle
 epplural of Postma
 epA barcode symbology used by the United States postal service, based on the zip code, to assist in directing…
-fvfirst-person plural present indicative¦epplural of Poston
+fvform of poster¦epplural of Poston
 epA surname.
 epA transliteration of the Russian surname Пота́нин (Potánin)
 epplural of Poteat

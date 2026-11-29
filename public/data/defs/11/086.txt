@@ -22,18 +22,18 @@ svinfinitive of aggiornar combined with se
 svform of aggiornar
 svform of aggiornar
 svform of aggiornar
-svfirst-person plural present subjunctive
+svform of aggiornar
 fvform of agglomérer
 fvform of agglomérer
 fnplural of agglomérat
 fvform of agglomérer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of agglomérer
+fvform of agglomérer
 fvform of agglutiner
 fvform of agglutiner
 faagglutinous
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of agglutiner
+fvform of agglutiner
 fvform of aggraver
 fvform of aggraver
 svform of agigantar
@@ -51,12 +51,12 @@ svinfinitive of agigantar combined with se
 svinfinitive of agigantar combined with te
 svform of agigantar
 svform of agigantar
-svfirst-person plural present subjunctive
+svform of agigantar
 svform of agilipollar
 svform of agilipollar
 svto make stupid
 svform of agilipollar
-svthird-person plural present subjunctive
+svform of agilipollar
 svform of agilipollar
 svform of agilizar
 snstreamlining, speed-up, quickening, improving
@@ -104,7 +104,7 @@ svinfinitive of aglomerar combined with te
 svform of aglomerar
 svform of aglomerar
 svform of aglomerar
-svfirst-person plural present subjunctive
+svform of aglomerar
 svform of aglutinar
 svform of aglutinar
 svform of aglutinar
@@ -122,7 +122,7 @@ svinfinitive of aglutinar combined with te
 svform of aglutinar
 svform of aglutinar
 svform of aglutinar
-svfirst-person plural present subjunctive
+svform of aglutinar
 fvform of agneler
 fvform of agneler
 fvform of agneler
@@ -153,7 +153,7 @@ fvform of agoniser
 fvform of agoniser
 fvform of agoniser
 fvform of agoniser
-fvfirst-person plural imperfect indicative
+fvform of agonir
 safeminine plural of agonístico
 samasculine plural of agonístico
 svform of agonizar
@@ -225,7 +225,7 @@ dnagrochemistry
 dnsubsidized diesel for agricultural use
 fafeminine plural of agrarien
 daform of agrarisch
-dastrong/mixed nominative masculine singular
+daform of agrarisch
 daform of agrarisch
 svform of agravar
 svgerund of agravar combined with la
@@ -267,8 +267,8 @@ fvform of agréger
 fvform of agréger
 fvform of agréger
 fvform of agrémenter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of agrémenter
+fvform of agrémenter
 svform of agremiar
 snunionization
 svform of agremiar
@@ -314,9 +314,9 @@ svform of agringar
 svform of agringar
 svform of agringar
 svform of agringar
-svfirst-person plural present subjunctive
+svform of agringar
 svonly used in nos agripábamos, first-person…
-svgerund
+svgerund of agriparse
 svonly used in nos agripáramos, first-person…
 svonly used in nos agripáremos, first-person…
 svonly used in os agriparíais, second-person…
@@ -431,7 +431,7 @@ fvform of aguerrir
 fvform of aguerrir
 fvform of aguerrir
 fvform of aguerrir
-fvsecond-person plural present indicative
+fvform of aguerrir
 svform of agüevar
 svform of agüevar
 svform of agüevar
@@ -471,7 +471,7 @@ svform of aguisar
 svform of aguisar
 svform of aguisar
 svonly used in nos agüitábamos, first-person…
-svgerund
+svgerund of agüitarse
 svonly used in nos agüitáramos, first-person…
 svonly used in nos agüitaremos, first-person…
 svonly used in os agüitaríais, second-person…
@@ -489,7 +489,7 @@ svform of agujerear
 svform of agujerear
 svform of agujerear
 svform of agujerear
-svfirst-person plural present subjunctive
+svform of agujerear
 svonly used in os agusanabais, second-person…
 svonly used in os agusanarais, second-person…
 svonly used in os agusanareis, second-person…
@@ -536,12 +536,12 @@ svinfinitive of aherrojar combined with te
 svform of aherrojar
 svform of aherrojar
 svform of aherrojar
-svfirst-person plural present subjunctive
+svform of aherrojar
 svform of aherrumbrar
 svform of aherrumbrar
 svto rust
 svform of aherrumbrar
-svthird-person plural present subjunctive
+svform of aherrumbrar
 svform of aherrumbrar
 snadoption, adopting, fostering (especially the…
 svgerund of ahijar combined with las
@@ -587,11 +587,11 @@ dngenitive singular of Ahnenpass
 dnplural of Ahnenprobe
 dngenealogical document
 daform of ähnlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ähnlich
 daform of ähnlich
-dastrong/mixed nominative masculine singular…
+daform of ähnlich
+daform of ähnlich
+daform of ähnlich
 daform of ähnlich
 daforeboding, ominous
 svgerund of ahogar combined with les
@@ -648,7 +648,7 @@ dnplural of Ahornsirup
 svform of ahorquillar
 svto furcate (to fork or branch out)
 svform of ahorquillar
-svthird-person plural present subjunctive
+svform of ahorquillar
 svform of ahorquillar
 svgerund of ahorrar combined with la
 svgerund of ahorrar combined with os
@@ -680,7 +680,7 @@ svgerund of ahumar combined with les
 svgerund of ahumar combined with los
 svgerund of ahumar combined with nos
 fvform of ahurir
-fvfirst-person plural imperfect indicative
+fvform of ahurir
 svgerund of ahusar combined with las
 svgerund of ahusar combined with les
 svgerund of ahusar combined with los
@@ -697,7 +697,7 @@ daform of aidskrank
 fafeminine plural of aigrelet
 fnplural of aigremoine
 fvform of aigrir
-fvfirst-person plural imperfect indicative
+fvform of aigrir
 fvform of aiguiller
 fvform of aiguiller
 fvform of aiguiller
@@ -709,7 +709,7 @@ fvform of aiguilleter
 fvfeminine singular of aiguilleté
 fvto lace up
 fvmasculine plural of aiguilleté
-fvsecond-person plural present indicative
+fvform of aiguilleter
 fnfemale equivalent of aiguilleur
 fvform of aiguillonner
 fvform of aiguiser
@@ -762,7 +762,7 @@ svinfinitive of ajardinar combined with te
 svform of ajardinar
 svform of ajardinar
 svform of ajardinar
-svfirst-person plural present subjunctive
+svform of ajardinar
 samasculine plural of ajedrezado
 svform of ajetrear
 svform of ajetrear
@@ -820,43 +820,43 @@ svform of ajusticiar
 svform of ajusticiar
 svform of ajusticiar
 svform of ajusticiar
-dastrong/mixed nominative/accusative feminine…
+daform of akalorisch
 faalternative form of acathisique
 faplural of akinésique
 faplural of akinétique
 fnfeminine plural of Akkadien
 daform of akkadisch
-dastrong/mixed nominative masculine singular
+daform of akkadisch
 daform of akkadisch
 dvto endorse someone, to agree with someone (in a…
 dvto arrange
-dastrong/mixed nominative/accusative feminine…
+daform of akkordisch
 dvform of akkreditieren
 daaccumulative
-dvfirst-person singular present
+dvform of akkumulieren
 dndative plural of Akkusativ
 dvform of akquirieren
-dvfirst/third-person singular preterite
+dvform of akquirieren
 daform of akribisch
 dnplural of Akrophobie
 dnacrocyanosis
 dnplural of Akteurin
 dnstock split (a corporate action in which a…
-dnnominative/accusative/genitive plural
+dnform of Aktionstag
 dngenitive singular of Aktionstag
 dngenitive of Aktivieren
 dvform of aktivieren
-dvsecond-person plural preterite
+dvform of aktivieren
 daform of aktivisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of aktivisch
+daform of aktivisch
 daform of aktivisch
 dnplural of Aktivkohle
 dnactivity holiday
 dnactualism
-dastrong/mixed nominative masculine singular…
 daform of aktuell
-dastrong/mixed nominative/accusative feminine…
+daform of aktuell
+daform of akzentfrei
 dnstressed vowel
 dvform of akzeptieren
 daaccidental
@@ -868,7 +868,7 @@ fnplural of alabandine
 svgerund of alabar combined with las
 svgerund of alabar combined with nos
 snplural of alabardazo
-dastrong/mixed nominative/accusative feminine…
+daform of alabastern
 saalabastrine (pertaining or similar to alabaster)
 fnalabaster
 svform of alabear
@@ -920,8 +920,8 @@ fvpresent participle of alambiquer
 svform of alambicar
 fvform of alambiquer
 fvform of alambiquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of alambiquer
+fvform of alambiquer
 svform of alambrar
 svform of alambrar
 svform of alambrar
@@ -962,7 +962,7 @@ fvform of alanguir
 fvform of alanguir
 fvform of alanguir
 fvform of alanguir
-fvsecond-person plural present indicative
+fvform of alanguir
 dnplural of Alantbeere
 safeminine plural of alantoideo
 samasculine plural of alantoideo
@@ -991,7 +991,7 @@ fvform of alarmer
 fvform of alarmer
 dngenitive of Alarmieren
 dvform of alarmieren
-dvsecond-person plural preterite
+dvform of alarmieren
 dna female Alaskan
 fafeminine plural of alaskien
 daaluminiferous
@@ -1041,7 +1041,7 @@ svmasculine plural of alborecido
 svform of alborecer
 svform of alborecer
 svform of alborecer
-svfirst-person plural present subjunctive
+svform of alborozar
 svform of alborotar
 svform of alborotar
 svform of alborotar
@@ -1099,8 +1099,8 @@ fvpresent participle of alcalifier
 fvfeminine plural of alcalifié
 fvform of alcalifier
 fvform of alcalifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of alcalifier
+fvform of alcalifier
 faplural of alcaligène
 fnalkalimeter
 snalkalimeter (device)
@@ -1120,7 +1120,7 @@ fvform of alcaliser
 fvform of alcaliser
 fvform of alcaliser
 fvform of alcaliser
-fvfirst-person plural imperfect indicative
+fvform of alcaliser
 faalkaloidiferous
 fnalkaliphile
 svform of alcanforar
@@ -1162,16 +1162,16 @@ svinfinitive of alcoholar combined with se
 svinfinitive of alcoholar combined with te
 svform of alcoholar
 svform of alcoholar
-svfirst-person plural present subjunctive
+svform of alcoholar
 snplural of alcoholera
-svthird-person plural present subjunctive
+svform of alcoholizar
 svform of alcoholizar
 fvform of alcoholiser
 fvform of alcoholiser
 fvform of alcoholiser
 fvfeminine singular of alcoholisé
 fvalternative spelling of alcooliser
-fvsecond-person plural present indicative
+fvform of alcoholiser
 saalcoholic; drunk
 svform of alcoholizar
 svform of alcoholizar
@@ -1183,9 +1183,9 @@ fvform of alcooliser
 fvform of alcooliser
 fvform of alcooliser
 fvform of alcooliser
-fvsecond-person plural imperfect indicative
+fvform of alcooliser
 fnplural of alcoolisme
-fvfirst-person plural present indicative
+fvform of alcooliser
 fnplural of alcoologue
 fnplural of alcoomètre
 fnalcoholometry
@@ -1226,7 +1226,7 @@ faaldehydic
 dntransformation (of a business) into a low price…
 snaldopentose
 dngenitive singular of Aldosteron
-svthird-person plural present subjunctive
+svform of aleatorizar
 svform of aleatorizar
 daaleatory
 svform of aleatorizar
@@ -1298,9 +1298,9 @@ fvform of alentir
 fvform of alentir
 fvform of alentir
 fvpresent participle of alentir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of alentir
+fvform of alentir
+fvform of alentir
 faDescribing certain purgatives containing…
 dnfemale equivalent of Aleppiner: female person…
 daof Aleppo; Aleppine
@@ -1367,7 +1367,7 @@ svinfinitive of alevantar combined with te
 svform of alevantar
 svform of alevantar
 svform of alevantar
-svfirst-person plural present subjunctive
+svform of alevantar
 fvform of aleviner
 fvform of aleviner
 fvform of aleviner
@@ -1378,7 +1378,7 @@ fvform of aleviner
 fvform of aleviner
 fnplural of alevinière
 dngenitive singular of Alexandrit
-svthird-person plural present subjunctive
+svform of alfabetizar
 svform of alfabetizar
 svform of alfabetizar
 svform of alfabetizar
@@ -1409,7 +1409,7 @@ svinfinitive of alfombrar combined with se
 svform of alfombrar
 svform of alfombrar
 svform of alfombrar
-svfirst-person plural present subjunctive
+svform of alfombrar
 snalgarrobina, a syrup made from the black carob…
 fafeminine plural of algarvois
 snplural of algebrista
@@ -1433,7 +1433,7 @@ svform of algodonar
 svform of algodonar
 svform of algodonar
 svform of algodonar
-svfirst-person plural present subjunctive
+svform of algodonar
 safeminine plural of algodonero
 fnplural of algolagnie
 faalgological
@@ -1512,11 +1512,11 @@ svform of alijarar
 svform of alijar
 fvform of alimenter
 daform of alimentär
-dastrong/mixed nominative masculine singular
+daform of alimentär
 fvform of alimenter
 fvform of alimenter
 fvform of alimenter
-dvfirst-person singular present
+dvform of alimentieren
 dvpast participle of alimentieren
 safeminine plural of alimentoso
 samasculine plural of alimentoso
@@ -1582,7 +1582,7 @@ svform of alivianar
 svform of alivianar
 svgerund of aliviar combined with la
 svgerund of aliviar combined with os
-svfirst-person plural present subjunctive
+svform of alivianar
 svform of aliviar
 svform of aliviar
 svform of aliviar
@@ -1592,7 +1592,7 @@ dnlye
 daform of alkalisch
 daform of alkalisch
 fnsynonym of alkékenge
-dastrong/mixed nominative/accusative feminine…
+daform of alkoholarm
 dndative plural of Alkoholat
 fvform of alkyler
 fvform of alkyler
@@ -1646,7 +1646,7 @@ fvform of allégoriser
 fvform of allégoriser
 fvform of allégoriser
 fvfeminine singular of allégorisé
-fvsecond-person plural present indicative
+fvform of allégoriser
 fnplural of allégresse
 fvform of alléguer
 fvform of alléguer
@@ -1662,20 +1662,20 @@ dngenitive singular of Allemontit
 saplural of allendista
 daform of allererste
 dngenitive of Allergiker
-dastrong/mixed nominative/accusative feminine…
+daform of allermeist
 fnround trip
 fvform of alléser
 fvform of alléser
 fvform of alléser
 fnplural of alleutière
 daform of allfällig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of allfällig
+daform of allfällig
 daform of allfällig
 fvform of allier
 daform of allmählig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of allmählig
+daform of allmählig
 daform of allmählig
 fafeminine singular of allocentré
 famasculine plural of allocentré
@@ -1700,9 +1700,9 @@ fvform of allotir
 fvform of allotir
 fvform of allotir
 fvpresent participle of allotir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of allotir
+fvform of allotir
+fvform of allotir
 dnplural of Allotropie
 fvform of allouer
 fvform of allouer
@@ -1719,7 +1719,7 @@ fvform of alluvionner
 fvfeminine singular of alluvionné
 fvto deposit alluvium
 fvmasculine plural of alluvionné
-fvsecond-person plural present indicative
+fvform of alluvionner
 fvform of allyler
 fvform of allyler
 fvform of allyler
@@ -1758,7 +1758,7 @@ svform of almendrar
 svform of almendrar
 svform of almendrar
 svform of almendrar
-svfirst-person plural present subjunctive
+svform of almendrar
 snplural of almendrón
 snplural of almendruco
 saplural of almeriense
@@ -1775,7 +1775,7 @@ svform of almibarar
 svform of almibarar
 svform of almibarar
 svform of almibarar
-svfirst-person plural present subjunctive
+svform of almibarar
 svform of almidonar
 svform of almidonar
 svform of almidonar
@@ -1800,10 +1800,10 @@ svform of almizclar
 svform of almizclar
 svform of almizclar
 svform of almizclar
-svfirst-person plural present subjunctive
+svform of almizclar
 saplural of almogávar
-svfirst-person plural present subjunctive
-svfirst/third-person singular present subjunctive
+svform of almohazar
+svform of almohadillar
 svform of almohadillar
 fnAlmohadism
 svform of almohazar
@@ -1908,7 +1908,7 @@ svform of alquitarar
 svform of alquitranar
 svform of alquitranar
 svform of alquitranar
-svthird-person plural present subjunctive
+svform of alquitranar
 snplural of alquitrán
 saof, from or relating to Alquízar
 fnAlsatianness
@@ -1918,7 +1918,7 @@ dngenitive singular of Altarbild
 dnplural of Altarweihe
 saaltazimuth
 daform of altbacken
-dastrong/mixed nominative/accusative feminine…
+daform of altdänisch
 dnA female person from Altdorf or of Altdorf descent
 svform of altear
 dna native or inhabitant of Altendorf (relating to…
@@ -1950,7 +1950,7 @@ fvform of alterner
 fvform of alterner
 fvform of alterner
 dvto alternate
-svfirst-person plural present subjunctive
+svform of altercar
 dnform of Alterthum
 dngenitive singular of Alterthum
 dvto imitate (speech, style, mores of) the past,…
@@ -1965,8 +1965,8 @@ saaltimetric (pertaining to or involving altimetry)
 safeminine singular of altiplánico
 sahighland, mountain-dwelling
 daform of altirisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altirisch
+daform of altirisch
 daform of altirisch
 fnan airstrip at high altitude (especially in the…
 fathat thunders from above (as an epithet for a god)
@@ -1974,12 +1974,12 @@ daOld Yiddish
 dndative plural of Altkanzler
 dngenitive singular of Altkanzler
 daform of ältlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ältlich
+daform of ältlich
 daform of ältlich
 daform of ältlich
 dasuperlative degree of ältlich
-dastrong/mixed nominative masculine singular…
+daform of ältlich
 daform of ältlich
 dnthe Low German dialect(s) of the Altmark
 safeminine plural of altoandino
@@ -1990,7 +1990,7 @@ snplural of altostrato
 dnA native or inhabitant of Altötting, Bavaria
 dnplural of Altpartei
 saplural of altricial
-dastrong/mixed nominative/accusative feminine…
+daform of altrömisch
 dnform of Altschliff
 dngenitive singular of Altschliff
 daOld Sorbian

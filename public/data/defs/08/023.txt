@@ -296,7 +296,7 @@ epcounty or district in Angola
 epA surname.
 epA male given name originating as a coinage, of African-American usage.
 enplural of quintin
-fvfirst-person plural present indicative¦epplural of Quinton
+fvform of quinter¦epplural of Quinton
 epcounty or district in Mexico
 epA town in the Liverpool Plains council area, central eastern New South Wales, Australia.
 spa female given name
@@ -765,7 +765,7 @@ epcounty or district in Colombia
 epA female given name.
 epAlternative form of Sorbian.
 epcounty or district in Norway
-eptown
+epcounty or district in Norway
 epcounty or district in Faroe Islands
 fpa male given name, equivalent to English Sostratus
 epcounty or district in Mexico
@@ -1538,7 +1538,7 @@ epA district of Changzhou, Jiangsu, China.
 epcounty or district in Mexico
 epA male given name from Arabic, variant of Zayn ad-Din¦fpZinedine: a male given name from Arabic, variant…
 epcounty or district in Yemen
-eptown
+epcounty or district in Serbia
 epA male given name from the Slavic languages.
 epcounty or district in Croatia
 epA male given name from the Slavic languages.
@@ -1548,16 +1548,16 @@ epA male given name from the Slavic languages.
 epAlternative form of Zyrian.
 epAn urban-type settlement in Sakha, Russia.
 enplural of chequee¦svform of chequear
-eaDeserving blame¦fablameworthy¦dastrong/mixed nominative/accusative feminine…
+eaDeserving blame¦fablameworthy¦daform of blamabel
 enOne who, or that which, diverges.¦fvto diverge
-evAlternative spelling of dynamize.¦fvfirst/third-person singular present…
+evAlternative spelling of dynamize.¦fvform of dynamiser
 enplural of esthete¦fnplural of esthète
 enplural of martelé¦fvform of marteler
 enplural of Maltese (“breed of dog”)¦samasculine plural of maltés
 enplural of medible¦saplural of medible
 enplural of pilotee¦fvfeminine plural of piloté¦svform of pilotear
 enplural of Ansatz¦dngenitive singular of Ansatz
-evsecond-person singular simple present indicative of drift¦dvsecond-person singular present
+evsecond-person singular simple present indicative of drift¦dvform of driften
 enThe bark obtained from young oak trees.¦dvto glisten, sparkle
 enplural of Moslem¦dnMuslim (female), Muslimah
 enplural of pinguin¦dngenitive singular of Pinguin
@@ -1573,7 +1573,7 @@ enplural of osmoticum¦safeminine singular of osmótico
 enplural of palmito¦snplural of palmito
 enA kind of ornamental pincushion, usually made out of Aida cloth or linen, and decorated with embroidery.¦fabizarre (weird-looking)
 enAlternative form of colletor.¦fvto wrap round the collar
-evTo force, constrain, or obligate.¦fvfirst/third-person singular present…
+evTo force, constrain, or obligate.¦fvform of compulser
 evthird-person singular simple present indicative of emplume¦famasculine plural of emplumé¦svform of emplumar
 enSodomy, an act of anal sex.¦fnsodomy, buggery, assfuck, buttfuck (act of anal…
 enOne who is inoculated.¦fvfeminine singular of inoculé
@@ -1581,7 +1581,7 @@ enA picture.¦fapainting, pictorial
 enpolynomial¦fnpolynomial¦dnform of Polynom
 enOne who or that which rarefies.¦fvto rarefy, make rarer
 enplural of brasero¦fnplural of brasero¦snplural of brasero
-enplural of homologon¦svthird-person singular present indicative
+enplural of homologon¦svform of homologar
 enplural of laconicum¦safeminine singular of lacónico
 enplural of llanero¦snplural of llanero
 enplural of matraca¦snplural of matraca
@@ -1607,7 +1607,7 @@ enplural of potager¦fnplural of potager
 enThat which regulates; a regulator.¦fvpresent participle of réguler
 enA litigant who files a reply or replication.¦fvpresent participle of replier
 enA person who is seconded (“transferred temporarily to alternative employment”). .¦fvfeminine singular of secondé
-evNon-Oxford British English standard spelling of somatize.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of somatize.¦fvform of somatiser
 enConveyance by train.¦fnpulling, dragging
 eavenerating¦fvpresent participle of vénérer
 enA flying club; an organization for aircraft pilots.¦fnflying club¦snaeroclub
@@ -1684,7 +1684,7 @@ enThe Panama hat palm.¦snthe Panama hat palm
 enplural of zingaro¦samasculine plural of zíngaro
 evAlternative spelling of autolyze.¦fnautolysis (the destruction of a cell by its own…¦dnautolysis
 enSynonym of automated teller machine.¦dnsynonym of Bankautomat
-enSomeone who pretends to be dumb (unable to speak), usually to get sympathy or for begging.¦dastrong/mixed nominative masculine singular…
+enSomeone who pretends to be dumb (unable to speak), usually to get sympathy or for begging.¦daform of dumm
 enAlternative form of fist bump.¦dnfist bump
 enOne who obtains a patent on something; a patentee.¦fvpatent¦dacomparative degree of patent
 enA light hydrocarbon oil resembling kerosene, used as a lubricant, illuminant, etc.¦daalternative spelling of fotogen
@@ -1704,9 +1704,9 @@ enplural of écuelle¦fnplural of écuelle
 enplural of ennuyée¦fafeminine plural of ennuyé
 enplural of grandy¦fvfeminine plural of grandi
 enAlternative form of incantor.¦fvto enchant, to cast a spell over
-enplural of orbiton¦fvfirst-person plural present indicative
+enplural of orbiton¦fvform of orbiter
 enpedalboard (organ keyboard)¦fnpedalboard (organ keyboard)¦snpedalboard (organ keyboard)
-enplural of rampion¦fvfirst-person plural imperfect indicative
+enplural of rampion¦fvform of ramper
 enplural of remblai¦fnplural of remblai
 enplural of stipule¦fvform of stipuler
 enAlternative form of stylizer.¦fvto stylize
@@ -1753,7 +1753,7 @@ enOne who frivols, or acts frivolously.¦dacomparative degree of frivol
 engladiolus (flowering plant)¦dngladiolus, sword lily (plant of the genus…
 enplural of grobian¦dngenitive singular of Grobian
 enObsolete spelling of hostess.¦fnobsolete spelling of hôtesse
-enThe apparent surface separating two differing isotropic fluids.¦faisotropic (having properties which are…¦dastrong/mixed nominative/accusative feminine…
+enThe apparent surface separating two differing isotropic fluids.¦faisotropic (having properties which are…¦daform of isotrop
 enA type of reed organ, similar to a harmonium.¦fnA type of reed organ, similar to a harmonium.
 enplural of mufflon¦dngenitive singular of Mufflon
 enArchaic form of palanquin.¦dnpalanquin (Asian litter or sedan chair)
@@ -1767,7 +1767,7 @@ enA building with double peristyle or colonnade.¦samasculine plural of díptero
 eaAlternative form of Freirean.¦svform of freír
 enA tanager of species Nephelornis oneilli found in Peru.¦sabrownish, dun
 enplural of prosodion¦snprosody
-evTo write back; to write in reply.¦svthird-person singular present indicative
+evTo write back; to write in reply.¦svform of rescribir
 enplural of zigurat¦snplural of zigurat
 evObsolete form of appoint.¦fasalaried
 enplural of buvette¦fnplural of buvette

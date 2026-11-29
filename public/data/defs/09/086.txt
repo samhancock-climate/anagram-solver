@@ -4,7 +4,7 @@ fvform of statuer
 fafeminine singular of stomacal
 fabribing, suborning
 fasupplementary
-fvsecond-person plural present indicative
+fvform of surnommer
 fafeminine singular of susnommé
 fvform of tarir
 fvpresent participle of tâtonner
@@ -29,8 +29,8 @@ svinfinitive of afligir combined with me
 svgerund of aflorar
 svform of agachar
 svform of agachar
-svfirst-person plural present subjunctive
-svfirst-person plural present subjunctive
+svform of agradar
+svform of alegrar
 saalienating
 svinfinitive of alinear combined with me
 safeminine plural of aliviado
@@ -78,13 +78,13 @@ snthe dregs or sediment of beverages, especially…
 snplural of chiquero
 svinfinitive of chocar combined with las
 snlemon balm (Melissa officinalis)
-svthird-person singular present indicative
+svform of clarificar
 svform of coaccionar
 sncolonnade
 svthird-person singular imperative of comprar…
 svform of conceder
 svform of concurrir
-svthird-person singular present indicative
+svform of condecorar
 svthird-person singular imperative of conectar…
 svonly used in me confabulo, first-person singular…
 snplural of conguito
@@ -113,7 +113,7 @@ safeminine singular of deslucido
 svform of desmayar
 svform of despachar
 svinfinitive of devorar combined with la
-svthird-person plural present subjunctive
+svform of disgustar
 svform of dividir
 svinfinitive of dividir combined with os
 svinfinitive of dividir combined with te
@@ -132,7 +132,7 @@ svform of enfadar
 svform of enfocar
 svform of enfocar
 svform of enjuagar
-svthird-person singular present indicative
+svform of enlentecer
 svmasculine plural of enrolado
 svform of enseñar
 svfeminine singular of entornado
@@ -177,7 +177,7 @@ svform of habitar
 samasculine plural of halógeno
 svform of hechizar
 svform of hinchar
-svfirst-person plural present subjunctive
+svform of henchir
 snhistamine
 snideogram, ideograph
 samasculine plural of ignífugo
@@ -189,7 +189,7 @@ svform of incumplir
 samasculine plural of indómito
 sninfinitude
 svfeminine singular of intentado
-svthird-person singular present indicative
+svform of inutilizar
 svform of invertir
 saplural of jadeante
 samasculine plural of jubiloso
@@ -238,7 +238,7 @@ svgerund of posar combined with se
 safeminine plural of posesivo
 svform of postear
 svform of precisar
-svthird-person plural present subjunctive
+svform of predicar
 svto presage
 svform of presumir
 svform of presumir
@@ -246,7 +246,7 @@ svpast participle of prodigar
 svform of prometer
 saprotesting; whiney
 svform of provocar
-svthird-person plural present subjunctive
+svform of proyectar
 svform of quedar
 svgerund of rearmar
 snslicer (tool)
@@ -267,7 +267,7 @@ svform of resonar
 svform of resucitar
 svform of resumir
 svform of retomar
-svfirst-person plural present subjunctive
+svform of revivir
 svform of revivir
 svform of romper
 svgerund of rozar combined with me
@@ -305,14 +305,14 @@ svinfinitive of vigilar combined with os
 svform of virar
 svform of vomitar
 svinfinitive of vomitar combined with te
-svfirst-person plural present subjunctive
+svform of vomitar
 savoyeuristic
 sntungsten; wolfram
 snplural of xilófono
 svform of zambullir
 snMiddle American indigo snake
-fvsecond-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of abolir
+fvform of abstenir
 fvform of abuser
 fvform of accéder¦svform of acceder
 fvform of acoquiner¦svform of acoquinar
@@ -325,15 +325,15 @@ fvform of annuler
 fnantihero
 faantirejection
 faplural of aortique
-fvsecond-person plural imperfect indicative
+fvform of arnaquer
 fvfeminine plural of assisté
-fvfirst/second-person singular present indicative
+fvform of assouplir
 fvform of baisser
-fvsecond-person plural present indicative
+fvform of ballonner
 fvto toss (around), to jolt
 fnafforestation
 fvform of bouillir
-fvsecond-person plural present indicative
+fvform of boycotter
 fvform of branler
 fvpast participle of capitonner
 fvform of captiver
@@ -343,8 +343,8 @@ fnmigrant worker
 fvform of chevaucher
 fvform of coffrer
 fvform of coiffer
-fvfirst-person plural present indicative
-fvsecond-person plural present indicative
+fvform of composer
+fvform of concocter
 fvform of conjuguer¦svform of conjugar
 fvform of consentir
 fvform of contribuer
@@ -357,25 +357,25 @@ fvpresent participle of déballer
 fvpresent participle of débecter
 fndecanter
 fvform of décliner
-fvfirst-person plural present indicative
-fvfirst-person plural present indicative
+fvform of décliner
+fvform of décréter
 fvform of décrire
-fvsecond-person plural imperfect indicative
+fvform of défoncer
 fvform of déformer
 fvform of dégainer
 fvfeminine plural of dégoûté
 fvto rough-hew
-fvfirst/second-person singular present indicative
+fvform of dégrossir
 fvform of démentir
 fvpresent participle of démonter
-fvfirst-person plural present indicative
+fvform of démonter
 fvform of démordre
 fademotic
 fvform of dépendre
 fvform of désavouer
 fvform of descendre
 fvform of détacher
-fvfirst-person plural imperfect indicative
+fvform of détenir
 fvform of détenir
 fvfeminine plural of déversé
 fvform of distiller
@@ -383,7 +383,7 @@ fvform of distribuer
 fvform of doucher
 fndruggist
 fnplural of écheveau
-fvsecond-person plural imperfect indicative
+fvform of éclairer
 fnplural of effaceur
 fvform of effriter
 fvpresent participle of élaborer
@@ -392,12 +392,12 @@ fnembolism
 fvpast participle of embrigader
 fnempiricism
 fawearing a balaclava
-fvsecond-person plural present indicative
+fvform of enchanter
 fvfeminine singular of encrassé
 fnendometrium
 fvform of enfanter
 fvform of enlacer
-fvthird-person singular present indicative
+fvform of ensevelir
 fvform of entacher
 fvfeminine singular of entériné
 fvform of envier
@@ -405,15 +405,15 @@ fvform of envisager
 fvfeminine plural of épinglé
 fvform of essuyer
 fvto stun or knock out
-fvsecond-person plural imperfect indicative
+fvform of étouffer
 fvform of étreindre
-fvfirst-person plural imperfect indicative
+fvform of étudier
 fvform of évoluer
 fvform of exiger
-fvfirst-person plural present indicative
+fvform of exporter
 fvform of expulser
 fvform of extasier
-fvfirst/third-person singular present subjunctive
+fvform of faiblir
 fnplural of faiseuse
 fnplural of filleule
 fnplural of flonflon
@@ -434,20 +434,20 @@ fafeminine plural of huileux
 fvform of hurler
 fvfeminine singular of ignifugé
 fvpresent participle of immiscer
-fvsecond-person plural present indicative
+fvform of implanter
 faincentivizing
 faliable to flooding
 fvform of inscrire
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of insinuer
+fvform of insulter
+fvform of intégrer
 fvform of jacasser
 fvform of jardiner
 fvform of jouer
 fnjoviality
 fvform of lécher
 famasculine plural of libérien
-fvsecond-person plural present indicative
+fvform of ligaturer
 fvform of malmener
 fvform of ménager
 fvpresent participle of ménager
@@ -460,7 +460,7 @@ fnplural of nonnette
 fvform of objecter
 fvform of offrir
 fvform of offusquer
-fvsecond-person plural present indicative
+fvform of offusquer
 fnfemale equivalent of opposant
 fvfeminine singular of oscarisé
 fvpast participle of ovationner
@@ -468,18 +468,18 @@ famasculine plural of paysager
 fvform of percer
 fvform of percuter
 fvform of perpétuer¦svform of perpetuar
-fvsecond-person plural present indicative
+fvform of perpétuer
 fafeminine singular of pictural
 fafeminine plural of pimpant¦saplural of pimpante
 fafeminine singular of pivotant¦sapivotal
-fvsecond-person plural present indicative
+fvform of polariser
 fnpolisher (person) (machine, masculine only)
 fafeminine singular of poltron
 fnpoultry
-fvfirst/second-person singular present indicative
+fvform of pourfendre
 fvpresent participle of prélever
 fvform of publier
-fvsecond-person plural imperfect indicative
+fvform of punir
 famasculine plural of purulent
 fvfeminine plural of rabattu
 fvform of racheter
@@ -498,29 +498,29 @@ fvform of rejouer
 fndisavowal, denial
 fvform of répandre
 fvto reprove, condemn
-fvsecond-person plural present indicative
+fvform of réprouver
 fvform of requérir
-fvfirst-person plural present indicative
-fvfirst/second-person singular present indicative
-fvsecond-person plural present indicative
+fvform of requérir
+fvform of restreindre
+fvform of rivaliser
 fvto glow (red)
 fvform of saluer
 fvform of sculpter
 fvform of sécher
 fvform of soudoyer
 fvform of submerger
-fvsecond-person plural present indicative
+fvform of suffoquer
 fakilled by torture, executed
-fvsecond-person plural present indicative
+fvform of surélever
 fvform of surgir
 fafeminine plural of syrien
 fnsoap opera
 fvform of tester
 fvto pull, to tug
-fvsecond-person plural present indicative
+fvform of tortiller
 fvform of traduire
 fvform of trancher
-fvfirst-person plural present indicative
+fvform of trembler
 fvform of tremper
 fnplural of trotteur
 fafeminine singular of vétérant
@@ -528,17 +528,17 @@ fna person who empties a reservoir, cesspit etc.
 fvform of voltiger
 svform of ablandar
 svform of abordar
-svfirst/third-person singular present subjunctive
+svform of aborrecer
 svform of acabar
 svform of acampar
 svform of acceder
 svform of accionar
 salurking, looming
 samasculine plural of achinado
-svthird-person plural present subjunctive
+svform of acorralar
 svto tidy; to clean up
 svform of adelgazar
-svfirst/third-person singular present subjunctive
+svform of adjudicar
 svinfinitive of adorar combined with los
 svform of adornar
 svform of aflojar
@@ -568,7 +568,7 @@ svinfinitive of apilar combined with las
 svgerund of aplacar
 svform of aporrear
 svinfinitive of apostar combined with se
-svfirst-person plural present subjunctive
+svform of apresar
 snplural of arcabuz
 svform of arremangar
 svform of arremeter
@@ -578,9 +578,9 @@ svpast participle of arrullar
 saplural of asexual
 svthird-person singular imperative of atender…
 svinfinitive of atracar combined with lo
-svthird-person plural present subjunctive
+svform of atrancar
 svto auscultate (to listen to internal organs)
-svthird-person plural present subjunctive
+svform of aventurar
 sndiminutive of ayuda
 svform of ayudar
 snone who writes or sings ballads
@@ -607,7 +607,7 @@ svform of competir
 svthird-person plural imperative of comprar…
 fvform of concéder¦svform of conceder
 svform of confesar
-svthird-person singular present indicative
+svform of constreñir
 svform of convocar
 snplural of copépodo
 sncoral snake
@@ -620,7 +620,7 @@ svsecond-person singular imperative of cumplir…
 sndeciliter / decilitre (one tenth of a litre)
 svthird-person singular imperative of declarar…
 svform of deformar
-svthird-person plural present subjunctive
+svform of deliberar
 svform of delirar
 svform of deportar
 svinfinitive of derivar combined with lo
@@ -632,11 +632,11 @@ svform of desenredar
 svto shuck, shell
 svto deduct, write off
 svform of desinflar
-svthird-person singular present indicative
+svform of desmerecer
 svform of desollar
 svfeminine singular of despegado
 svform of desviar
-svthird-person plural present subjunctive
+svform of desvestir
 safeminine singular of detector
 svfeminine singular of devaluado
 snplural of devenir
@@ -647,7 +647,7 @@ snwaste
 svform of dispensar
 svform of dominar
 svinfinitive of dominar combined with le
-svfirst-person plural present subjunctive
+svform of dominar
 svto dose, measure out
 snplural of duelista
 svfirst-person plural imperative of echar combined…
@@ -661,7 +661,7 @@ svform of emplear
 svform of encabezar
 svform of encadenar
 svform of encandilar
-svthird-person plural present subjunctive
+svform of encariñar
 svpast participle of encintar
 svform of enrojecer
 svform of enrolar
@@ -669,7 +669,7 @@ svfeminine plural of ensayado
 svfeminine plural of enterado
 svinfinitive of equipar combined with lo
 svform of escalar
-svthird-person singular present indicative
+svform of escudriñar
 samasculine plural of esférico
 svform of esfumar
 svthird-person plural imperative of esmerar…
@@ -689,7 +689,7 @@ svpast participle of facultar
 snplural of fastidio¦dafastidious
 safeminine singular of fervoroso
 svform of firmar
-svthird-person singular present indicative
+svform of fortificar
 snphotosphere
 snrubbing
 snfugacity
@@ -728,7 +728,7 @@ svform of juzgar
 svfeminine plural of laminado
 svform of largar
 svform of lastimar
-svthird-person plural present subjunctive
+svform of legalizar
 svform of liberar
 svpast participle of libertar
 svform of llegar
@@ -775,21 +775,21 @@ svform of poner
 svform of postrar
 svform of pregonar
 svform of presionar
-svthird-person plural present subjunctive
+svform of prevenir
 svform of proveer
 svform of provocar
 svpast participle of puentear
 sapurulent, pussy
 svinfinitive of quemar combined with les
 safifteenth
-svfirst-person plural present subjunctive
+svform of rebajar
 svmasculine plural of rebanado
 svmasculine plural of rebotado
 samasculine plural of recatado
 svinfinitive of recitar combined with la
 svform of reconectar
 svform of recostar
-svthird-person singular present indicative
+svform of rectificar
 svthird-person singular imperative of referir…
 svfeminine plural of refutado
 svinfinitive of regular combined with lo
@@ -825,10 +825,10 @@ svform of sonreír
 snplural of subidón
 svinfinitive of sugerir combined with os
 svform of sujetar
-svfirst-person plural present subjunctive
+svform of sujetar
 svform of sumar
 svform of surgir
-svthird-person plural present subjunctive
+svform of sustentar
 svform of suturar
 svpast participle of tachonar
 svform of temblar
@@ -857,13 +857,13 @@ dvto rebuke
 dnclarification
 dvto snap
 dvto extinguish, put out (a fire)
-dvthird-person singular dependent present
+dvform of abschieben
 dnlowering, sinking
-dvthird-person singular dependent present
+dvform of abspalten
 dvform of abstechen
-dastrong genitive masculine/neuter singular
-dvfirst/third-person plural dependent preterite
-dvfirst/third-person plural dependent preterite
+daform of abstrus
+dvform of absuchen
+dvform of abwenden
 dvpresent participle of abwarten
 dndative plural of Abwasser
 daform of abwegig
@@ -871,28 +871,28 @@ dvzu-infinitive of abmühen
 fafeminine plural of adaptif¦daform of adaptiv
 dnplural of Adverb
 samasculine plural of agostino
-dvsecond-person singular preterite
-dvfirst/third-person singular dependent preterite
-dvsecond-person plural dependent present
+dvform of ändern
+dvform of aneignen
+dvform of anfechten
 dnEnglish studies
 dvto abut, to adjoin, to border, to flank
 dafearless
-dastrong/mixed nominative/accusative feminine…
+daform of anhängig
 dndative plural of Ankläger
 dvform of anklopfen
-dvsecond-person singular dependent present
+dvform of anmelden
 dngenitive singular of Anschein
 dngenitive singular of Anspruch
 fvform of aquareller
-dastrong/mixed nominative/accusative feminine…
-dvfirst-person singular dependent present
+daform of ärmellos
+dvform of auferlegen
 dnagitator, instigator, demagogue
-dvfirst-person singular dependent present
+dvform of aufrichten
 dngenitive singular of Aufschub
-dvsecond-person plural dependent present
-dvfirst/third-person singular dependent preterite
-dnnominative/genitive/accusative plural
-dvfirst/third-person singular dependent preterite
+dvform of aufwenden
+dvform of aufzeigen
+dnform of Ausblick
+dvform of ausfragen
 dvpresent participle of ausgeben
 dvform of ausgraben
 dvto set (to solidify)
@@ -904,34 +904,34 @@ dvform of auszahlen
 dncarmaker
 dnform of Autobus
 dasuperlative degree of banal
-dastrong/mixed nominative/accusative feminine…
-dastrong genitive masculine/neuter singular
+daform of barbusig
+daform of baulich
 dnplural of Baumart
-dastrong/mixed nominative/accusative feminine…
+daform of bauschig
 dnplural of Bauweise
 dncover
 dvpresent participle of bedürfen
-dastrong/mixed nominative/accusative feminine…
+daform of befähigt
 dnmating, copulation
-dastrong/mixed nominative masculine singular
-dvfirst/third-person singular preterite
-dvfirst/third-person singular preterite
-dvfirst/third-person plural preterite
+daform of beheizt
+dvform of bejubeln
+dvform of bekränzen
+dvform of benetzen
 dngenitive singular of Bergdorf
 dvpresent participle of berücken (“to captivate,…
 dvform of beschmieren
 daform of besetzt
 dvpast participle of besprengen
-dvfirst/third-person singular preterite
+dvform of besudeln
 dngenitive singular of Betreuer
 dvform of betrübt
 dacomparative degree of betucht
-dvfirst-person singular present
-dastrong genitive masculine/neuter singular
+dvform of bewässern
+daform of bewölkt
 dacomparative degree of biegsam
 daform of bindend
 dnbiophysics
-dastrong/mixed nominative masculine singular
+daform of bipolar
 davery poor
 dasuperlative degree of blau
 dvpresent participle of blinzeln
@@ -947,13 +947,13 @@ dngenitive singular of Chemiker
 dngut flora, intestinal flora (microorganisms…
 dvform of dauernd
 dngenitive singular of Demagoge
-svform of demoler¦dvfirst-person singular present
+svform of demoler¦dvform of demolieren
 dvform of denkend
 dacomparative degree of deppert
 dndative plural of Desaster
-dastrong/mixed nominative/accusative feminine…
+daform of diffizil
 dnform of Dompteur
-dastrong genitive masculine/neuter singular
+daform of drahtig
 dacomparative degree of drahtig
 dndunce, idiot
 drconsistently, without exception
@@ -961,18 +961,18 @@ daform of dürftig
 daone-legged
 dvto embed
 dvto frame, enclose, hedge in, surround with a…
-dvfirst-person singular dependent present
-dvfirst/third-person plural dependent preterite
+dvform of einfrieren
+dvform of einlaufen
 dnagent noun of einparken
 dvform of einwerfen
-dvfirst-person singular dependent present
+dvform of einwickeln
 dvform of einzahlen
 dnform of Endspiel
 dapetty, pedantic, narrow-minded
-dvfirst-person singular present
+dvform of enthaupten
 dvto be indignant
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of entwickeln
+dvform of entwischen
 dvpast participle of entwinden
 dvto enrage
 dvform of erbrechen
@@ -981,7 +981,7 @@ dnObsolete spelling of Ergebnis which was…
 dvpresent participle of erklären
 dvform of erklimmen
 dvpast participle of erklingen
-dvfirst/third-person plural preterite
+dvform of erlassen
 dvform of erneuern
 dnharvest moon
 dvto sight
@@ -989,59 +989,59 @@ dvform of ersehnt
 dvto die
 dnarchrival
 dvform of erzwingen
-dvfirst-person singular present
+dvform of exorzieren
 dvform of fallend
 daform of farblos
 dndiminutive of Feder
-dvsecond-person plural dependent present
+dvform of festmachen
 dasuperlative degree of fit
 dvform of flattern
 dnfluidity
 dnriver god
 dasuperlative degree of frech
 dasuperlative degree of frei
-dastrong/mixed nominative/accusative feminine…
+daform of fristlos
 dnplural of Friteuse
-dvfirst-person singular present
-dvfirst/third-person singular preterite
+dvform of frittieren
+dvform of frösteln
 daform of führend
 dvpast participle of baggern
 dvpast participle of bimmeln
 dvpast participle of bollern
-dvstrong/mixed nominative masculine singular
+dvform of gedeckt
 dngenitive singular of Gefecht
 dvform of geformt
 dvpast participle of gängeln
 dvpast participle of glucksen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of gehärtet
+daform of gehörend
 dvpast participle of knobeln
 dacomparative degree of gekonnt
-dastrong genitive masculine/neuter singular
+daform of gekürzt
 dndative plural of Gelbton
-dastrong/mixed nominative masculine singular
+daform of gelegen
 dnconvoy
 dvpast participle of nieseln
-dastrong genitive masculine/neuter singular
+daform of genormt
 dvpast participle of poltern
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gerötet
+daform of gesinnt
 daform of gewellt
-dastrong genitive masculine/neuter singular
-dvstrong genitive masculine/neuter singular
+daform of gewitzt
+dvform of gewölbt
 dnform of Glaswand
-dastrong/mixed nominative/accusative feminine…
+daform of glatt
 daform of gläubig
 dareliable, trustworthy, credible, believable
 dntrackbed
-dvfirst/third-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of grapschen
+daform of grenznah
 dnbase form
 dnform of Gyroskop
 dnrosehip, fruit of a rose plant, especially of…
 dnconfirmed bachelor
 dnhalf orphan
-dastrong genitive masculine/neuter singular
+daform of haltbar
 dvform of hängend
 dnellipsis of Hansdampf in allen Gassen
 dvform of hantieren
@@ -1049,7 +1049,7 @@ dnhouse dust
 dnform of Hautarzt
 dndepartment (especially within a ministry of…
 dnmedicinal herb
-dnnominative/genitive/accusative plural
+dnform of Hemmnis
 dnbreak block (a transportable device used to slow…
 dvform of hintergehen
 dngenitive singular of Hochadel
@@ -1058,8 +1058,8 @@ dnhollow back, lumbar lordosis
 dnwooden table
 dnbastard; illegitimate child (also specifically…
 dnform of Hütehund
-dastrong/mixed nominative/accusative feminine…
-dvfirst-person singular dependent present
+daform of inhärent
+dvform of innehalten
 dnan English person
 dnWay of St. James
 dngenitive singular of Jochbein
@@ -1081,63 +1081,63 @@ dncontainer
 dnwreath, garland
 dvto offer (e.g. drinks or food)
 dacircular
-dvfirst/third-person singular preterite
+dvform of krepieren
 dnqueen of clubs (playing card)
-dastrong genitive masculine/neuter singular
+daform of kupfern
 daform of kurz
 dnlaboratory mouse
 dvform of lackieren
 dalaconic (using as few words as possible to…
 dngenitive singular of Landwirt
-dvstrong/mixed nominative masculine singular
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative/accusative feminine…
+dvform of lärmend
+daform of lästig
+daform of lateral
+daform of lauschig
 dncorium, dermis (tissue of the skin underlying…
 dndative plural of Lemming
 dnprecision-guided munition
 drsuperseded spelling of letzte Mal (“(the) last…
 dacomparative degree of löblich
-dvsecond-person singular dependent preterite
+dvform of losgehen
 dvto burst out laughing
 dnair raid warning
 dnlecherous man of advanced age (usually beyond…
 dndative plural of Lutscher
-dvstrong/mixed nominative masculine singular
-dastrong/mixed nominative masculine singular
+dvform of machend
+daform of makaber
 dnplural of Mansarde
-dastrong genitive masculine/neuter singular
+daform of marmorn
 dnmulberry (fruit)
 dnform of Maulkorb
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of maurisch
+daform of merklich
 dngenitive of Metronom
-svform of modular¦dastrong genitive masculine/neuter singular
+svform of modular¦daform of modular
 dnlunar month
 dnlunar phase
 dndative plural of Monopol
 dacomparative degree of monoton
 dngenitive of Müllmann
-dastrong/mixed nominative masculine singular…
+daform of mutig
 dngenitive singular of Nagetier
 dnform of Nahkampf
 dna close-range shot, a gunshot at close range
 dnsubordinate clause
-dastrong genitive masculine/neuter singular
+daform of nebulös
 dnchocolate teacake (type of dessert)
 dvform of nehmend
 dnNile perch, Lates niloticus (fish)
 dnform of Nordwind
 dnemergency physician (female)
-dvsecond-person singular preterite
+dvform of öffnen
 daform of örtlich
 dnfemale equivalent of Pächter (“tenant”)
 dvto chat
 dnparsnip
 dvform of peitschen
-dvsecond-person plural present
-dvsecond-person singular preterite
-dvfirst-person singular present
+dvform of pflastern
+dvform of pflegen
+dvform of picknicken
 dnmushroom sauce
 dnflatworm, platyhelminth (Platyhelminthes)
 dvpresent participle of plaudern
@@ -1152,48 +1152,48 @@ dnpredator (predatory fish)
 dnstolen art
 dacomparative degree of rauchig
 dnform of Rebstock
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular…
-dvstrong genitive masculine/neuter singular
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative/accusative feminine…
+daform of reduktiv
+daform of reich
+dvform of rennend
+daform of resolut
+daform of reumütig
 dnlooking back
 dnplural of Rundbogen
 dngenitive singular of Rundfunk
-dastrong/mixed nominative/accusative feminine…
-dastrong genitive masculine/neuter singular
+daform of saftig
+daform of säkulär
 davelvety (soft as velvet)
 dnsatirist
-dastrong/mixed nominative/accusative feminine…
+daform of sauber
 dvform of schädigen
 dnalternative form of Schafspelz
 dvpresent participle of scherzen
-dvsecond-person plural present
+dvform of schichten
 dvto shimmer, to glisten
 dngenitive singular of Schlamm
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of schlängeln
+dvform of schlendern
 dngasp; audible breath
-dvfirst/third-person singular preterite
-dastrong genitive masculine/neuter singular
+dvform of schnäuzen
+daform of schnieke
 daform of schön
 dna paper cone full of gifts that is given on the…
-dvfirst/third-person singular preterite
+dvform of schweifen
 dasixfold
-dastrong/mixed nominative/accusative feminine…
+daform of simpel
 daform of sitzend
 dngenitive singular of Skalpell
 daform of sonstig
-dvsecond-person plural present
+dvform of spachteln
 dnsplinter (a small sharp fragment of material,…
 dvform of sprudeln
 dnplural of Spülung
-dastrong/mixed nominative/accusative feminine…
+daform of stabil
 dasteel blue
-dvfirst/third-person plural preterite
+dvform of stampfen
 dnform of Staudamm
-dvstrong/mixed nominative/accusative feminine…
-dastrong genitive masculine/neuter singular…
+dvform of stehlend
+daform of steil
 dvform of stempeln
 dnstenographer, shorthand typist (male or of…
 dnstar anise
@@ -1209,47 +1209,47 @@ dnalternative spelling of Superoxid (dated,…
 dnplural of Symposium
 dnform of Tagedieb
 fnalternative form of taxinomie¦dntaxonomy (science of finding, describing,…
-dastrong/mixed nominative masculine singular
+daform of tertiär
 dnzodiac
 dvto titrate
 dndative plural of Tonfilm
 dastrapless
-dastrong genitive masculine/neuter singular
-dvsecond-person singular preterite
+daform of trashig
+dvform of trennen
 dntriathlete
 dnconfidence trickster
 daform of trivial
 daform of trotzig
 dnplural of Türkin
 dvform of überkommen
-dvfirst-person singular dependent present
-dvfirst/third-person singular preterite
-dvsecond/third-person singular present
+dvform of überlaufen
+dvform of übertönen
+dvform of umfließen
 dvpast participle of umparken
-dvthird-person singular present
-dvfirst/third-person singular preterite
+dvform of umschweben
+dvform of umstellen
 dauncancellable, non-terminable, permanent
-dastrong/mixed nominative/accusative feminine…
+daform of unmündig
 dvform of untergraben
 dauncountable (too many to be counted)
 dvform of urinieren
 dndative plural of Urlauber
 dvform of verbürgen
-dvfirst/third-person plural preterite
+dvform of verengen
 dvform of vergelten
 dvto be damaged by hail
-dastrong/mixed nominative/accusative feminine…
+daform of verhärmt
 dvto fall under the statute of limitations
 dvto glorify, exalt, transfigure, romanticize,…
-dastrong/mixed nominative/accusative feminine…
+daform of verklärt
 dvform of verlernen
 dalost, forfeit (suffered a loss)
 dvform of vermachen
-dvfirst-person singular present
-dvfirst/third-person singular preterite
-dvfirst/third-person singular preterite
+dvform of vermöbeln
+dvform of verneigen
+dvform of vernetzen
 dvto rub (so as to distribute on a surface)
-dvfirst/third-person singular preterite
+dvform of verrenken
 dvform of verrühren
 dvform of versenden
 dvform of verscherzen
@@ -1257,19 +1257,19 @@ dngenitive singular of Versehen
 dvto lose; to misplace
 dvto miscount
 dngenitive singular of Verzicht
-dastrong/mixed nominative/accusative feminine…
+daform of verzinkt
 dngerund of verzücken
 dahaving four doors; four-door
-dastrong/mixed nominative/accusative feminine…
+daform of viszeral
 davoluminous
-dvfirst-person singular dependent present
+dvform of vorbringen
 dndative plural of Vorsitz
-dastrong/mixed nominative/accusative feminine…
+daform of wächsern
 daform of wahllos
 dnplural of Wartung
 dvform of wegmachen
 dvto move away
-dastrong/mixed nominative masculine singular
+daform of wehrlos
 dnwhite paper
 dosynonym of wenngleich
 dvform of widersetzen
@@ -1277,9 +1277,9 @@ dvform of wissend
 dnplural of Wölbung
 dnwolf's fur, wolfskin
 dnwool scarf
-dastrong/mixed nominative/accusative feminine…
+daform of würdig
 dnurge to gag
-dvfirst-person singular present
+dvform of wurschteln
 dnbone of contention
 dvto lose form due to melting, to melt away
 dnplural of Zisterne
@@ -1292,7 +1292,7 @@ svform of absorber
 svthird-person singular imperative of acercar…
 svinfinitive of achacar combined with le
 safeminine singular of acidótico
-svfirst-person plural present subjunctive
+svform of aclamar
 svform of acontecer
 svinfinitive of acoplar combined with te
 svform of acortar
@@ -1328,7 +1328,7 @@ svform of arrojar
 svgerund of asechar
 svform of asegurar
 svform of asegurar
-svfirst-person plural present subjunctive
+svform of asentar
 svform of asentir
 svmasculine plural of aserrado
 snallocator
@@ -1343,7 +1343,7 @@ samasculine plural of bananero
 snIriartea deltoidea, a South and Central American…
 snbastardry
 snplural of basural
-svthird-person singular present indicative
+svform of beatificar
 safeminine plural of bebedor
 svthird-person singular imperative of bendecir…
 snplural of binóculo
@@ -1370,7 +1370,7 @@ sndiminutive of cocina; small kitchen
 svgerund of colar combined with me
 samasculine plural of colérico
 snplural of coletazo
-svthird-person plural present subjunctive
+svform of componer
 svpast participle of comulgar
 svform of concebir
 svform of concretar
@@ -1383,19 +1383,19 @@ svform of corretear
 sncut (injury, wound)
 svform of cosechar
 svform of criticar
-svthird-person singular present indicative
+svform of cuchichear
 snplural of cuerpazo
 svinfinitive of debatir combined with se
 sadeciding
 snplural of decomiso
-svfirst-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of decorar
+svform of degollar
 svform of deprimir
 svform of desatar
 snplural of desatino
 svform of descorchar
 svinfinitive of desear combined with las
-svthird-person plural present subjunctive
+svform of desgarrar
 svform of desocupar
 svform of despejar
 svform of desplumar
@@ -1404,7 +1404,7 @@ svform of destripar
 svform of desvelar
 svform of desviar
 svinfinitive of difamar combined with lo
-svthird-person plural present subjunctive
+svform of disimular
 safeminine plural of durísimo
 snecliptic
 sasensationalist
@@ -1415,7 +1415,7 @@ snempiricism
 snplating
 svform of enarbolar
 svform of encarar
-svfirst-person plural present subjunctive
+svform of encarar
 svform of encoger
 svform of encubrir
 svform of enfadar
@@ -1490,7 +1490,7 @@ svform of maniobrar
 saspendthrift
 safeminine singular of mantecado
 snalternative spelling of marcapasos (“pacemaker”)
-svthird-person plural present subjunctive
+svform of masturbar
 svto mechanize
 svform of medicar
 samasculine plural of melódico
@@ -1540,15 +1540,15 @@ samasculine plural of pulidor
 snplural of pulóver
 saplural of pulsante
 sndiminutive of pulsera
-svfirst-person plural present subjunctive
+svform of quebrar
 svonly used in se quejarían, third-person plural…
 svinfinitive of reabrir combined with la
-svthird-person plural present subjunctive
+svform of reactivar
 svform of rebajar
 svform of recitar
 svpast participle of reclinar
 svinfinitive of recrear combined with te
-svfirst-person plural present subjunctive
+svform of recrear
 svgerund of recular
 svmasculine plural of regañado
 svform of regatear
@@ -1565,17 +1565,17 @@ svinfinitive of reunir combined with les
 sarevulsive
 snplural of ribosoma
 snroughness
-svfirst-person plural present subjunctive
+svform of saltear
 svform of saludar
 svgerund of secar combined with me
 samasculine plural of sectario
 saseductive
 svinfinitive of sellar combined with los
-svfirst-person plural present subjunctive
-svfirst-person plural present subjunctive
+svform of sembrar
+svform of señalar
 svform of sermonear
 snplural of simposio
-svfirst/third-person singular present subjunctive
+svform of sintetizar
 svform of sofocar
 svmasculine plural of solapado
 svinfinitive of someter combined with os
@@ -1594,7 +1594,7 @@ svform of teñir
 snplural of timbrazo
 sntypology, classificacion
 svfirst-person plural imperative of tirar combined…
-svfirst-person plural present subjunctive
+svform of tragar
 svalternative form of transferir
 svto show, to reveal
 satrigeminal
@@ -1609,7 +1609,7 @@ svform of vivir
 svmasculine plural of vomitado
 svform of zozobrar
 fvform of absenter
-fvsecond-person plural present indicative
+fvform of accentuer
 fvfeminine singular of accouplé
 fnaeronaut
 fvform of affairer
@@ -1618,28 +1618,28 @@ fnplural of amandier
 fvform of aménager
 fafeminine singular of amibien
 fvto build up; to accumulate
-fvsecond-person plural present indicative
+fvform of angoisser
 fvform of archiver
 fvform of arnaquer
-fvsecond-person plural imperfect indicative
+fvform of arracher
 fvform of aspirer
-fvfirst-person plural present indicative
-fvthird-person singular present indicative
-fvfirst-person plural imperfect indicative
+fvform of assigner
+fvform of assouplir
+fvform of assurer
 fvfeminine plural of attardé
 fvform of atteindre
 fnsmall balcony
-fvsecond-person plural present indicative
+fvform of batifoler
 fvform of bâtir
 fabicephalous
 fvfeminine singular of bichonné
 fvform of brailler
 fvform of calmer
 famasculine plural of cananéen
-fvsecond-person plural imperfect indicative
+fvform of capturer
 fvform of carburer
 fafeminine singular of cartonné
-fvfirst-person plural present indicative
+fvform of cheminer
 fvfeminine plural of chiffré
 fachromic
 fvform of clôturer
@@ -1652,48 +1652,48 @@ fnplural of couchage
 fvform of couler
 fnplural of crécelle
 fvform of cultiver¦svform of cultivar
-fvsecond-person plural present indicative
+fvform of débaucher
 fvfeminine singular of décapoté
 fvto decelerate, to slow down
-fvsecond-person plural imperfect indicative
-fvsecond-person plural present indicative
+fvform of découper
+fvform of décrypter
 fvform of défier
 fndefroster
 fnplural of déléguée
-fvsecond-person plural imperfect indicative
+fvform of dépasser
 fvto skin
 fvform of déporter
 fnplural of dépotoir
 fvfeminine singular of déraciné
 faCausing a derivation (a drawing of humors or…
 fvform of désarmer
-fvfirst-person plural present indicative
+fvform of désigner
 fvfeminine singular of desservi
 fndialyzer
 fvpresent participle of différer
 fvfeminine plural of différé
 fvform of diffuser
-fvsecond-person plural imperfect indicative
+fvform of disposer
 fafeminine plural of dissolu
 famasculine plural of distendu
 fvpresent participle of divaguer
 fnplural of doublage
 fvform of droguer
 fndruidess; female equivalent of druide
-fvfirst-person plural present indicative
+fvform of ébruiter
 fvform of écœurer
 fvpresent participle of écorcher
 fvpast participle of efflanquer
 fvform of éjaculer
-fvfirst/third-person singular present subjunctive
+fvform of élargir
 fvform of embêter
 fafeminine singular of embouché
 fafeminine plural of embrumé
 fngybe, gybing
-fvsecond-person plural present indicative
+fvform of empiffrer
 fvform of endosser
-fvsecond-person plural present indicative
-fvsecond-person plural present indicative
+fvform of énergiser
+fvform of enfourner
 fvpresent participle of enrager
 fvfeminine plural of entaché
 fafeminine plural of envieux
@@ -1703,8 +1703,8 @@ fvto burst out in laughter
 fnalternative form of États-Unien
 fvfeminine plural of étriqué
 fvform of éventrer
-fvfirst-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
+fvform of évoquer
+fvform of explorer
 fvfeminine plural of exténué
 fvform of extrader
 fvpresent participle of façonner
@@ -1728,7 +1728,7 @@ fvto pin (together)
 fvform of goûter
 fvform of graisser
 fvform of graisser
-fvsecond-person plural present indicative
+fvform of grignoter
 fvform of griller
 faplural of grisâtre
 faplural of homogène¦daform of homogen
@@ -1737,10 +1737,10 @@ fvfeminine singular of idolâtré
 fvform of imiter
 fafeminine plural of inanimé
 fvform of incomber
-fvsecond-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of incruster
+fvform of injecter
 fvform of intenter
-fvfirst/third-person singular present…¦svfirst/third-person singular present subjunctive
+fvform of intercaler¦svform of intercalar
 fafeminine plural of invendu
 fvform of invoquer
 fnisotherm¦dnisotherm
@@ -1762,16 +1762,16 @@ fvform of moisir
 fnplural of moutarde
 fvform of murmurer
 famasculine plural of narratif
-fvsecond-person plural imperfect indicative
+fvform of négliger
 fafeminine plural of nuageux
-fvfirst-person plural present indicative
+fvform of obliger
 fvform of obstruer
 fvform of occulter
 faorbital
 famasculine plural of papelard
 fafeminine plural of passant
 faplural of pédestre¦saplural of pedestre
-fvsecond-person plural present indicative
+fvform of pénaliser
 fnintuitive estimate or approximation
 fvform of pistonner
 fvmasculine plural of placardé
@@ -1784,7 +1784,7 @@ fvform of précéder¦svform of preceder
 faPraetorian, praetorian
 fvform of produire
 fnwelldigger, well repairman (person charged with…
-fvfirst-person plural present indicative
+fvform of purifier
 fnplural of queutard
 fnrafflesia (plant of the genus Rafflesia)
 fvfeminine plural of ramolli
@@ -1794,23 +1794,23 @@ fvform of ravir
 fvform of rebeller
 fnrebuff
 fncropping (of an image)
-fvsecond-person plural present indicative
+fvform of rechigner
 fvform of réciter
 fvform of recoller
 fvfeminine singular of recourbé
 fvmasculine plural of recroisé
 fvform of rédiger
 fvform of réessayer
-fvsecond-person plural present indicative
+fvform of réévaluer
 fvform of régler
 fvpast participle of réhabituer
 fvform of réjouir
-fvsecond-person plural present indicative
+fvform of renaître
 fvform of reparler
 fvfeminine plural of repeint
-fvsecond-person plural present indicative
+fvform of replonger
 fvform of réprimer
-fvsecond-person plural present indicative
+fvform of resservir
 fvto pay (for)
 fvform of révolter
 famasculine plural of saugrenu
@@ -1831,14 +1831,14 @@ fvfeminine plural of suscité
 fvform of talonner
 fvform of tarder
 fntetrahedron (polyhedron with four faces)
-fvfirst/second-person singular present indicative
+fvform of transcrire
 fvform of transférer
 fvfeminine singular of trimbalé
 fvform of tripler
 fnplural of trublion
 fntunnel boring machine, TBM, tunnelling machine…
 fnplural of turfiste
-fvfirst-person plural imperfect indicative
+fvform of unir
 fvform of vanter
 samasculine plural of abollado
 svinfinitive of abordar combined with se
@@ -1860,7 +1860,7 @@ svinfinitive of adoptar combined with le
 svform of adueñarse
 svinfinitive of afectar combined with se
 svform of afectar
-svfirst-person plural present subjunctive
+svform of aflojar
 svform of agendar
 srnimbly, agilely
 svinfinitive of agobiar combined with le
@@ -1883,9 +1883,9 @@ svform of amarrar
 svto annex
 sabespectacled
 snwindow sill
-svfirst/third-person singular present subjunctive
+svform of anteponer
 svform of apachurrar
-svthird-person singular present indicative
+svform of apacentar
 svform of apalear
 svfeminine plural of apaleado
 svinfinitive of apalear combined with lo
@@ -1940,7 +1940,7 @@ sncenotaph
 svsecond-person singular imperative of cepillar…
 svform of cepillar
 snpotter
-svfirst/third-person singular present subjunctive
+svform of chamuscar
 svform of chequear
 snAtlantic horse mackerel (Trachurus trachurus)
 svinfinitive of chillar combined with le
@@ -1955,13 +1955,13 @@ snplural of colorete
 svfirst-person plural imperative of comer combined…
 svfeminine singular of compilado
 svto plot; conspire
-svthird-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of conmover
+svform of conspirar
 svform of constar
 svto catch a cold, congest
 svform of contar
 svform of contraer
-svthird-person plural present subjunctive
+svform of convenir
 svform of convenir
 sasuperlative degree of corto
 svgerund of costear
@@ -1976,19 +1976,19 @@ samasculine plural of denegado
 svform of deportar
 srvery quickly
 svform of desalentar
-svthird-person singular present indicative
+svform of descarriar
 svform of desgraciar
 svform of deshacer
-svthird-person plural present subjunctive
+svform of deshonrar
 svpast participle of desligar
 svfeminine singular of desnudado
 svform of despedir
 svform of desquitar
-svthird-person plural present subjunctive
+svform of destripar
 svform of destruir
 svform of detonar
 svto diagram
-svthird-person singular present indicative
+svform of discernir
 svto disagree
 sadystopian
 svinfinitive of dormir combined with los
@@ -1996,6 +1996,6 @@ svform of duplicar
 svform of efectuar
 svform of efectuar
 samasculine plural of elogioso
-svthird-person singular present indicative
+svform of embalsamar
 svto muddle, confuse
 svform of emerger

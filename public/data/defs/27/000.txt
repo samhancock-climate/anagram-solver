@@ -130,7 +130,7 @@ fnform of arrière-arrière-petite-fille
 dnform of Atlantik-Bastardschildkröte
 fnsinger-songwriter
 dngeneralization of meaning
-dastrong/mixed nominative/accusative feminine…
+daform of betriebssystemübergreifend
 dnform of Blasinstrumentenhersteller
 dnform of Computersicherheitsexperte
 dnfemale equivalent of Computersicherheitsexperte:…
@@ -149,12 +149,12 @@ dnprobability of occurrence
 daelectron-beam-melted
 dnform of Empfängnisverhütungsmittel
 daform of energieverbrauchsrelevant
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of energieverbrauchsrelevant
+daform of energieverbrauchsrelevant
 daform of energieverbrauchsrelevant
 daform of ermittlungsgegenständlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ermittlungsgegenständlich
+daform of ermittlungsgegenständlich
 daform of ermittlungsgegenständlich
 snform of esofagogastroduodenoscopia
 dncollared antshrike
@@ -170,15 +170,15 @@ dnmale commissioner for equality; man charged with…
 dnhigh-frequency cinematography
 dnhigh-speed transportation, high-speed rail
 daform of ingenieurwissenschaftlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ingenieurwissenschaftlich
+daform of ingenieurwissenschaftlich
 daform of ingenieurwissenschaftlich
 dnform of Internationalprozessrecht
 dnisotope mass spectrometry
 dnform of Kaliumhexafluoridozirconat
 daform of kohlenstofffaserverstärkt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of kohlenstofffaserverstärkt
+daform of kohlenstofffaserverstärkt
 daform of kohlenstofffaserverstärkt
 dnform of Kopfsteinpflasterstraße
 dnform of Kriegswaffenkontrollgesetz
@@ -203,8 +203,8 @@ dnpyrolysis mass spectrometry
 dnX-ray photography
 dnform of Rundfunkberichterstattung
 daform of sauerstofftransportierend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sauerstofftransportierend
+daform of sauerstofftransportierend
 daform of sauerstofftransportierend
 dnform of Schilddrüsenunterfunktion
 dnany plant of the Faboideae subfamily.
@@ -234,7 +234,7 @@ dnform of Vervielfältigungszahlwort
 dnadministrative procedure law
 daform of verwitterungsresistent
 daform of verwitterungsresistent
-dastrong/mixed nominative masculine singular…
+daform of verwitterungsresistent
 daform of verwitterungsresistent
 dnform of Wahrscheinlichkeitsaussage
 dnform of Wahrscheinlichkeitspapier
@@ -243,7 +243,7 @@ dncoefficient of thermal expansion
 dnform of Wirtschaftswissenschaftler
 dnform of Wirtschaftswissenschaftler
 daeconomic (relating to the science of economics)
-dastrong/mixed nominative/accusative feminine…
+daform of wissenschaftsgeschichtlich
 dnform of Zeugnisverweigerungsrecht
 dnform of Zupfinstrumentenhersteller
 dnform of Zusammengehörigkeitsgefühl

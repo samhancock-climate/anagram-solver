@@ -1,7 +1,7 @@
 #uo3id8
 svform of atornillar
 svform of audicionar
-svfirst/third-person singular present subjunctive
+svform of autenticar
 snself-image
 svonly used in me automedico, first-person…
 snplural of autonomía
@@ -40,7 +40,7 @@ srchastely
 svform of castigar
 safeminine singular of catalítico
 svfeminine singular of catalizado
-svthird-person plural present subjunctive
+svform of catalogar
 svform of causar
 svinfinitive of cautivar combined with la
 svform of censurar
@@ -73,7 +73,7 @@ snplural of concuñado
 svpast participle of concursar
 svform of confesar
 svform of confiar
-svthird-person plural present subjunctive
+svform of configurar
 svinfinitive of confinar combined with te
 snplural of confitero
 samasculine plural of congolés
@@ -88,12 +88,12 @@ svform of corromper
 svform of cortejar
 svform of cortejar
 svgerund of coser combined with lo
-svfirst/third-person singular present subjunctive
+svform of cosquillear
 svgerund of crackear
 sncretinism (the disease)
-svfirst/third-person singular present subjunctive
+svform of cristalizar
 snplural of cuartucho
-svthird-person plural present subjunctive
+svform of cuchichear
 sndiminutive of cuello
 svform of cuidar
 svform of culminar
@@ -110,7 +110,7 @@ svfeminine singular of derrochado
 svform of derrochar
 samasculine plural of desabrido
 svform of desactivar
-svthird-person plural present subjunctive
+svform of desamarrar
 svform of desarmar
 svinfinitive of desatar combined with los
 sacrazy, unreasonable, nonsensical
@@ -157,13 +157,13 @@ snplural of diablilla
 sndiaphoresis
 svform of dibujar
 svinfinitive of dibujar combined with les
-svfirst-person plural present subjunctive
+svform of difundir
 svfeminine singular of dinamitado
 snplural of dinosauro
 svgerund of disertar
 svform of disolver
 svform of dispensar
-svsecond-person singular voseo present indicative
+svform of distinguir
 svform of doblar
 svform of duplicar
 svinfinitive of duplicar combined with te
@@ -178,7 +178,7 @@ svinfinitive of embarrar combined with se
 svinfinitive of embolsar combined with me
 svform of embolsar
 svto blot
-svthird-person plural present subjunctive
+svform of embriagar
 svinfinitive of embromar combined with me
 svform of emplear
 svinfinitive of emplear combined with las
@@ -291,7 +291,7 @@ svinfinitive of hospedar combined with lo
 svinfinitive of hostigar combined with la
 svform of hostigar
 svinfinitive of humillar combined with os
-svfirst-person plural present subjunctive
+svform of humillar
 saidiopathic
 svto illegalize/illegalise, outlaw
 svsecond-person singular imperative of iluminar…
@@ -309,7 +309,7 @@ svform of inculpar
 svinfinitive of inculpar combined with se
 snindemnity
 svform of indignar
-svfirst-person plural present subjunctive
+svform of indicar
 samasculine plural of indochino
 saplural of indudable
 svform of indultar
@@ -317,14 +317,14 @@ svform of infectar
 svform of infestar
 svinfinitive of infligir combined with me
 svform of infringir
-fninability¦svfirst/third-person singular present subjunctive
+fninability¦svform of inhabilitar
 snfemale equivalent of inhibidor
 snfemale equivalent of iniciador (“starter”)
 svform of iniciar
 svinfinitive of injertar combined with le
 samasculine plural of injurioso
 svform of insertar
-svfirst-person plural present subjunctive
+svform of insertar
 svform of inspirar
 svform of inspirar
 svform of instruir
@@ -453,7 +453,7 @@ fvform of procéder¦svform of proceder
 svinfinitive of procurar combined with lo
 svinfinitive of profanar combined with lo
 snplural of prohombre
-svthird-person plural present subjunctive
+svform of prolongar
 svform of propinar
 svform of proscribir
 safeminine plural of proscrito
@@ -477,9 +477,9 @@ svinfinitive of reanudar combined with la
 svinfinitive of reanudar combined with lo
 svinfinitive of rearmar combined with nos
 svform of rebajar
-svthird-person singular present indicative
+svform of reblandecer
 svform of rebuscar
-fvform of récapituler¦svthird-person singular present indicative
+fvform of récapituler¦svform of recapitular
 svform of rechinar
 svinfinitive of recitar combined with les
 svinfinitive of recitar combined with los
@@ -494,7 +494,7 @@ safeminine plural of redentor
 samasculine plural of redondito
 svform of reducir
 svinfinitive of reelegir combined with me
-svthird-person singular present indicative
+svform of reemprender
 svfeminine singular of reevaluado
 svform of refinanciar
 sareflective; reflecting
@@ -546,7 +546,7 @@ svform of sepultar
 snwheezing
 svform of sincerar
 svform of sintetizar
-svfirst/third-person singular present subjunctive
+svform of sobrevenir
 svform of sobrevivir
 sasobbing
 safeminine plural of suavecito
@@ -556,13 +556,13 @@ snplural of subgénero
 svform of subir
 svinfinitive of subrayar combined with lo
 svform of subyugar
-svfirst-person plural present subjunctive
+svform of suicidar
 snsupination
 svform of suprimir
 svform of suprimir
 svform of suprimir
 svgerund of taconear
-svthird-person plural present subjunctive
+svform of telefonear
 snplural of telesilla
 svform of temer
 svgerund of temer combined with te
@@ -579,7 +579,7 @@ snswindling, conning, defrauding
 svto shear
 svform of trastornar
 svgerund of trepar combined with me
-svfirst/third-person singular present subjunctive
+svform of trivializar
 snplural of troponina
 svgerund of ubicar combined with se
 svform of unificar
@@ -599,93 +599,93 @@ dvto chip off, to peel off, to flake off
 dvto throttle
 dnsynonym of Abendspaziergang
 dnAbyssinian
-dastrong genitive masculine/neuter singular
+daform of abgelöst
 dvperfect participle of abgewinnen
 dnemaciation, excessive weight loss
 dvto deposit, precipitate
 dvto work excessively hard
-dastrong/mixed nominative/accusative feminine…
+daform of absetzbar
 daform of absurd
-dvfirst/third-person plural dependent preterite
+dvform of abtrennen
 dnform of Abwägung
-dvfirst/third-person singular dependent preterite
+dvform of abwickeln
 dnacrylic paint
 dnagent noun of aktivieren
 snalbendazole
 dngenitive of Albtraum
 daform of alliiert
 dngenitive of Altenheim
-dngenitive/dative/accusative singular
+dnform of Altruist
 saplural of alveolar¦daform of alveolar
-dastrong/mixed nominative/accusative feminine…
+daform of amüsant
 dvpresent participle of amüsieren
-dvfirst/third-person plural dependent preterite
+dvform of anblicken
 dnescrow account, trust account
 drelsewhere
 dvto instill
 dvform of anfechten
-dastrong/mixed nominative/accusative feminine…
+daform of angedacht
 dvto arrive
-dastrong/mixed nominative/accusative feminine…
+daform of angelehnt
 dnsport fishing equipment
-dastrong genitive masculine/neuter singular
-dvsecond-person singular dependent preterite
+daform of anhängig
+dvform of anhalten
 dnconstruction of manufacturing facilities
-dvsecond-person singular dependent preterite
-dvfirst/third-person plural dependent preterite
-dvfirst/third-person plural dependent preterite
-dvthird-person singular dependent present
-dvfirst-person singular dependent present
+dvform of anmachen
+dvform of anmelden
+dvform of annähern
+dvform of anreichern
+dvform of anschnallen
 dvpresent participle of anstarren
 dndative plural of Anstrich
 dalicensed
 davery expensive
 dnmedical journal
-dastrong/mixed nominative/accusative feminine…
+daform of aseptisch
 dnplural of Atempause
-dastrong/mixed nominative/accusative feminine…
+daform of athenisch
 dndative plural of Äthiopier
 dndative plural of Auerhahn
 dninflation, swelling
 dvform of aufblicken
 dvpresent participle of aufblühen
-dvsecond-person singular dependent present
-dvfirst/third-person singular dependent preterite
-dvfirst/third-person plural dependent preterite
+dvform of aufbürden
+dvform of aufbürden
+dvform of auffüllen
 dvperfect participle of aufrücken
 dvpast participle of aufwenden
-dvsecond-person plural dependent preterite
-dvfirst/third-person plural dependent preterite
+dvform of aufhalten
+dvform of aufklären
 dngenitive singular of Aufkleber
 dvpresent participle of aufnehmen
-dvfirst/third-person singular dependent preterite
+dvform of aufopfern
 dngenitive singular of Aufräumen
-dvfirst/third-person plural dependent preterite
-dvthird-person singular dependent present
-dnnominative/genitive/accusative plural
+dvform of aufräumen
+dvform of aufschieben
+dnform of Aufstrich
 dnexpenditure
 dvto fray, to unravel
 dngerund of ausfressen
-dvfirst/third-person plural dependent preterite
-dvfirst/third-person singular dependent preterite
-dvfirst-person singular dependent present
-dvsecond-person plural dependent present
+dvform of ausfüllen
+dvform of auspusten
+dvform of ausschenken
+dvform of ausschicken
 dvform of ausschlafen
 dnoutside air, external air
 dnouter ring road, outer beltway (a ring road…
 dvto cause (someone) to leave the area where they…
 dnform of Ausspruch
 dvpresent participle of austeilen
-dvfirst-person singular dependent present
+dvform of austricksen
 daselectable
-dvthird-person singular dependent present
+dvform of auswandern
 dvzu-infinitive of ausarten
-dastrong genitive masculine/neuter singular
+daform of autofrei
 dngenitive singular of Autokrat
 dncar model (type)
 dnplural of Aversion
-dastrong/mixed nominative masculine singular
-dvfirst-person singular present
+daform of baltisch
+dvform of bandagieren
 dntrepidation; apprehension
 dnform of Bärenfell
 dabareheaded
@@ -693,86 +693,86 @@ dnBASE jumper
 daform of baskisch
 dndevice
 dnspa
-dastrong genitive masculine/neuter singular
+daform of bebrillt
 dndiminutive of Becher
 dna female assistent
 dvpresent participle of bedrängen
 dacomparative degree of befangen
-dvsecond-person singular preterite
+dvform of befolgen
 dnfemale equivalent of Befragender
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of begrabschen
+dvform of begünstigen
 dacomparative degree of begütert
-dastrong/mixed nominative/accusative feminine…
+daform of beheizbar
 daform of behutsam
-dastrong genitive masculine/neuter singular
+daform of beinhart
 dnsynonym of Nebenprodukt
 dngenitive singular of Beistand
 dvto make available, to provide
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of bekämpfen
+daform of bekannt
 dvform of bekennen
 daform of belastet
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvfirst/third-person singular preterite
+daform of belehrend
+daform of belesen
+dvform of belustigen
 dvto dominate
 daneighboring, adjacent, adjoining
-dvstrong genitive masculine/neuter singular
+dvform of benommen
 dvto make reverberating sound such as with…
 dvto shine on something, to illuminate
-dvfirst/third-person singular preterite
+dvform of beschirmen
 dngenitive singular of Beschuss
 dvform of beschützen
 daform of besoffen
 daform of besonnen
 dnentertainment
 daplayable
-dvfirst/third-person singular preterite
+dvform of besteuern
 dvpresent participle of bestrafen
 dvform of bestehen
 daform of bestürzt
 dabusy, industrious
 dnagent noun of beurteilen
-dvsecond-person singular preterite
+dvform of bewahren
 daform of bewaldet
-dvfirst/third-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of bezwecken
+daform of bibelfest
 dnform of Bierglas
 dndative plural of Bildnis
 daform of billig
 dnbirch wood
 daform of bisherig
 dvpast participle of blanchieren
-dvfirst/third-person plural preterite
-dastrong genitive masculine/neuter singular
+dvform of blättern
+daform of blättrig
 daform of blaugrün
 dnshack (made of metal sheets)
 dngenitive singular of Blickfeld
-dvfirst/third-person plural preterite
+dvform of blinzeln
 dnagent noun of blockieren; blocker
 dvto lay bare, to unearth
 dnblood doping
-dastrong/mixed nominative masculine singular
+daform of blutjung
 daform of blutt
-dastrong/mixed nominative/accusative feminine…
+daform of bodenlang
 fna craftsman who manufactures and sells various…
 dncarry-on, hand luggage
 dnplural of Böschung
 daform of bosnisch
-dastrong/mixed nominative masculine singular
+daform of brachial
 dnfirewall
 dnquicklime
 dngenitive singular of Brautpaar
 dnbrakeforce
 dnflour soup
-dvfirst/third-person plural preterite
+dvform of brettern
 dnform of Briefkopf
-dastrong/mixed nominative/accusative feminine…
+daform of bröckelig
 dnhaversack
 dnbread ration
 dngenitive singular of Bruchteil
-dastrong genitive masculine/neuter singular
+daform of brünstig
 dnform of Brustkorb
 dnplural of Brüstung
 dnplural of Buchecker
@@ -792,14 +792,14 @@ dncalliope (musical organ)
 dvform of darbringen
 dndata warehouse
 dvform of davonlaufen
-dngenitive/dative/accusative singular
-dastrong genitive masculine/neuter singular
+dnform of Debütant
+daform of deduktiv
 daform of deduktiv
 dvto deduce
-dastrong/mixed nominative/accusative feminine…
+daform of defizitär
 svmasculine plural of delectado
 dvto be delirious
-dngenitive/dative/accusative singular
+dnform of Demoskop
 dvto depute
 dndative plural of Derwisch
 dnplural of Detektei
@@ -816,23 +816,23 @@ dnlimiting, curbing, throttling, restriction
 dnsnap fastener, press stud
 dnEntirety of infrastructural and organisational…
 fnalternative spelling of duffel-coat
-dvthird-person singular present
-dastrong genitive masculine/neuter singular…
+dvform of durchdenken
+daform of düster
 dnecho chamber
 dnan egg dish (specific type of prepared food…
 dngenitive singular of Eigenheim
 dvto slow down, decelerate
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of einfarbig
+daform of eingeengt
 dngenitive singular of Einkaufen
-dvthird-person singular dependent present
+dvform of einkerkern
 daform of einmalig
-dvfirst/third-person plural dependent preterite
+dvform of einreden
 dngenitive singular of Einwohner
-dvfirst/third-person plural dependent preterite
+dvform of einzahlen
 daform of einzigst
 dniron nail
-dvfirst-person singular present
+dvform of ejakulieren
 daform of eklatant
 dnplural of Elephant
 dasuperlative degree of elitär
@@ -841,103 +841,103 @@ dngenitive singular of Empfinden
 daemphatic (forceful in speech or writing)
 dndative plural of Endspiel
 dngenitive singular of Entdecker
-dvsecond-person plural preterite
+dvform of entdecken
 dvpresent participle of entfernen
 dvform of entflammen
 dvpresent participle of enthalten
 dacomparative degree of entnervt
 daform of entnervt
-dastrong genitive masculine/neuter singular
+daform of entrückt
 dvform of entscheiden
 dvform of entschlafen
-dvsecond-person singular present
+dvform of entwenden
 dacomparative degree of entzückt
 dvform of erbleichen
 dngenitive singular of Erbrechen
 dndative plural of Erdstoß
-dvfirst/third-person singular preterite
-dvsecond-person singular preterite
+dvform of erfrischen
+dvform of erfüllen
 daform of erfunden
-dvfirst/third-person plural preterite
-dvsecond-person singular preterite
+dvform of erkälten
+dvform of erlauben
 daform of erlitten
-dastrong/mixed nominative/accusative feminine…
+daform of ermäßigt
 daform of ermordet
 daform of ermüdend
-dastrong/mixed nominative/accusative feminine…
+daform of erneuernd
 dasuperlative degree of ernst
-dastrong/mixed nominative masculine singular
+daform of errungen
 dvform of erschöpfen
-dvfirst-person singular present
+dvform of erschüttern
 dndative plural of Ersttäter
-dastrong/mixed nominative masculine singular
+daform of erwartet
 dvto wish
 dnform of Erzherzog
 dnash, ash wood (The wood and timber of the ash.)
 dnEuropean election, European Parliament election…
-dastrong genitive masculine/neuter singular
-dastrong genitive masculine/neuter singular
+daform of exekutiv
+daform of exotherm
 dngenitive singular of Exponent
 dnsynonym of Fachhochschulreife
 dngenitive singular of Facharzt
 dnform of Fackelzug
 dnportcullis
-dastrong/mixed nominative/accusative feminine…
+daform of falsch
 dnform of Farbstift
 dnplural of Fassbombe
 dngenitive singular of Faxgerät
-dvfirst/third-person plural preterite
+dvform of feilschen
 dnviennoiserie
 dafinely ground
 dvto watch television
 dndative plural of Fernrohr
 dnfire blight
-dastrong/mixed nominative masculine singular
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of feuerrot
+daform of filigran
+daform of filterlos
+daform of finster
 dnform of Fischkopp
 dnEuropean otter, Lutra lutra
 dnfix room
 dndative plural of Fixpunkt
-dvfirst/third-person plural preterite
-dvfirst/third-person plural preterite
+dvform of fletschen
+dvform of flittern
 daform of flüchtig
 dnform of Flugsteig
 dnform of Flusstal
-dastrong/mixed nominative/accusative feminine…
-dvfirst-person singular present
+daform of föderativ
+dvform of formatieren
 daformulaic
-dvfirst-person singular dependent present
+dvform of fortbleiben
 dvform of fortfahren
-dvfirst/third-person singular dependent preterite
+dvform of fortführen
 dnform of Frachtzug
 dnfragility
-dastrong/mixed nominative/accusative feminine…
+daform of freakig
 dnfree church
 dndative plural of Freilauf
 dvform of freisprechen
 dngenitive singular of Frettchen
 dacomparative degree of freudlos
 dngenitive singular of Friedhof
-dvfirst/third-person plural preterite
+dvform of fritieren
 dnplural of Fritteuse
 dnfruit tea
-dvfirst/third-person plural preterite
+dvform of fuchteln
 dnform of Füllhorn
 dnform of Füllstoff
 dnplural of Fürstin
-dvfirst-person singular present
+dvform of fusionieren
 dnfoot fault
 dnform of Gänsefuß
 dnplural of Garnitur
-dastrong/mixed nominative/accusative feminine…
+daform of gashaltig
 dnDog walking; walkies.
-dastrong/mixed nominative/accusative feminine…
+daform of gastrisch
 daform of gebildet
 daform of gebracht
 dngenitive singular of Gebrechen
-dastrong genitive masculine/neuter singular
+daform of gediegen
 daform of geeignet
 dvform of gefaltet
 dnvascular wall
@@ -948,14 +948,14 @@ dncounter-attack
 dnform of Gegenwind
 dvform of geglaubt
 daopposing, opponent's (belonging to the opposing…
-dastrong genitive masculine/neuter singular
+daform of gegossen
 dngenitive singular of Geheimrat
-dvfirst/third-person plural preterite
+dvform of geißeln
 dasuperlative degree of geizig
-dvstrong/mixed nominative masculine singular
-dvsecond-person singular preterite
+dvform of gekommen
+dvform of gelangen
 dacomparative degree of geldgeil
-dastrong genitive masculine/neuter singular
+daform of gelenkig
 dnplural of Genealoge
 dndative plural of Genetiker
 dvform of genommen
@@ -969,41 +969,41 @@ dvpast participle of schnauben
 dvpast participle of schnäuzen
 dnwriting, scribbling
 dvpast participle of stochern
-dastrong genitive masculine/neuter singular…
-dvsecond-person singular preterite
+daform of gewagt
+dvform of gewähren
 dvto expect
-dastrong genitive masculine/neuter singular
+daform of giftgrün
 dnplural of Glasröhre
 dndative plural of Glaswand
 dasuperlative degree of glatt
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of glibberig
+daform of gnostisch
 dna native or inhabitant of Gothenburg (Göteborg),…
 dnSon of God
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of graduell
+daform of gräflich
 dngraphologist
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative/accusative feminine…
+daform of grasgrün
+daform of grausig
 dnplural of Graviton
 dnplural of Greisin
 dvto grill
 dnbig cat
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of grottig
+dvform of gründen
 dnplural of Grundtyp
 dnplural of Gründung
 fnfemale equivalent of guérillero
-dastrong/mixed nominative/accusative feminine…
+daform of haargenau
 dncowlick
 dndative plural of Haitianer
-dastrong/mixed nominative/accusative feminine…
+daform of halbblind
 dnplural of Halbinsel
 dapartially silken
 dngenitive of Halsband
 dnlayby (short lane next to a street or road used…
 dnhandbreadth
-dvsecond-person singular preterite
+dvform of handeln
 dahandwoven
 dncarbide, but especially tungsten carbide
 dnmain part
@@ -1011,15 +1011,15 @@ dnform of Hausanzug
 dain house
 dnin-house recipe, house recipe
 dnthumbtack
-dastrong genitive masculine/neuter singular
-dastrong genitive masculine/neuter singular…
+daform of hegelsch
+daform of heilig
 daform of heilig
 dnhelium nucleus
 dngenitive singular of Hellsehen
 dnform of Hemdknopf
 dnshirt sleeve
-dvfirst-person singular dependent present
-dvfirst-person singular dependent present
+dvform of herablassen
+dvform of herumführen
 dndative singular of Herzeleid
 dacomparative degree of herzhaft
 daform of herzlich
@@ -1028,7 +1028,7 @@ dasuperlative degree of hitzig
 damagnanimous, generous, noble
 dnform of Hodensack
 dncourt chapel (a chapel in a royal palace)
-dastrong/mixed nominative/accusative feminine…
+daform of höflich
 dngenitive singular of Höhepunkt
 dnhollow object
 dnwaveguide
@@ -1043,28 +1043,28 @@ dnplural of Honigbär
 dndative plural of Horizont
 daform of humorlos
 dndogwatch
-dastrong genitive masculine/neuter singular
+daform of hündisch
 dndative plural of Hurrikan
 dntickle in one's throat, frog in one's throat,…
 dnmetalworks; ironworks (factory that produces…
 dnsoporific, hypnotic
-dastrong genitive masculine/neuter singular
+daform of ikonisch
 dvpresent participle of imitieren
-dastrong genitive masculine/neuter singular
+daform of implizit
 daindigo
-dastrong genitive masculine/neuter singular
+daform of inhärent
 dndative plural of Innenhof
 daform of instabil
 dnIslamism
 dnIcelander (female) (woman or girl from Iceland)
 dngenitive singular of Jahrgang
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular
+daform of jähzornig
+daform of jeweilig
 daform of jiddisch
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative masculine singular
+daform of jiddisch
+daform of kabellos
 dnugly person (usually a woman, but can also refer…
-dastrong genitive masculine/neuter singular
+daform of kafkaesk
 dndative plural of Kahlkopf
 dnsoup that is served cold, usually sweet and…
 dnform of Kaminsims
@@ -1080,10 +1080,10 @@ daform of kitschig
 dntimbre (sound quality/colour)
 dvpresent participle of klatschen
 dngenitive singular of Kleinkind
-dvsecond-person plural dependent present
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative/accusative feminine…
-dastrong genitive masculine/neuter singular
+dvform of kleinmachen
+daform of knallrot
+daform of knauserig
+daform of knietief
 dntarsier
 dnportmanteau word, blend
 daform of kognitiv
@@ -1105,15 +1105,15 @@ dnball chain
 dndative plural of Kühlturm
 dvto bully, to abase
 dncivilized people
-dastrong/mixed nominative/accusative feminine…
+daform of kumulativ
 dndramatic pause
 dacomparative degree of lachhaft
 dnretail space (rooms that are suitable for the…
 dnplural of Lagertank
-dvfirst/third-person plural preterite
+dvform of lancieren
 dnland bridge
 daform of ländlich
-dastrong/mixed nominative/accusative feminine…
+daform of langlebig
 dnplural of Langwaffe
 dnlaser diode
 dnpergola, bower, green tunnel
@@ -1124,52 +1124,52 @@ dndative plural of Lazarett
 dngenitive singular of Leitfaden
 dnplural of Leitzahl
 dnform of Lesebuch
-dvsecond-person singular preterite
+dvform of leugnen
 dnarc
 daavoiding light, loving shade
 dnlight effect; play of lights
 dnlove grass (Eragrostis)
 dnlove feast (symbolic communal meal held by early…
 dndative plural of Liedtext
-dastrong genitive masculine/neuter singular
+daform of lindgrün
 dvto start beating, to start thrashing
 dnlotto game, lottery
 dncondom
-dngenitive/dative/accusative singular
-dastrong genitive masculine/neuter singular
+dnform of Madagasse
+daform of mährisch
 dncamaraderie between men.
-dastrong genitive masculine/neuter singular
+daform of mannhaft
 fafeminine plural of marinier
 dnmass delusion
 dasuperlative degree of massiv
 dacomparative degree of maulfaul
-dvfirst/third-person singular preterite
+dvform of maximieren
 dnmesosphere
 dnvolumetric flask
-dastrong/mixed nominative masculine singular
+daform of metrisch
 fnmetrology
 dngenitive singular of Mikrophon
 dngenitive singular of Mikroskop
-dastrong/mixed nominative/accusative feminine…
+daform of mimetisch
 dnmineralogist (male or of unspecified gender)
-dastrong genitive masculine/neuter singular
-dnnominative/genitive/accusative plural
-dastrong/mixed nominative/accusative feminine…
+daform of minoisch
+dnform of Missgriff
+daform of missmutig
 dnform of Misswahl
 dndative plural of Mitläufer
 dnmetatarsus
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of moderat
+daform of modisch
 daform of mühselig
 dngenitive singular of Mülleimer
-dngenitive/dative/accusative singular
+dnform of Muselman
 dvform of musizieren
-dvfirst/third-person plural preterite
+dvform of mutmaßen
 dnsynonym of Mutterboden
 dngenitive singular of Muttertag
-dastrong/mixed nominative/accusative feminine…
+daform of myeloisch
 dndative plural of Nachahmer
-dvfirst/third-person plural dependent preterite
+dvform of nachahmen
 dvform of nachlassen
 dasubordinate, lower-level
 dvto add extra salt
@@ -1184,11 +1184,11 @@ dabrash
 dnsmoke grenade, smokescreen
 daform of neidisch
 dnnephrologist (male or of unspecified gender)
-dastrong/mixed nominative masculine singular
+daform of nervlich
 dnnew edition of a previously published work
 danew German, New German
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person plural dependent present
+daform of neutral
+dvform of niedermähen
 dvform of niederwerfen
 daform of nordisch
 dngenitive of Nordlicht
@@ -1198,32 +1198,32 @@ daoven-fresh (freshly baked)
 dvform of offenstehen
 dnplural of Olympiade
 dvto undulate
-dastrong/mixed nominative/accusative feminine…
+daform of optimal
 dvform of optimieren
 dahurricanelike
 daeastern German (from or pertaining to eastern…
 dndative plural of Paarhufer
 dngenitive singular of Pantoffel
 dndative plural of Paranuss
-dvfirst-person singular present
-dastrong genitive masculine/neuter singular
-dvfirst-person singular present
-dastrong/mixed nominative/accusative feminine…
+dvform of parfümieren
+daform of pastoral
+dvform of patentieren
+daform of pausenlos
 dnpelargonium (plant of the genus Pelargonium)
-dvfirst-person singular present
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of penetrieren
+daform of perfekt
+daform of perniziös
 daform of persisch
 dncovered bond
 dna short, powerful kick (with the knee) to…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of pfiffig
+daform of pflichtig
 dnplural of Phagozyt
 dnpiquancy
 dnpine nut (edible seeds of evergreen pine)
 dnmoney
 dnplural of Piratin
-dastrong/mixed nominative/accusative feminine…
+daform of pittoresk
 dvpresent participle of planschen
 dnconversational tone, casual tone, chatty tone
 daplebeian, vulgar
@@ -1231,35 +1231,35 @@ dnplenary chamber
 dnpleonasm
 dna kind of seasoned and smoked sausage made from…
 daplutonic (igneous rock that cooled and hardened…
-dastrong genitive masculine/neuter singular
+daform of prämiert
 dndative plural of Präparat
 dacomparative degree of proaktiv
 dastark naked
-dastrong/mixed nominative/accusative feminine…
+daform of punktuell
 dnturkey breast
 dncrosscut (level driven across the course of a…
 dnradical cure, drastic cure
-dvfirst-person singular present
+dvform of randalieren
 dnpiece of turf
 dnobsessive belief in the superiority of some…
 dnform of Rastplatz
 dnform of Raubfisch
 darecyclable
-svthird-person plural present subjunctive¦dndative plural of Regiment
+svform of regimentar¦dndative plural of Regiment
 daform of regional
-dastrong/mixed nominative masculine singular
+daform of reinlich
 dvform of reinmachen
 daform of relevant
-dastrong genitive masculine/neuter singular
+daform of renitent
 dnagent noun of reparieren
 dvpast participle of resorbierer - resorbed,…
 dvpast participle of retardieren
-dastrong genitive masculine/neuter singular
+daform of reziprok
 dnrhesus monkey, rhesus macaque, Macaca mulatta
 dnrhetorician
 dasuperlative degree of riesig
 dnform of Rothirsch
-dastrong/mixed nominative masculine singular
+daform of rubinrot
 daform of rubinrot
 dngenitive singular of Rücksitz
 darear, back
@@ -1268,80 +1268,80 @@ dacomparative degree of ruhmvoll
 daform of ruhmvoll
 dvform of rumalbern
 dnadvocate, custodian, administrator
-dastrong genitive masculine/neuter singular…
+daform of saftig
 dnpretzel stick
 daform of sambisch
-dvsecond-person singular preterite
+dvform of sammeln
 dnsand dollar
 dasardonic
 dvform of schachern
 dnrear derailleur
 dngenitive of Schambein
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular…
+daform of schamhaft
+daform of scharf
 daform of scharf
 dvform of schaudern
 dnfemale equivalent of Schieber
 dnshale oil
-dvfirst/third-person singular preterite
+dvform of schimmeln
 dvform of schimmern
 dngenitive singular of Schlauch
 dndative plural of Schlecker
 dnblackthorn (Prunus spinosa)
-dvfirst/third-person plural preterite
-dvthird-person singular present
+dvform of schleimen
+dvform of schlenkern
 daform of schmal
 dasuperlative degree of schmal
-dvfirst/third-person plural preterite
+dvform of schmiegen
 dnhiccup
-dvfirst-person singular present
+dvform of schnattern
 dnsnowy owl
 dvto slice, to cut into stripes
 dndative plural of Schnitzel
 dngenitive of Schnupfen
-dvfirst/third-person plural preterite
+dvform of schnupfen
 dnlace
 dngenitive singular of Schönling
 dvpresent participle of schreiten
 dncorpus (entirety of literature in a particular…
 dvform of schrumpfen
 dnschool kitchen (the kitchen of a school's…
-dastrong/mixed nominative/accusative feminine…
+daform of schummrig
 dnmushroom
-dvthird-person singular present
-dvfirst/third-person plural preterite
+dvform of schwänzeln
+dvform of schwärzen
 dvform of schwätzen
-dastrong/mixed nominative/accusative feminine…
+daform of schweflig
 daform of schwer
-dastrong/mixed nominative masculine singular…
 daform of schwer
-dastrong genitive masculine/neuter singular…
+daform of schwer
+daform of schwül
 daform of schwül
 dnsomeone or something labeled with the number…
 dasoulful
-dastrong/mixed nominative/accusative feminine…
+daform of seherisch
 dndative plural of Sekretär
 daform of sekundär
-dastrong genitive masculine/neuter singular…
+daform of selten
 daform of serbisch
-dastrong genitive masculine/neuter singular
+daform of sesshaft
 daform of sichtbar
 dngenitive singular of Singvogel
 dvform of skizzieren
-dastrong/mixed nominative/accusative feminine…
+daform of sklavisch
 daform of slawisch
 dnsilly season; slow news day (time during the…
 dnpeculiarity
 dasuperlative degree of sonnig
-dastrong genitive masculine/neuter singular
+daform of spaltbar
 dnplural of Sparkasse
 daform of spärlich
 dnspearfish, marlin (Istiophoridae)
-dastrong genitive masculine/neuter singular
+daform of spektral
 dnarcade
 dnform of Spielwerk
 dnneedlenose pliers
-dvfirst/third-person plural preterite
+dvform of sponsern
 dngenitive singular of Sportclub
 dnspeech style
 dnsprinter, one who sprints (female)
@@ -1349,21 +1349,21 @@ dnform of Spulwurm
 dnform of Stahlhelm
 dnmain or central camp; the administrative center…
 dnstem cell
-dastrong/mixed nominative/accusative feminine…
-dvfirst/third-person singular preterite
+daform of stapelbar
+dvform of statuieren
 dnstamen
 dndative plural of Staudamm
 dnplural of Steigung
-dastrong/mixed nominative masculine singular
-dastrong genitive masculine/neuter singular
-dastrong genitive masculine/neuter singular…
-dvsecond-person singular preterite
-dastrong genitive masculine/neuter singular
+daform of steinalt
+daform of stimmlos
+daform of straff
+dvform of strahlen
+daform of strebsam
 daform of strebsam
 daform of streng
 dastraw-blond
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular
+daform of strohdumm
+daform of strömend
 dnbluntness, dullness
 dacomparative degree of stylisch
 daform of stylisch
@@ -1374,11 +1374,11 @@ dasymbolic, iconic
 dndative plural of Syndikat
 dngenitive singular of Syndikat
 dntobacco smoke
-dvfirst/third-person singular preterite
+dvform of tagträumen
 dnplural of Talgdrüse
 dnplural of Talsperre
 fnplural of Tasmanien
-dastrong genitive masculine/neuter singular
+daform of tatterig
 dncriminal charge, accusation
 dablue-grey
 dadove grey
@@ -1386,27 +1386,27 @@ dndovecote
 dasubmersible
 dn(repeated) deception (an act of deceiving…
 dnsubfield, branch
-dastrong/mixed nominative masculine singular
+daform of teilweise
 daform of temporal
 dnform of Testspiel
 dntheocracy (government under the control of a…
-dastrong genitive masculine/neuter singular
+daform of thorakal
 dnminimum (value)
 dndative plural of Tierheim
-dastrong/mixed nominative/accusative feminine…
+daform of titanisch
 dntonal range
 dncomposer
-dvfirst/third-person plural preterite
-dvfirst-person singular present
+dvform of trachten
+dvform of tranchieren
 daform of traulich
-dvstrong/mixed nominative masculine singular
-dastrong/mixed nominative/accusative feminine…
+dvform of träumend
+daform of traurig
 dndative plural of Tribunal
 daform of tückisch
 dntulip tree (Liriodendron tulipifera)
 dndative plural of Türknopf
 dngenitive singular of Türöffner
-dvfirst/third-person plural preterite
+dvform of tuscheln
 dnplural of Tyrannei
 dngenitive singular of Übeltäter
 dvpast participle of überaltern
@@ -1414,26 +1414,26 @@ dvto bend over
 dvform of überfallen
 dvform of überführen
 dnplural of Überlänge
-dvfirst-person singular present
+dvform of übersiedeln
 daodd, supernumerary, excess, surplus, redundant
 dvform of übriglassen
 dngenitive singular of Uhrmacher
 dvpast participle of umlaufen
-dvfirst/third-person plural preterite
+dvform of umranden
 dnconversion, translation
-dvfirst-person singular present
+dvform of umschlingen
 dvto float around
-dastrong/mixed nominative/accusative feminine…
+daform of umwandelt
 dvform of umzingeln
 daform of unbändig
-dastrong/mixed nominative/accusative feminine…
+daform of unentwegt
 daform of unerhört
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ungesühnt
+daform of ungesüßt
 daunworn
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong genitive masculine/neuter singular
+daform of unkreativ
+daform of unleugbar
+daform of unlustig
 daform of unsagbar
 dacomparative degree of unseriös
 dvto fold in (to combine ingredients without…
@@ -1441,7 +1441,7 @@ dvform of unterkommen
 dvform of unternehmen
 dvto converse
 dndative plural of Unterton
-dastrong genitive masculine/neuter singular
+daform of unwegsam
 dacausal
 dvto validate (check the validity of)
 dnveganism
@@ -1453,35 +1453,35 @@ daform of verdeckt
 dngenitive singular of Verdruss
 dvpast participle of verelenden
 daform of verfasst
-dvfirst-person singular present
-dvperfect participle
+dvform of verfestigen
+dvperfect participle of verfechten
 dadeformable, plastic
-dvfirst/third-person plural preterite
+dvform of verformen
 dvpresent participle of verführen
 dvpresent participle of vergessen
 dvto stop glowing
 dvto annoy, scare off
-dvfirst/third-person singular preterite
+dvform of vergreisen
 dvpresent participle of verhallen
 daform of verhasst
-dvfirst/third-person plural preterite
+dvform of verjähren
 dvpresent participle of verjüngen
 dvform of verkabeln
-dastrong/mixed nominative/accusative feminine…
+daform of verkettet
 dvpresent participle of verkünden
 dvpresent participle of verlassen
 dngenitive singular of Verleiher
-dvfirst/third-person plural preterite
-dvfirst/third-person plural preterite
+dvform of verlernen
+dvform of vermachen
 dngenitive of Vermehren
-dvstrong genitive masculine/neuter singular
+dvform of vermerkt
 dnlittering
 fnplural of véronique
 dacomparative degree of verpeilt
 dvto plank; to lag
-dvfirst/third-person plural preterite
+dvform of versengen
 dvform of verseuchen
-dastrong genitive masculine/neuter singular
+daform of versiert
 dvform of versklaven
 dvform of verstehen
 daform of verteilt
@@ -1489,12 +1489,12 @@ dacomparative degree of verwaist
 daform of verwandt
 dvpresent participle of verwenden
 dnexploitation, utilisation
-dvsecond-person singular present
+dvform of verwunden
 dvto turn into sausage
 dvto branch (to produce branches)
-dastrong/mixed nominative/accusative feminine…
-dvfirst/third-person plural preterite
-dastrong genitive masculine/neuter singular
+daform of verzweigt
+dvform of vibrieren
+daform of viehisch
 daform of viehisch
 drforty times
 dngenitive singular of Visagist
@@ -1504,13 +1504,13 @@ dnidiot
 dvto talk someone's ear off; to chatter on,…
 dncraziness
 dvform of vorangehen
-dvfirst-person singular dependent present
+dvform of voraussehen
 daearly, in advance
-dastrong/mixed nominative/accusative feminine…
+daform of vorgelegt
 dndative plural of Vorrecht
 dngenitive of Vorsprung
 dvto kiss awake
-dastrong genitive masculine/neuter singular
+daform of wächsern
 dawaxy (in texture)
 dnoffice of a police department
 daform of wackelig
@@ -1523,8 +1523,8 @@ dnA website.
 dvpast participle of wegsetzen
 dngenitive of Weglaufen
 dvto smoke someone else's entire supply of tobacco…
-dvfirst/third-person singular dependent preterite
-dastrong/mixed nominative masculine singular
+dvform of wegschauen
+daform of wehmütig
 dnplural of Weinbeere
 dntinplate
 dnplural of Weltkarte
@@ -1534,22 +1534,22 @@ dnform of Wendehals
 dngenitive singular of Wirkstoff
 dndative plural of Wohnsitz
 dnmagniloquence
-dastrong/mixed nominative masculine singular…
+daform of würdig
 daform of würdig
 dnplural of Zahnpasta
 dnwitch hazel (any tree of the genus Hamamelis)
 dnform of Zehenring
 daform of zellulär
-dvfirst/third-person singular preterite
+dvform of zentrieren
 dvform of zerfleischen
-dvfirst-person singular present
+dvform of zerkleinern
 dvpresent participle of zermalmen
 dnform of Zerrbild
 dvform of zerstechen
 dvto spray (to project a liquid in a disperse…
 dncivet
 dvform of zitternd
-dastrong/mixed nominative masculine singular
+daform of zollfrei
 dazoological
 daform of zottelig
 dvform of zubringen
@@ -1557,9 +1557,9 @@ dvpast participle of zuleiten
 daform of zügellos
 daappealing, attractive (having appeal)
 dngenitive singular of Zündfunke
-dvfirst/third-person singular dependent preterite
+dvform of zusichern
 dvzu-infinitive of zukommen
-dvfirst/third-person plural preterite
+dvform of zwinkern
 dncytoplasm
 svinfinitive of abotonar combined with me
 svform of abrazar
@@ -1576,7 +1576,7 @@ svsecond-person singular imperative of acostar…
 svform of acurrucar
 svmasculine plural of adjuntado
 svinfinitive of admirar combined with nos
-svfirst-person plural present subjunctive
+svform of adquirir
 svgerund of adular combined with la
 svinfinitive of afectar combined with las
 svinfinitive of afligir combined with nos
@@ -1620,7 +1620,7 @@ safeminine singular of antológico
 svgerund of apagar combined with la
 samasculine plural of aparejado
 svform of aparecer
-svthird-person plural present subjunctive
+svform of apelotonar
 svform of apilar
 svinfinitive of aplacar combined with los
 svform of aplicar
@@ -1637,7 +1637,7 @@ safeminine singular of apropriado
 snfemale equivalent of apuntador (“prompter”)
 svinfinitive of apuntar combined with las
 svgerund of apurar combined with te
-svfirst-person plural present subjunctive
+svform of archivar
 svgerund of armar combined with los
 svgerund of arponear
 svform of arraigar
@@ -1652,7 +1652,7 @@ svinfinitive of asociar combined with los
 svgerund of asomar combined with me
 svform of atajar
 safeminine singular of atarantado
-svfirst-person plural present subjunctive
+svform of atascar
 svfeminine singular of atemperado
 saattentional
 svinfinitive of aterrar combined with nos
@@ -1669,7 +1669,7 @@ svform of atribuir
 svform of atribuir
 svinfinitive of aturdir combined with los
 svform of ausentar
-svthird-person singular present indicative
+svform of autografiar
 svinfinitive of avecinar combined with se
 saaxiomatic
 svgerund of azotar combined with le
@@ -1789,14 +1789,14 @@ svinfinitive of denigrar combined with la
 svinfinitive of denigrar combined with te
 svform of deplorar
 svform of depositar
-svfirst-person plural present subjunctive
+svform of deprimir
 sapurifying
 svform of derrochar
 svform of derrotar
 svinfinitive of derrotar combined with se
 samasculine plural of desafecto
 svinfinitive of desafiar combined with os
-svthird-person plural present subjunctive
+svform of desagradar
 safeminine plural of desbocado
 svform of descorchar
 svform of descuidar
@@ -1805,7 +1805,7 @@ svinfinitive of desdecir combined with te
 svgerund of desdeñar
 svpast participle of desdoblar
 svform of desembolsar
-svfirst/third-person singular present subjunctive
+svform of desentrañar
 svform of deslomar
 svfeminine singular of desmandado
 svform of desmentir
@@ -1828,7 +1828,7 @@ svform of dictaminar
 svgerund of dictar combined with le
 svinfinitive of difamar combined with nos
 svinfinitive of digerir combined with los
-svthird-person singular present indicative
+svform of direccionar
 svpast participle of discrepar
 svpast participle of discurrir
 sadiscursive
@@ -1845,13 +1845,13 @@ snplural of duraznero
 svfeminine plural of eclipsado
 samasculine plural of ecuménico
 svinfinitive of efectuar combined with lo
-svfirst-person plural present subjunctive
+svform of efectuar
 svform of ejecutar
 svform of elaborar
 svform of eligir
 svinfinitive of elogiar combined with los
 svform of embalsamar
-svthird-person plural present subjunctive
+svform of embalsamar
 svform of embarazar
 svform of embarcar
 svinfinitive of embarrar combined with me
@@ -1899,7 +1899,7 @@ svform of enviudar
 svsecond-person plural imperative of envolver…
 snepigastrium
 svform of equiparar
-svthird-person plural present subjunctive
+svform of erradicar
 svto pickle
 svonly used in se ... escabullan, syntactic…
 svform of escasear

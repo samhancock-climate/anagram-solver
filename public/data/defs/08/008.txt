@@ -45,7 +45,7 @@ enplural of Pierrot — A character from French pantomime; a buffoon in a loose 
 epThe former name of the national language of the Philippines, now officially Filipino.
 epA surname.
 eaOf or pertaining to Pindar.¦enAn ode of an irregular form erroneously derived from Pindar, popular in the…
-dastrong/mixed nominative masculine singular…¦epWhitsuntide
+daform of pink — coloured in a strong shade of pink¦epWhitsuntide
 enplural of Piscean — Someone with the Pisces star sign.
 enplural of pledger — someone who gives a pledge¦epplural of Pledger — A surname originating as an occupation.
 enplural of podesta — A surname from Italian.¦epplural of Podesta — A surname from Italian.
@@ -98,7 +98,7 @@ enplural of Samoyed — A member of the Samoyedic peoples of the Siberian Urals,
 epAlternative form of Sangrail — The Holy Grail.
 
 epAn ill-defined ancient geographic region of Eastern Europe occupied by the nomadic Sarmatians, generally…
-epTrojan War hero
+
 eaSynonym of Sasanian.¦enSynonym of Sasanian.
 enplural of Saxony — A fine soft woollen fabric.
 eaContaining scandium.
@@ -369,7 +369,7 @@ eaRelating to arbitration.¦faarbitral¦saarbitral
 enAny of various resins, similar in appearance to amber, associated with brown coal.¦fnretinitis
 enA minstrel, a troubadour.¦fna finder; discoverer
 enAnything that exhibits isomorphism.¦daisomorphic
-eanebulous; cloudy¦enA nebula.¦dastrong/mixed nominative/accusative feminine…
+eanebulous; cloudy¦enA nebula.¦daform of nebulös — nebulous (vague and ill-defined)
 enplural of quadrat — An area of land, marked for studying its plants, animals, soil, natural processes, etc.¦ev3rd person singular present of quadrat — To place a quadrat, or divide into quadrats.¦dngenitive singular of Quadrat — square
 enThe state of being achy.
 enThe quality of being adamant
@@ -516,7 +516,7 @@ enAgent noun of wallow; one who wallows.¦enA lantern wheel; a trundle.
 enplural of warming — A small rise in temperature.
 enplural of mouflon — A species of wild sheep, Ovis orientalis musimon, syn. Ovis aries musimon, endemic to Sardinia and Corsica.¦fnplural of mouflon
 enplural of padrone — A patron; a protector.¦snplural of padrón — an indulgent father; family man
-enplural of capitulum — A densely clustered inflorescence composed of a large number of individual florets arising from a…¦fvform of capituler — to surrender; to capitulate (to give oneself up…¦svthird-person singular present indicative
+enplural of capitulum — A densely clustered inflorescence composed of a large number of individual florets arising from a…¦fvform of capituler — to surrender; to capitulate (to give oneself up…¦svform of capitular — to capitulate, to surrender
 eaexhaling (emitting a fluid)¦enSomething that emits a fluid¦fvpresent participle of exhaler — to exhale
 ev3rd person singular present of formate — To assemble flying aircraft into formation; to fly in formation.¦fvform of formater — to format¦dngenitive singular of Format
 enplural of cordoba — The currency of Nicaragua, divided into 100 centavos.¦snplural of córdoba — Córdoba (the capital of the province of Córdoba,…
@@ -572,7 +572,7 @@ enplural of dualist — Any person who supports dualism, the belief in absolute 
 eaCharacterised by dystopia¦eadystopian
 enNorwegian Elkhound, a breed of dog from Norway for hunting elk (US: moose).¦enAny Scandinavian breed of dog bred to hunt elk (US: moose).
 enThe eight days of celebration for the dedication of the church of the Holy Sepulchre in Jerusalem.¦enAn academic ceremony in which degrees or awards are given out.
-evTo disappear into a mist or dissipate in vapor¦evTo transition from the solid state to gaseous state without ever becoming a…¦svthird-person singular present indicative
+evTo disappear into a mist or dissipate in vapor¦evTo transition from the solid state to gaseous state without ever becoming a…¦svform of evanescer — to fade out, vanish (slowly disappear)
 enplural of evangel — The Christian gospel.
 enAn act of turning inside out.¦enThe state of being turned inside out.¦sneversion
 eaProducing external secretions that are released through a duct.¦enThe secretion of an exocrine gland.¦faexocrine
@@ -1060,7 +1060,7 @@ enplural of hypnosis — A trancelike state, artificially induced, in which a pe
 enplural of ichnite — A fossilized footprint or track of an animal.
 enplural of ikebana — The Japanese art of flower arrangement.
 evsimple past and past participle of impaste — To knead; to make into paste; to concrete.
-erIn the first place (used to introduce a list of items or considerations).¦svsecond-person singular voseo present indicative
+erIn the first place (used to introduce a list of items or considerations).¦svform of imprimir — to print
 evTo harden or to grow hard.¦eaHardened.
 evpresent participle and gerund of inhume — To bury in a grave.
 eninsistence, insistency¦enimmediacy, instantaneousness
@@ -1287,7 +1287,7 @@ enA longitudinal opening made by cutting; a cleft; a fissure.¦fnscissure
 enplural of stenosis — An abnormal narrowing or stricture in a blood vessel or other tubular organ.¦ev3rd person singular present of stenose — To cause to undergo stenosis.¦fnplural of sténose — stenosis
 enOne who or that which vivifies.¦fvto vivify
 enplural of marline — A light all-purpose cord commonly used to bind the end of a larger rope, to prevent fraying.¦snplural of marlín — marlin (fish)
-enA body of written decisions and rulings given by legal scholars in response to questions addressed to them.¦svthird-person singular present indicative
+enA body of written decisions and rulings given by legal scholars in response to questions addressed to them.¦svform of responsar — to say (a) prayer(s) for the dead
 enplural of arcadia — An ideal region of rural and idyllic contentment; a pastoral utopia.¦safeminine plural of arcadio — Arcadian
 enplural of cembalo — A harpsichord.¦dngenitive singular of Cembalo — harpsichord
 enplural of falbala — A furbelow.¦fnplural of falbala — furbelow (ruffle)¦snplural of falbalá — furbelow
@@ -1427,7 +1427,7 @@ enplural of clyster — A medicine applied via the rectum; an enema or supposito
 enForce; compulsion, either in restraining or impelling
 enplural of cocoyam — New cocoyam: Xanthosoma, particularly Xanthosoma sagittifolium, or the edible root of that plant; malanga.
 enplural of codling — A young small cod.
-enplural of coition — Sexual intercourse.¦fvfirst-person plural imperfect indicative
+enplural of coition — Sexual intercourse.¦fvform of coïter — to copulate, to engage in sexual intercourse
 enThe power or act which directs or impels to effort of any kind, whether muscular or psychical.
 enA card game, an ancestor of rummy.
 ev3rd person singular present of convect — To move (a warm fluid) upward through a cooler fluid, to transfer (heat or a fluid) by…
@@ -1478,7 +1478,7 @@ eaActing as a medium for sight; making use of refraction (of lenses, etc.).¦enT
 enplural of diorite — A grey intrusive igneous rock composed mostly of plagioclase feldspar, biotite, hornblende and/or pyroxene.
 enAn insect of the large order Diptera; a fly.¦eaRelating to or denoting dipterans.
 evTo annul, do away with; to cancel.
-ev3rd person singular present of disjoin — To separate; to disunite.¦fvfirst/second-person singular present indicative
+ev3rd person singular present of disjoin — To separate; to disunite.¦fvform of disjoindre — to separate
 eaSeparate; discontinuous; not connected.¦enThe state of being disjointed; disjointedness; a disconnect.
 ev3rd person singular present of dislimn — To remove the outlines of; to efface.
 ev3rd person singular present of dismast — To break off the mast (of a ship), especially by gunfire.
@@ -1909,7 +1909,7 @@ enplural of snoring — The action or sound of breathing during sleep with harsh
 enAn area that is characterized by heavy annual snowfall.¦enEspecially, the area around the Great Lakes in the north-eastern United States.
 enA mineral of alkaline igneous and plutonic rocks that are low in silica, of the chemical composition of…¦fnsodality¦snSodalit
 enplural of soilure — Making or becoming dirty; soiling, staining.
-evNon-Oxford British English standard spelling of solarize — To subject to solarization.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of solarize — To subject to solarization.¦fvform of solariser — to solarize
 eaGloomy; sombre.
 erSomehow; in some manner, by some means.
 enEither of the processes of absorption and adsorption; sorbing.¦fnsorption¦dnsorption

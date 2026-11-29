@@ -10,8 +10,8 @@ dndative plural of Vollwort
 dvform of vollziehen
 snplural of volquetero
 daform of voltaisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of voltaisch
+daform of voltaisch
 daform of voltaisch
 fnplural of voltamètre
 snplural of volteadora
@@ -35,7 +35,7 @@ svform of voltejear
 svform of voltejear
 svform of voltejear
 svform of voltejear
-svfirst-person plural present subjunctive
+svform of voltejear
 safeminine plural of volteriano
 snflip-flopper
 fvform of voltiger
@@ -69,28 +69,28 @@ safeminine plural of voraginoso
 samasculine plural of voraginoso
 dvform of vorangehen
 dvform of vorangehen
-dvsecond-person singular dependent preterite
-dvfirst-person singular dependent present
+dvform of vorangehen
+dvform of voranstellen
 dvform of vorausahnen
 dvform of vorausahnen
-dvfirst/third-person singular dependent preterite
+dvform of vorausahnen
 dvform of voraussagen
 dvform of voraussehen
 dvform of voraussehen
 dvform of voraussehen
-dvfirst-person singular dependent present
-dvfirst-person singular dependent present
+dvform of voraussenden
+dvform of voraussetzen
 dngenitive singular of Vorbehalt
-dvsecond-person plural dependent present
+dvform of vorbehalten
 dvform of vorbehalten
 dvform of vorbehalten
 dvto hurry past
 dngenitive singular of Vorbeiflug
 dvform of vorbeigehen
-dvsecond-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvfirst-person singular dependent present
-dvsecond-person singular dependent preterite
+dvform of vorbeigehen
+dvform of vorbeilaufen
+dvform of vorbestellen
+dvform of vorbeugen
 dvpresent participle of vorbringen
 dvform of vorbringen
 dnfemale equivalent of Vordenker
@@ -98,46 +98,46 @@ dnfront edge, lead edge, leading edge
 dntoecap (part of a shoe that covers the toes)
 dngenitive singular of Vorderrad
 dvpresent participle of vordringen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of voreilig
+daform of voreilig
 dnpaenultima, penult
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular dependent preterite
+daform of vorfristig
+dvform of vorführen
 daform of vorgängig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of vorgängig
+daform of vorgängig
 daform of vorgängig
 daforemost; upstream
 daform of vorgelegt
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative/accusative feminine…
+daform of vorgelegt
+daform of vorgewärmt
 dvpresent participle of vorgreifen
 dndiminutive of Vorhaut
 dvto precede
 dvform of vorhersagen
 dvform of vorhersehen
 dvform of vorhersehen
-dvsecond-person singular dependent preterite
+dvform of vorhalten
 daform of vorjährig
 daform of vorjährig
-dastrong/mixed nominative/accusative feminine…
+daform of vorkantscher
 dvpresent participle of vorknöpfen
 daform of vorlaut
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of vorlaut
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular dependent preterite
+daform of vorlaut
+daform of vorlaut
+daform of vorlaut
+dvform of vorlassen
 dnraw material
-dvsecond-person singular dependent preterite
+dvform of vormerken
 dnsynonym of Vormündin
 daform of vornehm
 daform of vornehm
-dastrong/mixed nominative masculine singular…
+daform of vornehm
 dnnobleman
 dnform of Vorquartal
 dngenitive singular of Vorquartal
-dvsecond-person singular dependent preterite
+dvform of vorrücken
 dvform of vorschieben
 dvform of vorschlagen
 dvform of vorschlagen
@@ -146,7 +146,7 @@ dvform of vorschreiben
 dvform of vorschreiben
 dvform of vorschweben
 dvform of vorschweben
-dvsecond-person singular dependent preterite
+dvform of vorsetzen
 dvform of vorsprechen
 dvform of vorsprechen
 dvform of vorsprechen
@@ -159,14 +159,14 @@ dndative plural of Vorsprung
 dngenitive of Vorsprung
 dvpresent participle of vorstellen
 dvform of vorstellen
-dvsecond-person plural dependent preterite
+dvform of vorstellen
 dvform of vorstoßen
 dvpresent participle of vorstoßen
 dvform of vorstoßen
 snplural of vorticista
 dngenitive singular of Vorurteil
 dvform of vorverlegen
-dvfirst/third-person singular dependent preterite
+dvform of vorverlegen
 dvpast participle of vorverzinnen
 dngenitive singular of Vorzeichen
 dvzu-infinitive of vorfallen
@@ -195,8 +195,8 @@ fvform of vriller
 fvform of vriller
 fvform of vrombir
 fvform of vrombir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of vrombir
+fvform of vrombir
 snyour excellency
 snplural of vuelacerca
 soYour Excellency
@@ -207,10 +207,10 @@ fvform of vulcaniser
 fvpresent participle of vulcaniser
 fvform of vulcaniser
 fvform of vulcaniser
-fvsecond-person plural imperfect indicative
+fvform of vulcaniser
 fnplural of vulcanisme
 snplural of vulcanismo
-fvfirst-person plural present indicative
+fvform of vulcaniser
 svform of vulcanizar
 svform of vulcanizar
 svform of vulcanizar
@@ -225,10 +225,10 @@ fvform of vulgariser
 fvpresent participle of vulgariser
 fvfeminine plural of vulgarisé
 fvform of vulgariser
-fvsecond-person plural imperfect indicative
+fvform of vulgariser
 snplural of vulgarismo
 dnvulgarism
-fvfirst-person plural present indicative
+fvform of vulgariser
 svform of vulgarizar
 svform of vulgarizar
 svform of vulgarizar
@@ -251,32 +251,32 @@ fnplural of vyomanaute
 dnVaudois (native or inhabitant of Vaud, a canton…
 dnbalance beam, scale beam
 daform of waagrecht
-dastrong/mixed nominative masculine singular
+daform of waagrecht
 daform of waagrecht
 dahoneycombed
 sncar watchman
 daform of wachsam
-dastrong/mixed nominative masculine singular…
+daform of wachsam
 daform of wachsam
 daform of wachsam
 dasuperlative degree of wachsam
-dastrong/mixed nominative masculine singular…
+daform of wachsam
 daform of wachsam
 dawaxen, waxy (in texture & colour)
 dnwinter melon (Benincasa hispida) (plant and fruit)
 dnform of Wachtelei
 dndiminutive of Wächter
 dnfoo dog (stylised lion sculpture)
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wackelig
+daform of wackelig
 dngenitive singular of Wackelzahn
 daform of wacklig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of wacklig
+daform of wacklig
 daform of wacklig
 daform of wacklig
 dasuperlative degree of wacklig
-dastrong/mixed nominative masculine singular…
+daform of wacklig
 daform of wacklig
 dndative plural of Wadenbein
 dnplural of Waffenruhe
@@ -289,11 +289,11 @@ fnplural of wagon-poste
 fnplural of wahhabisme
 dnWahhabism
 daform of wählbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of wählbar
 daform of wählbar
-dastrong/mixed nominative masculine singular…
+daform of wählbar
+daform of wählbar
+daform of wählbar
 daform of wählbar
 dngenitive singular of Wahlleiter
 dngenitive singular of Wahllokal
@@ -301,7 +301,7 @@ dndative plural of Wahlmann
 dndative plural of Wahlrecht
 dngenitive singular of Wahlrecht
 dngenitive singular of Wahlzettel
-dastrong/mixed nominative/accusative feminine…
+daform of wahnhaft
 dvform of wahrnehmen
 dvpresent participle of wahrnehmen
 dvform of wahrnehmen
@@ -311,14 +311,14 @@ dnA native or resident of Waidbruck.
 dna native or resident of Waidhofen
 dndative of Waisenhaus
 dngenitive singular of Waisenkind
-dastrong/mixed nominative/accusative feminine…
+daform of waldechtig
 dna female native or inhabitant of Waldeck
 daWaldensian
 dngenitive singular of Waldhauser
 dngenitive of Waldheimer
 dndative plural of Waldrand
 daform of waldreich
-dastrong genitive masculine/neuter singular
+daform of waldreich
 dacomparative degree of waldreich
 daform of waldreich
 dngenitive singular of Walgesang
@@ -328,10 +328,10 @@ dvpresent participle of wallfahren
 dndative plural of Wallfahrer
 dngenitive singular of Wallfahrer
 dvform of wallfahren
-dvsecond-person plural preterite
+dvform of wallfahren
 fnplural of wallingant
 fafeminine singular of wallisien
-dastrong/mixed nominative/accusative feminine…
+daform of wallonisch
 fnplural of wallonisme
 faplural of wallophone
 dndative plural of Walmdach
@@ -353,7 +353,7 @@ daWarburg (related to Warburg (in any of its…
 dnA native or resident of Warendorf
 dndative plural of Warenkorb
 dngenitive singular of Warenkorb
-dastrong/mixed nominative/accusative feminine…
+daform of warmblütig
 dngenitive singular of Wärmebild
 dnheat conductor
 dnplural of Warmfront
@@ -365,15 +365,15 @@ fvform of warranter
 fvform of warranter
 fvform of warranter
 fvform of warranter
-fvfirst-person plural imperfect indicative
+fvform of warranter
 daform of wartbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of wartbar
+daform of wartbar
 daform of wartbar
 dnmaintainability
 daform of wartbar
 dasuperlative degree of wartbar
-dastrong/mixed nominative masculine singular…
+daform of wartbar
 daform of wartbar
 dnwaiting number (a number assigned to a person…
 dngenitive singular of Wartesaal
@@ -392,7 +392,7 @@ dadripping wet, soaking wet
 dndative plural of Waschnuss
 dnthe water ouzel, the white-throated dipper…
 daform of wasserarm
-dastrong genitive masculine/neuter singular
+daform of wasserarm
 dacomparative degree of wasserarm
 daform of wasserarm
 dngenitive singular of Wasserbad
@@ -402,14 +402,14 @@ dngenitive singular of Wasserbär
 dngenitive of Wässerchen
 dngenitive singular of Wassereis
 dngenitive singular of Wasserfloh
-dastrong/mixed nominative/accusative feminine…
+daform of wasserfrei
 dngenitive singular of Wassergas
 dndative of Wasserglas
 dnwater hardness
 dndative singular of Wasserhund
 dngenitive singular of Wasserhund
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wässerig
+daform of wässerig
 dngenitive of Wasserkopf
 dna hydraulic system to supply fountains, cascades…
 dnduckweed
@@ -422,15 +422,15 @@ dngenitive singular of Wasserrohr
 dnplural of Wasseruhr
 dnplural of Wasserung
 daform of wässrig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of wässrig
+daform of wässrig
 daform of wässrig
 daform of wässrig
 dasuperlative degree of wässrig
-dastrong/mixed nominative masculine singular…
+daform of wässrig
 daform of wässrig
 dvform of watscheln
-dvsecond-person plural preterite
+dvform of watscheln
 dnform of Wattenmeer
 dngenitive of Wattenmeer
 dndative plural of Webbrowser
@@ -448,19 +448,19 @@ dvpresent participle of wegdrücken
 dngenitive singular of Wegekreuz
 dvpresent participle of wegfliegen
 dvto pick (at) something in order to remove it…
-dvsecond-person singular dependent preterite
-dvsecond-person singular dependent preterite
+dvform of weglassen
+dvform of wegmachen
 dnfemale equivalent of Wegräumer
 dvform of wegschaffen
 dvpresent participle of wegschauen
 dvform of wegschauen
-dvsecond-person plural dependent preterite
+dvform of wegschauen
 dvform of wegschicken
 dnfemale equivalent of Wegwerfer
 dndisposable glass
 dvpresent participle of wegwischen
 dngenitive of Wegwischen
-dvsecond-person singular dependent preterite
+dvform of wegzappen
 dvzu-infinitive of wegzappen
 dntocolytic (medication that stops labor)
 dnform of Wehrdienst
@@ -469,13 +469,13 @@ daform of wehrfähig
 dacomparative degree of wehrfähig
 daform of wehrfähig
 daform of wehrlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of wehrlos
-dastrong/mixed nominative/accusative feminine…
+daform of wehrlos
+daform of wehrlos
+daform of wehrlos
 dndative plural of Wehrmacht
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of weibisch
+daform of weibisch
 dngenitive singular of Weibsbild
 dnform of Weichbild
 dngenitive singular of Weichbild
@@ -490,21 +490,21 @@ dngenitive of Weihwasser
 dngenitive of Weilheimer
 dndative plural of Weinbrand
 dngenitive singular of Weinbrand
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of weinfarbig
+daform of weinhaltig
 dndative plural of Weinhaus
 dnA female person from Weiningen or of Weiningen…
 daform of weinsauer
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of weinsauer
+daform of weinsauer
 daform of weinsauer
 daform of weinselig
 dna native or inhabitant of Weinstadt
 dngenitive singular of Weinstock
 dvpresent participle of weismachen
 dvform of weismachen
-dvsecond-person plural dependent preterite
-dvsecond-person singular preterite
+dvform of weismachen
+dvform of weissagen
 dndative plural of Weißbier
 dngenitive singular of Weißbier
 dncooper
@@ -520,19 +520,19 @@ dnplural of Weißglut
 dawhitish and golden
 dngenitive of Weißgold
 daform of weißgrau
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of weißgrau
+daform of weißgrau
 daform of weißgrau
 dndative plural of Weißkohl
 dngenitive of Weißkohl
 daform of weißlich
-dastrong/mixed nominative masculine singular
+daform of weißlich
 dnplural of Weißnarr
 dngenitive singular of Weißrost
 dvpresent participle of weißsagen
 dvform of weißsagen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of weißsagen
+dvform of weißsagen
 dnSwitzerland and Liechtenstein standard spelling…
 dnplural of Weißtanne
 dngenitive singular of Weißwein
@@ -540,7 +540,7 @@ dndative plural of Weitblick
 dngenitive singular of Weitblick
 dnagent noun of weitergeben
 dvform of weitergehen
-dvsecond-person plural dependent preterite
+dvform of weitergehen
 dvform of weiterleben
 dnagent noun of weitersagen (male or of…
 dnform of Weitsprung
@@ -558,8 +558,8 @@ dndative plural of Wellblech
 dngenitive of Wellblech
 dvpresent participle of wellnessen
 dvform of wellnessen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of wellnessen
+dvform of wellnessen
 dngenitive singular of Welschkorn
 dndative plural of Weltbild
 dngenitive singular of Weltbürger
@@ -574,46 +574,46 @@ dnform of Wembley-Tor
 dngenitive of Wembley-Tor
 dndative plural of Wendehals
 dngenitive singular of Wendehals
-dnnominative/genitive/accusative plural
+dnform of Wendekreis
 dnform of Wendelring
 dngenitive singular of Wendelring
 dnreversible coat
 dnadblocker
 daform of werbefrei
-dastrong/mixed nominative masculine singular
+daform of werbefrei
 daform of werbefrei
 dnadvertising ban
 dngenitive singular of Werdegang
 dnplural of Werferin
-dastrong/mixed nominative masculine singular
+daform of werkeigen
 dnplural of Werkerin
 dngenitive singular of Werkstoff
 dndative plural of Werkstück
 dngenitive singular of Werkstück
 dnconcept of value
-dastrong/mixed nominative/accusative feminine…
+daform of wertfrei
 dna native or inhabitant of the town of Werther
 daform of werthvoll
-dastrong genitive masculine/neuter singular
+daform of werthvoll
 dacomparative degree of werthvoll
 daform of werthvoll
 dnA female person from Wertingen or of Wertingen…
 daform of wertlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of wertlos
+daform of wertlos
 dnsecurity (e.g. negotiable instruments, stocks,…
 dnplural of Wertsteuer
 dngenitive singular of Werturteil
 dvpresent participle of werweissen
 dvform of werweissen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of werweissen
+dvform of werweissen
 daessential
 daincompatible with one's determined nature, alien
 dngenitive singular of Wesenszug
 daform of weserisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of weserisch
+daform of weserisch
 daform of weserisch
 dngenitive singular of Wespennest
 dnform of Wessen-Fall
@@ -624,7 +624,7 @@ dngenitive singular of Westerwald
 saWestphalian
 daWestphalian
 dnplural of Westfront
-dastrong/mixed nominative/accusative feminine…
+daform of westlich
 fnWestphalian
 dna person from West Prussia
 dvform of wetteifern
@@ -640,9 +640,9 @@ svform of whatsappear
 svform of whatsappear
 svalternative form of wasapear
 svform of whatsappear
-svthird-person plural present subjunctive
 svform of whatsappear
-dvfirst/third-person plural preterite
+svform of whatsappear
+dvform of whatsappen
 fnwhite spirit
 saplural of whitexican
 famasculine plural of whitmanien
@@ -656,7 +656,7 @@ dvform of widerhallen
 dvform of widerhallen
 dvpresent participle of widerlegen
 dvform of widerlegen
-dvsecond-person plural preterite
+dvform of widerlegen
 dvform of widerrufen
 dvform of widerrufen
 dndative plural of Widerrist
@@ -674,13 +674,13 @@ dvform of wiedersehen
 dvform of wiedersehen
 dnrebaptism
 dnincunabulum, incunable
-dnnominative/genitive/accusative plural
+dnform of Wiegenfest
 dngenitive singular of Wiegenfest
 dndative of Wiegenlied
 dnplural of Wienerin
 dnA native or inhabitant of Wiesbaden
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wieselig
+daform of wieselig
 dndative singular of Wiesengras
 fvform of wikifier
 fvform of wikifier
@@ -713,7 +713,7 @@ fvform of wikifier
 fvform of wikifier
 fvform of wikifier
 svform of wikificar
-dastrong/mixed nominative/accusative feminine…
+daform of wikingisch
 safeminine plural of wikipédico
 samasculine plural of wikipédico
 snWikipedian (a person who contributes to Wikipedia)
@@ -731,7 +731,7 @@ dngenitive singular of Wildwasser
 famasculine plural of wilhelmien
 daform of willenlos
 daform of willkommen
-dastrong genitive masculine/neuter singular
+daform of willkommen
 daform of willkommen
 dndative of Wimmelbild
 dngenitive of Wimmelbild
@@ -751,7 +751,7 @@ dndative plural of Winkelzug
 dngenitive singular of Winkelzug
 dnplural of Winterende
 dngenitive singular of Winterende
-dastrong/mixed nominative/accusative feminine…
+daform of winterhart
 dna cap or hat (usually woolly) for the wintertime
 dnform of Winterling
 dnA fly belonging to family Trichoceridae, the…
@@ -760,20 +760,20 @@ dndative singular of Winterwald
 dngenitive singular of Winterwald
 dnplural of Winzerin
 dngenitive singular of Wirbeltier
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wirklich
+daform of wirklich
 daeffective, powerful
 daform of wirksam
-dastrong/mixed nominative masculine singular…
 daform of wirksam
-dastrong/mixed nominative masculine singular…
+daform of wirksam
+daform of wirksam
 daform of wirksam
 daform of wirsch
 dasuperlative degree of wirsch
-dastrong/mixed nominative masculine singular…
 daform of wirsch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wirsch
+daform of wirtelig
+daform of wirtelig
 dnObsolete spelling of Wirtschaft which was…
 dnknowingness
 dnA native or resident of Witzleben
@@ -784,15 +784,15 @@ dngenitive of Wochentag
 dndative plural of Wodenstag
 dngenitive of Wodenstag
 dnplural of Wohlfahrt
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wohlfeil
+daform of wohlfeil
 dvform of wohlfühlen
-dvsecond-person plural dependent preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of wohlfühlen
+daform of wohltönend
 daform of wohltuend
 dnplural of Wohnfläche
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wohnlich
+daform of wohnlich
 dngenitive singular of Wojenkomat
 snwollastonite
 dnalternative form of Wolfsgrube
@@ -803,30 +803,30 @@ dngenitive singular of Wolfsfell
 dnform of Wolfstrapp
 dngenitive singular of Wolfstrapp
 dnform of Wolgastadt
-dastrong/mixed nominative/accusative feminine…
+daform of wolgeboren
 daform of wolgeborn
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of wolgeborn
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wolgeborn
+daform of wolgeborn
+daform of wolkenfrei
 daform of wolkenhoch
-dastrong/mixed nominative masculine singular
+daform of wolkenhoch
+daform of wolkenhoch
 daform of wolkenhoch
 daform of wolkenlos
 daobsolete spelling of wohlgeboren
-dastrong/mixed nominative/accusative feminine…
+daform of wollgeborn
 dndative plural of Wollknäuel
 dngenitive singular of Wollmantel
 daof Voronezh (city and oblast in central Russia)
 dnA female person from Worringen or of Worringen…
 dngenitive singular of Wortanfang
-dnnominative/genitive/accusative plural
+dnform of Wortanlaut
 dngenitive singular of Wortanlaut
 dnThe study of the construction or creation of…
 dndative singular of Wörterbuch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wortkarg
+daform of wortkarg
 daeloquent
 daform of wortreich
 daform of wortreich
@@ -841,23 +841,23 @@ dnsome species of the genus Glebionis, especially…
 dnform of Wucherin
 dngenitive singular of Wucherjude
 daform of wuchtig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of wuchtig
+daform of wuchtig
 daform of wuchtig
 daform of wuchtig
 dasuperlative degree of wuchtig
-dastrong/mixed nominative masculine singular…
+daform of wuchtig
 daform of wuchtig
 dngenitive of Wühltisch
 dnmiracle berry
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of wundersüß
+daform of wundertoll
 daform of wunschlos
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of wunschlos
+daform of wunschlos
 daform of wunschlos
 dna native or inhabitant of Wuppertal
-dastrong/mixed nominative/accusative feminine…
+daform of würdelos
 dnthrowing disk (e.g. a frisbee or a clay pigeon)
 dndative plural of Wurfstern
 dnplural of Würgaround
@@ -865,39 +865,39 @@ dnchameleon
 dvform of wurschteln
 dvpresent participle of wurschteln
 dvform of wurschteln
-dvfirst/third-person singular preterite
+dvform of wurschteln
 dvform of wurschteln
 dngenitive singular of Wurstebrei
 dngenitive singular of Wurstebrot
-dvsecond-person singular preterite
+dvform of wursteln
 dnsynonym of Barock-Rankett
 dnplural of Wurstgabel
 dnindifference, couldn't-care-less attitude
 dnknife especially for cutting sausages
-dnnominative/genitive/accusative plural
+dnform of Wurstsalat
 dngenitive singular of Wurstsalat
 dna native or inhabitant of Würtzburg
 dngenitive singular of Würzburger
 dnroot pressure
 daform of wurzellos
-dastrong genitive masculine/neuter singular
+daform of wurzellos
 dngenitive singular of Würzmittel
-dvsecond-person singular preterite
+dvform of wuscheln
 daform of wuschig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of wuschig
+daform of wuschig
 daform of wuschig
 daform of wuschig
 dasuperlative degree of wuschig
-dastrong/mixed nominative masculine singular…
+daform of wuschig
 daform of wuschig
 daform of wuselig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of wuselig
+daform of wuselig
 daform of wuselig
 daform of wuselig
 dasuperlative degree of wuselig
-dastrong/mixed nominative masculine singular…
+daform of wuselig
 daform of wuselig
 dnfemale form of Wutbürger
 saWyomingite
@@ -910,8 +910,8 @@ fnplural of xanthopsie
 fnplural of xaphyllite
 fnplural of Xavérienne
 daform of x-beliebig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of x-beliebig
+daform of x-beliebig
 daform of x-beliebig
 safeminine singular of xenobiótico
 saxenobiotic
@@ -924,13 +924,13 @@ fnplural of xénogreffe
 fnxenolect
 snxenoparity
 fnplural of xénopathie
-dastrong/mixed nominative/accusative feminine…
+daform of xenophil
 fnplural of xénophilie
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of xenophil
+daform of xenophob
 dnplural of Xenophobie
 fnplural of xénophobie
-dastrong/mixed nominative/accusative feminine…
+daform of xenophob
 fnplural of xéranthème
 faxeric during the cold season
 svform of xerocopiar
@@ -951,21 +951,21 @@ svform of xerografiar
 svto reproduce by xerography
 safeminine singular of xerográfico
 saxerographic
-svthird-person plural present subjunctive
+svform of xerografiar
 svform of xerografiar
 saxenomorphic
 daform of xeromorph
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of xeromorph
+daform of xeromorph
 faplural of xéromorphe¦daform of xeromorph
-dastrong/mixed nominative/accusative feminine…
+daform of xerophil
 fnplural of xérophilie
-dastrong/mixed nominative/accusative feminine…
+daform of xerophil
 fnplural of xérostomie
 safeminine singular of xerotérmico
 saxerothermic
 daform of xerotherm
-dastrong genitive masculine/neuter singular
+daform of xerotherm
 dacomparative degree of xerotherm
 daform of xerotherm
 fnplural of xérotribie
@@ -1087,10 +1087,10 @@ svform of zafrear
 snplural of zagaletona
 snplural of zagaletón
 daform of zaghaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of zaghaft
-dastrong/mixed nominative/accusative feminine…
+daform of zaghaft
+daform of zaghaft
+daform of zaghaft
 svform of zaherir
 svform of zaherir
 dnplural of Zähigkeit
@@ -1116,7 +1116,7 @@ fvform of zaïrianiser
 fvfeminine singular of zaïrianisé
 fvto make Zairean
 fvform of zaïrianiser
-fvsecond-person plural present indicative
+fvform of zaïrianiser
 svform of zamarrear
 svform of zamarrear
 svfeminine plural of zamarreado
@@ -1137,7 +1137,7 @@ svinfinitive of zamarrear combined with se
 svform of zamarrear
 svform of zamarrear
 svform of zamarrear
-svfirst-person plural present subjunctive
+svform of zamarrear
 snplural of zamarrilla
 snplural of zambombazo
 svform of zambullir
@@ -1152,7 +1152,7 @@ svgerund of zampar combined with les
 svgerund of zampar combined with los
 svgerund of zampar combined with nos
 snglutton
-svfirst/third-person singular present subjunctive
+svform of zancadillear
 svform of zancajear
 svform of zancajear
 svfeminine plural of zancajeado
@@ -1168,7 +1168,7 @@ svform of zancajear
 svform of zancajear
 svform of zancajear
 svform of zancajear
-svfirst-person plural present subjunctive
+svform of zancajear
 fafeminine plural of zancléen
 saplural of zancliense
 svform of zanganear
@@ -1185,7 +1185,7 @@ svform of zanganear
 svform of zanganear
 svform of zanganear
 svform of zanganear
-svfirst-person plural present subjunctive
+svform of zanganear
 snmild, transient, frequently recurring disease…
 snfemale equivalent of zangolotino
 svgerund of zanjar combined with las
@@ -1289,7 +1289,7 @@ dntick tweezers
 dnLebanon
 dndigitigrade
 dngenitive singular of Zehenring
-dastrong/mixed nominative masculine singular
+daform of zehneckig
 dndative plural of Zehnkampf
 dngenitive singular of Zehnkampf
 daten-minute
@@ -1305,8 +1305,8 @@ dngenitive singular of Zeilenfall
 faof Zeinheim
 datime-based, time-related, time-referenced
 daform of zeitherig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of zeitherig
+daform of zeitherig
 daform of zeitherig
 dndative plural of Zeitnehmer
 dnform of Zeitnormal
@@ -1318,7 +1318,7 @@ dndative plural of Zeitwort
 fafeminine plural of zélandais
 dvform of zelebrieren
 dncytogenesis
-dastrong/mixed nominative masculine singular
+daform of zelleigen
 dnplural of Zellplasma
 dndative plural of Zellstoff
 dngenitive of Zellstoff
@@ -1331,21 +1331,21 @@ dvform of zementieren
 fnplural of zemindarat
 snalternative spelling of cempasúchil
 fnplural of Zénonienne
-dvsecond-person singular preterite
+dvform of zensieren
 dvform of zensurieren
 dvform of zensurieren
-dvfirst/third-person singular preterite
-daform of zentral
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+dvform of zensurieren
 daform of zentral
 daform of zentral
-dastrong/mixed nominative masculine singular…
+daform of zentral
+daform of zentral
+daform of zentral
+daform of zentral
 daform of zentral
 dncentral value
 dvpresent participle of zentrieren
 dvform of zentrieren
-dvsecond-person plural preterite
+dvform of zentrieren
 dacentripetal
 fvform of zéolitiser
 fvform of zéolitiser
@@ -1353,8 +1353,8 @@ fvpresent participle of zéolitiser
 fvfeminine plural of zéolitisé
 fvform of zéolitiser
 fvform of zéolitiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zéolitiser
+fvform of zéolitiser
 dnzephyr lily (flowering plant in the genus…
 faof Saint-Zéphirin-de-Courval
 fafeminine singular of zéphyrien
@@ -1364,55 +1364,55 @@ dvform of zerbrechen
 dvform of zerdeppern
 dvpresent participle of zerdeppern
 dvform of zerdeppern
-dvfirst/third-person singular preterite
+dvform of zerdeppern
 dvform of zerdeppern
 dvpresent participle of zerdrücken
 dvform of zerdrücken
-dvsecond-person plural preterite
+dvform of zerdrücken
 dvform of zerfasern
-dvsecond-person plural preterite
-dvsecond-person singular preterite
+dvform of zerfasern
+dvform of zerfetzen
 dvform of zerfließen
-dvstrong/mixed nominative/accusative feminine…
+dvform of zerflossen
 dvform of zerfließen
 dvform of zerkleinern
 dvform of zerknittern
 dvpresent participle of zerkratzen
 dvform of zerkratzen
-dvsecond-person plural preterite
+dvform of zerkratzen
 dvpresent participle of zerkreuzen
 dvform of zerkreuzen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of zerkreuzen
+dvform of zerkreuzen
 dnplural of Zerlegung
 daform of zermahlen
-dastrong genitive masculine/neuter singular
-dvsecond-person singular preterite
+daform of zermahlen
+dvform of zermalmen
 dvform of zermatschen
 fvform of zéroter
 fvform of zéroter
 fvform of zéroter
 fafeminine singular of zérovalent
 famasculine plural of zérovalent
-dvsecond-person plural preterite
-dvsecond-person singular preterite
+dvform of zerrütten
+dvform of zersetzen
 dnurban sprawl
-dvfirst-person singular present
-dvfirst-person singular present
+dvform of zersplittern
+dvform of zersplittern
 dvto split, to split something up
 dvform of zersprengen
 dvform of zersprengen
 dvform of zerstechen
 dvpresent participle of zerstäuben
 dvform of zerstäuben
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of zerstäuben
+dvform of zerstäuben
 dvpresent participle of zerstechen
 dvform of zerstechen
 dvpresent participle of zerstieben
 dvform of zerstieben
 dvform of zerstreuen
-dvsecond-person plural preterite
+dvform of zerstreuen
 dvform of zertrampeln
 fvform of zester
 fvform of zester
@@ -1439,15 +1439,15 @@ dngenitive singular of Ziegenhaar
 dngenitive singular of Ziegenpfad
 dnfoster daughter
 daform of ziellos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ziellos
-dastrong/mixed nominative/accusative feminine…
+daform of ziellos
+daform of ziellos
+daform of ziellos
 dntarget language
 dngenitive singular of Zierfisch
 dngenitive singular of Ziergarten
 dnornamental cherry
-dastrong/mixed nominative/accusative feminine…
+daform of zierlich
 dnornamental shrub
 fvform of zieuter
 fvform of zieuter
@@ -1457,8 +1457,8 @@ fnfemale equivalent of Zigliarais
 fnplural of Zignéraise
 fnplural of zigonneuse
 fvpresent participle of zigouiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zigouiller
+fvform of zigouiller
 fvform of zigzaguer
 famasculine plural of zigzaguant
 fvform of zigzaguer
@@ -1473,7 +1473,7 @@ fvform of zigzaguer
 fvform of zigzaguer
 fnplural of zigzagueur
 fnfemale equivalent of zigzagueur
-fvfirst-person plural imperfect indicative
+fvform of zigzaguer
 dndative plural of Zikkurrat
 dnA native or resident of the Zillertal.
 fnsynonym of actinote
@@ -1493,7 +1493,7 @@ fvform of zinguer
 dngenitive singular of Zinkacetat
 dnplural of Zinkblende
 dnzinc chloride
-dastrong/mixed nominative/accusative feminine…
+daform of zinkhaltig
 dnzinc mineral
 dndative plural of Zinkpulver
 dngenitive singular of Zinkpulver
@@ -1515,8 +1515,8 @@ fvpresent participle of zinzinuler
 fvfeminine plural of zinzinulé
 fvform of zinzinuler
 fvform of zinzinuler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of zinzinuler
+fvform of zinzinuler
 fvform of zipper
 fvform of zipper
 dndative plural of Ziqqurrat
@@ -1531,10 +1531,10 @@ dacircumpolar
 dncurled octopus (Eledone cirrhosa)
 dncirrus cloud
 dvform of zischelnd
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
 dvform of zischelnd
-dvsecond-person singular preterite
+dvform of zischelnd
+dvform of zischelnd
+dvform of zischeln
 dngenitive of Zischlaut
 dnzither string
 fafeminine singular of zitounien
@@ -1568,8 +1568,8 @@ svform of zombificar
 fvform of zombifier
 fvform of zombifier
 fvform of zombifier
-fvfirst-person plural imperfect indicative
-svthird-person plural present subjunctive
+fvform of zombifier
+svform of zombificar
 svform of zombificar
 svform of zonificar
 svform of zonificar
@@ -1590,7 +1590,7 @@ fvform of zonzonner
 fvform of zonzonner
 fvform of zonzonner
 fvform of zonzonner
-fvfirst-person plural imperfect indicative
+fvform of zonzonner
 fnzoobiology
 safeminine singular of zoobotánico
 sazoobotanical
@@ -1606,7 +1606,7 @@ dnplural of Zoologin
 fvform of zoomer
 fvform of zoomer
 safeminine plural of zoomórfico
-svthird-person plural present subjunctive
+svform of zoomorfizar
 svform of zoomorfizar
 svform of zoomorfizar
 svform of zoomorfizar
@@ -1634,8 +1634,8 @@ svform of zorrear
 svform of zorrear
 fafeminine singular of zostérien
 fnfemale equivalent of Zotiquien
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of zottelig
+daform of zottelig
 fnfemale equivalent of Zouafquois
 fvform of zouker
 fvform of zouker
@@ -1653,8 +1653,8 @@ dvpresent participle of zubereiten
 dvpresent participle of zubilligen
 dngenitive singular of Zubilligen
 dvform of zubilligen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of zubilligen
+dvform of zubilligen
 dvform of zubringen
 dngenitive of Zubrötchen
 dncherry birch (Betula lenta)
@@ -1667,7 +1667,7 @@ dnalternative spelling of Zuckercouleur
 dnform of Zuckerrohr
 dnplural of Zuckerware
 faof Zudausques
-dvsecond-person singular dependent preterite
+dvform of zudrücken
 dnplural of Zueignung
 dvform of zuerkennen
 dvform of zuerkennen
@@ -1677,18 +1677,18 @@ dvform of zuerkennen
 dvform of zuerkennen
 dnrandom number
 dvpresent participle of zufließen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of zugängig
+daform of zugängig
 dvpast participle of zufließen
 daform of zugegeben
-dastrong genitive masculine/neuter singular
+daform of zugegeben
 daform of zugegeben
 daform of zugehörig
 dvpast participle of zuliefern
-dastrong/mixed nominative/accusative feminine…
+daform of zügellos
 daform of zugesetzt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of zugesetzt
+daform of zugesetzt
 dvform of zugestehen
 dvform of zugestehen
 dvpresent participle of zugestehen
@@ -1701,10 +1701,10 @@ dngenitive singular of Zugunfall
 dnform of Zugunglück
 dnform of Zugversuch
 dngenitive singular of Zugversuch
-dvsecond-person singular dependent preterite
+dvform of zuknöpfen
 daform of zulegiert
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of zulegiert
+daform of zulegiert
 daform of zulegiert
 snplural of zumbambico
 svgerund of zumbar combined with las
@@ -1719,19 +1719,19 @@ dngenitive singular of Zündpunkt
 dndative singular of Zündstrick
 dngenitive singular of Zündstrick
 daform of zünftig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of zünftig
+daform of zünftig
 daform of zünftig
 daform of zünftig
 dasuperlative degree of zünftig
-dastrong/mixed nominative masculine singular…
+daform of zünftig
 daform of zünftig
 dnform of Zungenbein
 dnray flower, ray floret
 dnform of Zungenlaut
 dngenitive singular of Zungenlaut
 dnglossolalia (speaking in tongues)
-dvsecond-person singular dependent preterite
+dvform of zuordnen
 svgerund of zurcir combined with la
 svgerund of zurcir combined with lo
 svgerund of zurcir combined with me
@@ -1741,8 +1741,8 @@ svform of zurcir
 svform of zurcir
 svform of zurcir
 svform of zurear
-dvfirst-person singular dependent present
-dastrong/mixed nominative/accusative feminine…
+dvform of zurechtlegen
+daform of zureichend
 dnform of Zürgelbaum
 dngenitive singular of Zürgelbaum
 svgerund of zurrar combined with las
@@ -1767,23 +1767,23 @@ svform of zurrir
 svform of zurrir
 svform of zurrir
 svform of zurrir
-dvfirst-person singular dependent present
+dvform of zurückbilden
 dvform of zurückgeben
 dvform of zurückgeben
 dnagent noun of zurückholen
 dvform of zurückkommen
 dvform of zurücklegen
-dvfirst-person singular dependent present
+dvform of zurückmachen
 dvform of zurückrufen
 dvform of zurückrufen
 dvform of zurückrufen
 dvform of zurücksinken
 dvform of zurücksinken
-dvfirst-person singular dependent present
-dvsecond-person plural dependent present
-dvfirst-person singular dependent present
+dvform of zurücksinken
+dvform of zurücksinken
+dvform of zurückwenden
 dvform of zurückweichen
-dvsecond-person plural dependent preterite
+dvform of zurückweichen
 dvform of zurückweisen
 dvform of zurückweisen
 dvform of zurückziehen
@@ -1796,22 +1796,22 @@ dvform of zuschreiben
 dvform of zuschreiben
 dvform of zuschreiben
 dvform of zusichern
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
+dvform of zusichern
+dvform of zuspitzen
 dvform of zusprechen
 dvpresent participle of zusprechen
 dvform of zusprechen
-dastrong/mixed nominative/accusative feminine…
+daform of zustandlos
 dvform of zustoßen
-dvsecond-person singular dependent preterite
+dvform of zustopfen
 faof Zutkerque
 dvform of zuvorkommen
 dvform of zuvorkommen
 dngenitive singular of Zuwanderer
 dvform of zuwandern
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
-dvsecond-person singular dependent preterite
+dvform of zuwandern
+dvform of zuwandern
+dvform of zuwenden
 faof Zuydcoote
 faof Zuytpeene
 dvzu-infinitive of zutrinken
@@ -1822,9 +1822,9 @@ fvform of zwanzer
 dnform of Zwanzigeck
 dngenitive singular of Zwanzigeck
 doform of zwanzigste
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of zwecklos
+daform of zweiachsig
+daform of zweiatomig
 dnperson from Zweibrücken (male or unspecified sex)
 daalternative form of zweifelsfrei
 dngenitive singular of Zweifüßer
@@ -1833,7 +1833,7 @@ dndative plural of Zweiklang
 dngenitive of Zweiklang
 datwo-minute
 datwo-month
-dastrong/mixed nominative/accusative feminine…
+daform of zweisilbig
 dndative plural of Zweisitzer
 datwo-hour
 dvpresent participle of zweiteilen
@@ -1865,20 +1865,20 @@ datwelve-year-old
 datwelve-headed
 datwelve-string
 datwelve-page
-dastrong/mixed nominative/accusative feminine…
+daform of zwölftägig
 datwelve-week
 fvform of zyeuter
 fvform of zyeuter
 fvform of zyeuter
 fnzygapophysis
 daform of zygomorph
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of zygomorph
+daform of zygomorph
 faplural of zygomorphe¦daform of zygomorph
 fnzygomorphy
 fnplural of zygopétale
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of zyklisch
+daform of zyklisch
 dncyclogenesis
 dndative plural of Zyklometer
 dngenitive singular of Zyklometer
@@ -1886,11 +1886,11 @@ fnzymosimeter
 fnzymotechny
 fnalternative form of zymosimètre
 daform of zynisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of zynisch
 daform of zynisch
-dastrong/mixed nominative masculine singular…
+daform of zynisch
+daform of zynisch
+daform of zynisch
 daform of zynisch
 dnplural of Zyprerin
 daCypriot (pertaining to Cyprus or its people)

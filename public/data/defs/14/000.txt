@@ -24,7 +24,7 @@ enThe action of reconstructing something, not necessarily to the earlier state.�
 enFriendly discussion.¦enReciprocal exchange of civilities, especially conversation between persons by…
 eaBelonging to, or inherent in, the constitution or structure of one's body or mind.¦enA walk that is taken regularly for good health and wellbeing.
 eaPertaining to or dependent on circumstances, especially as opposed to essentials; incidental, not essential.¦enSomething incidental to the main subject, but of less importance.
-eaOf or relating to administering or administration.¦faform of administratif — administrative¦dastrong/mixed nominative/accusative feminine…
+eaOf or relating to administering or administration.¦faform of administratif — administrative¦daform of administrativ — administrative
 enAn underlying base or foundation for a building, organization, or system.¦enThe facilities, services and installations needed for the functioning of a…¦fninfrastructure (an underlying base or foundation…
 enThe process of rehabilitating somebody or something.¦fnrehabilitation¦dnvindication (restoration of reputation)
 enDiscernment, the act of discriminating, discerning, distinguishing, noting or perceiving differences between…¦enDifferential treatment of an individual or group to their disadvantage;…¦fndiscrimination, distinction
@@ -81,7 +81,7 @@ evpresent participle and gerund of counterfeit¦enThe act of one who counterfeit
 enThe abnormal fear of closed, tight places.
 erIn a confidential manner.¦erSpoken of in a private manner.
 enThe quality of being respectable.¦enThe class of respectable people.
-enplural of transgression — A violation of a law, duty or commandment.¦fvfirst-person plural imperfect indicative
+enplural of transgression — A violation of a law, duty or commandment.¦fvform of transgresser — to transgress, infringe (a rule)
 enThe process of computing the sum of an addition with one and the same number a specified number of times…¦enA calculation involving multiplication.¦fnmultiplication
 enplural of concentration — The act, process or ability of concentrating; the process of becoming concentrated, or the state of…¦fnplural of concentration — concentration (mental state of being concentrated)
 evsimple past and past participle of excommunicate — To officially exclude someone from membership of a church or religious…
@@ -95,7 +95,7 @@ erIn an overwhelming manner; very greatly or intensely.¦erMostly; predominantly
 eaInflexible and unwilling to negotiate or make concessions.¦eaPrincipled.
 enplural of contemporary — Someone or something belonging to the same time period (as someone or…
 eaIncapable of being passed over, surmounted, or overcome; insuperable
-enplural of establishment — The act or process of establishing; a ratifying or ordaining; settlement; confirmation.¦dnnominative/genitive/dative/accusative plural
+enplural of establishment — The act or process of establishing; a ratifying or ordaining; settlement; confirmation.¦dnform of Establishment
 enA process by which anything disintegrates.¦enThe condition of anything which has disintegrated.
 erWithout question; beyond doubt; indubitably.¦erOK, right-on.
 enplural of industrialist — A person involved in the ownership or management of an industrial enterprise.
@@ -238,7 +238,7 @@ enplural of confederation — A union or alliance of states or political organiz
 enplural of colloquialism — A colloquial word or phrase; a common spoken expression.
 enThe act of disembarking.
 evpresent participle and gerund of disillusion — To free or deprive of illusion; to disenchant.
-enplural of electrocution — Deliberate execution by electric shock, usually involving an electric chair.¦fvfirst-person plural imperfect indicative
+enplural of electrocution — Deliberate execution by electric shock, usually involving an electric chair.¦fvform of électrocuter — to electrocute
 enplural of ornithologist — A person who studies or practices ornithology.
 enplural of approximation — The act, process or result of approximating, as¦fnplural of approximation — approximation; an imprecise solution
 enplural of orchestration — The arrangement of music for performance by an orchestra.¦fnplural of orchestration
@@ -478,7 +478,7 @@ enThe (usually gradual or uncompleted) process by which a Christian believer is 
 erPreoccupiedly; in an absent-minded manner.
 enThe quality or degree of being expressive.
 enThe practice of redrawing electoral districts to gain an electoral advantage for a political party.¦evpresent participle and gerund of gerrymander — To divide a geographic area into voting districts in such a way as to give an…
-eaMarked by interpretation.¦faform of interprétatif — interpretative¦dastrong/mixed nominative/accusative feminine…
+eaMarked by interpretation.¦faform of interprétatif — interpretative¦daform of interpretativ — interpretative
 erIn a preposterous manner.
 erIn an altruistic manner; in a manner having regard of others
 enplural of appendectomy — The surgical procedure for the removal of the vermiform appendix.
@@ -579,7 +579,7 @@ evpresent participle and gerund of misidentify — To mistake the identity of (s
 enThe control by a powerful country over weaker ones (especially former colonies) by the use of economic…
 enAn assumption made beforehand; a preliminary conjecture or speculation.¦enThe act of presupposing.¦fnpresupposition
 enplural of professorship — The office of a professor.
-evAlternative spelling of sentimentalize — To give a sentimental feel to.¦fvfirst/third-person singular present…
+evAlternative spelling of sentimentalize — To give a sentimental feel to.¦fvform of sentimentaliser — to sentimentalise/sentimentalize
 enplural of visualisation¦fnplural of visualisation — visualization
 enplural of agribusiness — Business (especially big business) connected to agriculture, either owning or operating large-scale…
 erIn a way characterized by addition (of increments) rather than multiplication (by factors) or exponentiation…¦erIn terms of arithmetic.
@@ -767,15 +767,15 @@ enplural of superspreader — A person infected with a pathogen who is responsib
 enplural of tercentenary — Synonym of tricentennial (“a 300th anniversary”).
 enplural of tortoiseshell — The horny, translucent, mottled covering of the carapace of the hawksbill turtle, used as a veneer etc.
 enThe property of being undesirable.¦enSomething undesirable.
-epA surname from German; used specifically of Arnold Schwarzenegger (b. 1947), an Austrian-American…¦enAn exceptionally muscular bodybuilder.¦dpa surname
-epMazdaism, the surviving form of the indigenous (pre-Islamic) Iranian ethnic religion.
-epThe former name, from 330–1930 C.E., of Istanbul, the largest city in Turkey; the former capital of the…¦fpConstantinople (the former name, from 330–1930…
-epA former country in Central Europe, now the Czech Republic and Slovakia; Carpathian Ruthenia, at the eastern…
+enAn exceptionally muscular bodybuilder.¦epSurname of Arnold Schwarzenegger, Austrian and American bodybuilder, actor and politician; Patrick Schwarzenegger, American actor; Katherine Schwarzenegger, American writer
+epMazdaism, the surviving form of the indigenous (pre-Islamic) Iranian ethnic religion.¦epIranian religion founded by Zoroaster
+epThe former name, from 330–1930 C.E., of Istanbul, the largest city in Turkey; the former capital of the…¦fpConstantinople (the former name, from 330–1930…¦epCapital of the Byzantine and Ottoman Empires
+epA former country in Central Europe, now the Czech Republic and Slovakia; Carpathian Ruthenia, at the eastern…¦ep1918–1992 country in Central Europe
 epThe Devil to whom Faust sold his soul in the legend.¦enA fiendish person, especially one who tricks someone into following a…¦dpMephistopheles
 epA midland county of England bordered by Shropshire, Staffordshire, Warwickshire, Gloucestershire,…¦enEllipsis of Worcestershire sauce.
 eaExtraordinary, remarkable, outstanding.¦enSomething particularly remarkable or outstanding.¦faextraordinary, out of the ordinary
-epThe son of Hermes and Aphrodite who merged bodies with a naiad.
-faform of international¦dastrong/mixed nominative/accusative feminine…¦epA general left-wing anthem for solidarity and emancipation of the working class, dating back to the 19th…
+epThe son of Hermes and Aphrodite who merged bodies with a naiad.¦epFigure in Greek mythology
+faform of international¦daform of international¦epA general left-wing anthem for solidarity and emancipation of the working class, dating back to the 19th…
 eaInnovative; new, different; doing something that has never been done before.¦enThe point at which construction begins, by digging into the ground.
 eaExcessively protective, wanting to give too much protection (especially to children).
 enThe process or result of reconstituting¦enrestoration, reconstruction¦fnreconstitution
@@ -1346,16 +1346,16 @@ enThe state of being vociferous.
 enThe process of weatherizing.
 enplural of weatherperson — A weather forecaster.
 enA religious movement that emphasizes the Holy Spirit and is known for speaking in tongues.
-epA paramilitary division under the German Nazi Party, operating from 1921 until being disbanded in 1934.¦dpSturmabteilung (Nazi paramilitary group)
+epA paramilitary division under the German Nazi Party, operating from 1921 until being disbanded in 1934.¦dpSturmabteilung (Nazi paramilitary group)¦epNazi Party's original paramilitary wing
 enThe word in four Hebrew letters יהוה (in transliteration as YHWH or JHVH) used as the ineffable name of God…
 enA theology of a secret society of mystics, allegedly formed in late medieval Germany by Christian…
-epA ceremonial county of England, the most northerly county of England bordered by County Durham, Cumbria,…
-epAlternative form of Avalokiteshvara — A bodhisattva who embodies compassion.
-epAn inland county of England bordered by Nottinghamshire, Lincolnshire, Rutland, Northamptonshire,…
-dpA tragic epic poem, written in Middle High…
+epA ceremonial county of England, the most northerly county of England bordered by County Durham, Cumbria,…¦epCounty of England
+epAlternative form of Avalokiteshvara — A bodhisattva who embodies compassion.¦epBuddhist bodhisattva
+epAn inland county of England bordered by Nottinghamshire, Lincolnshire, Rutland, Northamptonshire,…¦epCounty of England
+dpA tragic epic poem, written in Middle High…¦epMiddle High German epic poem from around 1200
 enThe esoteric and metaphysical beliefs held by Pythagoras and his followers.¦enVegetarianism.
-epAn inland county in East Anglia, England. County town Cambridge, bordered by Lincolnshire, Norfolk, Suffolk,…
-epA state of Mexico.¦spa state of Mexico
+epAn inland county in East Anglia, England. County town Cambridge, bordered by Lincolnshire, Norfolk, Suffolk,…¦epCounty of England
+epA state of Mexico.¦spa state of Mexico¦epState of Mexico
 enplural of Scientologist — A follower of Scientology, whether belonging to the "official" Church of Scientology or being outside…
 enAn entertaining diversion.¦enA short ballet within a larger work, usually providing a break from the main…¦fnentertainment
 enplural of frequentation — The act of frequenting a particular place¦fnplural of fréquentation — company, companionship
@@ -1708,7 +1708,7 @@ enAlternative form of schematization — Arrangement into a scheme or schema.¦f
 enThe creation, principles, or ideals of abstractions, in particular art.¦enThe presentation of ideas in an abstract manner.
 enplural of acetylcholine — A neurotransmitter in humans and other animals. It is an ester of acetic acid and choline with chemical…¦fnplural of acétylcholine — acetylcholine (a neurotransmitter in humans and…
 evsimple past and past participle of anagrammatise — To produce an anagram of; to transpose the letters of.
-eaCounteracting depression.¦enAn antidepressant.¦dastrong/mixed nominative/accusative feminine…
+eaCounteracting depression.¦enAn antidepressant.¦daform of antidepressiv — antidepressive, antidepressant
 eaOf or pertaining to antihistamines.¦enAny antihistamine drug.
 eaSynonym of antipathetic (“with antipathy”).
 evform of antisepticise

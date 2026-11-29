@@ -72,7 +72,7 @@ fnplural of encorbellement
 fvform of endommager
 fvform of engraisser
 fvform of enguirlander
-fvsecond-person plural present indicative
+fvform of enorgueillir
 fnenlistment
 fvform of enregistrer
 fnplural of entérobactérie
@@ -137,7 +137,7 @@ frinexcusably
 faplural of inflationniste
 fainfrastructural
 faunquestionable
-fvsecond-person plural imperfect indicative
+fvform of insensibiliser
 fainsurrectional, insurrectionary
 frinteractively
 fvform of interconnecter
@@ -153,7 +153,7 @@ fnintertextuality
 faform of intervertébral
 faform of intervertébral
 fvform of intervertir
-fvfirst-person plural present indicative
+fvform of intervertir
 fvform of intervenir
 fnplural of irrationnalité
 fnirresistibility
@@ -255,7 +255,7 @@ fvform of réceptionner
 fvform of réchauffer
 fvform of récompenser
 fvform of reconditionner
-fvfirst-person plural present indicative
+fvform of reconditionner
 saplural of reconfigurable
 fvform of reconsidérer
 fafeminine plural of reconstituant
@@ -289,7 +289,7 @@ fnplural of retentissement
 fvform of retransmettre
 fvform of retravailler
 fvform of retravailler
-fvfirst-person plural imperfect indicative
+fvform of rétrodiffuser
 fvform of révolutionner
 fvform of révolutionner
 faplural of rhumatologique
@@ -448,7 +448,7 @@ snaudio frequency
 srfavorably; conveniently
 svgerund of autenticar combined with las
 svform of autentificar
-svfirst-person plural present subjunctive
+svform of autentificar
 svto be self-sufficient
 snself-learning
 svonly used in se ... autocorrigiendo, syntactic…
@@ -468,7 +468,7 @@ svonly used in se autoproclamaban, third-person…
 svonly used in se ... autoproclamando, syntactic…
 svonly used in te autoprogramaste, second-person…
 svonly used in se ... autopromocionen, syntactic…
-svgerund
+svgerund of autoregularse
 svto feel or be self-fulfilled
 snself-revelation
 snplural of autosacrificio
@@ -530,7 +530,7 @@ srcoercively
 svform of coescribir
 svform of coleccionar
 svgerund of colisionar combined with nos
-svfirst-person plural present subjunctive
+svform of comercializar
 svform of comercializar
 svform of comercializar
 srcomparably
@@ -596,7 +596,7 @@ svinfinitive of convulsionar combined with los
 sncoronarography
 svform of correlacionar
 svform of correlacionar
-svfirst-person plural present subjunctive
+svform of correlacionar
 snfemale equivalent of correligionario
 svinfinitive of corresponder combined with las
 svform of corresponder
@@ -660,7 +660,7 @@ svgerund of desatender combined with se
 svform of desatornillado
 svform of desatornillar
 svform of desatornillar
-svfirst-person plural present subjunctive
+svform of desatornillar
 svinfinitive of desautorizar combined with los
 svinfinitive of desautorizar combined with nos
 svform of desbarajustar
@@ -711,7 +711,7 @@ svgerund of desconsiderar
 svinfinitive of desconsiderar combined with os
 svgerund of desconstruir
 svinfinitive of descontaminar combined with os
-svfirst-person plural present subjunctive
+svform of descontaminar
 sahard to please; fastidious
 svinfinitive of descontinuar combined with los
 svform of descontrolar
@@ -728,7 +728,7 @@ svform of desempaquetar
 svform of desempaquetar
 svform of desempaquetar
 svform of desempaquetar
-svfirst-person plural present subjunctive
+svform of desempaquetar
 svform of desencadenar
 svgerund of desencantar combined with se
 svform of desenchufar
@@ -908,7 +908,7 @@ svform of empequeñecer
 snpoisoning
 snentrepreneurism
 svgerund of enaltecer combined with nos
-svgerund
+svgerund of encapricharse
 snplural of encharcamiento
 svgerund of enclaustrar combined with se
 svgerund of encomendar combined with les
@@ -933,7 +933,7 @@ svgerund of entorpecer combined with me
 svinfinitive of entrecomillar combined with lo
 svgerund of entrelazar combined with las
 svgerund of entrelazar combined with los
-svgerund
+svgerund of entremeterse
 svform of entremeterse
 svinfinitive of entremezclar combined with los
 svinfinitive of entremezclar combined with nos
@@ -1188,7 +1188,7 @@ svgerund of matrimoniar combined with se
 svform of mecanografiar
 svform of mecanografiar
 svform of mecanografiar
-svfirst-person plural present subjunctive
+svform of mecanografiar
 svform of menospreciar
 svform of menospreciar
 svinfinitive of menospreciar combined with les
@@ -1380,12 +1380,12 @@ svinfinitive of reconstituir combined with los
 svinfinitive of reconstituir combined with nos
 saform of reconstructivo
 svform of reconstruir
-svthird-person singular present indicative
+svform of recontextualizar
 svform of recristalizar
 svgerund of recrudecer combined with se
 svgerund of redefinir combined with nos
 svform of redescubrir
-svfirst-person plural present subjunctive
+svform of redimensionar
 svform of redireccionar
 svgerund of reelaborar combined with las
 svgerund of reemplazar combined with nos
@@ -1402,7 +1402,7 @@ svform of reestructurado
 svform of reestructurar
 svform of reestructurar
 svinfinitive of reestructurar combined with le
-svfirst-person plural present subjunctive
+svform of reestructurar
 svform of refaccionar
 svform of referenciar
 svgerund of refinanciar combined with lo
@@ -1422,7 +1422,7 @@ snplural of reinscripción
 svgerund of reinstaurar combined with la
 svform of reintentar
 svform of reinterpretado
-svfirst-person plural present subjunctive
+svform of reinterpretar
 svgerund of reivindicar combined with la
 svgerund of reivindicar combined with se
 saform of reivindicativo
@@ -1573,7 +1573,7 @@ svform of telegrafiar
 svform of telegrafiar
 snfemale equivalent of telepredicador
 snplural of telespectadora
-svthird-person plural present subjunctive
+svform of teletransportar
 sron television, televisually
 srtendentially
 saform of termoeléctrico
@@ -1658,7 +1658,7 @@ snplural of abandonamiento
 fvform of abandonner
 faplural of abandonnataire
 fafeminine plural of abandonnateur
-dvsecond-person singular preterite
+dvform of abandonnieren
 fvform of abandouner
 fvform of abandouner
 svform of abarquillar
@@ -1681,7 +1681,7 @@ svfirst-person plural imperative of abarquillar…
 svfirst-person plural imperative of abarquillar…
 fvform of abasourdir
 faform of abasourdissant
-fvfirst-person plural imperfect indicative
+fvform of abasourdir
 svform of abastardar
 svgerund of abastecer combined with las
 svgerund of abastecer combined with les
@@ -1690,30 +1690,30 @@ fvform of abâtardir
 dnplural of Abbeförderung
 dndative plural of Abblaseventil
 daform of abblätternd
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abblätternd
 daform of abblätternd
 daform of abblätternd
-dastrong/mixed nominative masculine singular…
+daform of abblätternd
+daform of abblätternd
+daform of abblätternd
 daform of abblätternd
 dndative plural of Abblendlicht
 daform of abbruchreif
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abbruchreif
 daform of abbruchreif
 daform of abbruchreif
-dastrong/mixed nominative masculine singular…
+daform of abbruchreif
+daform of abbruchreif
+daform of abbruchreif
 daform of abbruchreif
 dnreason for resignation
 daform of abderitisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abderitisch
 daform of abderitisch
 daform of abderitisch
-dastrong/mixed nominative masculine singular…
+daform of abderitisch
+daform of abderitisch
+daform of abderitisch
 daform of abderitisch
 dvform of abdestillieren
 dngenitive of Abdestillieren
@@ -1731,8 +1731,8 @@ svform of abejorrear
 fvform of abélianiser
 fvform of abélianiser
 fvform of abélianiser
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abendfüllend
+daform of abendfüllend
 daform of abendländisch
 dna mass on Maundy Thursday in remembrance of the…
 dngenitive of Abenteuerfilm
@@ -1740,57 +1740,57 @@ daform of abenteuerlich
 dndative plural of Abenteuerlust
 dngenitive of Abenteuerroman
 daform of abergläubig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abergläubig
+daform of abergläubig
 daform of abergläubig
 dnTendency to believe in non-scientific or…
 daform of abergläubig
 daform of abergläubig
-dastrong/mixed nominative masculine singular…
+daform of abergläubig
 daform of abergläubig
 daform of abfahrtbereit
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abfahrtbereit
+daform of abfahrtbereit
 daform of abfahrtbereit
 dnform of Abfallbehälter
-dndative singular
+dndative singular of Abflugbereich
 dntax exemption
 dnexhaust gas temperature
 daform of abgeflacht
 dasuperlative degree of abgeflacht
-dastrong/mixed nominative masculine singular…
+daform of abgeflacht
 daform of abgeflacht
 daform of abgekämpft
 dasuperlative degree of abgekämpft
-dastrong/mixed nominative masculine singular…
 daform of abgekämpft
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of abgesichert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abgekämpft
+daform of abgeschieden
+daform of abgeschmackt
 daform of abgesichert
 daform of abgesichert
-dastrong/mixed nominative masculine singular…
+daform of abgesichert
+daform of abgesichert
+daform of abgesichert
+daform of abgesichert
 daform of abgesichert
 daform of abgespannt
 dasuperlative degree of abgespannt
-dastrong/mixed nominative masculine singular…
+daform of abgespannt
 daform of abgespannt
 daform of abgestumpft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abgestumpft
-dastrong/mixed nominative/accusative feminine…
+daform of abgestumpft
+daform of abgestumpft
+daform of abgestumpft
 dnplural of Abgewogenheit
 dvform of abhandenkommen
 daform of abhörsicher
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abhörsicher
 daform of abhörsicher
 daform of abhörsicher
-dastrong/mixed nominative masculine singular…
+daform of abhörsicher
+daform of abhörsicher
+daform of abhörsicher
 daform of abhörsicher
 dnA person who illegally listens to foreign radio…
 srin a motley manner
@@ -1833,29 +1833,29 @@ svform of abrillantar
 dnsales expectation (the anticipated quantity of…
 dnsales strategy, distribution strategy (a plan…
 daform of abscheulich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abscheulich
+daform of abscheulich
 daform of abscheulich
 daform of abscheulich
 dndative plural of Abschiedskuss
 dnform of Abschiedskuss
-dvsecond-person singular dependent preterite
+dvform of abschlachten
 daform of abschließend
 dnplural of Abschnittsende
 dnform of Abschnittsende
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abschreckend
+daform of abschreckend
+daform of abschweifend
+daform of abschweifend
 dndecongestant
 daform of absichtlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of absichtlich
+daform of absichtlich
 daform of absichtlich
 dnintentionality
 daform of absichtlich
 daform of absichtlich
-dastrong/mixed nominative masculine singular…
+daform of absichtlich
 daform of absichtlich
 dnnoncomparable adjective
 svfirst-person plural imperative of absolutizar…
@@ -1905,7 +1905,7 @@ fvform of acagnarder
 fvform of acagnarder
 svform of acalambrar
 svonly used in nos acalenturábamos, first-person…
-svgerund
+svgerund of acalenturarse
 svonly used in nos acalenturáramos, first-person…
 svonly used in nos acalenturáremos, first-person…
 svonly used in os acalenturaríais, second-person…
@@ -1954,7 +1954,7 @@ fvform of accessoiriser
 fvform of accessoiriser
 fvform of accessoiriser
 fvform of accessoiriser
-fvfirst-person plural imperfect indicative
+fvform of accessoiriser
 saplural of accidentalista
 svform of accidentar
 fvform of accidenter

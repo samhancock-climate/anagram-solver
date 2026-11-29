@@ -32,7 +32,7 @@ svform of achicharrar
 svonly used in nos achicopalábamos, first-person…
 svform of achicopalarse
 svform of achicopalarse
-svgerund
+svgerund of achicopalarse
 svform of achicopalarse
 svonly used in nos achicopaláramos, first-person…
 svonly used in nos achicopaláremos, first-person…
@@ -41,8 +41,8 @@ svonly used in nos achicopalásemos, first-person…
 svonly used in os achicopalasteis, second-person…
 svform of achicopalarse
 daform of achlamydeisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of achlamydeisch
+daform of achlamydeisch
 daform of achlamydeisch
 snclustering of people or objects that tends to…
 svform of achocolatar
@@ -54,8 +54,8 @@ svform of achocolatar
 fnplural of achondroplasie
 fvform of achromatiser
 fvform of achromatiser
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of achromatisch
+daform of achromatisch
 fvform of achromatiser
 fvform of achromatiser
 fvform of achromatiser
@@ -65,26 +65,26 @@ fvform of achromatiser
 faachromatopsic
 dnoctagonal pyramid
 daform of achtenswert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of achtenswert
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of achtenswert
+daform of achtenswert
+daform of achtenswert
+daform of achtgeschossig
 dnoctagonal cut, single cut (of a gemstone)
 daform of achtprozentig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of achtprozentig
+daform of achtprozentig
 daform of achtprozentig
 daeight thousand fold
 dneight-thousandth
-dnnominative/genitive/accusative plural
 dnform of Achtungserfolg
-dastrong/mixed nominative masculine singular
+dnform of Achtungserfolg
+daform of achtzehneckig
 daeighteen-minute
 daeighteen-hour
 daform of achtzehntägig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of achtzehntägig
+daform of achtzehntägig
 daform of achtzehntägig
 dndative plural of Achtzigerjahre
 snplural of acidificación
@@ -230,7 +230,7 @@ svgerund of adscribir combined with las
 svgerund of adscribir combined with les
 svgerund of adscribir combined with los
 svgerund of adscribir combined with nos
-dastrong/mixed nominative/accusative feminine…
+daform of adstringierend
 dnform of Adventssonntag
 dnform of Adventssonntag
 fradversatively
@@ -277,7 +277,7 @@ fvform of affectionner
 fvform of affectionner
 daform of affektiert
 dasuperlative degree of affektiert
-dastrong/mixed nominative masculine singular…
+daform of affektiert
 daform of affektiert
 dngenitive of Affenarschloch
 dnform of Affenbrotbaum
@@ -293,7 +293,7 @@ fvform of affourcher
 fvform of affourcher
 fvform of affranchir
 fnplural of affranchisseur
-fvfirst-person plural imperfect indicative
+fvform of affranchir
 fvform of affriander
 fvform of affriander
 saform of aficionadísimo
@@ -328,7 +328,7 @@ svform of africanizar
 svform of africanizar
 faform of afro-américain
 daform of afroasiatisch
-dastrong/mixed nominative masculine singular
+daform of afroasiatisch
 daform of afroasiatisch
 saform of afrocolombiano
 saform of afrocolombiano
@@ -357,8 +357,8 @@ svform of agilipollar
 svform of agilipollar
 svform of agilipollar
 svfirst-person plural imperative of agilipollar…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of agitatorisch
+daform of agitatorisch
 snplural of aglutinamiento
 dnplural of Agnostikerin
 daagnostic, agnostical
@@ -404,21 +404,21 @@ svform of aherrumbrar
 svform of aherrumbrar
 svform of aherrumbrar
 daform of ahistorisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ahistorisch
 daform of ahistorisch
 daform of ahistorisch
-dastrong/mixed nominative masculine singular…
+daform of ahistorisch
+daform of ahistorisch
+daform of ahistorisch
 daform of ahistorisch
 dnthe identity i.e. identicalness of two of one's…
 daform of ahnungslos
-dastrong/mixed nominative masculine singular…
+daform of ahnungslos
 daform of ahnungslos
 dnform of Ahornblättchen
 daform of ahornblättrig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ahornblättrig
+daform of ahornblättrig
 daform of ahornblättrig
 svform of ahorquillar
 svform of ahorquillar
@@ -428,8 +428,8 @@ svform of ahorquillar
 svform of ahorquillar
 fnplural of aide-comptable
 daform of aidsverseucht
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of aidsverseucht
+daform of aidsverseucht
 daform of aidsverseucht
 fvform of aiguilleter
 fvform of aiguilleter
@@ -450,15 +450,15 @@ svgerund of ajusticiar combined with nos
 svform of ajusticiar
 dnAcademy edition
 daform of akatalektisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of akatalektisch
-dvfirst/third-person singular preterite
-dvsecond-person singular preterite
+daform of akatalektisch
+daform of akatalektisch
+dvform of akklimatisieren
+dvform of akkreditieren
 daform of akkubetrieben
-dastrong genitive masculine/neuter singular
+daform of akkubetrieben
 dnfemale stockbroker
-dvsecond-person singular preterite
+dvform of aktualisieren
 dndative plural of Akustikkoppler
 dnform of Akustikkoppler
 dnplural of Akzentsetzung
@@ -468,23 +468,23 @@ fvform of alambiquer
 fvform of alambiquer
 fnplural of alanguissement
 daform of alarmierend
-dastrong genitive masculine/neuter singular…
 daform of alarmierend
 daform of alarmierend
-dastrong/mixed nominative masculine singular…
+daform of alarmierend
+daform of alarmierend
 daform of alarmierend
 dnform of Albertanerin
 daform of albinotisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of albinotisch
 daform of albinotisch
 daform of albinotisch
-dastrong/mixed nominative masculine singular…
+daform of albinotisch
+daform of albinotisch
+daform of albinotisch
 daform of albinotisch
 saform of alborotadísimo
 saform of alborotadísimo
-dastrong/mixed nominative/accusative feminine…
+daform of albtraumhaft
 svform of alcahuetear
 svgerund of alcahuetear combined with la
 svgerund of alcahuetear combined with le
@@ -539,7 +539,7 @@ svinfinitive of alcantarillar combined with te
 svform of alcantarillar
 svform of alcantarillar
 svform of alcantarillar
-svfirst-person plural present subjunctive
+svform of alcantarillar
 snplural of alcoholimetría
 fvform of alcoholiser
 fvform of alcoholiser
@@ -552,12 +552,12 @@ fnalcoholification
 fvform of alcooliser
 fvform of alcooliser
 daform of aleatorisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of aleatorisch
 daform of aleatorisch
 daform of aleatorisch
-dastrong/mixed nominative masculine singular…
+daform of aleatorisch
+daform of aleatorisch
+daform of aleatorisch
 daform of aleatorisch
 svform of aleatorizar
 snplural of aleatorizador
@@ -585,12 +585,12 @@ svgerund of alegorizar combined with los
 svgerund of alegorizar combined with nos
 svform of alegorizar
 snplural of aletargamiento
-dastrong/mixed nominative/accusative feminine…
+daform of alexandrowisch
 faplural of alexipharmaque
 faplural of alexipyrétique
 daform of alexithymisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of alexithymisch
+daform of alexithymisch
 daform of alexithymisch
 svform of alfabetizar
 snplural of alfabetizadora
@@ -610,11 +610,11 @@ dnform of Alkalihydroxid
 dnform of Alkalihydroxid
 dngenitive of Alkoholgehalt
 daform of alkoholhaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of alkoholhaltig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of alkoholhaltig
+daform of alkoholhaltig
+daform of alkoholselig
+daform of alkoholselig
 dndative plural of Alkoholspiegel
 dnform of Alkoholspiegel
 dnform of Alkylhalogenid
@@ -624,7 +624,7 @@ fvform of allégoriser
 fvform of allégoriser
 fvform of allégoriser
 faallelomorphic
-dastrong/mixed nominative/accusative feminine…
+daform of allelopathisch
 faplural of allergologique
 fnplural of allergologiste
 drmost cordially
@@ -668,7 +668,7 @@ fvform of alphabétiser
 fvform of alphabétiser
 daalphanumeric
 faalphasyllabary
-dastrong/mixed nominative/accusative feminine…
+daform of alptraumhaft
 svgerund of alquitarar combined with las
 svgerund of alquitarar combined with les
 svgerund of alquitarar combined with los
@@ -682,103 +682,103 @@ svform of alquitranar
 svform of alquitranar
 dnplural of Alslebenerin
 daform of altäthiopisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altäthiopisch
+daform of altäthiopisch
 daform of altäthiopisch
 daform of altbewährt
 dasuperlative degree of altbewährt
-dastrong/mixed nominative masculine singular…
+daform of altbewährt
 daform of altbewährt
 daform of altbretonisch
-dastrong/mixed nominative masculine singular
+daform of altbretonisch
 daform of altbretonisch
 daform of altbulgarisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altbulgarisch
+daform of altbulgarisch
 daform of altbulgarisch
 dna female native or inhabitant of Altenfelden
 snplural of alterabilidad
 daform of alternativlos
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of alternativlos
+daform of alternativlos
 daform of alternativlos
 dnplural of Altersaufbau
 dnpresident by seniority, Father of the House (The…
 dnplural of Alterspyramide
 dnObsolete spelling of Altertumskunde which was…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of altertümlich
+daform of altertümlich
 dnaging factor
 dnform of Altflickerin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of altfranzösisch
+daform of altgeorgisch
+daform of altgeorgisch
 daform of altgriechisch
 daform of altgriechisch
-dastrong/mixed nominative/accusative feminine…
+daform of althochdeutsch
 daform of altisländisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of altisländisch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of altisländisch
+daform of altisländisch
+daform of altjapanisch
+daform of altjapanisch
 dnform of Altkanzlerin
-dastrong/mixed nominative/accusative feminine…
+daform of altkatalanisch
 daform of altkatholisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altkatholisch
+daform of altkatholisch
 daform of altkatholisch
 daform of altkoreanisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altkoreanisch
+daform of altkoreanisch
 daform of altkoreanisch
 dnform of Altkunststoff
 daform of altlateinisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altlateinisch
+daform of altlateinisch
 daform of altlateinisch
 daform of altnorwegisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altnorwegisch
+daform of altnorwegisch
 daform of altnorwegisch
 saplural of altoparanaense
 daancient Near Eastern
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of altpersisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of altostnordisch
+daform of altostslawisch
 daform of altpersisch
 daform of altpersisch
 daform of altpersisch
-dastrong/mixed nominative masculine singular…
+daform of altpersisch
+daform of altpersisch
+daform of altpersisch
+daform of altpersisch
 daform of altpersisch
 daform of altpreußisch
-dastrong/mixed nominative masculine singular
 daform of altpreußisch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of altpreußisch
+daform of altruistisch
+daform of altruistisch
+daform of altsächsisch
+daform of altsächsisch
 daform of altschwäbisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altschwäbisch
+daform of altschwäbisch
 daform of altschwäbisch
 daform of altschwedisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altschwedisch
+daform of altschwedisch
 daform of altschwedisch
 daform of altsprachlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of altsprachlich
+daform of altsprachlich
 daform of altsprachlich
 daform of alttürkisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of alttürkisch
 daform of alttürkisch
 daform of alttürkisch
-dastrong/mixed nominative masculine singular…
+daform of alttürkisch
+daform of alttürkisch
+daform of alttürkisch
 daform of alttürkisch
 dnform of Altweltpapagei
 dnform of Altweltpapagei
@@ -835,10 +835,10 @@ svgerund of amartillar combined with los
 svgerund of amartillar combined with nos
 svform of amartillar
 daform of amateurhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of amateurhaft
-dastrong/mixed nominative/accusative feminine…
+daform of amateurhaft
+daform of amateurhaft
+daform of amateurhaft
 dnform of Amateurmusiker
 dnamateur sportsperson (of male or unspecified sex)
 dnplural of Amazonenameise
@@ -850,7 +850,7 @@ svgerund of ambicionar combined with nos
 svform of ambicionar
 fvform of ambiguïser
 fvform of ambiguïser
-dastrong/mixed nominative/accusative feminine…
+daform of ambitioniert
 fvform of ambitionner
 fvform of ambitionner
 fvform of ambitionner
@@ -895,12 +895,12 @@ fnplural of américanologie
 fnplural of américanologue
 fnAmericophilia
 fnAmericanophobia
-dastrong/mixed nominative/accusative feminine…
+daform of amerikanisch
 dvto Americanize
 dvform of amerikanisieren
 dvform of amerikanisieren
-dvfirst/third-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of amerikanisieren
+daform of amethystfarben
 svgerund of ametrallar combined with las
 svgerund of ametrallar combined with les
 svgerund of ametrallar combined with los
@@ -910,7 +910,7 @@ snplural of amillaramiento
 faplural of aminobutyrique
 snplural of aminopeptidasa
 dnamino compound; amine
-dastrong/mixed nominative/accusative feminine…
+daform of ammoniakalisch
 dnform of Ammoniakwasser
 fvform of ammoniaquer
 fvform of ammoniaquer
@@ -931,21 +931,21 @@ svgerund of amortiguar combined with nos
 svform of amortiguar
 fvform of amouracher
 fvform of amouracher
-dastrong/mixed nominative/accusative feminine…
+daform of ampelografisch
 faampelographic
 daalternative form of ampelografisch
 faplural of ampèremétrique
 faplural of ampérométrique
-dastrong/mixed nominative/accusative feminine…
+daform of amperometrisch
 faplural of amphétaminique
 faform of amphibéringien
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of amphibolisch
+daform of amphibolisch
 faplural of amphibologique
 faplural of amphictyonique
 daform of amphipathisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of amphipathisch
+daform of amphipathisch
 daform of amphipathisch
 fafeminine plural of amphithéâtral
 faplural of amphitryonique
@@ -962,10 +962,10 @@ faplural of anacathartique
 sranaerobically
 faplural of anagrammatique
 daform of anakreontisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of anakreontisch
-svfirst-person plural present subjunctive
+daform of anakreontisch
+daform of anakreontisch
+svform of analfabetizar
 svform of analfabetizar
 svform of analfabetizar
 svform of analfabetizado
@@ -984,12 +984,12 @@ svform of analfabetizar
 faplural of anallagmatique
 dnanalogical form
 dnplural of Analphabetin
-dastrong/mixed nominative/accusative feminine…
+daform of analphabetisch
 dnplural of Analysemethode
 franaphorically
 dndative plural of Anaphrodisiakum
 dnanaphrodisiac
-dastrong/mixed nominative/accusative feminine…
+daform of anaphrodisisch
 daform of anarchistisch
 snanarcho-communism
 saanarcho-communist
@@ -1000,7 +1000,7 @@ faplural of anastigmatique
 svonly used in nos anastomosábamos, first-person…
 svform of anastomosarse
 svform of anastomosarse
-svgerund
+svgerund of anastomosarse
 svform of anastomosarse
 svonly used in nos anastomosáramos, first-person…
 svonly used in nos anastomosaremos, first-person…
@@ -1028,39 +1028,39 @@ fvform of anathématiser
 fvform of anathématiser
 fvform of anathématiser
 fvform of anathématiser
-fvfirst-person plural imperfect indicative
+fvform of anathématiser
 fvform of anatomiser
 fvform of anatomiser
 snfemale equivalent of anatomopatólogo
 snanatomopathologist
 dnplural of Anbauschlacht
-dastrong/mixed nominative/accusative feminine…
+daform of anbetenswert
 snplural of ancestralidad
 dndative plural of Andachtsbild
 daform of andersartig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of andersartig
 daform of andersartig
 daform of andersartig
-dastrong/mixed nominative masculine singular…
+daform of andersartig
+daform of andersartig
+daform of andersartig
 daform of andersartig
 dnform of Andersdenkender
 dnplural of Andorranerin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of andorranisch
+daform of andorranisch
 dnfemale equivalent of Andreasberger
 faAdrianopolitan
 faplural of androcentrique
 snplural of androcentrismo
-dastrong/mixed nominative/accusative feminine…
-daform of anekdotisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of androzentrisch
 daform of anekdotisch
 daform of anekdotisch
 daform of anekdotisch
-dastrong/mixed nominative masculine singular…
+daform of anekdotisch
+daform of anekdotisch
+daform of anekdotisch
+daform of anekdotisch
 daform of anekdotisch
 svgerund of anestesiar combined with las
 svgerund of anestesiar combined with les
@@ -1075,28 +1075,28 @@ faplural of anévrysmatique
 dnform of Anfangszustand
 dngenitive of Anfangszustand
 daform of angeberisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of angeberisch
 daform of angeberisch
 daform of angeberisch
-dastrong/mixed nominative masculine singular…
+daform of angeberisch
+daform of angeberisch
+daform of angeberisch
 daform of angeberisch
 daform of angebracht
 dasuperlative degree of angebracht
-dastrong/mixed nominative masculine singular…
 daform of angebracht
-dastrong/mixed nominative/accusative feminine…
+daform of angebracht
+daform of angelegentlich
 drpleasantly, conveniently
 daform of angeschickert
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of angeschickert
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of angeschickert
+daform of angeschickert
+daform of angeschlagen
+daform of angeschlagen
 daform of angeschlossen
 daform of angespannt
-dastrong/mixed nominative masculine singular…
+daform of angespannt
 daform of angespannt
 snplural of angiodisplasia
 faangioneurotic
@@ -1153,12 +1153,12 @@ saform of angustiosísimo
 saform of angustiosísimo
 dvzu-infinitive of anheimstellen
 daform of änigmatisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of änigmatisch
 daform of änigmatisch
 daform of änigmatisch
-dastrong/mixed nominative masculine singular…
+daform of änigmatisch
+daform of änigmatisch
+daform of änigmatisch
 daform of änigmatisch
 snplural of animadversión
 snarchaic form of advertencia
@@ -1174,8 +1174,8 @@ dnform of Anlageprodukt
 dnform of Anlagevermögen
 datarnish-resistant
 dnplural of Annabergerin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of annalistisch
+daform of annalistisch
 dndative plural of Anodenschlamm
 dnform of Anodenschlamm
 snanomalocaridid
@@ -1189,12 +1189,12 @@ fvform of anonymiser
 fvform of anonymiser
 faanopisthographic
 daform of anorektisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of anorektisch
 daform of anorektisch
 daform of anorektisch
-dastrong/mixed nominative masculine singular…
+daform of anorektisch
+daform of anorektisch
+daform of anorektisch
 daform of anorektisch
 svgerund of anquilosar combined with las
 svgerund of anquilosar combined with les
@@ -1203,40 +1203,40 @@ svgerund of anquilosar combined with nos
 svform of anquilosar
 snankylosaur
 snplural of anquilosáurido
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of anschaulich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of anregungsarm
+daform of anregungsarm
+daform of anregungsreich
 daform of anschaulich
 daform of anschaulich
 daform of anschaulich
-dastrong/mixed nominative masculine singular…
+daform of anschaulich
+daform of anschaulich
+daform of anschaulich
+daform of anschaulich
 daform of anschaulich
 dnscoresheet
 daform of ansprechbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ansprechbar
 daform of ansprechbar
 daform of ansprechbar
-dastrong/mixed nominative masculine singular…
 daform of ansprechbar
-dastrong/mixed nominative/accusative feminine…
+daform of ansprechbar
+daform of ansprechbar
+daform of ansprechbar
+daform of anspruchslos
 daform of anspruchsvoll
 daform of ansteuerbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of ansteuerbar
 daform of ansteuerbar
 daform of ansteuerbar
-dastrong/mixed nominative masculine singular…
+daform of ansteuerbar
+daform of ansteuerbar
+daform of ansteuerbar
 daform of ansteuerbar
 daform of anstrengend
-dastrong/mixed nominative masculine singular…
 daform of anstrengend
-dastrong/mixed nominative masculine singular…
+daform of anstrengend
+daform of anstrengend
 daform of anstrengend
 dndative plural of Anstrichstoff
 srantagonistically
@@ -1326,12 +1326,12 @@ saform of anticelulítico
 saform of anticelulítico
 dvform of antichambrieren
 dvform of antichambrieren
-dvfirst/third-person singular preterite
+dvform of antichambrieren
 faplural of anticholérique
 fafeminine plural of antichrétien
 daform of antichretisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of antichretisch
+daform of antichretisch
 daform of antichretisch
 saform of anticientífico
 saform of anticientífico
@@ -1355,7 +1355,7 @@ faform of antidéflagrant
 faantileakage
 faantileakage
 daform of antidepressiv
-dastrong genitive masculine/neuter singular
+daform of antidepressiv
 saplural of antiderrapante
 faantidiphtheritic
 saform of antidisentérico
@@ -1378,7 +1378,7 @@ saantistatuary
 faplural of antiesthétique
 saplural of antiestresante
 saantistudent
-dastrong/mixed nominative/accusative feminine…
+daform of antieuropäisch
 fafeminine plural of antieuropéen
 snplural of antieuropeísmo
 saplural of antieuropeísta
@@ -1425,11 +1425,11 @@ snanti-legality
 dndative plural of Antikenhändler
 dnform of Antikenhändler
 daform of antikirchlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of antikirchlich
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of antikirchlich
+daform of antikirchlich
+daform of antiklerikal
+daform of antiklerikal
 dnantiknock additive
 fnantiliberalism
 snantiliberalism (opposition to liberalism)
@@ -1447,7 +1447,7 @@ faantimonarchist
 saform of antimonárquico
 dnplural of Antimonfluorid
 daform of antimonhaltig
-dastrong genitive masculine/neuter singular
+daform of antimonhaltig
 daform of antimonhaltig
 daform of antimonhaltig
 dnantimony tetraoxide
@@ -1459,7 +1459,7 @@ saform of antimulleriano
 saform of antimuscarínico
 saantimuscarinic
 daform of antimykotisch
-dastrong/mixed nominative masculine singular
+daform of antimykotisch
 daform of antimykotisch
 saform of antinapoleónico
 saanti-Napoleonic
@@ -1468,8 +1468,8 @@ faantinaupathic
 faantinephritic
 faantineuralgic
 saform of antinflamatorio
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of antinoetisch
+daform of antinoetisch
 frantonymously
 faform of antioccidental
 faform of antioccidental
@@ -1495,12 +1495,12 @@ fnplural of antipoutiniste
 faantipruritic
 daantipsychotic
 daform of antipyretisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of antipyretisch
+daform of antipyretisch
 daform of antipyretisch
 daform of antiquiert
 dasuperlative degree of antiquiert
-dastrong/mixed nominative masculine singular…
+daform of antiquiert
 daform of antiquiert
 fvform of antiquiser
 fvform of antiquiser
@@ -1519,7 +1519,7 @@ saform of antirreumático
 saform of antirreumático
 fafeminine plural of antirubéoleux
 faplural of antisarkozyste
-dastrong/mixed nominative/accusative feminine…
+daform of antischiitisch
 faantiscorbutic, antiscurvy
 faform of antiscrofuleux
 faalternative form of antiscrofuleux
@@ -1540,8 +1540,8 @@ fvform of antisymétriser
 fvfeminine plural of antisymétrisé
 fvform of antisymétriser
 fvform of antisymétriser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of antisymétriser
+fvform of antisymétriser
 daantisymmetric
 snantitauromachy, antibullfighting
 faantitechnology
@@ -1564,12 +1564,12 @@ faform of antivietnamien
 dnantihydrogen
 daanti-Zionist
 daform of antizipativ
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of antizipativ
 daform of antizipativ
 daform of antizipativ
-dastrong/mixed nominative masculine singular…
+daform of antizipativ
+daform of antizipativ
+daform of antizipativ
 daform of antizipativ
 srwhimsically
 svform of antologizar
@@ -1583,12 +1583,12 @@ frantonymically
 dndative plural of Antragsdelikt
 dnform of Antragsdelikt
 dnapplication return
-dastrong/mixed nominative/accusative feminine…
+daform of antragstellend
 daform of antriebslos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of antriebslos
-dastrong/mixed nominative/accusative feminine…
+daform of antriebslos
+daform of antriebslos
+daform of antriebslos
 snplural of antropización
 svgerund of antropizar combined with las
 svgerund of antropizar combined with les
@@ -1596,7 +1596,7 @@ svgerund of antropizar combined with los
 svgerund of antropizar combined with nos
 svform of antropizar
 saform of antropocéntrico
-svthird-person plural present subjunctive
+svform of antropomorfizar
 svform of antropomorfizar
 svform of antropomorfizar
 svform of antropomorfizar
@@ -1660,12 +1660,12 @@ svform of apesadumbrar
 dndative plural of Apfelentkerner
 dngenitive of Apfelentkerner
 daform of apfelförmig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of apfelförmig
 daform of apfelförmig
 daform of apfelförmig
-dastrong/mixed nominative masculine singular…
+daform of apfelförmig
+daform of apfelförmig
+daform of apfelförmig
 daform of apfelförmig
 dnform of Apfelsinenbaum
 dnform of Apfelsinenbaum
@@ -1674,9 +1674,9 @@ dnform of Apfelsinensaft
 dnform of Apfelweinessig
 dnform of Apfelweinessig
 dnapple wine cake
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of aphoristisch
+daform of aphoristisch
+daform of aphotometrisch
 faapicoalveolar
 fvform of aplanétiser
 fvform of aplanétiser
@@ -1688,24 +1688,24 @@ srapodeictically
 frapodictically
 snapolipoprotein
 daform of apollinisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of apollinisch
 daform of apollinisch
 daform of apollinisch
-dastrong/mixed nominative masculine singular…
 daform of apollinisch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of apollinisch
+daform of apollinisch
+daform of apollinisch
+daform of apologetisch
+daform of apologetisch
 svonly used in nos apoltronaríamos, first-person…
 faapophlegmatic
 faapothegmatic
 faplural of apoplectiforme
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of apoplektisch
+daform of apoplektisch
 fvform of apostasier
 fvform of apostasier
-dastrong/mixed nominative/accusative feminine…
+daform of aposteriorisch
 snapostille
 svgerund of apostillar combined with las
 svgerund of apostillar combined with les
@@ -1725,14 +1725,14 @@ dnapostrophization (use of apostrophe characters)
 faapotelesmatic
 srtriumphantly
 daform of apothekenfrei
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of apothekenfrei
+daform of apothekenfrei
 daform of apothekenfrei
 fvform of apothéoser
 fvform of apothéoser
 fnplural of apothicairerie
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of apotropäisch
+daform of apotropäisch
 fvform of apparager
 fvform of appareiller
 fvform of appareiller
@@ -1743,20 +1743,20 @@ fvform of apparenter
 fvform of appartenir
 faplural of appendiciforme
 faplural of appendiculaire
-dastrong/mixed nominative/accusative feminine…
+daform of appendikuliert
 fvform of appertiser
 fvform of appertiser
 fvform of appesantir
-fvfirst-person plural imperfect indicative
+fvform of appesantir
 daform of appetitlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of appetitlich
-dastrong/mixed nominative masculine singular…
+daform of appetitlich
+daform of appetitlich
+daform of appetitlich
 daform of appetitlich
 daform of appetitlos
 dasuperlative degree of appetitlos
-dastrong/mixed nominative masculine singular…
+daform of appetitlos
 daform of appetitlos
 fnplural of applaudisseuse
 dndative plural of Apportierhund
@@ -1773,7 +1773,7 @@ fvform of apprivoiser
 frapprovingly
 fvform of approfondir
 fvform of approfondir
-fvsecond-person plural imperfect indicative
+fvform of approfondir
 fvform of approprier
 fnplural of appropriatrice
 fvform of approximer
@@ -1826,7 +1826,7 @@ svgerund of apuntillar combined with los
 svgerund of apuntillar combined with nos
 svform of apuntillar
 daform of aquamarinblau
-dastrong/mixed nominative masculine singular
+daform of aquamarinblau
 daform of aquamarinblau
 daaquamarine (in colour)
 fvform of aquareller
@@ -1836,12 +1836,12 @@ dnaquarium plant
 faplural of aquariologique
 daform of äquatornah
 dasuperlative degree of äquatornah
-dastrong/mixed nominative masculine singular…
+daform of äquatornah
 daform of äquatornah
 svonly used in nos aquerenciábamos, first-person…
 svform of aquerenciarse
 svform of aquerenciarse
-svgerund
+svgerund of aquerenciarse
 svform of aquerenciarse
 svonly used in nos aquerenciáramos, first-person…
 svonly used in nos aquerenciáremos, first-person…
@@ -1871,10 +1871,10 @@ dndative plural of Arbeitsdienst
 dnReich Labour Service field doctor. A medical…
 dnform of Arbeitsgericht
 daform of arbeitsmäßig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of arbeitsmäßig
-dngenitive/dative/accusative singular
+daform of arbeitsmäßig
+daform of arbeitsmäßig
+dnform of Arbeitsmensch
 dnform of Arbeitsschluss
 dnform of Arbeitsschritt
 dndative plural of Arbeitsschutz
@@ -1894,8 +1894,8 @@ fnarchaeoastronomer
 faarcheographic, archaeographic
 faplural of archéolithique
 faplural of archéométrique
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of archetypisch
+daform of archetypisch
 fnplural of archichapelain
 fnplural of archiconfrérie
 faform of archidiocésain
@@ -1911,7 +1911,7 @@ fvform of architecturer
 fvform of architecturer
 fvform of architecturer
 fvform of architecturer
-fvfirst-person plural imperfect indicative
+fvform of architecturer
 snplural of arcosauriforme
 snplural of arcosauromorfo
 dnplural of Arenbergerin
@@ -1929,17 +1929,17 @@ svgerund of argumentar combined with los
 svgerund of argumentar combined with nos
 fvform of argumenter
 fnplural of argumentateuse
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of argumentativ
+daform of argumentativ
 faplural of argumentatoire
 fvform of argumenter
 daform of argwöhnisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of argwöhnisch
 daform of argwöhnisch
 daform of argwöhnisch
-dastrong/mixed nominative masculine singular…
+daform of argwöhnisch
+daform of argwöhnisch
+daform of argwöhnisch
 daform of argwöhnisch
 dndative plural of Ariernachweis
 dnform of Ariernachweis

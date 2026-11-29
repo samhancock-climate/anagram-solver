@@ -1,6 +1,6 @@
 #n2tp7p
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of riffeln
+dvform of riffeln
 fvform of rifler
 fvform of rifler
 fvform of rifler
@@ -11,10 +11,10 @@ fvform of rifler
 fvform of rifler
 snplural of rigidez
 daform of rigide
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of rigide
-dastrong/mixed nominative/accusative feminine…
+daform of rigide
+daform of rigide
+daform of rigide
 fvform of rigidifier
 svform of regir
 svform of regir
@@ -28,7 +28,7 @@ samasculine plural of rigoroso
 saRigvedic
 snrut
 svonly used in nos rilábamos, first-person plural…
-svgerund
+svgerund of rilarse
 svonly used in nos riláramos, first-person plural…
 svonly used in nos rilaremos, first-person plural…
 svonly used in os rilaríais, second-person plural…
@@ -42,7 +42,7 @@ fvform of rimailler
 fvform of rimailler
 fvform of rimailler
 fvfeminine singular of rimaillé
-fvsecond-person plural present indicative
+fvform of rimailler
 svgerund of rimar combined with la
 svgerund of rimar combined with le
 svgerund of rimar combined with lo
@@ -61,7 +61,7 @@ svform of rimbombar
 svform of rimbombar
 svto reverberate, resound, boom
 svform of rimbombar
-svthird-person plural present subjunctive
+svform of rimbombar
 svform of rimbombar
 fvform of rimer
 fvform of rincer
@@ -91,11 +91,11 @@ svform of ringar
 svform of ringar
 dngenitive singular of Ringchen
 dvform of ringeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of ringeln
+dvform of ringeln
 dngenitive singular of Ringlein
 dnalternative form of Reneklode
-svfirst-person plural present subjunctive
+svform of ringar
 dnform of Ringwall
 dngenitive singular of Rinnsal
 snplural of rinóforo
@@ -110,7 +110,7 @@ fvform of riocher
 fvform of riocher
 fvform of riocher
 fvform of riocher
-fvfirst-person plural imperfect indicative
+fvform of riocher
 safeminine singular of riolítico
 sarhyolitic
 saplural of riosense
@@ -118,7 +118,7 @@ fvform of ripailler
 fvform of ripailler
 fvform of ripailler
 fvfeminine singular of ripaillé
-fvsecond-person plural present indicative
+fvform of ripailler
 fvform of riper
 fvform of riper
 svform of ripear
@@ -146,7 +146,7 @@ fvform of ripoliner
 fvfeminine singular of ripoliné
 fvto paint (poorly)
 fvmasculine plural of ripoliné
-fvsecond-person plural present indicative
+fvform of ripoliner
 svform of ripostar
 svfeminine singular of ripostado
 svpast participle of ripostar
@@ -163,15 +163,15 @@ fasynonym of risqué; risky
 fvform of risquer
 fvform of risquer
 fafeminine singular of risqueur
-dastrong/mixed nominative/accusative feminine…
+daform of rissfest
 fvform of rissoler
 fvform of rissoler
 fvform of rissoler
 fvform of rissoler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of rissoler
+fvform of rissoler
 fvform of ristourner
-svfirst/third-person singular present subjunctive
+svform of ritualizar
 dnplural of Ritual
 fvform of rivaliser
 fvform of rivaliser
@@ -187,7 +187,7 @@ saof or supporting Fructuoso Rivera (first…
 fvform of riveter
 fvform of riveter
 fvform of riveter
-fvfirst-person plural imperfect indicative
+fvform of riveter
 fariparian
 svform of rizar
 snplural of rizadura
@@ -223,13 +223,13 @@ svform of roblar
 saof, from or relating to Robledo de Chavela
 sarivetted
 faRobloxian
-svthird-person plural present subjunctive
+svform of robotizar
 svform of robotizar
 fvform of robotiser
 fvform of robotiser
 fvform of robotiser
 fvto robotize
-fvsecond-person plural present indicative
+fvform of robotiser
 svform of robotizar
 svform of robotizar
 svto robotize/robotise, roboticize/roboticise
@@ -250,7 +250,7 @@ snfemale equivalent of rochelero
 saplural of rochense
 dvform of rochieren
 dvform of rochieren
-dvfirst/third-person singular preterite
+dvform of rochieren
 svform of rociar
 snwatering can
 svform of rociar
@@ -281,13 +281,13 @@ fvform of rocker
 fvform of rocker
 fvform of rocker
 fvform of rocker
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rockig
+daform of rockig
 dnrock and roll icon, rockstar
 dngenitive singular of Röcklein
 dnform of Rockoper
 dnforceful rock singer (especially female)
-dnnominative/genitive/dative/accusative plural
+dnform of Rocktrio
 snrockiness
 snplural of rodadero
 snplural of rodamina
@@ -300,7 +300,7 @@ fvform of rôder
 safeminine singular of rodeador
 svform of rodear
 dalet off school because of snowy weather
-dvsecond-person singular preterite
+dvform of rödeln
 fvform of rôder
 snfemale equivalent of rodesiano (“Rhodesian”)
 saknee
@@ -328,7 +328,7 @@ fvform of rognonner
 fvfeminine singular of rognonné
 fvto grumble
 fvmasculine plural of rognonné
-fvsecond-person plural present indicative
+fvform of rognonner
 frhaughtily, contemptuously
 dngenitive singular of Roheisen
 dngenitive singular of Rohling
@@ -350,7 +350,7 @@ fvform of roidir
 fvform of roidir
 fvform of roidir
 fvform of roidir
-fvsecond-person plural present indicative
+fvform of roidir
 svform of rojear
 svform of rojear
 svform of rojear
@@ -375,8 +375,8 @@ svform of rolar
 svform of rolar
 dngenitive singular of Röllchen
 dncable ferry, chain ferry
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rollig
+daform of rollig
 saplural of rollista
 dnplural of Rollrate
 dnfurling sail
@@ -388,21 +388,21 @@ fvform of romancer
 fvpresent participle of romancer
 svform of romancear
 svform of romancear
-svthird-person plural present subjunctive
+svform of romancear
 svform of romanzar
 fvform of romancer¦snfemale equivalent of romancero
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of romancer
+fvform of romancer
 saof, from or relating to the city of La Romana,…
 dain the manner of a novel
-svthird-person plural present subjunctive
+svform of romanizar
 svform of romanizar
 sna type of lattice door
 fvform of romaniser
 fvform of romaniser
 fvform of romaniser
 fvfeminine singular of romanisé
-fvsecond-person plural present indicative
+fvform of romaniser
 fnRomanist
 svform of romanizar
 svform of romanizar
@@ -463,12 +463,12 @@ fvpresent participle of ronéoter
 fvfeminine plural of ronéoté
 fvform of ronéoter
 fvform of ronéoter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ronéoter
+fvform of ronéoter
 fvform of ronfler
 fvform of ronfler
 fvform of ronfler
-fvfirst-person plural imperfect indicative
+fvform of ronfler
 fvform of ronger
 fafeminine singular of rongeant
 famasculine plural of rongeant
@@ -477,7 +477,7 @@ fvform of ronger
 fvform of ronger
 fvform of ronger
 fnplural of rongeüre
-svfirst-person plural present subjunctive
+svform of roncar
 snplural of ronquera
 snplural of ronqueta
 safeminine singular of ronquillo
@@ -486,7 +486,7 @@ fvform of ronronner
 fvform of ronronner
 fvform of ronronner
 fvfeminine singular of ronronné
-dvsecond-person singular preterite
+dvform of röntgen
 svform of ronzar
 svform of ronzar
 svform of ronzar
@@ -516,7 +516,7 @@ svinfinitive of rootear combined with te
 svform of rootear
 svform of rootear
 svform of rootear
-svfirst-person plural present subjunctive
+svform of rootear
 fvform of roquer
 fvform of roquer
 svform of roquear
@@ -531,7 +531,7 @@ svform of roquear
 svform of roquear
 svform of roquear
 svform of roquear
-svfirst-person plural present subjunctive
+svform of roquear
 saplural of roquense
 fvform of roquer
 fvform of roquer
@@ -566,19 +566,19 @@ svform of rosear
 fna reed bed
 dnrosickyite
 daform of rosig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of rosig
 daform of rosig
-dastrong/mixed nominative masculine singular…
+daform of rosig
+daform of rosig
+daform of rosig
 daform of rosig
 fvform of rosir
 fvform of rosir
 fvpresent participle of rosir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of rosir
+fvform of rosir
 farosolic
-svfirst-person plural present subjunctive
+svform of roscar
 snplural of rosquete
 fvform of rosser
 fvform of rosser
@@ -586,7 +586,7 @@ fvform of rosser
 fvform of rosser
 fvform of rosser
 fvform of rosser
-dvsecond-person singular preterite
+dvform of rosten
 svform of rostir
 svform of rostizar
 svgerund of rostir
@@ -597,8 +597,8 @@ svform of rostir
 svform of rostir
 svform of rostir
 svform of rostir
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rostig
+daform of rostig
 svform of rostir
 svform of rostir
 svform of rostir
@@ -608,8 +608,8 @@ dnrusty-spotted cat (Prionailurus rubiginosus)
 fafeminine plural of rostral¦saplural of rostral
 sndiminutive of rostro
 daform of rostrot
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rostrot
+daform of rostrot
 safeminine plural of rosulado
 samasculine plural of rosulado
 snrhotacism
@@ -634,27 +634,27 @@ fnplural of rotengle
 fvform of roter
 dnform of Rotfuchs
 daform of rotgelb
-dastrong/mixed nominative masculine singular
+daform of rotgelb
 daform of rotgelb
 dareddish-gold (in colour)
 daform of rot-grün
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rot-grün
+daform of rot-grün
 daform of rot-grün
 dndative plural of Rotguss
 dngenitive singular of Rotguss
 daform of roth
 dasuperlative degree of roth
-dastrong/mixed nominative masculine singular…
+daform of roth
 daform of roth
 dnform of Rothuhn
 dngenitive singular of Rothuhn
 dvform of rotieren
-dvsecond-person plural preterite
+dvform of rotieren
 snplural of rotífero
 fvform of rôtir
 fvform of rôtir
-fvsecond-person plural imperfect indicative
+fvform of rôtir
 dndative plural of Rotkohl
 dngenitive of Rotkohl
 dndative plural of Rotkopf
@@ -705,12 +705,12 @@ svinfinitive of roturar combined with te
 svform of roturar
 svform of roturar
 svform of roturar
-svfirst-person plural present subjunctive
+svform of roturar
 snplural of roturita
 dndative plural of Rotwein
 dngenitive singular of Rotwein
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rotzig
+daform of rotzig
 fvform of rouer
 fvform of rouer
 fvform of roubler
@@ -734,7 +734,7 @@ fvform of rougir
 fvform of rougir
 fvpresent participle of rouiller
 farusty
-fvsecond-person plural imperfect indicative
+fvform of rouiller
 fnretting
 fnrettery
 fvform of rouler
@@ -793,13 +793,13 @@ svform of rubricar
 svform of rubricar
 svform of rubricar
 svform of rubricar
-svthird-person plural present subjunctive
+svform of rubricar
 dngenitive singular of Rübstiel
 fvform of rucher
 fvform of rucher
 daform of ruchbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ruchbar
+daform of ruchbar
 daform of ruchbar
 fvform of rucher
 fvform of rucher
@@ -810,8 +810,8 @@ fvform of rucher
 dngenitive singular of Rückbau
 dnbackpressure
 dvform of ruckeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of ruckeln
+dvform of ruckeln
 dngenitive singular of Rückgeld
 dngenitive singular of Rückkauf
 dngenitive singular of Rücklauf
@@ -824,19 +824,19 @@ dnform of Rückwurf
 dngenitive singular of Rückwurf
 fnRudbeckia
 saplural of ruderal
-dvsecond-person singular preterite
+dvform of rudern
 fvform of rudoyer
 fvform of rudoyer
 fvform of rudoyer
 fvform of rudoyer
 fvform of rudoyer
 fvform of rudoyer
-fvfirst-person plural imperfect indicative
+fvform of rudoyer
 dndative plural of Ruffall
 dngenitive singular of Ruffall
 dvform of rüffeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of rüffeln
+dvform of rüffeln
 dndative plural of Rufmord
 svform of rugar
 svform of rugar
@@ -859,8 +859,8 @@ dnrest mass
 dngenitive singular of Ruhetag
 daform of ruhig
 daform of rührend
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rührig
+daform of rührig
 svform of ruinar
 svform of ruinar
 svform of ruinar
@@ -889,8 +889,8 @@ snplural of ruletera
 snplural of ruletero
 safeminine plural of rulfiano
 samasculine plural of rulfiano
-dvsecond-person singular preterite
-dvfirst-person singular present
+dvform of rülpsen
+dvform of rumalbern
 dvform of rumalbern
 svform of rumbear
 svform of rumbear
@@ -926,7 +926,7 @@ svform of rumbiar
 svform of rumbiar
 svform of rumbiar
 svform of rumbiar
-svfirst-person plural present subjunctive
+svform of rumbiar
 farumenic
 dvform of rumhängen
 dvform of rumhängen
@@ -946,13 +946,13 @@ fvform of ruminer
 fvform of ruminer
 fvform of ruminer
 fvform of ruminer
-fvfirst-person plural imperfect indicative
+fvform of ruminer
 dvto be able to avoid/get around something
 dvform of rumkümmeln
-dvfirst-person singular dependent present
+dvform of rumkümmeln
 dvform of rummeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of rummeln
+dvform of rummeln
 svform of rumorar
 svform of rumorar
 svmasculine plural of rumorado
@@ -977,28 +977,28 @@ svform of rumorar
 svform of rumorear
 svform of rumorear
 svform of rumorear
-svfirst-person plural present subjunctive
-dvsecond-person singular preterite
-dvsecond-person plural preterite
+svform of rumorar
+dvform of rumoren
+dvform of rumpeln
 dninitial and final clipping (e.g. Elisabeth → Lisa)
 dngenitive singular of Ründchen
 dvform of rundend
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
+dvform of rundend
+dvform of rundend
 dvform of rundend
 daform of rund
 dasuperlative degree of rund
-dastrong/mixed nominative masculine singular…
 daform of rund
-dvsecond-person singular preterite
+daform of rund
+dvform of runden
 dnplural of Rundiste
 dndative singular of Rundlauf
 dngenitive singular of Rundlauf
 dnbread roll, bun, roll
 faruniform
 daform of runisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of runisch
+daform of runisch
 daform of runisch
 snrunology
 fnrunology
@@ -1006,20 +1006,20 @@ svform of runrunear
 svform of runrunear
 svto whirr
 svform of runrunear
-svthird-person plural present subjunctive
+svform of runrunear
 svform of runrunear
 dvform of runzeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of runzeln
+dvform of runzeln
 fvform of ruper
 fvform of ruper
 fvform of ruper
-dastrong/mixed nominative/accusative feminine…
+daform of ruppig
 daform of rural
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of rural
-svthird-person plural present subjunctive
+daform of rural
+daform of rural
+svform of ruralizar
 svform of ruralizar
 snrurality
 snruralism
@@ -1029,7 +1029,7 @@ svto ruralize
 svform of ruralizar
 daform of rural
 dasuperlative degree of rural
-dastrong/mixed nominative masculine singular…
+daform of rural
 daform of rural
 svform of rusificar
 svform of rusificar
@@ -1049,16 +1049,16 @@ fvform of russifier
 fvform of russifier
 fvform of russifier
 fvfeminine singular of russifié
-fvsecond-person plural present indicative
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+fvform of russifier
+daform of rußig
+daform of rußig
 fnplural of russiste
 dnRussian studies (academic discipline)
 daform of rüstern
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of rüstern
-dvsecond-person singular preterite
+daform of rüstern
+daform of rüstern
+dvform of rüsten
 svform of rusticar
 svfeminine singular of rusticado
 svform of rusticar
@@ -1067,9 +1067,9 @@ sawild; rustic
 svform of rusticar
 svform of rusticar
 svform of rusticar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-svthird-person plural present subjunctive
+daform of rüstig
+daform of rüstig
+svform of rusticar
 dngenitive singular of Rüsttag
 svform of rutear
 svform of rutear
@@ -1093,19 +1093,19 @@ svform of rutilar
 svform of rutilar
 svform of rutilar
 svform of rutilar
-svfirst-person plural present subjunctive
+svform of rutilar
 safeminine plural of rutinero
 samasculine plural of rutinero
 dvform of rutschen
-dvsecond-person plural preterite
+dvform of rutschen
 dvform of rütteln
-dvsecond-person plural preterite
+dvform of rütteln
 fvform of rythmer
 fvform of rythmer
 fvform of rythmer
 fvform of rythmer
 fvform of rythmer
-fvfirst-person plural imperfect indicative
+fvform of rythmer
 dndative singular of Saatkorn
 dngenitive singular of Saatkorn
 snplural of sabadete
@@ -1124,7 +1124,7 @@ svform of sabanear
 svform of sabanear
 safeminine plural of sabanero
 samasculine plural of sabanero
-svthird-person plural present subjunctive
+svform of sabatizar
 svform of sabatizar
 svform of sabatizar
 svform of sabatizar
@@ -1134,11 +1134,11 @@ safeminine plural of sabayeño
 samasculine plural of sabayeño
 fvform of sabbatiser
 dvform of sabbeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of sabbeln
+dvform of sabbeln
 dvform of sabbern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of sabbern
+dvform of sabbern
 safeminine plural of sabedor
 safeminine plural of sabidor
 samasculine plural of sabidor
@@ -1172,10 +1172,10 @@ fvform of sablonner
 fvfeminine singular of sablonné
 fvto sand (cover with sand)
 fvform of sablonner
-fvsecond-person plural present indicative
+fvform of sablonner
 fvform of saborder
 fvfeminine plural of sabordé
-fvsecond-person plural imperfect indicative
+fvform of saborder
 snplural of saborete
 svform of saborizar
 svform of saborizar
@@ -1183,7 +1183,7 @@ svform of saborizar
 fvform of saboter
 fvform of saboter
 fvform of saboter
-fvfirst-person plural imperfect indicative
+fvform of saboter
 safeminine plural of saboyano
 fvform of sabrer
 fvform of sabrer
@@ -1211,8 +1211,8 @@ fvform of saccader
 fvpresent participle of saccader
 fvform of saccader
 fvform of saccader
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of saccader
+fvform of saccader
 fvform of saccager
 fvform of saccager
 fvform of saccager
@@ -1243,7 +1243,7 @@ dngenitive singular of Sackgeld
 dndative singular of Sackloch
 dngenitive singular of Sackloch
 dncum
-svfirst-person plural present subjunctive
+svform of sacodir
 svform of sacodir
 svfeminine plural of sacodido
 svmasculine plural of sacodido
@@ -1268,7 +1268,7 @@ fvform of sacquer
 fvform of sacquer
 fvform of sacquer
 fvform of sacquer
-fvfirst-person plural imperfect indicative
+fvform of sacquer
 fvform of sacrer
 svform of sacralizar
 fvform of sacraliser
@@ -1306,14 +1306,14 @@ svform of saetear
 svform of saetear
 svform of saetear
 svform of saetear
-svfirst-person plural present subjunctive
+svform of saetear
 saplural of safávida
 dnsafflorite
 fneben tree Pachylobus edulis (syn. Dacryodes…
 snsafranin
 dngenitive singular of Säftchen
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of saften
+daform of saftig
 fnplural of sagacité
 snplural of sagardúa
 samasculine plural of sagartio
@@ -1322,7 +1322,7 @@ fnA midhusband, a male midwife
 dnform of Sägemehl
 dngenitive singular of Sägemehl
 daform of sägerau
-dastrong genitive masculine/neuter singular
+daform of sägerau
 dacomparative degree of sägerau
 daform of sägerau
 dngenitive singular of Sägespan
@@ -1335,8 +1335,8 @@ famasculine plural of saharien
 safeminine singular of saheliano
 saSahelian
 famasculine plural of sahélien
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sahnig
+daform of sahnig
 svform of sahumar
 svform of sahumar
 svfeminine plural of sahumado
@@ -1353,12 +1353,12 @@ svform of sahumar
 svform of sahumar
 svform of sahumar
 svform of sahumar
-svfirst-person plural present subjunctive
+svform of sahumar
 fvform of saigner
 fvform of saigner
 fvform of saigner
 fnsynonym of achillée millefeuille (“nosebleed…
-fvfirst-person plural imperfect indicative
+fvform of saigner
 fnsalience; saliency
 fnplural of sainbois
 snfemale equivalent of sainetero
@@ -1378,8 +1378,8 @@ svform of sajar
 svform of sajar
 svform of sajar
 svform of sajar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sakral
+daform of sakral
 dnform of Sakrileg
 daform of säkulär
 saSalazarese
@@ -1415,7 +1415,7 @@ svform of salcochar
 svform of salcochar
 svto cook food in water and salt (especially meat,…
 svform of salcochar
-svthird-person plural present subjunctive
+svform of salcochar
 svform of salcochar
 svform of saldar
 svform of saldar
@@ -1423,7 +1423,7 @@ svinfinitive of saldar combined with les
 svform of saldar
 dvto determine an account balance
 dnagent noun of saldieren
-dvfirst/third-person singular preterite
+dvform of saldieren
 safeminine plural of saledizo
 samasculine plural of saledizo
 snnative or inhabitant of Salento (usually male)
@@ -1446,17 +1446,17 @@ fvpresent participle of salifier
 fvfeminine plural of salifié
 fvform of salifier
 fvform of salifier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of salifier
+fvform of salifier
 samasculine plural of salinero
-svthird-person plural present subjunctive
+svform of salinizar
 svform of salinizar
 fvform of saliniser
 fvform of saliniser
 fvform of saliniser
 fvfeminine singular of salinisé
 fvto salinate
-fvsecond-person plural present indicative
+fvform of saliniser
 saof, pertaining to, or supporting Carlos Salinas…
 fnplural of salinité
 svform of salinizar
@@ -1481,10 +1481,10 @@ svform of salivar
 svform of salivar
 fvform of saliver
 svform of salivar
-svfirst-person plural present subjunctive
+svform of salivar
 fvform of saliver
 fvform of saliver
-fvfirst-person plural imperfect indicative
+fvform of saliver
 faSeljuk (of or related to Seljuk, his dynasty,…
 svform of sallar
 svform of sallar
@@ -1498,7 +1498,7 @@ svinfinitive of sallar combined with nos
 svform of sallar
 svform of salmodiar
 sapsalmodic
-svthird-person plural present subjunctive
+svform of salmodiar
 sasalmon
 fnsalmonid
 snsalmonid
@@ -1506,9 +1506,9 @@ snplural of salonero
 fvform of saloper
 fvform of saloper
 fvform of saloper
-fvfirst-person plural imperfect indicative
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+fvform of saloper
+daform of salopp
+daform of salopp
 snEpsom salts
 fnplural of salpêtre
 danitrous
@@ -1517,7 +1517,7 @@ svform of salpresar
 svform of salpresar
 svto salt, to season or preserve with salt
 svform of salpresar
-svthird-person plural present subjunctive
+svform of salpresar
 svform of salpresar
 snsalsalate
 sna salsatheque; a discotheque that only plays…
@@ -1542,7 +1542,7 @@ svinfinitive of salsear combined with te
 svform of salsear
 svform of salsear
 svform of salsear
-svfirst-person plural present subjunctive
+svform of salsear
 snsaltation
 fndancer, jumper
 sna descendant of mestizos with characteristics of…
@@ -1562,22 +1562,22 @@ fvform of saluer
 snpounce (in calligraphy)
 svsecond-person plural imperative of salvar…
 svsecond-person plural imperative of salvar…
-svthird-person singular present indicative
+svform of salvequear
 svform of salvequear
 svform of salvequear
 sasalvific; salvative
 snplural of salvilla
 daform of salzarm
-dastrong genitive masculine/neuter singular
+daform of salzarm
 dacomparative degree of salzarm
 dasaltlike
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of salzig
+daform of salzig
 dndative of Salzkorn
 dngenitive of Salzkorn
 dnplural of Salzlake
 daform of salzlos
-dastrong/mixed nominative masculine singular
+daform of salzlos
 daform of salzlos
 dnplural of Salzsole
 dnform of Salzteig
@@ -1587,25 +1587,25 @@ saplural of samánida
 dngenitive singular of Samarium
 dnsamarskite
 svform of sambenitar
-svfirst/third-person singular present subjunctive
+svform of sambenitar
 safeminine plural of sambiano
 samasculine plural of sambiano
 fnplural of sambuque
 daform of sämig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sämig
+daform of sämig
 daform of sämig
 daform of sämig
 dasuperlative degree of sämig
-dastrong/mixed nominative masculine singular…
+daform of sämig
 daform of sämig
 daform of samisch
-dastrong genitive masculine/neuter singular
+daform of samisch
 dacomparative degree of samisch
 daform of samisch
 dndative plural of Sämling
 dvform of sammeln
-dvsecond-person plural preterite
+dvform of sammeln
 dngenitive singular of Samoaner
 saSamogitian
 svform of samplear
@@ -1618,8 +1618,8 @@ svform of samplear
 dnvelvet blanket, velvet cover
 dnplural of Samtente
 dnvelvet gecko (Oedura)
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of samtig
+daform of samtig
 svform of sanar
 snfemale equivalent of sanabrés
 snson of a gun
@@ -1633,15 +1633,15 @@ sapertaining to or resembling characteristics of…
 svform of sancochar
 svform of sancochar
 svform of sancochar
-svthird-person plural present subjunctive
+svform of sancochar
 dnplural of Sandbox
-dnnominative/accusative/genitive plural
+dnform of Sanddorn
 dngenitive singular of Sanddorn
 dnform of Sandguss
 snplural of sandiar
 fafeminine singular of sandien
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sandig
+daform of sandig
 dnsand cat (Felis margarita)
 dndative of Sandkorn
 dndative of Sandmann
@@ -1666,7 +1666,7 @@ fvform of sangler
 fvform of sangler
 fvform of sangler
 safeminine plural of sangley
-fvfirst-person plural imperfect indicative
+fvform of sangler
 fvform of sangloter
 fvform of sangloter
 fvform of sangloter
@@ -1679,9 +1679,9 @@ safeminine plural of sangrón
 snplural of sangüeño
 dvpresent participle of sanieren
 dvform of sanieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-svthird-person plural present subjunctive
+dvform of sanieren
+dvform of sanieren
+svform of sanitizar
 svform of sanitizar
 svform of sanitizar
 svform of sanitizar
@@ -1709,7 +1709,7 @@ saplural of santista
 fvform of saouler
 fvform of saouler
 fvform of saouler
-fvfirst-person plural imperfect indicative
+fvform of saouler
 fvform of saper
 fvform of saper
 svform of sapear
@@ -1719,7 +1719,7 @@ svform of sapear
 svform of sapear
 svform of sapear
 fvform of saper
-dastrong/mixed nominative/accusative feminine…
+daform of saphiren
 fnsapphirine
 snplural of sapidez
 fnplural of sapidité
@@ -1756,7 +1756,7 @@ fvform of sarcler
 fvform of sarcler
 fvform of sarcler
 fvform of sarcler
-fvfirst-person plural imperfect indicative
+fvform of sarcler
 snsarcolemma
 snsarcomere
 fnplural of sarcopte
@@ -1765,7 +1765,7 @@ fnplural of sardoine
 snplural of sardonia
 snsardonyx
 snplural of sargenta
-svthird-person singular present indicative
+svform of sargentear
 snaugmentative of sargento
 safeminine singular of sargónico
 saSargonic
@@ -1773,8 +1773,8 @@ svform of sarmentar
 svto gather pruned vine-shoots
 svform of sarmentar
 svform of sarmentar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of sarmentar
+svform of sarmentar
 safeminine singular of sarniento
 fafeminine singular of sarrazin
 fafeminine plural of sarrois
@@ -1792,7 +1792,7 @@ fvform of sasser
 fvform of sasser
 fvform of sasser
 snplural of satanasa
-svthird-person plural present subjunctive
+svform of satanizar
 svform of satanizar
 svform of satanizar
 snfemale equivalent of satauteño
@@ -1815,30 +1815,30 @@ svform of satinar
 fvform of satiner
 svform of satinar
 fvform of satiner
-svfirst-person plural present subjunctive
+svform of satinar
 fvform of satiner
 fvform of satiner
 fvform of satiner
-fvfirst-person plural imperfect indicative
-svthird-person plural present subjunctive
+fvform of satiner
+svform of satirizar
 svform of satirizar
 fvform of satiriser
 fvform of satiriser
 fvform of satiriser
 fvfeminine singular of satirisé
-fvsecond-person plural present indicative
+fvform of satiriser
 svform of satirizar
 svform of satirizar
 snplural of satrapía
 dvform of satteln
-dvsecond-person plural preterite
+dvform of satteln
 daform of satt
 dasuperlative degree of satt
-dastrong/mixed nominative masculine singular…
+daform of satt
 daform of satt
 dvform of sättigen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of sättigen
+dvform of sättigen
 dvform of sattsehen
 dvform of sattsehen
 dvform of sattsehen
@@ -1855,7 +1855,7 @@ fvform of saturer
 fvform of saturer
 fvform of saturer
 fvform of saturer
-fvfirst-person plural imperfect indicative
+fvform of saturer
 famasculine plural of saturnin
 fnfemale equivalent of satyre
 fnsatyriasis (uncontrollable sexual desire)
@@ -1870,16 +1870,16 @@ dninter-set rest
 dnsynonym of Satzverbindung
 dnsloven, litterbug
 dvform of säubern
-dvsecond-person plural preterite
+dvform of säubern
 dngenitive singular of Saubrot
 daform of sauer
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sauer
+daform of sauer
 daform of sauer
 dnany plant of the sedge family (Cyperaceae).
 daform of sauer
 dasuperlative degree of sauer
-dastrong/mixed nominative masculine singular…
+daform of sauer
 daform of sauer
 dninternal combustion engine without forced…
 dngenitive singular of Saugnapf
@@ -1892,8 +1892,8 @@ daform of saukalt
 faplural of saumache
 dnform of Saumfarn
 dngenitive singular of Saumfarn
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of säumig
+daform of säumig
 fnA young salmon
 fafeminine plural of saumoné
 dnform of Saumpfad
@@ -1904,12 +1904,12 @@ fvform of saumurer
 fvpresent participle of saumurer
 fvform of saumurer
 fvform of saumurer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of saumurer
+fvform of saumurer
 fnplural of saunerie
 dvform of saunieren
 dvform of saunieren
-dvfirst/third-person singular preterite
+dvform of saunieren
 fvform of saupoudrer
 fvform of saurer
 daacid-free
@@ -1928,12 +1928,12 @@ fvform of saurir
 fvform of saurir
 fvform of saurir
 fvform of saurir
-fvsecond-person plural present indicative
+fvform of saurir
 dvform of säuseln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of säuseln
+dvform of säuseln
 fvform of sauter
-dastrong/mixed nominative/accusative feminine…
+daform of sauteuer
 dvform of sautieren
 fvform of sautiller
 fvform of sautiller
@@ -1971,7 +1971,7 @@ fvform of scalper
 fvform of scalper
 fvform of scalper
 fvform of scalper
-fvfirst-person plural imperfect indicative
+fvform of scalper
 fvform of scander
 fvform of scander
 fvform of scander
@@ -1983,7 +1983,7 @@ fvform of scanner
 fvform of scanner
 fvform of scanner
 fvform of scanner
-fvfirst-person plural imperfect indicative
+fvform of scanner
 fnplural of scantrad
 fnplural of scapulum
 fvform of scarifier
@@ -1995,7 +1995,7 @@ fvform of sceller
 fvform of scénariser
 dnform of Schabbat
 dnalternative spelling of Schabbat
-dvsecond-person singular preterite
+dvform of schaben
 dvform of schachern
 dnalternative form of Schadchen
 dnshadchen (Jewish marriage broker)

@@ -382,7 +382,7 @@ epA town in La Unión department, El Salvador.¦spa town in La Unión department
 epcounty or district in Micronesia
 epA town in the Rural City of Ararat and the Shire of Northern Grampians, central western Victoria, Australia
 spPompey (Roman dude)
-fvform of pondérer¦svthird-person singular present indicative
+fvform of pondérer¦svform of ponderar
 epA town and commune of Pyrénées-Atlantiques department, Nouvelle-Aquitaine, in southwestern France.¦fpPontacq (a town and commune of…
 epA town in Saskatchewan, Canada.
 epA town in South Gippsland Shire, south eastern Victoria, Australia.
@@ -588,7 +588,7 @@ enplural of riggle
 enA small stream.
 epA surname.
 evpresent participle and gerund of rill
-enplural of rincón¦fvfirst-person plural present indicative
+enplural of rincón¦fvform of rincer
 epA municipality of Innlandet, Norway, formerly part of the county of Oppland.
 epplural of Ringle
 epAn unincorporated community and census-designated place in East Amwell Township, Hunterdon County, New…
@@ -644,7 +644,7 @@ enplural of rother
 enplural of rotolo
 epA language spoken on the island of Rotuma in Fiji.
 epcounty or district in Saint Lucia
-enplural of routon¦fvfirst-person plural present indicative
+enplural of routon¦fvform of router
 epA municipality of Croatia.
 epA female given name from the Germanic languages.
 epA female given name of rare usage.
@@ -1012,7 +1012,7 @@ epcounty or district in Norway
 epcounty or district in Timor Leste
 epcounty or district in Norway
 epcounty or district in Kyrgyzstan
-dastrong/mixed nominative/accusative feminine…¦epA female given name from French.¦fpa female given name, variant of Solange
+daform of solenn¦epA female given name from French.¦fpa female given name, variant of Solange
 epcounty or district in Brazil
 epA surname.
 epA surname transferred from the given name, a variant of Solomon.
@@ -1951,7 +1951,7 @@ enplural of polone.¦saPolish (from or native to Poland)
 enplural of deckel¦dngenitive singular of Deckel
 enplural of doping¦snplural of doping¦dngenitive singular of Doping
 enplural of gurami¦snplural of gurami
-eaHighest or best.¦dvsecond-person singular preterite
+eaHighest or best.¦dvform of hauen
 enA program or algorithm that optimizes code using in-line expansion.¦dnrollerblade; in-line skate
 evsecond-person singular simple present indicative of mind¦dasuperlative degree of minder
 enObsolete form of phlegm.¦dnphlegm
@@ -1962,12 +1962,12 @@ enBlood money, the monetary value assigned to a person, set according to their r
 enA style of music that originated in Martinique in the 19th century, combining the traditional bélé music…¦fnbiguine
 enA Uruguayan sandwich made with filet mignon, mozzarella, tomatoes, mayonnaise, olives, eggs, etc.¦sndiminutive of chivo (“little goat”)
 evTo boo; to shout down.¦fvpast participle of conspuer
-enArchaic spelling of eponym.¦faeponymous (who lends his or her name)¦dastrong/mixed nominative/accusative feminine…
+enArchaic spelling of eponym.¦faeponymous (who lends his or her name)¦daform of eponym
 enSynonym of candlewood (“the tree Dacryodes excelsa”).¦fngum, gumtree
 enplural of gourbi¦fnplural of gourbi
 evprevent¦fvform of prévenir
 erAlternative form of pro rata.¦fnproportion
-evObsolete spelling of incur.¦svthird-person singular present indicative
+evObsolete spelling of incur.¦svform of incurrir
 enplural of bancal¦famasculine plural of bancal
 enAny part of a rampart or parapet which deviates from the general direction.¦fnchip (small broken piece of material)
 enplural of Etarra¦saplural of etarra
@@ -1988,8 +1988,8 @@ enplural of froste¦dngenitive singular of Frost
 enArchaic spelling of cathode.¦dncathode
 enplural of pinsel¦dngenitive singular of Pinsel
 enplural of plakat¦dngenitive singular of Plakat
-earabid; affected with rabies¦svsecond-person singular voseo imperative of…¦dastrong/mixed nominative/accusative feminine…
-enObsolete spelling of stream.¦fvfirst/third-person singular present…
+earabid; affected with rabies¦svsecond-person singular voseo imperative of…¦daform of rabiat
+enObsolete spelling of stream.¦fvform of streamer
 enplural of visier¦dngenitive singular of Visier
 entime trouble, time pressure, a situation where a player has little time to complete the required moves¦dntime trouble, time pressure, zeitnot
 enplural of botijo¦snplural of botijo

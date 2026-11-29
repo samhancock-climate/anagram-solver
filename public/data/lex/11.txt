@@ -5034,6 +5034,7 @@
 3australians	en
 3bonaventure	n
 3hellenistic	en
+3apollinaire	fn
 3christendom	en
 3stockhausen	n
 3brahmagupta	n
@@ -5773,7 +5774,6 @@
 3unperceived
 3weighbridge
 3woodworkers
-3apollinaire	fn
 3discordance	ef
 3electrifier	ef
 3infantilise	ef

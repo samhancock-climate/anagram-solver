@@ -2,8 +2,8 @@
 fvfeminine plural of mandé
 fvform of mander
 samasculine plural of mandeo
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of mander
+fvform of mander
 svform of manducar
 snAgeneiosus valenciennesi, a South American…
 svfeminine singular of maneado
@@ -15,14 +15,14 @@ snblack howler
 svform of manear
 dnplural of Manege
 svform of manejar
-svfirst-person plural present subjunctive
+svform of manar
 safeminine plural of manés
 snplural of maneta
 svform of mangar
 fvform of manger
 snplural of mangla
 dvform of mangeln
-svthird-person singular present indicative
+svform of manguear
 svform of manguear
 svform of maniatar
 snalternative form of manicure
@@ -40,11 +40,11 @@ svform of manir
 snalternative form of mánager
 fnmannan
 snplural of mañoco
-svfirst/third-person singular present subjunctive
+svform of manotear
 snslap (with the hand)
 fvform of manquer
 fvform of manquer
-svthird-person plural present subjunctive
+svform of mancar
 sngreat fen-sedge, swamp sawgrass (Cladium mariscus)
 svform of mantear
 svform of mantear
@@ -73,15 +73,15 @@ fvpresent participle of mapper
 fvfeminine plural of mappé
 fvform of mapper
 fvform of mapper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of mapper
+fvform of mapper
 svform of maquear
 svform of maquear
 svto lacquer
 svform of maquear
-svthird-person plural present subjunctive
+svform of maquear
 svform of macar
-svfirst/third-person singular present subjunctive
+svform of maquetar
 svform of maquilar
 svform of maquilar
 fvform of marauder
@@ -89,7 +89,7 @@ fvform of marbrer
 fvform of marbrer
 fvform of marbrer
 fvto marble (create a marbled effect)
-fvsecond-person plural present indicative
+fvform of marbrer
 snfemale equivalent of marcero
 samarzas
 dngenitive singular of Marder
@@ -102,12 +102,12 @@ fvform of marger
 fvform of marger
 fvfeminine plural of margé
 dna girl
-fvsecond-person plural imperfect indicative
+fvform of marger
 famasculine plural of marial
 svform of maridar
 samarital
 svform of maridar
-svthird-person plural present subjunctive
+svform of maridar
 svform of maridar
 snfemale equivalent of marieño
 saof, from or relating to Las Marías
@@ -126,7 +126,7 @@ fvfeminine plural of marné
 fvform of marner
 fvform of marner
 fnsynonym of marneron
-fvsecond-person plural imperfect indicative
+fvform of marner
 daform of marode
 snplural of marojo
 dnMaronite (member of the Maronite Church, a…
@@ -144,8 +144,8 @@ snalternative form of almártaga
 dvform of martern
 snram
 snruse, trick, plot
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of marujear
+svform of marujear
 dnPrunus domestica subsp. intermedia (the plant is…
 faMarxian
 fvform of marxiser
@@ -166,10 +166,10 @@ svform of masar
 svform of mascar
 svsecond-person singular imperative of mascar…
 svform of mascar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
 svform of mascujar
-svfirst-person plural present subjunctive
+svform of mascujar
+svform of mascujar
+svform of masar
 snplural of máser
 safeminine plural of másico
 samasculine plural of másico
@@ -186,7 +186,7 @@ dnfemale equivalent of Masure
 snmachicolation
 fnplural of matage
 dvform of matchen
-dvfirst/third-person singular preterite
+dvform of matchen
 svform of matear
 svfeminine singular of mateado
 svpast participle of matear
@@ -196,7 +196,7 @@ svform of matear
 svform of matear
 snmateine
 fvform of mater
-svthird-person plural present subjunctive
+svform of matizar
 snplural of matico
 fvform of matifier
 fvpast participle of matifier
@@ -215,12 +215,12 @@ snfemale equivalent of matrero
 fvform of matricer
 fnplural of matrie
 fafor something to have had a profound impact on a…
-svthird-person singular present indicative
+svform of matrizar
 svform of matrizar
 dngenitive singular of Matsch
 fvfeminine plural of matté
-dastrong/mixed nominative/accusative feminine…
-fvfirst-person plural present indicative
+daform of matt
+fvform of matter
 fvform of maturer
 dnform of Matura
 dvform of mauern
@@ -228,7 +228,7 @@ dvpresent participle of mauern
 safeminine singular of maulino
 safrom the Chilean region of Maule
 svform of maullar
-svthird-person plural present subjunctive
+svform of maullar
 dvform of maunzen
 dvform of mauern
 dndiminutive of Maus (“mouse”)
@@ -249,7 +249,7 @@ svform of mayar
 svform of mayar
 svform of mayar
 svform of mayar
-svfirst-person plural present subjunctive
+svform of mayar
 dnA native or inhabitant of Mayen
 saMayan
 fnplural of mayeur
@@ -289,7 +289,7 @@ svinfinitive of mear combined with las
 svform of mear
 safeminine plural of mecano
 sntumpline
-svthird-person singular present indicative
+svform of mecatear
 svform of mecatear
 svform of mecatear
 svinfinitive of mecer combined with os
@@ -318,10 +318,10 @@ fvform of médier
 fvform of médier¦snfemale equivalent of mediero
 snsharecropper
 fnmediant
-fvsecond-person plural imperfect indicative
+fvform of médier
 fvform of médire
 saMedinan
-fvfirst-person plural present indicative
+fvform of médier
 fvform of médire
 fvform of médire
 fvform of méditer
@@ -346,11 +346,11 @@ fna journey on camelback, especially on meharis
 dnpolygamy
 dvpresent participle of mehren
 dvform of mehren
-dvsecond-person plural preterite
+dvform of mehren
 dvpresent participle of meiden
 dngenitive singular of Meiler
 daform of viel
-fnarchaic spelling of maître¦dvfirst-person singular present
+fnarchaic spelling of maître¦dvform of meistern
 snplural of mejana
 snkickabout
 fvform of méjuger
@@ -374,7 +374,7 @@ svform of melar
 svform of melar
 svform of melar
 dvpresent participle of melden
-svfirst-person plural present subjunctive
+svform of melar
 saof, from or relating to Melo
 svform of melgar
 svfeminine singular of melgado
@@ -383,17 +383,17 @@ svform of melgar
 svform of melgar
 svform of melgar
 svform of melgar
-svthird-person plural present subjunctive
 svform of melgar
-dvfirst-person singular present
+svform of melgar
+dvform of melieren
 famelic
 snplural of melisa
 fnmelisma
 fnA plant in the Melittis genus
 dvpresent participle of melken
 dvform of melken
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of melken
+dvform of melken
 fnplural of mellah
 svform of mellar
 svform of mellar
@@ -409,11 +409,11 @@ dnnative or inhabitant of Memel
 svform of memorar
 svform of memorar
 svform of memorar
-svthird-person plural present subjunctive
+svform of memorar
 svform of menar
 svform of menar
 fvform of menacer
-svthird-person plural present subjunctive
+svform of menazar
 svfeminine plural of menado
 svmasculine plural of menado
 fvform of ménager
@@ -438,7 +438,7 @@ svform of menazar
 svobsolete form of amenazar (“to make threats”)
 fvform of mendier
 fvform of mendier
-svfirst-person plural present subjunctive
+svform of menar
 safeminine plural of menés
 saMemphite
 dnmixture
@@ -446,16 +446,16 @@ svform of menguar
 dnform of Menhir
 dngenitive singular of Mennig
 snplural of mensú
-svfirst/third-person singular present subjunctive
+svform of mensurar
 svform of mensurar
 svsecond-person singular voseo imperative of…
 svform of mentar
 svsecond-person plural imperative of mentir…
 svsecond-person singular voseo imperative of…
 fnpenis
-svthird-person plural present subjunctive
 svform of menuzar
-svthird-person singular present indicative
+svform of menuzar
+svform of menudear
 svform of menudear
 fvform of menuiser
 svform of menuzar
@@ -473,7 +473,7 @@ svsecond-person plural imperative of mercar…
 svform of mercar
 svform of mercar
 svform of mercar
-svthird-person singular present indicative
+svform of mercedar
 svform of mercedar
 samasculine plural of mercio
 fvform of mercurer
@@ -529,7 +529,7 @@ svform of mesar
 svform of mesar
 svform of mesar
 fomy said
-svfirst-person plural present subjunctive
+svform of mesar
 saMessinian
 svthird-person plural imperative of mesar combined…
 famasculine plural of mésial
@@ -538,12 +538,12 @@ snplural of mesito
 dvform of messen
 fvpost-1990 spelling of messeoir
 snfemale equivalent of mesteño
-svfirst/third-person singular present subjunctive
+svform of mesturar
 svform of mesturar
 svform of mesurar
 svform of mesurar
 fvform of mesurer¦snplural of mesura
-svthird-person plural present subjunctive
+svform of mesurar
 snplural of metad
 fnplural of metche
 snplural of meteca
@@ -554,7 +554,7 @@ sameddling
 svform of metilar
 svform of metilar
 svto methylate
-svthird-person plural present subjunctive
+svform of metilar
 snplural of metil
 snplural of metilo
 fvform of métisser
@@ -565,13 +565,13 @@ fvpresent participle of métrer
 fvfeminine plural of métré
 fvform of métrer
 fvform of métrer
-fvsecond-person plural imperfect indicative
+fvform of métrer
 fvform of métriser
 fvpast participle of métriser
 fvform of meubler
 fvform of meubler
 fvform of meubler
-dvfirst-person singular present
+dvform of meucheln
 fvform of meugler
 fvform of meugler
 fvform of meugler
@@ -582,10 +582,10 @@ fvfeminine plural of meulé
 fvform of meuler
 fvform of meuler
 faRelating to millstones
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of meuler
+fvform of meuler
 fnplural of meureu
-dvfirst-person singular present
+dvform of meutern
 dvform of meutern
 snobsolete form of mejilla
 snalternative form of mezzanine
@@ -598,7 +598,7 @@ svform of miagar
 svform of miagar
 svform of miagar
 svform of miagar
-svthird-person plural present subjunctive
+svform of miagar
 svform of miagar
 fafeminine singular of mi-amer
 famasculine plural of mi-amer
@@ -609,7 +609,7 @@ fvform of miauler
 fvform of miauler
 fvform of miauler
 fvfeminine singular of miaulé
-dvsecond-person plural preterite
+dvform of miauen
 frmid-April
 safeminine singular of micáceo
 fafeminine singular of micacé
@@ -620,13 +620,13 @@ snplural of micela
 snmog; kitty (cat)
 snminibus driver
 svform of medir
-dvsecond-person singular preterite
+dvform of meiden
 samasculine plural of mielgo
 famasculine plural of miellé
 safeminine singular of mieludo
 safull of honey
 srmeanwhile
-svthird-person singular present indicative
+svform of mierdear
 svform of mierdear
 snA complicated situation.
 snplural of mierla
@@ -652,7 +652,7 @@ fvform of migrer¦svform of migrar
 svform of migrar
 fvfeminine plural of migré
 svform of migrar
-fvsecond-person plural imperfect indicative
+fvform of migrer
 svform of migar
 snplural of mijero
 saplural of mijita
@@ -682,8 +682,8 @@ svform of mimar
 svform of mimar
 fvform of mimer
 fvform of mimer
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of mimbrear
+svform of mimbrear
 svform of mimbrear
 fvform of mimer
 fvform of mimer
@@ -694,7 +694,7 @@ svmasculine plural of mimido
 svform of mimir
 svform of mimir
 svform of mimir
-dngenitive singular
+dngenitive singular of Mimimi
 svform of mimir
 svform of mimir
 svform of mimir
@@ -724,15 +724,15 @@ svform of miniar
 svform of miniar
 svform of miniar
 daform of minim
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of minim
+daform of minim
 dnperm with small curls
 svform of minorar
 fvform of minorer
 svform of minorar
 svalternative form of aminorar
 fvform of minorer¦svform of minorar
-svthird-person plural present subjunctive
+svform of minorar
 fnplural of minote
 safeminine singular of minuano
 snplural of minusa
@@ -753,8 +753,8 @@ snmyrcene
 fvform of mirer
 fvform of mirer
 fvform of miroiter
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of mironear
+svform of mironear
 snspying; lurking
 fnplural of mirthe
 svform of misar
@@ -775,7 +775,7 @@ fvform of miser
 svform of misar
 fvform of miser
 dvform of mischen
-svfirst-person plural present subjunctive
+svform of misar
 sntype of fermented sweet
 satasty, sweet
 snguy; character
@@ -800,9 +800,9 @@ dvform of mitgeben
 dvform of mitgeben
 svform of mitigar
 fvform of mitiger
-fvsecond-person plural present indicative
+fvform of mitiger
 sna person forcibly resettled by the ruling Incas
-fvfirst-person plural imperfect indicative
+fvform of miter
 dvform of mitkommen
 dnconsonant
 dvform of mitleiden
@@ -812,7 +812,7 @@ fafeminine plural of mitré
 snplural of mitreo
 dnform of Mittag
 daform of mittel
-dastrong genitive masculine/neuter singular
+daform of mittel
 daform of mittel
 fvform of mixer
 fvform of mixer
@@ -823,14 +823,14 @@ snmyxozoan
 dnsynonym of Pürierstab
 snfemale equivalent of mixteco
 snMixtec
-dvsecond-person singular preterite
+dvform of mixen
 svform of mixturar
 snalternative form of níscalo
 saMizrahi
 snmuwashshah
 dvpresent participle of mobben
 dvform of mobben
-dvsecond-person plural preterite
+dvform of mobben
 svform of mocar
 svform of mocar
 svfeminine plural of mocado
@@ -867,7 +867,7 @@ snfemale equivalent of mochero
 saof, from or relating to Moche
 svform of mocionar
 daform of modal
-dastrong/mixed nominative masculine singular
+daform of modal
 fvform of modeler
 fvform of modeler
 fvform of modérer
@@ -875,7 +875,7 @@ dvform of modern
 dvpresent participle of modern
 dvform of modern
 snmodiolus
-svfirst/third-person singular present subjunctive
+svform of modorrar
 svform of modorrar
 safeminine plural of modoso
 dvform of modern
@@ -893,7 +893,7 @@ svinfinitive of mofar combined with le
 svinfinitive of mofar combined with lo
 svform of mofar
 svform of mofar
-svfirst-person plural present subjunctive
+svform of mofar
 snplural of mogate
 dvform of mogeln
 dvpresent participle of mogeln
@@ -909,8 +909,8 @@ fvform of moiter
 fvpresent participle of moiter
 fvfeminine plural of moité
 fvform of moiter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of moiter
+fvform of moiter
 snwetness
 snplural of mojama
 svform of mojar
@@ -923,17 +923,17 @@ svform of mojonar
 svform of mojonar
 svalternative spelling of amojonar
 svform of mojonar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
-svthird-person plural present subjunctive
-dastrong/mixed nominative/accusative feminine…
+svform of mojonear
+svform of mojonear
+svform of mojonar
+daform of mokant
 dnMoksha (person)
 svfeminine plural of molado
 svmasculine plural of molado
 svform of molar
 daform of molar
-svform of molar¦dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+svform of molar¦daform of molar
+daform of molar
 svform of molar
 snplural of molasa
 svform of molar
@@ -948,14 +948,14 @@ svform of moldar
 svform of moldear
 svform of moldear
 svform of moldar
-svfirst/third-person singular present subjunctive
+svform of moldurar
 svform of moldurar
 fnplural of molène
 fnsea grape, a tunicate of the genus Molgula.
 svform of moler
 svform of molinar
 svform of molinar
-svthird-person plural present subjunctive
+svform of molinar
 dngenitive of Molken
 dvform of melken
 snsoftness
@@ -981,9 +981,9 @@ fvfeminine plural of mondé
 svform of mondar
 fvform of monder
 fvform of monder
-fvsecond-person plural imperfect indicative
+fvform of monder
 damoonless
-fvfirst-person plural present indicative
+fvform of monder
 snplural of monema
 fnplural of monère
 samonetary
@@ -1005,7 +1005,7 @@ svform of montear
 svform of montear
 svto beat
 svform of montear
-svthird-person plural present subjunctive
+svform of montear
 safeminine singular of montoso
 saalternative spelling of montuoso
 sna kind of meat pie, similar to an empanada,…
@@ -1019,22 +1019,22 @@ svform of mopear
 svform of mopear
 svform of mopear
 snplural of mopera
-dnnominative/genitive/dative/accusative plural
+dnform of Mopped
 dvpresent participle of moppen
-dvfirst-person singular present
+dvform of möppern
 dvto grump, to grumble
-dvsecond-person plural present
+dvform of möppern
 dvform of moppen
 dvform of möppern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of moppen
+dvform of moppen
 dvpresent participle of mopsen
 dvform of mopsen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of mopsen
+dvform of mopsen
 svform of moquear
 svform of moquear
-svthird-person plural present subjunctive
+svform of moquear
 svform of mocar
 svform of morar
 safeminine singular of moráceo
@@ -1094,7 +1094,7 @@ svform of moscar
 svsecond-person singular voseo imperative of…
 snplural of mosén
 saMoseten
-svthird-person plural present subjunctive
+svform of moscar
 snSorbus spp., especially common whitebeam (Aria…
 snleast weasel
 dnmustard
@@ -1110,7 +1110,7 @@ svform of motear
 svform of motear
 svform of motejar
 svto nickname (to give a nickname to)
-svthird-person plural present subjunctive
+svform of motejar
 svform of motejar
 snplural of motelo
 fvform of motiver
@@ -1118,10 +1118,10 @@ fvform of motiver
 snplural of motoca
 snThe mamoncillo
 snhulky thing, big eyesore
-dngenitive singular
+dngenitive singular of Mottek
 dvpresent participle of motten
-dvsecond-person singular present
-dvfirst/third-person singular preterite
+dvform of motten
+dvform of motten
 fvform of moucher
 fvform of moucher
 fvform of moucher
@@ -1132,13 +1132,13 @@ fvform of moufter
 fvform of moufter
 fvfeminine singular of moufté
 fnmoney or cannabis
-fvsecond-person plural imperfect indicative
+fvform of moudre
 fvform of mouliner
 fvform of mousser
 fvform of mousser
 fvfeminine singular of moussé
 fna festival in Morocco
-fvsecond-person plural imperfect indicative
+fvform of mouvoir
 fvform of mouvoir
 fvform of mouvoir
 fvform of mouvoir
@@ -1165,7 +1165,7 @@ snplural of mudar
 dnplural of Mudder
 snplural of mudez
 daform of müde
-dastrong/mixed nominative masculine singular…
+daform of müde
 daform of müde
 safeminine plural of mudito
 svalternative form of amoblar
@@ -1190,13 +1190,13 @@ svform of mufar
 svform of mufar
 svform of mufar
 svform of mufar
-svfirst-person plural present subjunctive
+svform of mufar
 dngenitive singular of Muffel
 dvpresent participle of muffen
 dvform of muffen
 dvform of müffeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of muffen
+dvform of muffen
 svform of mugar
 svform of mugar
 svfeminine plural of mugado
@@ -1226,17 +1226,17 @@ fvform of mugir
 fvform of mugir¦svform of mugir
 fvform of mugir
 svform of mugir
-fvfirst/third-person singular present subjunctive
+fvform of mugir
 svform of mugir
 fvform of mugir
 snplural of mugor
 svform of mugar
 dvform of mahlen
-dvsecond-person singular preterite
-svfirst-person plural present subjunctive
+dvform of muhen
+svform of mugir
 daform of mukös
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of mukös
+daform of mukös
 daform of mukös
 snplural of muladí
 snzeedonk
@@ -1246,7 +1246,7 @@ svform of mulcer
 svsecond-person singular voseo imperative of…
 dvform of mulchen
 dvform of mulchen
-dvfirst/third-person singular preterite
+dvform of mulchen
 svform of mulcer
 svform of mulcer
 svfeminine singular of mulcido
@@ -1278,18 +1278,18 @@ fvform of muloter
 fvfeminine singular of muloté
 fvto mouse (hunt mice (or similar prey) by…
 fvmasculine plural of muloté
-fvsecond-person plural present indicative
+fvform of muloter
 fnmilking
 svsecond-person singular voseo imperative of…
 svform of multar
 svform of mulcer
-dvfirst-person singular present
+dvform of mümmeln
 dvform of mümmeln
 snplural of mumuja
-svfirst-person plural present subjunctive
+svform of muñir
 dvpresent participle of münden
 dndiminutive of Mund
-dvsecond-person singular present
+dvform of münden
 svform of muñir
 svform of muñir
 svform of muñir
@@ -1316,8 +1316,8 @@ svinfinitive of muñir combined with me
 svinfinitive of muñir combined with os
 svinfinitive of muñir combined with se
 svinfinitive of muñir combined with te
-fvfirst/third-person singular present subjunctive
-dvfirst-person singular present
+fvform of munir
+dvform of munkeln
 dvform of munkeln
 svform of murar
 svmasculine plural of murado
@@ -1346,7 +1346,7 @@ fvform of murer
 fnplural of murçon
 snpeptidoglycan
 fnmurein
-svfirst-person plural present subjunctive
+svform of murar
 fvform of murer
 fvform of murer
 fvform of murer
@@ -1356,7 +1356,7 @@ dnmudflow, mudslide
 snplural of múrido
 svform of morir
 safeminine plural of murino
-fvfirst-person plural imperfect indicative
+fvform of murer
 saonly used in mero murique
 fvform of mûrir
 fvform of mûrir
@@ -1364,7 +1364,7 @@ dvform of murksen
 dvform of murmeln
 dvform of murren
 safeminine plural of murrio
-dvsecond-person plural preterite
+dvform of murren
 fnplural of murson
 fnplural of murtra
 snram
@@ -1404,7 +1404,7 @@ svonly used in se musiría, third-person singular…
 svto go mouldy
 svonly used in te musiste, second-person singular…
 svform of musitar
-svthird-person plural present subjunctive
+svform of musitar
 svform of musitar
 dnobsolete form of Muskat and Muskatnuss
 safeminine singular of muslón
@@ -1437,7 +1437,7 @@ svform of mutear
 svform of mutear
 svform of mutear
 svform of mutear
-svfirst-person plural present subjunctive
+svform of mutar
 fvform of muter
 dndative plural of Mutex
 safeminine plural of mútico
@@ -1454,7 +1454,7 @@ dndiminutive of Mut
 dvsingular imperative of mutmaßen
 damutual, reciprocal
 dnplural of Mykose
-dastrong/mixed nominative/accusative feminine…
+daform of myogen
 dnplural of Myonium
 dnmuonium
 fnplural of myopie
@@ -1479,8 +1479,8 @@ fvform of nacrer
 fvform of nacrer
 fvpresent participle of nacrer
 fvform of nacrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of nacrer
+fvform of nacrer
 svfeminine plural of nadado
 svmasculine plural of nadado
 snplural of nadal
@@ -1504,14 +1504,14 @@ snnaphthyl
 dvform of nageln
 dvpresent participle of nageln
 dvform of nageln
-dvsecond-person singular preterite
+dvform of nagen
 soUsed to express surprise.
 dvform of nähern
 dvform of nähern
-dvsecond-person plural preterite
+dvform of nähren
 dngenitive singular of Nahtod
 sononstandard form of nadie
-dastrong/mixed nominative/accusative feminine…
+daform of naiv
 snlarge buttock
 sabig-bottomed
 snplural of ñamoli
@@ -1532,8 +1532,8 @@ fnplural of naphte
 fvform of napper
 fvpresent participle of napper
 fvform of napper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of napper
+fvform of napper
 fvform of narguer
 fvform of narguer
 fvform of narguer
@@ -1545,15 +1545,15 @@ dvpresent participle of narren
 fvform of narrer
 fvform of narrer
 dvform of narren
-fvsecond-person plural imperfect indicative
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+fvform of narrer
+dvform of narren
+dvform of narren
 dvform of naschen
 snplural of násico
 fvform of nasiller
 dndiminutive of Nase
 faNasrid
-dastrong/mixed nominative/accusative feminine…
+daform of nass
 dnhandkerchief
 snplural of ñatita
 fvform of natter
@@ -1562,15 +1562,15 @@ fvpresent participle of natter
 fvfeminine plural of natté
 fvform of natter
 fvform of natter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of natter
+fvform of natter
 svto add vegetation to an urban building or public…
 snnauplius
 snfer-de-lance, Bothrops atrox
 fvform of navrer
 fvform of navrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of navrer
+fvform of navrer
 fnwound; contusion
 fvform of nazifier
 fvpast participle of nazifier
@@ -1581,7 +1581,7 @@ fvto nihilate
 snplural of nébeda
 dvform of nebeln
 dvpresent participle of nebeln
-dvfirst/third-person singular preterite
+dvform of nebeln
 dvform of nebeln
 snplural of neblí
 snsmog
@@ -1596,30 +1596,30 @@ svform of necear
 svform of necear
 dvform of necken
 dvto tease, to engage in irritating someone for…
-dvsecond-person plural preterite
+dvform of necken
 snnephrite
 snnephron
 svform of negar
 svform of negar
-dvfirst-person singular present
-svfirst-person singular preterite indicative
-svfirst/third-person singular present subjunctive
+dvform of negieren
+svform of negligir
+svform of negligir
 svform of negligir
 svform of negrear
 svform of negrear
 svto blacken
 svform of negrear
-svthird-person singular present indicative
 svform of negrecer
-svthird-person plural present subjunctive
+svform of negrecer
 svform of negrear
-dastrong/mixed nominative/accusative feminine…
+svform of negrear
+daform of negrid
 snsoot
 dvform of nehmen
 dnspite house; a structure built primarily to…
 dvpresent participle of neiden
 dvform of neigen
-dvsecond-person plural preterite
+dvform of neigen
 snplural of nelore
 fngodmother
 fnNenets (language)
@@ -1642,21 +1642,21 @@ svto nerf; to lower the power of an ability or a…
 safeminine singular of nervado
 sanervate; nerved
 fvform of nerver
-dastrong/mixed nominative/accusative feminine…
+daform of nerval
 fvfeminine plural of nervé
 fvform of nerver
 dndiminutive of Nerv; bundle of nerves, jitterbug,…
-fvsecond-person plural imperfect indicative
+fvform of nerver
 famasculine plural of nervin
-fvfirst-person plural present indicative
-dvsecond-person plural preterite
+fvform of nerver
+dvform of nerven
 safeminine singular of nervudo
 snnervule
 safeminine plural of nescio
 samasculine plural of nescio
 fnThe brush warbler.
 dngenitive of Nessel
-dvfirst-person singular present
+dvform of nesteln
 fnplural of nétheq
 daform of neu
 dnnonagon
@@ -1664,7 +1664,7 @@ fafeminine singular of neuneu
 fnmeme-oriented social media community, especially…
 snneurite
 dnplural of Neutrum
-dastrong/mixed nominative/accusative feminine…
+daform of neuw
 svform of nevar
 svform of nevar
 svform of nevar
@@ -1675,16 +1675,16 @@ svform of nevar
 svform of nevar
 svform of nevar
 svform of nevar
-svfirst-person plural present subjunctive
+svform of nevar
 snplural of nevero
 svform of neviscar
 sanaevoid
 fnneuraxis
 daform of new
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of new
-dastrong/mixed nominative/accusative feminine…
+daform of new
+daform of new
+daform of new
 faplural of niable
 dngenitive singular of Niacin
 fvform of niaiser
@@ -1697,24 +1697,24 @@ famasculine plural of nicéen
 safeminine plural of niceno
 samasculine plural of niceno
 fafeminine singular of nicet
-fvsecond-person plural imperfect indicative
+fvform of nicher
 dvform of nicken
-dvsecond-person plural preterite
+dvform of nicken
 saplural of nicoya
 fvform of nidifier
 fvform of nieller
 fvform of nieller
 fvform of nieller
 fvto blight (crops etc)
-fvsecond-person plural present indicative
-dastrong/mixed nominative/accusative feminine…
+fvform of nieller
+daform of nierig
 dvform of nieseln
 dngenitive of Niesen
 dvform of niesen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of niesen
+dvform of niesen
 dvpresent participle of nieten
-dvfirst/third-person singular preterite
+dvform of nieten
 dvto die
 snplural of nigiri
 snnihonium
@@ -1732,8 +1732,8 @@ fvfeminine plural of nimbé
 svform of nimbar
 fvform of nimber
 fvform of nimber
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of nimber
+fvform of nimber
 fafeminine singular of nîmois
 fnplural of nimphe
 snplural of ninfea
@@ -1743,8 +1743,8 @@ snplural of niobio
 dngenitive singular of Niobit
 faNiuean
 dvform of nippen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of nippen
+dvform of nippen
 fnniqabi
 svform of niquelar
 snsaffron milk cap (edible mushroom of the species…
@@ -1764,17 +1764,17 @@ svform of nitrar
 snnitrene
 fvform of nitrer
 fvform of nitrer
-fvsecond-person plural imperfect indicative
+fvform of nitrer
 fvform of nitriler
 fnsynonym of nitroglycérine
 dngenitive singular of Nitrit
 daform of nival
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nival
+daform of nival
 svform of nivelar
 fvform of niveler
 fvform of niveler
-fvsecond-person plural present indicative
+fvform of niveler
 fnsnowflake (Leucojum)
 saNiçois
 snNoahide
@@ -1794,14 +1794,14 @@ famasculine plural of noiret
 fnpinot noir (grape variety, wine)
 fnChechen (language)
 fafeminine singular of nolisé
-dvsecond-person singular preterite
+dvform of nölen
 snnomarch
 fvform of nombrer
 fvform of nombrer
-fvsecond-person plural present indicative
+fvform of nombrer
 fvform of nominer
 fvform of nominer
-fvsecond-person plural present indicative
+fvform of nominer
 snplural of nonada
 dndative plural of Nonan
 snplural of nonbre
@@ -1834,13 +1834,13 @@ svform of normar
 svsecond-person singular voseo imperative of…
 svform of normar
 fvform of normer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of normer
+fvform of normer
 svform of nortear
 svform of nortear
 svto have strong winds blow, regardless of the…
 svform of nortear
-svthird-person plural present subjunctive
+svform of nortear
 svform of nortear
 snfemale equivalent of nortino
 foour said
@@ -1853,8 +1853,8 @@ svform of notar
 fvform of noter
 svthird-person singular imperative of notar…
 svthird-person plural imperative of notar combined…
-dastrong/mixed nominative/accusative feminine…
-svfirst/third-person singular present subjunctive
+daform of nöthig
+svform of noticiar
 svform of noticiar
 fvform of notifier
 fvform of nouer
@@ -1862,7 +1862,7 @@ fvform of nouer
 fvform of nouer
 fnplural of nouchi
 fnplural of noueur
-fvfirst-person plural imperfect indicative
+fvform of nouer
 faof Nouméa
 fnnoumenon
 snnoumenon
@@ -1883,7 +1883,7 @@ fvform of nover
 svform of novar
 svform of novelar
 svform of novelar
-svthird-person plural present subjunctive
+svform of novelar
 sndiminutive of novela
 fvform of nover
 fvform of nover
@@ -1895,7 +1895,7 @@ svform of noviar
 svform of noviar
 svform of noviar
 svform of noviar
-fvfirst-person plural imperfect indicative
+fvform of nover
 fvform of noyer
 fvform of noyer
 fvform of noyer
@@ -1903,7 +1903,7 @@ fvform of noyauter
 fvform of nuancer
 fvform of nuancer
 fvform of nuancer
-fvsecond-person plural present indicative
+fvform of nuancer
 snovercast sky; stormclouds
 daNubian
 svform of nublar
@@ -1919,14 +1919,14 @@ fvform of nucléer
 svform of nuclear
 fvform of nucléer¦svform of nuclear
 fvform of nucléer
-svthird-person plural present subjunctive
+svform of nuclear
 fvto nucleate
-fvsecond-person plural present indicative
+fvform of nucléer
 snnuclide
 snplural of núcula
 dvpresent participle of nudeln
 dvform of nudeln
-dvfirst/third-person singular preterite
+dvform of nudeln
 svform of nudrir
 svform of nudrir
 svform of nudrir
@@ -1946,7 +1946,7 @@ svform of nukear
 svform of nukear
 dngenitive singular of Nuklid
 daform of nullte
-dastrong/mixed nominative masculine singular
+daform of nullte
 daform of nullte
 svform of numerar
 svform of numerar
@@ -1978,14 +1978,14 @@ fvpresent participle of obérer
 fvfeminine plural of obéré
 fvform of obérer
 fvform of obérer
-dastrong/mixed nominative/accusative feminine…
-fvsecond-person plural imperfect indicative
+daform of oberer
+fvform of obérer
 fnplural of obione
 svform of obispar
 svform of obispar
 svto become a bishop
 snplural of obispa
-svthird-person plural present subjunctive
+svform of obispar
 svform of obispar
 svform of objetar
 saobject

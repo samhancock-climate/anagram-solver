@@ -105,7 +105,7 @@ dnjob provision measure
 dngender identity disorder, GID
 dnform of Lieblingsschriftstellerin
 dnform of Orientierungsschwierigkeit
-dastrong/mixed nominative/accusative feminine…
+daform of wirtschaftswissenschaftlich
 dnatomic absorption spectrometry
 dnatomic absorption spectroscopy
 dnatomic fluorescence spectrometry
@@ -113,8 +113,8 @@ dnform of Aufgabenübertragungsgesetz
 dnautofluorescence bronchoscopy
 dnform of Beschäftigungstherapeutin
 daform of betriebssystemübergreifend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of betriebssystemübergreifend
+daform of betriebssystemübergreifend
 daform of betriebssystemübergreifend
 dnbond dissociation energy
 dnfemale equivalent of Blasinstrumentenhersteller
@@ -127,7 +127,7 @@ dnform of Datenschutz-Grundverordnung
 dnform of Detonationsgeschwindigkeit
 dnform of Dienstverweigerungsangriff
 dnprobability of occurrence
-dastrong/mixed nominative/accusative feminine…
+daform of elektronenstrahlgeschmolzen
 dndevelopmental psychopathology
 dnethylenediaminetetraacetic acid
 faethylenediaminetetraacetic
@@ -193,8 +193,8 @@ dnceasefire mediation
 dnform of Wärmeausdehnungskoeffizient
 dnform of Wirtschaftsinformatikerin
 daform of wissenschaftsgeschichtlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of wissenschaftsgeschichtlich
+daform of wissenschaftsgeschichtlich
 daform of wissenschaftsgeschichtlich
 dnplanned economy, centrally planned economy (an…
 dnfemale equivalent of Zupfinstrumentenhersteller

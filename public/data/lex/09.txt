@@ -9189,6 +9189,7 @@
 3reinhardt	n
 3euripides	n
 3gutenberg	n
+3alejandro	n
 3blavatsky	n
 3guayaquil	n
 3nashville	en
@@ -10876,7 +10877,6 @@
 3alabamian	en
 3alderamin	n
 3alejandra	n
-3alejandro	n
 3alighieri	n
 3allahabad	n
 3allegheny	n
@@ -21004,6 +21004,7 @@
 5theropoda	n
 5clevatess	n
 5dinwiddie	n
+5guillaume	fn
 5bottomley	n
 5raajneeti	n
 5mandakini	n
@@ -24846,8 +24847,6 @@
 5catandica	n
 5cumanacoa	n
 5ponmundam	n
-5almassora	n
-5gueroymak	n
 5aconitine	ef
 5avocadoes
 5biofilter
@@ -34179,7 +34178,6 @@
 6mulleimer	d
 6verkundet	d
 6contraint	f
-6guillaume	fn
 6raramente	s
 6cambiarse	s
 6paralisis	s
@@ -36837,6 +36835,8 @@
 6derviches	efs
 6martyrers	ed
 6querulant	ed
+6almassora	n
+6gueroymak	n
 6acatzingo	n
 6maksenyit	n
 6sarubetsu	n

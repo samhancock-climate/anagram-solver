@@ -41,7 +41,7 @@ saform of cervicotorácico
 saform of cervicotorácico
 saplural of cervicovaginal
 dnform of Chalkogenidglas
-dastrong/mixed nominative masculine singular
+daform of chalkolithisch
 fvform of challenger
 svform of chamarilear
 fvform of champignonner
@@ -64,11 +64,11 @@ fvform of chaperonner
 dvform of charakterisieren
 dvform of charakterisieren
 daform of charakterlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of charakterlos
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of charakterlos
+daform of charakterlos
+daform of charakterlos
+daform of charismatisch
 frin a charivaric manner
 svform of charlatanear
 svform of charlatanear
@@ -88,18 +88,18 @@ fvform of chaudronner
 daform of chauvinistisch
 dnform of Check-in-Schalter
 daform of chelatisierend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of chelatisierend
+daform of chelatisierend
 daform of chelatisierend
 dnalternative form of Chemoinformatik
 dnalternative form of Chemolumineszenz
 daform of chemoautotroph
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of chemoautotroph
+daform of chemoautotroph
 daform of chemoautotroph
 daform of chevaleresk
 daform of chevaleresk
-dastrong/mixed nominative masculine singular…
+daform of chevaleresk
 daform of chevaleresk
 faplural of chèvrechoutiste
 saform of chilpancingueño
@@ -117,12 +117,12 @@ fvform of chloroformer
 fvform of chloroformer
 dvform of chloroformieren
 dvform of chloroformieren
-dvsecond-person plural preterite
+dvform of chloroformieren
 faform of chlorophyllien
 fachloroplatinic
 daform of chlororganisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of chlororganisch
+daform of chlororganisch
 daform of chlororganisch
 dndative plural of Chlororuthenat
 dnform of Chlortrifluorid
@@ -150,10 +150,10 @@ fvform of christianiser
 fvform of christianiser
 dvform of christianisieren
 dvform of christianisieren
-dvfirst/third-person singular preterite
+dvform of christianisieren
 daform of christologisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of christologisch
+daform of christologisch
 daform of christologisch
 fvform of chromatiser
 fvform of chromatiser
@@ -204,7 +204,7 @@ svsecond-person singular voseo imperative of…
 svform of cinematografiar
 sncinematographer
 fvto cinematograph
-fvsecond-person plural present indicative
+fvform of cinématographier
 fafifty-sixth
 frfiftiethly
 faform of circonférentiel
@@ -220,7 +220,7 @@ fvform of circonstancier
 fvform of circonstancier
 fvform of circonstancier
 fvform of circonstancier
-fvfirst-person plural imperfect indicative
+fvform of circonstancier
 fnplural of circonvallation
 fvform of circonvenir
 facircum-Adriatic
@@ -251,7 +251,7 @@ svinfinitive of circunnavegar combined with les
 svinfinitive of circunnavegar combined with los
 svinfinitive of circunnavegar combined with nos
 svform of circunnavegar
-svfirst-person plural present subjunctive
+svform of circunnavegar
 svform of circunscribir
 svgerund of circunscribir
 svform of circunscribir
@@ -290,7 +290,7 @@ svinfinitive of circunstanciar combined with te
 svform of circunstanciar
 svform of circunstanciar
 svform of circunstanciar
-svfirst-person plural present subjunctive
+svform of circunstanciar
 svgerund of circunvalar combined with las
 svgerund of circunvalar combined with les
 svgerund of circunvalar combined with los
@@ -487,7 +487,7 @@ svform of compartimentar
 fvform of compartimenter
 svform of compartimentar
 fvform of compartimenter
-svfirst-person plural present subjunctive
+svform of compartimentar
 fvform of compartimenter
 fvform of compartimenter
 fvform of compartimenter
@@ -500,7 +500,7 @@ fvform of compassionner
 fvform of compassionner
 fvform of compassionner
 fvform of compassionner
-svfirst-person plural present subjunctive
+svform of compatibilizar
 svform of compatibilizar
 svform of compatibilizar
 svform of compatibilizado
@@ -628,7 +628,7 @@ svform of concelebrar
 srconcentrically
 frconcentrically
 fafeminine plural of conceptionnel
-svfirst-person plural present subjunctive
+svform of conceptualizar
 snplural of conceptualidad
 faconceptualizable
 fvform of conceptualiser
@@ -637,7 +637,7 @@ fvform of conceptualiser
 fvform of conceptualiser
 fvform of conceptualiser
 fvform of conceptualiser
-fvfirst-person plural imperfect indicative
+fvform of conceptualiser
 svform of conceptualizar
 svform of conceptualizar
 svform of conceptualizado
@@ -664,8 +664,8 @@ svgerund of concesionar combined with nos
 svform of concesionar
 dvform of concessionieren
 dvform of concessionieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of concessionieren
+dvform of concessionieren
 fnplural of conchyliculture
 snplural of concienciación
 svgerund of concienciar combined with las
@@ -828,7 +828,7 @@ svgerund of conmocionar combined with los
 svgerund of conmocionar combined with nos
 svform of conmocionar
 snplural of conmutatividad
-svfirst-person plural present subjunctive
+svform of connaturalizar
 svform of connaturalizar
 svform of connaturalizar
 svform of connaturalizado
@@ -913,7 +913,7 @@ svinfinitive of contemporizar combined with les
 svinfinitive of contemporizar combined with los
 svinfinitive of contemporizar combined with nos
 svform of contemporizar
-svfirst-person plural present subjunctive
+svform of contenedorizar
 svform of contenedorizar
 svform of contenedorizar
 svform of contenedorizado
@@ -939,14 +939,14 @@ fvform of conteneuriser
 fvform of conteneuriser
 fvform of conteneuriser
 frcontentiously
-svfirst-person plural present subjunctive
+svform of contextualizar
 fvform of contextualiser
 fvform of contextualiser
 fvform of contextualiser
 fvform of contextualiser
 fvform of contextualiser
 fvform of contextualiser
-fvfirst-person plural imperfect indicative
+fvform of contextualiser
 svform of contextualizar
 svform of contextualizar
 svform of contextualizado
@@ -992,7 +992,7 @@ snplural of contraalmirante
 svform of contraargumentar
 svform of contraargumentar
 svform of contraargumentar
-svthird-person plural present subjunctive
+svform of contraargumentar
 svform of contraargumentar
 snplural of contraargumento
 svform of contraatacar
@@ -1032,9 +1032,9 @@ fvform of contractualiser
 fvform of contractualisé
 fvform of contractualiser
 fvform of contractualiser
-fvsecond-person plural imperfect indicative
+fvform of contractualiser
 snplural of contractualismo
-fvfirst-person plural present indicative
+fvform of contractualiser
 saplural of contractualista
 sagrand-quarterly
 svform of contradecir
@@ -1079,7 +1079,7 @@ svinfinitive of contraindicar combined with les
 svinfinitive of contraindicar combined with los
 svinfinitive of contraindicar combined with nos
 svform of contraindicar
-svfirst-person plural present subjunctive
+svform of contraindicar
 saform of contraintuitivo
 svform of contramandar
 svform of contramandar
@@ -1184,14 +1184,14 @@ fvform of contre-attaquer
 fvform of contre-attaquer
 fvform of contre-attaquer
 fvform of contre-attaquer
-fvfirst-person plural imperfect indicative
+fvform of contre-attaquer
 fvform of contrebalancer
 fvform of contrebalancer
 fvform of contrebalancer
 fvform of contrebalancer
 fvform of contrebalancer
 fvform of contrebalancer
-fvfirst-person plural imperfect indicative
+fvform of contrebalancer
 fvform of contrebattre
 fvform of contrebattre
 fvform of contrebattre
@@ -1264,7 +1264,7 @@ svform of convulsionar
 svform of convulsionar
 svform of convulsionar
 svform of convulsionar
-svfirst-person plural present subjunctive
+svform of cooperativizar
 snplural of cooperatividad
 svform of cooperativizar
 svform of cooperativizar
@@ -1323,7 +1323,7 @@ svgerund of coproducir combined with las
 svgerund of coproducir combined with les
 svgerund of coproducir combined with los
 svgerund of coproducir combined with nos
-svfirst-person plural present subjunctive
+svform of coprotagonizar
 svform of coprotagonizar
 svform of coprotagonizar
 svform of coprotagonizado
@@ -1393,7 +1393,7 @@ svinfinitive of cortocircuitar combined with os
 svinfinitive of cortocircuitar combined with se
 svinfinitive of cortocircuitar combined with te
 svform of cortocircuitar
-svfirst-person plural present subjunctive
+svform of cortocircuitar
 snplural of cortometrajista
 frcosmogonically
 svgerund of cosquillear combined with las
@@ -1405,7 +1405,7 @@ svfirst-person plural imperative of cosquillear…
 svfirst-person plural imperative of cosquillear…
 svfirst-person plural imperative of cosquillear…
 daform of costa-ricanisch
-dastrong genitive masculine/neuter singular
+daform of costa-ricanisch
 daform of costa-ricanisch
 faform of costarmoricain
 sna word or phrase spoken specifically in Costa Rica
@@ -1421,8 +1421,8 @@ fvform of court-circuiter
 fvform of court-circuiter
 fvform of court-circuiter
 fvform of court-circuiter
-fvfirst-person plural imperfect indicative
-dvsecond-person singular preterite
+fvform of court-circuiter
+dvform of coventrisieren
 fvform of crachouiller
 fvform of crachouiller
 fvform of crachouiller
@@ -1631,25 +1631,25 @@ svform of dactilografiar
 svform of dactilografiar
 svform of dactilografiar
 svform of dactilografiar
-svfirst-person plural present subjunctive
+svform of dactilografiar
 fvform of dactylographier
 fvform of dactylographier
 fvform of dactylographier
 fvform of dactylographier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dactylographier
+fvform of dactylographier
 fvform of daguerréotyper
 fvform of daguerréotyper
 fvform of daguerréotyper
 fvform of daguerréotyper
 fvform of daguerréotyper
 fvform of daguerréotyper
-fvfirst-person plural imperfect indicative
+fvform of daguerréotyper
 snplural of daguerrotipista
-dastrong/mixed nominative/accusative feminine…
+daform of daktyloskopisch
 fvform of damasquiner
 fvform of damasquiner
-dastrong/mixed nominative/accusative feminine…
+daform of dämmerungsaktiv
 dnplural of Darmentzündung
 dnform of Darmschleimhaut
 dnform of Darmverschluss
@@ -1697,7 +1697,7 @@ fvform of débroussailler
 fvform of débroussailler
 fvform of débroussailler
 fvform of débroussailler
-fvfirst-person plural imperfect indicative
+fvform of débroussailler
 fvform of décalaminer
 fvform of décalaminer
 fvform of décalcifier
@@ -1750,8 +1750,8 @@ fvform of déchristianiser
 fvform of déchristianisé
 fvform of déchristianiser
 fvform of déchristianiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of déchristianiser
+fvform of déchristianiser
 fvform of décimaliser
 fvform of décimaliser
 snplural of decimalización
@@ -1773,7 +1773,7 @@ fvform of décléricaliser
 fvform of décléricaliser
 fvform of décléricaliser
 fvform of décléricaliser
-fvfirst-person plural imperfect indicative
+fvform of décléricaliser
 fvform of décloisonner
 fvform of décloisonner
 fvform of décloisonner
@@ -1809,7 +1809,7 @@ fvform of déconceptualiser
 fvform of déconceptualiser
 fvform of déconceptualisé
 fvto deconceptualize
-fvsecond-person plural present indicative
+fvform of déconceptualiser
 fvform of déconcerter
 fvform of déconcerter
 fvform of déconditionner
@@ -1818,14 +1818,14 @@ fvform of déconditionner
 fvform of déconditionner
 fvform of déconditionner
 fvform of déconditionner
-fvfirst-person plural imperfect indicative
+fvform of déconditionner
 fvform of décongestionner
 fvform of décongestionner
 fvform of décongestionné
 fvform of décongestionner
 fvform of décongestionner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of décongestionner
+fvform of décongestionner
 fvform of déconnecter
 fvform of déconseiller
 fvform of déconseiller
@@ -1873,7 +1873,7 @@ fvform of décrédibiliser
 fvform of décrédibiliser
 fvform of décrédibiliser
 fvform of décrédibiliser
-fvfirst-person plural imperfect indicative
+fvform of décrédibiliser
 svgerund of decrementar combined with las
 svgerund of decrementar combined with les
 svgerund of decrementar combined with los
@@ -1887,18 +1887,18 @@ fvform of déculpabiliser
 fvform of déculpabiliser
 fvform of déculpabiliser
 fvform of déculpabiliser
-fvfirst-person plural imperfect indicative
+fvform of déculpabiliser
 fvform of dédommager
 fvform of dédramatiser
 fvform of dédramatiser
 fvform of dédramatiser
 daform of defätistisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of defätistisch
 daform of defätistisch
 daform of defätistisch
-dastrong/mixed nominative masculine singular…
+daform of defätistisch
+daform of defätistisch
+daform of defätistisch
 daform of defätistisch
 fvform of défavoriser
 fvform of défavoriser
@@ -1914,7 +1914,7 @@ svform of defenestrar
 fvform of défenestrer
 dnplural of Defenestration
 fvform of défenestrer
-dvsecond-person singular preterite
+dvform of defenestrieren
 fvform of défibriller
 fvform of défibriller
 fafeminine plural of définitionnel
@@ -1943,8 +1943,8 @@ fvform of défragmenter
 fvform of défragmenter
 dvform of defragmentieren
 dvform of defragmentieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of defragmentieren
+dvform of defragmentieren
 dndeglobalization
 fvform of dégoudronner
 fvform of dégoudronner
@@ -1961,11 +1961,11 @@ fvform of déjudiciariser
 fvform of déjudiciariser
 fvform of déjudiciariser
 fvform of déjudiciariser
-fvfirst-person plural imperfect indicative
+fvform of déjudiciariser
 dndecarbonization
 daform of deklaratorisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of deklaratorisch
+daform of deklaratorisch
 daform of deklaratorisch
 dndecorative chromium plating
 fvform of dékoulakiser
@@ -1991,8 +1991,8 @@ fvform of dématérialiser
 fvform of dématérialiser
 fvform of dématérialiser
 fvform of dématérialiser
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of dematerialisieren
+fvform of dématérialiser
 fvform of démilitariser
 fvform of démilitariser
 fvform of démilitariser

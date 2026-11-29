@@ -16,7 +16,7 @@ faplural of psoroptique
 fvform of psychanalyser
 fvform of psychiatriser
 fnpsychogenesis
-dnnominative/genitive/dative/accusative plural
+dnform of Psychokrimi
 saform of psychológico
 saobsolete spelling of psicológico
 fvform of psychologiser
@@ -40,8 +40,8 @@ fnplural of ptilocerque
 faplural of ptolémaïque
 fafeminine plural of ptoléméen
 dvform of pubertieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of pubertieren
+dvform of pubertieren
 safeminine plural of puberulento
 samasculine plural of puberulento
 snplural of pubescencia
@@ -69,8 +69,8 @@ saform of pubococcígeo
 sapubococcygeal, pubococcygeus
 snplural of pudelación
 daform of pudelnackt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of pudelnackt
+daform of pudelnackt
 daform of pudelnackt
 dngenitive singular of Puderzucker
 snplural of pudibundez
@@ -113,7 +113,7 @@ svinfinitive of pulimentar combined with te
 svform of pulimentar
 svform of pulimentar
 svform of pulimentar
-svfirst-person plural present subjunctive
+svform of pulimentar
 fvform of pulluler
 fvform of pulluler
 fvform of pulluler
@@ -137,7 +137,7 @@ fvform of pulvériser
 fvform of pulvériser
 fvform of pulvériser
 fvform of pulvériser
-fvfirst-person plural imperfect indicative
+fvform of pulvériser
 svform of pulverizar
 svform of pulverizar
 svform of pulverizar
@@ -183,7 +183,7 @@ svform of puñetear
 svform of puñetear
 svform of puñetear
 svform of puñetear
-dastrong/mixed nominative/accusative feminine…
+daform of pünktlich
 safeminine plural of puntaesteño
 samasculine plural of puntaesteño
 saof, from or relating to the city of Punta…
@@ -229,8 +229,8 @@ svinfinitive of purificar combined with les
 svform of purificar
 fvform of purifier
 daform of puristisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of puristisch
+daform of puristisch
 daform of puristisch
 fnplural of puritanisme
 svform of purpurar
@@ -241,7 +241,7 @@ svform of purpurar
 svform of purpurar
 dnpurple (pigment) merchant (of male or…
 dnpurple heron (bird of the species Ardea purpurea)
-dastrong/mixed nominative/accusative feminine…
+daform of purpurrot
 dngenitive of Purzelbaum
 snplural of putamadral
 svform of putañear
@@ -299,7 +299,7 @@ fvform of pyrolyser
 fvform of pyrolyser
 fvform of pyrolyser
 fvform of pyrolyser
-dastrong/mixed nominative/accusative feminine…
+daform of pyromanisch
 fapyromantic
 fapyrometric
 dnpyrophosphate
@@ -310,15 +310,15 @@ dnform of Pyrrhussieg
 dngenitive singular of Pyrrhussieg
 faPythagoric, Pythagorean
 fnPythagorism
-dastrong/mixed nominative/accusative feminine…
+daform of pythonesk
 dndative plural of QRS-Komplex
 dngenitive singular of QRS-Komplex
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of quabbelig
+daform of quabbelig
 dacuboid
 fnLent, Quadragesima
 fafeminine singular of quadriennal
-dvsecond-person singular preterite
+dvform of quadrieren
 faquadrigeminal
 fnplural of quadrillage
 fvform of quadriller
@@ -333,16 +333,16 @@ fvform of quadrupler
 fvform of quadrupler
 fvform of quadrupler
 fvform of quadrupler
-fvfirst-person plural imperfect indicative
+fvform of quadrupler
 saobsolete spelling of cualesquiera
 faplural of qualifiable
 fvform of qualifier
 daform of qualitativ
 daform of qualvoll
-dastrong/mixed nominative masculine singular…
 daform of qualvoll
 daform of qualvoll
-dastrong/mixed nominative masculine singular…
+daform of qualvoll
+daform of qualvoll
 daform of qualvoll
 dnquantum dot
 fvform of quantifier
@@ -352,7 +352,7 @@ fvform of quantifier
 fvform of quantifier
 fvform of quantifier
 fnplural of quantifieur
-fvfirst-person plural imperfect indicative
+fvform of quantifier
 dvto quantize
 dvform of quantisieren
 dvform of quantisieren
@@ -365,7 +365,7 @@ foforty-nine
 foforty-seven
 faplural of quarkonique
 dndative plural of Quarzglas
-dastrong/mixed nominative/accusative feminine…
+daform of quarzhaltig
 faplural of quaternaire
 dnplural of Quaternion
 faplural of quatorzième
@@ -386,8 +386,8 @@ snplural of quelicerado
 dndative plural of Quellfluss
 dngenitive singular of Quellfluss
 daform of quelloffen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of quelloffen
+daform of quelloffen
 daform of quelloffen
 dndative plural of Quellwasser
 fofeminine of quelques-uns
@@ -398,7 +398,7 @@ fvform of quémander
 fvform of quémander
 fvform of quémander
 fvform of quémander
-svthird-person plural present subjunctive
+svform of queratinizar
 svform of queratinizar
 svform of queratinizar
 svform of queratinizar
@@ -421,7 +421,7 @@ dngenitive singular of Querformat
 dvto ricochet
 dngenitive singular of Querschuss
 dngenitive singular of Querstrich
-dnnominative/genitive/accusative plural
+dnform of Quetschriss
 safeminine plural of quetzalteco
 samasculine plural of quetzalteco
 fndovetail
@@ -434,8 +434,8 @@ fnplural of quichenotte
 fvform of quicher
 dngenitive singular of Quickborner
 daform of quickfidel
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of quickfidel
+daform of quickfidel
 daform of quickfidel
 snfirefly
 svgerund of quietar combined with las
@@ -445,7 +445,7 @@ svgerund of quietar combined with nos
 svform of quietar
 daquietistic
 dasoaked, soaking wet
-dvsecond-person singular preterite
+dvform of quietschen
 svform of quilatar
 svgerund of quilatar combined with la
 svgerund of quilatar combined with le
@@ -493,7 +493,7 @@ fvform of quintupler
 svform of quintuplicar
 svform of quintuplicar
 svform of quintuplicar
-fvfirst-person plural imperfect indicative
+fvform of quintupler
 fothree hundred
 snplural of quiquiriquí
 snplural of quiralidad
@@ -512,13 +512,13 @@ fvform of quittancer
 fvform of quittancer
 fvform of quittancer
 fvform of quittancer
-fvfirst-person plural imperfect indicative
+fvform of quittancer
 fvform of quitter
 daform of quittegelb
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of quittegelb
-dastrong/mixed nominative/accusative feminine…
+daform of quittegelb
+daform of quittegelb
+daform of quittengelb
 fnplural of quoicoubaka
 dnform of Quotenkönig
 dngenitive singular of Quotenkönig
@@ -543,7 +543,7 @@ fvform of rabibocher
 fvform of rabibocher
 fvform of rabibocher
 fvform of rabibocher
-fvfirst-person plural imperfect indicative
+fvform of rabibocher
 fvform of raboter
 fvform of raboter
 fvform of rabrouer
@@ -556,7 +556,7 @@ svform of racanear
 svform of racanear
 svform of racanear
 svform of racanear
-fvfirst-person plural present indicative
+fvform of raccommoder
 fvform of raccompagner
 fvform of raccompagner
 fvform of raccompagner
@@ -590,8 +590,8 @@ fvform of racheter
 fvform of racheter
 fvform of racheter
 daform of rachitisch
-dastrong/mixed nominative masculine singular
-svfirst-person plural present subjunctive
+daform of rachitisch
+svform of racializar
 svform of racializar
 svform of racializar
 svfeminine plural of racializado
@@ -639,9 +639,9 @@ svinfinitive of raciocinar combined with te
 svform of raciocinar
 svform of raciocinar
 svform of raciocinar
-svfirst-person plural present subjunctive
+svform of raciocinar
 svform of racionar
-svthird-person plural present subjunctive
+svform of racionalizar
 svform of racionalizar
 svgerund of racionar combined with le
 svgerund of racionar combined with os
@@ -662,16 +662,16 @@ fvform of racornir
 fvform of racornir
 fvform of racornir
 fvpresent participle of racornir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of racornir
+fvform of racornir
 fnplural of radargramme
 dnfemale equivalent of Radeberger
 dnfemale equivalent of Radebeuler: female person…
 dvform of radebrechen
 dvform of radebrechen
 dvform of radebrechen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of radebrechen
+dvform of radebrechen
 dnfemale equivalent of Radeburger: female person…
 faplural of radicalaire
 safeminine plural of radicalario
@@ -681,12 +681,12 @@ svthird-person singular imperative of radicalizar…
 fvform of radicaliser
 fafeminine plural of radicalisé
 fvform of radicaliser
-fvsecond-person plural imperfect indicative
+fvform of radicaliser
 saform of radicalísimo
 sasuperlative degree of radical
 fnplural of radicalisme
 snplural of radicalismo
-fvfirst-person plural present indicative
+fvform of radicaliser
 svform of radicalizar
 svsecond-person plural imperative of radicalizar…
 svform of radicalizar
@@ -701,13 +701,13 @@ fnplural of radiescence
 fafeminine plural of radiescent
 dna political radical, especially a fugleman or…
 dnplural of Radikalion
-dastrong/mixed nominative/accusative feminine…
+daform of radikalisch
 dnplural of Radikalismus
 fvform of radioactiver
 fvform of radioactiver
 fvfeminine singular of radioactivé
 fvto irradiate
-fvsecond-person plural present indicative
+fvform of radioactiver
 snplural of radioantena
 fvform of radiobaliser
 fvform of radiobaliser
@@ -715,14 +715,14 @@ fvform of radiobaliser
 fvfeminine singular of radiobalisé
 fvto equip with radio beacons
 fnplural of radiobalise
-fvsecond-person plural present indicative
+fvform of radiobaliser
 fnradiocarbide
 fnplural of radiochimie
 fnplural of radiocobalt
 fvform of radiodiffuser
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
-svfirst-person singular preterite indicative
+svform of radiodifundir
+svform of radiodifundir
+svform of radiodifundir
 svform of radiodifundir
 snradio presenter
 fvform of radioexposer
@@ -731,7 +731,7 @@ fvform of radioexposer
 fvfeminine singular of radioexposé
 fvto irradiate; expose to radiation
 fvmasculine plural of radioexposé
-fvsecond-person plural present indicative
+fvform of radioexposer
 snradiopharmaceutical
 snradio format
 snplural of radiofuente
@@ -747,8 +747,8 @@ fvform of radioguider
 fvform of radioguider
 fvform of radioguider
 fvform of radioguider
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of radioguider
+fvform of radioguider
 dngenitive singular of Radioisotop
 fnnewscast (radio news programme)
 snplural of radiolarita
@@ -772,7 +772,7 @@ fvform of radiorepérer
 fvfeminine singular of radiorepéré
 fvto radiolocate
 fvmasculine plural of radiorepéré
-fvsecond-person plural present indicative
+fvform of radiorepérer
 fnplural of radioréveil
 fvform of radioscoper
 fvform of radioscoper
@@ -787,8 +787,8 @@ saform of radioscópico
 saradioscopic
 fvfeminine singular of radioscopié
 fvalternative form of radioscoper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of radioscoper
+fvform of radioscoper
 fnradio sounding
 fvform of radiosonder
 fvform of radiosonder
@@ -796,8 +796,8 @@ fvform of radiosonder
 fvfeminine plural of radiosondé
 fvform of radiosonder
 fvform of radiosonder
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of radiosonder
+fvform of radiosonder
 fnplural of radiosource
 saradio drama
 snradio engineering
@@ -814,9 +814,9 @@ fvform of radoucir
 fvform of radoucir
 fvform of radoucir
 fvpresent participle of radoucir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of radoucir
+fvform of radoucir
+fvform of radoucir
 dndative plural of Radsportler
 dngenitive singular of Radsportler
 dngenitive singular of Radwanderer
@@ -840,7 +840,7 @@ fvform of raffiner
 fvform of raffiner
 dvform of raffinieren
 dvform of raffinieren
-dvsecond-person plural preterite
+dvform of raffinieren
 fvform of raffoler
 fvform of raffoler
 fvform of raffoler
@@ -851,7 +851,7 @@ fvform of rafistoler
 fvform of rafistoler
 fvform of rafistoler
 fvform of rafistoler
-fvfirst-person plural imperfect indicative
+fvform of rafistoler
 fvform of rafraichir
 fvform of rafraichir
 fvform of ragenouiller
@@ -860,7 +860,7 @@ fvform of ragenouiller
 fvfeminine singular of ragenouillé
 fvto kneel (down) again
 fvmasculine plural of ragenouillé
-fvsecond-person plural present indicative
+fvform of ragenouiller
 fnplural of ragougnasse
 fnsynonym of loukoum
 dasewn-welted
@@ -931,17 +931,17 @@ svinfinitive of ramificar combined with los
 svinfinitive of ramificar combined with nos
 svform of ramificar
 fvform of ramifier
-svfirst-person plural present subjunctive
+svform of ramificar
 dvto ramify (to divide into branches)
 dvform of ramifizieren
 dvform of ramifizieren
-dvfirst/third-person singular preterite
+dvform of ramifizieren
 snplural of ramilletera
 snplural of ramilletero
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rammdösig
+daform of rammdösig
 fvform of ramollir
-fvsecond-person plural imperfect indicative
+fvform of ramollir
 fvform of ramoner
 svform of ramonear
 safeminine plural of ramoneador
@@ -963,7 +963,7 @@ dndative of Rampenlicht
 snplural of ramplonería
 dvform of ramponieren
 dvform of ramponieren
-dvsecond-person plural preterite
+dvform of ramponieren
 dnjunk status
 dnform of Ramschtisch
 dngenitive singular of Ramschtisch
@@ -990,18 +990,18 @@ fvform of rançonner
 fafeminine plural of rançonneur
 dngenitive singular of Randalierer
 dvform of randalieren
-dvsecond-person plural preterite
+dvform of randalieren
 dngenitive of Randgebiet
-svfirst-person plural present subjunctive
+svform of randomizar
 fvform of randomiser
 fvform of randomiser
 fvform of randomiser
 fvform of randomiser
 fvform of randomiser
 fvform of randomiser
-dvfirst-person singular present
+dvform of randomisieren
 dvpast participle of randomisieren
-fvfirst-person plural imperfect indicative
+fvform of randomiser
 svform of randomizar
 svform of randomizar
 svfeminine plural of randomizado
@@ -1034,8 +1034,8 @@ fvform of randonner
 dnranelic acid
 fvform of ranger
 daform of ranggleich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ranggleich
+daform of ranggleich
 daform of ranggleich
 daform of ranghoch
 daform of ranghoch
@@ -1069,12 +1069,12 @@ fvform of rapetasser
 fvform of rapetasser
 fvform of rapetasser
 fvform of rapetasser
-fvfirst-person plural imperfect indicative
+fvform of rapetasser
 fvform of rapetisser
 fvform of rapetisser
 fvform of rapetisser
 fvform of rapetisser
-fvfirst-person plural imperfect indicative
+fvform of rapetisser
 svgerund of rapiñar combined with las
 svgerund of rapiñar combined with les
 svgerund of rapiñar combined with los
@@ -1083,19 +1083,19 @@ svform of rapiñar
 fvform of rappeler
 fvform of rappeler
 daform of rappelvoll
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of rappelvoll
+daform of rappelvoll
 daform of rappelvoll
 fvform of rappliquer
 fvform of rappliquer
 fvform of rappliquer
 fvform of rappliquer
-fvfirst-person plural imperfect indicative
+fvform of rappliquer
 fvform of rapporter
 dvto report
 dvform of rapportieren
 dvform of rapportieren
-dvfirst/third-person singular preterite
+dvform of rapportieren
 fvform of rapprocher
 fvform of rapprocher
 fvform of rapprocher
@@ -1117,7 +1117,7 @@ svinfinitive of rarificar combined with les
 svinfinitive of rarificar combined with los
 svinfinitive of rarificar combined with nos
 svform of rarificar
-svfirst-person plural present subjunctive
+svform of rarificar
 svform of rascañar
 svform of rascañar
 svform of rascañar
@@ -1168,7 +1168,7 @@ svform of rasmillar
 svform of rasmillar
 svform of rasmillar
 svform of rasmillar
-dvsecond-person singular preterite
+dvform of räsonieren
 snplural of raspalengua
 snAn aesthetic and artistic movement originating…
 svform of rasquetear
@@ -1184,7 +1184,7 @@ svform of rasquetear
 svform of rasquetear
 svform of rasquetear
 svform of rasquetear
-svfirst-person plural present subjunctive
+svform of rasquetear
 fvform of rassasier
 fvform of rassasier
 fnglut
@@ -1200,7 +1200,7 @@ fvform of rasséréner
 fvform of rasséréner
 fvform of rasséréner
 fvform of rasséréner
-fvfirst-person plural imperfect indicative
+fvform of rasséréner
 fvform of rassir
 fvform of rassortir
 fvform of rassortir
@@ -1209,12 +1209,12 @@ fvform of rassortir
 fvform of rassortir
 fvform of rassortir
 fvform of rassortir
-fvsecond-person plural present indicative
+fvform of rassortir
 fvform of rassurer
 fvform of rassurer
 fvform of rassurer
 snRastafarianism
-svfirst-person plural present subjunctive
+svform of rasterizar
 svform of rasterizar
 svform of rasterizar
 svfeminine plural of rasterizado
@@ -1240,7 +1240,7 @@ svform of rasterizar
 svform of rasterizar
 daform of rastlos
 dasuperlative degree of rastlos
-dastrong/mixed nominative masculine singular…
+daform of rastlos
 daform of rastlos
 svgerund of rastrar combined with las
 svgerund of rastrar combined with les
@@ -1272,8 +1272,8 @@ fvform of ratatiner
 fvform of ratatiner
 dnguidebook
 daform of ratierlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ratierlich
+daform of ratierlich
 daform of ratierlich
 fvform of ratifier
 fvform of ratifier
@@ -1294,8 +1294,8 @@ fvform of rationaliser
 fnplural of rationalité
 dvform of rationieren
 dvform of rationieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of rationieren
+dvform of rationieren
 fvform of rationner
 fvform of rationner
 fvform of rationner
@@ -1329,10 +1329,10 @@ fvform of raturer
 fvform of raturer
 dngenitive singular of Ratzeburger
 fafeminine plural of ratzélien
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of raubauzig
+daform of raubauzig
+daform of raubeinig
+daform of raubeinig
 dvform of raubkopieren
 dvform of raubkopieren
 dnsmokability
@@ -1349,17 +1349,17 @@ dnform of Raufußkauz
 snplural of rauisúquido
 dnastronaut (female)
 daform of räumlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of räumlich
+daform of räumlich
 daform of räumlich
 daform of räumlich
 dasuperlative degree of räumlich
-dastrong/mixed nominative masculine singular…
+daform of räumlich
 daform of räumlich
 dnA parasitic fly belonging to family Tachinidae.
 dvform of rausbringen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of rauscharm
+daform of rauscharm
 dnplural of Rauschbeere
 dndative plural of Rauschgelb
 dndative plural of Rauschgift
@@ -1367,7 +1367,7 @@ dngenitive singular of Rauschgold
 dvform of rausfliegen
 dvform of rauskriegen
 dvform of rauskriegen
-dvsecond-person plural dependent preterite
+dvform of rauskriegen
 dvform of rausschmeißen
 dna lozenge flag; specifically the lozenge type of…
 dnform of Rautenkranz
@@ -1391,7 +1391,7 @@ fvform of raviner
 fvform of raviser
 fvform of raviser
 frravishingly, delightfully, entrancingly
-fvsecond-person plural imperfect indicative
+fvform of ravitailler
 fvform of raviver
 fvform of raviver
 fvform of rayonner
@@ -1423,7 +1423,7 @@ svgerund of reabrir combined with te
 svform of reabrir
 svform of reabrir
 fvform of réabsorber
-svfirst-person plural present subjunctive
+svform of reabsorber
 fvform of réabsorber
 fvform of réabsorber
 svform of reabsorber
@@ -1442,15 +1442,15 @@ svform of reabsorber
 svform of reabsorber
 svform of reabsorber
 svform of reabsorber
-fvfirst-person plural imperfect indicative
+fvform of réabsorber
 svform of reabsorber
 fvform of réaccélérer
 fvform of réaccélérer
 fvform of réaccélérer
 fvform of réaccélérer
 fvform of réaccélérer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réaccélérer
+fvform of réaccélérer
 svfeminine plural of reaccionado
 svmasculine plural of reaccionado
 svsecond-person singular voseo imperative of…
@@ -1487,7 +1487,7 @@ frreactively
 fvform of réactiver
 fvform of réactiver
 fvform of réactiver
-svthird-person plural present subjunctive
+svform of reactualizar
 svform of reactualizar
 fvform of réactualiser
 fvform of réactualiser
@@ -1529,7 +1529,7 @@ svform of readiestrar
 svform of readiestrar
 svform of readiestrar
 svform of readiestrar
-fvfirst-person plural imperfect indicative
+fvform of réadmettre
 fvform of réadmettre
 fvform of réadmettre
 fvform of réadmettre
@@ -1552,7 +1552,7 @@ svform of readoptar
 svform of readoptar
 svform of readoptar
 fnreknighting
-svfirst-person plural present subjunctive
+svform of readquirir
 svform of readquirir
 svfeminine plural of readquirido
 svform of readquirir
@@ -1572,12 +1572,12 @@ fvform of réaffecter
 fvform of réaffecter
 fvform of réaffecter
 fvform of réaffecter
-fvfirst-person plural imperfect indicative
+fvform of réaffecter
 fvform of réaffirmer
 fvform of réaffirmer
 fvform of réaffirmer
 fvform of réaffirmer
-fvfirst-person plural imperfect indicative
+fvform of réaffirmer
 snreaffiliation
 svform of reafirmar
 svform of reafirmar
@@ -1649,8 +1649,8 @@ fvfeminine plural of réalimenté
 svform of realimentar
 fvform of réalimenter
 fvform of réalimenter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réalimenter
+fvform of réalimenter
 svform of realinear
 svform of realinear
 svform of realinear
@@ -1663,7 +1663,7 @@ fvform of réaliser
 fvform of réaliser
 dvform of realisieren
 dvform of realisieren
-dvsecond-person plural preterite
+dvform of realisieren
 svform of realistar
 svform of realistar
 svform of realistar
@@ -1708,7 +1708,7 @@ svform of realquilar
 svform of realquilar
 svform of realquilar
 svform of realquilar
-svfirst-person plural present subjunctive
+svform of realquilar
 dngenitive singular of Realschüler
 svgerund of realzar combined with las
 svgerund of realzar combined with les
@@ -1717,10 +1717,10 @@ svgerund of realzar combined with nos
 svform of realzar
 fvform of réaménager
 fvpresent participle of réaménager
-fvfirst-person plural present indicative
 fvform of réaménager
 fvform of réaménager
-fvfirst-person plural imperfect indicative
+fvform of réaménager
+fvform of réaménager
 svform of reanimar
 svgerund of reanimar combined with os
 svform of reanimar
@@ -1732,7 +1732,7 @@ svform of reanimar
 fvform of réanimer
 dvform of reanimieren
 dvform of reanimieren
-dvsecond-person plural preterite
+dvform of reanimieren
 fvform of réannexer
 fvform of réannexer
 fvform of réannexer
@@ -1782,14 +1782,14 @@ svinfinitive of reaplicar combined with les
 svinfinitive of reaplicar combined with los
 svinfinitive of reaplicar combined with nos
 svform of reaplicar
-svfirst-person plural present subjunctive
+svform of reaplicar
 fvform of réapparaître
 fvform of réapproprier
 fvform of réapproprier
 fvform of réapproprier
 fvmasculine plural of réapproprié
-fvsecond-person plural present indicative
-svfirst-person plural present subjunctive
+fvform of réapproprier
+svform of reaprender
 svform of reaprender
 svform of reaprender
 svform of reaprender
@@ -1815,11 +1815,11 @@ svform of reapropiar
 svform of reapropiar
 svform of reapropiar
 svform of reapropiar
-svfirst-person plural present subjunctive
+svform of reapropiar
 svform of reaprovechar
 svto make the most of again, to profit again
 svform of reaprovechar
-svthird-person plural present subjunctive
+svform of reaprovechar
 svform of reaprovechar
 svform of reargüir
 svform of reargüir
@@ -1836,11 +1836,11 @@ fvform of réarmer
 fvform of réarmer
 fvform of réarranger
 fvform of réarranger
-fvfirst-person plural present indicative
 fvform of réarranger
 fvform of réarranger
 fvform of réarranger
-fvfirst-person plural imperfect indicative
+fvform of réarranger
+fvform of réarranger
 svform of rearticular
 svform of rearticulado
 svform of rearticular
@@ -1863,7 +1863,7 @@ svinfinitive of reasegurar combined with os
 svform of reasegurar
 svform of reasegurar
 svform of reasegurar
-svfirst-person plural present subjunctive
+svform of reasegurar
 svform of reasentar
 svform of reasentar
 svform of reasentar
@@ -1887,7 +1887,7 @@ svform of reasfaltar
 svform of reasfaltar
 svform of reasfaltar
 svform of reasfaltar
-svfirst-person plural present subjunctive
+svform of reasfaltar
 svform of reasignar
 svform of reasignar
 svform of reasignar
@@ -1898,7 +1898,7 @@ fvform of réassortir
 fvform of réassortir
 fvform of réassortir
 fvform of réassortir
-fvfirst/third-person singular present subjunctive
+fvform of réassortir
 fvform of réassortir
 fvto resubjugate, to resubdue
 fvform of réassurer
@@ -1922,8 +1922,8 @@ fvform of réautoriser
 fvfeminine plural of réautorisé
 fvform of réautoriser
 fvform of réautoriser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of réautoriser
+fvform of réautoriser
 svform of reautorizar
 svpast participle of reautorizar
 svform of reautorizar
@@ -1991,7 +1991,7 @@ fvform of rebaptiser
 fvform of rebaptiser
 fvform of rebaptiser
 fvform of rebaptiser
-fvfirst-person plural imperfect indicative
+fvform of rebaptiser
 snplural of rebarbadora
 svgerund of rebasar combined with las
 svgerund of rebasar combined with les

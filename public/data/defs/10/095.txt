@@ -44,7 +44,7 @@ samasculine plural of secretor
 svfeminine plural of secundado
 svmasculine plural of secundado
 svinfinitive of secundar combined with la
-svfirst-person plural present subjunctive
+svform of secundar
 snplural of sedición
 sasegregating
 svform of segregar
@@ -62,7 +62,7 @@ snsemishade
 svform of señalar
 svgerund of sentar combined with la
 svinfinitive of sepultar combined with le
-svfirst-person plural present subjunctive
+svform of sepultar
 svfirst-person plural imperative of secar combined…
 svform of sermonear
 saserologic
@@ -87,7 +87,7 @@ svinfinitive of sindicar combined with te
 safeminine plural of sinérgico
 samasculine plural of sinóptico
 saplural of sinovial
-svthird-person plural present subjunctive
+svform of sintetizar
 snsentience
 safeminine plural of sistólico
 svform of situar
@@ -98,7 +98,7 @@ svform of sobrecoger
 snextra charge
 svform of sobreponer
 svto overcome; to surpass; to get over
-svthird-person singular present indicative
+svform of sobrevaluar
 snsociality
 svform of socorrer
 svform of socorrer
@@ -172,18 +172,18 @@ svform of sufrir
 svform of sugerir
 svform of suicidar
 svform of sujetar
-svfirst-person plural present subjunctive
+svform of sulfurar
 snplural of sultanato
 svgerund of sumar combined with nos
 svform of sumergir
 svgerund of sumir combined with lo
 svgerund of sumir combined with se
 sareally cute, really lovely
-svfirst/third-person singular present subjunctive
+svform of superponer
 samasculine plural of superrico
 svform of supervisar
 svform of suplantar
-svthird-person singular present indicative
+svform of suplementar
 svinfinitive of suplicar combined with lo
 snplural of suplidora
 svform of surgir
@@ -198,7 +198,7 @@ svform of sustraer
 svinfinitive of sustraer combined with le
 svinfinitive of sustraer combined with os
 svinfinitive of sustraer combined with te
-svfirst-person plural present subjunctive
+svform of susurrar
 snsheet piling
 svinfinitive of tabular combined with los
 svfeminine plural of taladrado
@@ -287,11 +287,11 @@ svform of tramitar
 svform of tramitar
 svfeminine plural of trampeado
 svmasculine plural of trampeado
-svfirst/third-person singular present subjunctive
+svform of transgredir
 svfeminine singular of transigido
 svform of transigir
 fvform of transmuter¦svform of transmutar
-svthird-person plural present subjunctive
+svform of transmutar
 svform of transpirar
 snplural of trapacera
 snplural of trapacero
@@ -305,7 +305,7 @@ svfeminine singular of traspirado
 svform of trasponer
 svform of trasquilar
 svform of trastocar
-svthird-person plural present subjunctive
+svform of trastornar
 svinfinitive of traumar combined with los
 svform of trazar
 svgerund of trazar combined with lo
@@ -401,7 +401,7 @@ svform of vigilar
 svform of vigorizar
 snplural of vinagreta
 svform of vincular
-svfirst-person plural present subjunctive
+svform of vincular
 svinfinitive of vindicar combined with se
 svgerund of violar combined with se
 svform of violar
@@ -453,17 +453,17 @@ svform of zigzaguear
 svfeminine singular of zonificado
 safeminine singular of zoomórfico
 svform of zozobrar
-svfirst-person plural present subjunctive
+svform of zozobrar
 svgerund of zumbar combined with le
 svgerund of zumbar combined with se
 svgerund of zurrar combined with se
 snlash, stroke (of whip)
 fvform of abaisser
 fvform of abaisser
-fvfirst-person plural imperfect indicative
+fvform of abaisser
 fvform of abâtardir
-fvfirst-person plural imperfect indicative
-fvthird-person plural present indicative/subjunctive
+fvform of abdiquer
+fvform of abêtir
 fnabiogenesis¦dnabiogenesis
 fnplural of Abkhazien
 fvform of abolir
@@ -473,27 +473,27 @@ fvform of abonner
 faplural of aboulique
 fnabutment, jointing
 fvform of aboutir
-fvsecond-person plural present indicative
+fvform of aboutir
 fvform of abréger
 fvform of abréger
-fvfirst-person plural imperfect indicative
+fvform of abreuver
 fvform of abroger
 fvform of abrutir
-fvfirst-person plural imperfect indicative
+fvform of absenter
 fvform of abstenir
 fvform of abuser
 fnacademicism
 fvform of accabler
-fvfirst-person plural present indicative
+fvform of accaparer
 fvform of accepter
-fvsecond-person plural present indicative
+fvform of accidenter
 fvform of accorder
-fvfirst-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of accoster
+fvform of accoupler
+fvform of accoupler
 fvform of accoutrer
-fvsecond-person plural imperfect indicative
-fvsecond-person plural present indicative
+fvform of accoutrer
+fvform of accoutumer
 fnletter of credit
 fvform of accroître
 fvform of acculer
@@ -507,7 +507,7 @@ fvform of acquérir
 fvform of acquérir
 fvform of acquiescer
 faplural of actinique
-fvsecond-person plural imperfect indicative
+fvform of actionner
 fvform of activer
 fnplural of actuateur
 fnadditivity
@@ -517,7 +517,7 @@ fnadhesivity
 fvform of adjoindre
 fvform of admirer
 fvfeminine singular of admonesté
-fvsecond-person plural present indicative
+fvform of admonester
 fvform of adonner
 fnbacking
 fvform of adosser
@@ -529,7 +529,7 @@ fvform of adoucir
 fvform of advenir
 faplural of aérobique
 fvform of affairer
-fvfirst-person plural present indicative
+fvform of affaisser
 fvform of affamer
 fvform of affermer
 fnfemale equivalent of afficheur
@@ -538,7 +538,7 @@ fvform of affiner
 fvform of affiner
 fvform of affiner
 fvform of affirmer
-fvfirst-person plural present indicative
+fvform of affliger
 fafeminine plural of affluent
 fvform of affluer
 fvform of affoler
@@ -549,17 +549,17 @@ fvfeminine singular of aggloméré
 fvfeminine singular of agglutiné
 fvform of aggraver
 fafeminine plural of agissant
-fvfirst-person plural imperfect indicative
-fvthird-person plural present indicative/subjunctive
+fvform of agoniser
+fvform of agonir
 fvform of agrafer
 fafeminine singular of agrarien
 fnaggregator (feed reader)
-fvsecond-person plural present indicative
+fvform of agrémenter
 fvform of agresser
 fvform of agresser
 fvform of agripper
 famasculine plural of agrippeur
-fvfirst/third-person singular present subjunctive
+fvform of aguerrir
 fvform of aigrir
 fvform of aiguiller
 fvfeminine plural of aiguillé
@@ -570,16 +570,16 @@ fvform of ajuster
 faakinetic
 fvform of alarmer
 fafeminine singular of albigeois
-fvsecond-person plural present indicative
+fvform of alcooliser
 fnalcohologist
 faRelating to the star Aldebaran
-fvsecond-person plural present indicative
+fvform of alentir
 fnalternative form of alevinier
 fafeminine singular of algonquin
 faplural of aliénable¦saplural of alienable
 fntransferor
 fvform of aliéner
-fvsecond-person plural imperfect indicative
+fvform of alimenter
 fvform of allaiter
 fvform of alléger
 fvform of alléger
@@ -589,7 +589,7 @@ faplural of allélique
 fvform of allouer
 fafeminine plural of alluvial¦daform of alluvial
 fvform of alourdir
-fvfirst/third-person singular present subjunctive
+fvform of alourdir
 faalterative
 fvform of alterner
 fvform of alunir
@@ -597,7 +597,7 @@ fvpresent participle of alunir
 fvform of amadouer
 fvform of amadouer
 fvfeminine plural of amalgamé
-fvfirst-person plural present indicative
+fvform of amalgamer
 fvform of amarrer
 fvform of amasser
 fvform of amasser
@@ -605,7 +605,7 @@ faambisexual
 fnplural of ambroisie
 fvform of ambuler
 fvform of aménager
-fvfirst-person plural imperfect indicative
+fvform of aménager
 faplural of amendable
 fvform of amender
 fvform of ameuter
@@ -614,12 +614,12 @@ fnplural of aminoside
 fvform of amnistier
 fvform of amnistier
 fvform of amnistier
-fvsecond-person plural present indicative
+fvform of amollir
 fvfeminine plural of amoncelé
 fvform of amorcer
 fvform of amorcer
 fvform of amortir
-fvsecond-person plural present indicative
+fvform of amortir
 fvform of amplifier
 fapadded, enhanced, amplifying (of a bra)
 fvform of amputer
@@ -640,7 +640,7 @@ fnplural of annaliste
 fvform of annihiler
 fvform of annoncer
 faplural of annulable
-fvsecond-person plural present indicative
+fvform of anoblir
 fnfeminine plural of Antibois
 faplural of antifuite
 faantihuman
@@ -674,13 +674,13 @@ fvform of arbitrer
 fvform of arborer
 fnplural of archivage
 fvform of archiver
-fvfirst-person plural imperfect indicative
+fvform of archiver
 fafeminine singular of ardennais
 faplural of arénicole
 fnplural of argentier
 fafeminine plural of argileux
 fvform of argumenter
-fvfirst-person plural imperfect indicative
+fvform of arnaquer
 fafeminine singular of arpenteur
 fvform of arracher
 faplural of arrêtable
@@ -704,9 +704,9 @@ fvform of assagir
 fvform of assassiner
 fvform of assécher
 fvform of assiéger
-fvfirst-person plural imperfect indicative
+fvform of assiéger
 dvform of assimilieren
-fvsecond-person plural imperfect indicative
+fvform of assimiler
 fvform of asseoir
 fncrop rotation
 fvform of assortir
@@ -714,7 +714,7 @@ fvform of assoupir
 fvform of assoupir
 fvform of assouvir
 faasthenic
-fvsecond-person plural imperfect indicative
+fvform of asticoter
 fvform of astiquer
 fnplural of astragale
 fvform of astreindre
@@ -737,14 +737,14 @@ fnplural of atterrage
 fvform of attiser
 fnplural of attrapage
 fvform of attraper
-fvsecond-person plural imperfect indicative
+fvform of attribuer
 fvpresent participle of attrouper
 fnaudiometer
 fvform of augurer
 fnplural of aumônerie
 fnplural of aumônière
 fvfeminine plural of ausculté
-fvfirst-person plural present indicative
+fvform of ausculter
 faauspicious
 fnplural of austérité
 fnplural of autocrate
@@ -754,13 +754,13 @@ faplural of autologue
 fvpast participle of autonomiser
 fvform of autopsier
 faauxotrophic
-fvsecond-person plural present indicative
+fvform of avachir
 fvform of avaliser
 fnoutpost
 fvform of avertir
 fvform of aveugler
 fashysterish
-fvfirst-person plural present indicative
+fvform of avoisiner
 faplural of axionique
 fvform of bachoter
 fvform of badiner
@@ -773,24 +773,24 @@ fvform of baigner
 fafeminine plural of bâillant
 fvform of bâiller
 fvform of balader
-fvfirst-person plural present indicative
+fvform of balbutier
 fvform of baliser
 fvfeminine singular of balkanisé
-fvsecond-person plural present indicative
+fvform of balkaniser
 fvpresent participle of ballonner
 fvform of ballonner
-fvsecond-person plural imperfect indicative
+fvform of ballonner
 fnballotine
-fvfirst-person plural present indicative
+fvform of ballotter
 fnplural of balsamier
 fnsynonym of fêtard (“party animal”)
 fvpresent participle of banaliser
 fvform of banaliser
 fvform of bancher
 fvpresent participle of banqueter
-fvfirst-person plural imperfect indicative
+fvform of baptiser
 fvform of baratiner
-fvsecond-person plural imperfect indicative
+fvform of baratiner
 fvform of barboter
 fafeminine singular of baronnial
 fabasaltic
@@ -798,9 +798,9 @@ fvform of basculer
 fvform of basculer
 fvform of baser
 fvform of bassiner
-fvfirst-person plural present indicative
+fvform of bastonner
 fvform of batailler
-fvsecond-person plural imperfect indicative
+fvform of batailler
 fntransport (of goods) via inland waterways
 fvform of bavasser
 fvform of bavasser
@@ -840,7 +840,7 @@ fvpast participle of bistouiller
 fvform of bitumer
 fvform of bizuter
 fvform of blablater
-fvsecond-person plural imperfect indicative
+fvform of blablater
 fvform of blairer
 fvform of blâmer
 fvform of blêmir
@@ -854,7 +854,7 @@ fnplural of boqueteau
 faplural of botulique
 fvform of boucher
 fvform of boucher
-fvsecond-person plural present indicative
+fvform of bouchonner
 fnBuddhahood
 faplural of bouffable
 fnplural of bougeotte
@@ -869,7 +869,7 @@ fvpresent participle of boulonner
 fvform of boulonner
 fvpresent participle of boulotter
 fnbookworm (avid reader)
-fvsecond-person plural present indicative
+fvform of bourdonner
 fvform of bourlinguer
 fvform of bourrer
 fvform of bourrer
@@ -878,10 +878,10 @@ fvform of bourrer
 fvform of boycotter
 fnboycotter
 fvfeminine plural of braconné
-fvfirst-person plural present indicative
+fvform of braconner
 fvfeminine singular of brancardé
 fvform of brancarder
-fvsecond-person plural present indicative
+fvform of brancarder
 fafeminine singular of branchial
 fvform of brandir
 fvform of brandir
@@ -907,17 +907,17 @@ fvform of bronzer
 fnplural of bronzette
 fvfeminine plural of brouetté
 fnscrambled eggs
-fvsecond-person plural imperfect indicative
+fvform of brouiller
 fngrazing
 fvform of brouter
 fafeminine singular of brownien
-fvfirst-person plural imperfect indicative
+fvform of bruncher
 fvform of brutaliser
 fnplural of buanderie
 faplural of bubonique
 fnbucentaur
 fvto budget (for)
-fvsecond-person plural present indicative
+fvform of bulgariser
 faplural of butyrique
 fvform of cabrioler
 fnhide and seek
@@ -933,8 +933,8 @@ fvform of calmer
 fvform of calomnier
 fvfeminine plural of calomnié
 fvform of calquer
-fvfirst-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of camoufler
+fvform of canaliser
 fvform of canoniser
 fvfeminine plural of canonisé
 fafeminine singular of capétien
@@ -945,14 +945,14 @@ fafeminine plural of captieux
 fnplural of captivité
 faCape Verdean
 fvform of caracoler¦snpellitory
-fvsecond-person plural imperfect indicative
+fvform of caracoler
 fvform of carapater
 fvpresent participle of carapater
 fafeminine singular of carbonaté
 fafeminine plural of carbonné
 fnplural of carcinome
 fvform of caréner
-fvfirst-person plural imperfect indicative
+fvform of caresser
 facarminative
 sndiminutive of carpeta
 fafeminine singular of carreauté
@@ -970,7 +970,7 @@ fvform of cavaler
 fvfeminine plural of caviardé
 fnceleriac
 fvform of censurer
-fvfirst-person plural imperfect indicative
+fvform of censurer
 fafeminine singular of centennal
 fvform of chagriner
 fvpresent participle of chagriner
@@ -980,8 +980,8 @@ fnquarrel, fracas
 fvform of chambouler
 fnfemale equivalent of chamelier
 fna mixture of coffee and wine (or other alcohol)
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of chanceler
+fvform of chanceler
 fvform of chansonner
 fvto be satirized in song
 faplural of chantable
@@ -1033,7 +1033,7 @@ fnalternative spelling of cingalais
 fvform of cingler
 fvform of cingler
 fvform of circoncire
-fvfirst-person plural imperfect indicative
+fvform of circuler
 fvfeminine plural of cisaillé
 fvform of ciseler
 fvform of ciseler
@@ -1046,10 +1046,10 @@ fvform of clamser
 fafeminine singular of clapoteux
 fvform of classer
 fvform of classer
-fvsecond-person plural present indicative
+fvform of classifier
 fvform of clavarder
 fvfeminine plural of clignoté
-fvsecond-person plural imperfect indicative
+fvform of clignoter
 fvform of cliquer
 fnplural of clocheton
 fvform of cloîtrer
@@ -1066,7 +1066,7 @@ faplural of coeliaque
 fncoercivity, coerciveness
 fvfeminine plural of coexisté
 fvform of coexister
-fvsecond-person plural imperfect indicative
+fvform of coexister
 fvform of coffrer
 fvfeminine singular of cofinancé
 fvform of cogiter
@@ -1082,17 +1082,17 @@ fnplural of colmatage
 fnplural of colombier
 fvform of colorer
 fvform of colporter
-fvfirst-person plural present indicative
+fvform of colporter
 fvform of comater
 fnplural of comburant
 faplural of cométaire
 fvform of commanditer
 fvfeminine singular of commémoré
-fvfirst-person plural imperfect indicative
+fvform of commuter
 fvpresent participle of compacter
 fvfeminine plural of compacté
 fvform of compasser
-fvsecond-person plural imperfect indicative
+fvform of compenser
 fvform of compiler
 fvform of complexer
 saplural of comprable
@@ -1101,24 +1101,24 @@ fvfeminine plural of compulsé
 fvform of compulser
 fnplural of computeur
 fvform of concasser
-fvfirst-person plural imperfect indicative
+fvform of concéder
 fvform of concerter
 fvfeminine plural of concilié
 fvform of concilier
 fvform of concilier
 famasculine plural of conclusif
-fvfirst-person plural present indicative
+fvform of concocter
 fvform of concourir
 fvform of condenser
 fvform of confiner
 fvform of confisquer
-fvfirst-person plural present indicative
+fvform of conforter
 fvform of congédier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-fvfirst-person plural imperfect indicative
-fvpast participle of conglomérer¦svfirst/third-person singular present subjunctive
-fvsecond-person plural imperfect indicative
+fvform of congédier
+fvform of congédier
+fvform of congeler
+fvpast participle of conglomérer¦svform of conglomerar
+fvform of conjuguer
 fvform of conjurer
 famasculine plural of connectif
 fvform of connaître
@@ -1126,7 +1126,7 @@ fvform of connaître
 fnplural of conscrite
 fvform of consigner
 fvfeminine plural of conspiré
-fvsecond-person plural present indicative
+fvform of consterner
 fvform of contaminer
 fvform of contenir
 fvfeminine plural of continué
@@ -1138,11 +1138,11 @@ fafeminine singular of convenant
 fvform of convier
 facovetous
 fvform of convoler
-fvfirst-person plural imperfect indicative
+fvform of convoler
 fvpast participle of coorganiser
 fncopiloting (action of a copilot)
-svfirst/third-person singular present subjunctive
-fvsecond-person plural present indicative
+svform of copresentar
+fvform of coprésider
 fnplural of coproduit
 fncoprolalia
 facopulative (serving the purpose of copulation)
@@ -1151,7 +1151,7 @@ fvform of copuler
 famasculine plural of cornélien
 fnthe cornel (fruit), cornelian cherry
 fncoronaritis
-fvfirst-person plural present indicative
+fvform of corrompre
 fafeminine singular of coruscant¦sashiny, bright
 fnplural of cosaisine
 fvform of cotiser
@@ -1169,7 +1169,7 @@ fvform of coulisser
 fvform of coupler
 fafeminine plural of courbatu
 fvform of courber
-fvsecond-person plural imperfect indicative
+fvform of couronner
 fvform of courser
 fvform of courser
 fnplural of coursière
@@ -1180,7 +1180,7 @@ fvform of cracher
 fvform of crachoter
 fvform of craindre
 fvform of crapahuter
-fvsecond-person plural present indicative
+fvform of crapahuter
 fvform of craquer
 fvform of craquer
 fvform of crasher
@@ -1209,9 +1209,9 @@ fvform of crisper
 fvform of croasser
 fvform of crocheter
 fvform of crocheter
-fvsecond-person plural imperfect indicative
+fvform of crocheter
 fvform of croiser
-fvfirst-person plural imperfect indicative
+fvform of croître
 fvform of croquer
 fvform of croquer
 fvform of croquer
@@ -1232,7 +1232,7 @@ fvform of daigner
 fvform of daigner
 fvform of déambuler
 fvto vomit, to sick up
-fvfirst-person plural imperfect indicative
+fvform of déballer
 fnplural of débandade
 fvform of débâter
 fadebatable
@@ -1245,8 +1245,8 @@ fvform of débiter
 fnplural of débitrice
 fnplural of débogueur
 fvform of déboiser
-fvfirst-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
+fvform of déborder
+fvform of déboucher
 fvpresent participle of déboucler
 fvform of déboucler
 fvform of débouler
@@ -1254,27 +1254,27 @@ fnunblocking, unclogging
 fvpresent participle of débourser
 fvfeminine plural of déboursé
 fvform of débourser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of débourser
+fvform of débourser
 fvto loosen one's clothing
 fvform of débrancher
 fnplural of débrayage
 fvform of débusquer
 fvfeminine plural of débusqué
 fvmasculine plural of décacheté
-fvsecond-person plural present indicative
+fvform of décacheter
 fvto decaffeinate
 fvform of décaler
 fvfeminine singular of décalotté
 fvform of décalquer
 fvform of décalquer
 fvform of décamper
-fvfirst-person plural imperfect indicative
+fvform of décamper
 fadecanoic
 fnplural of décanteur
 fvform of décaper
 fvform of décaper
-fvsecond-person plural imperfect indicative
+fvform of décapiter
 fvpresent participle of décapoter
 fvform of décéder
 fvform of décéder
@@ -1283,7 +1283,7 @@ fvform of décélérer
 fvform of décélérer
 fvform of décélérer
 fvpresent participle of décentrer
-fvsecond-person plural imperfect indicative
+fvform of déchaîner
 fvform of déchiffrer
 fahaving the characteristics of decimals
 fvform of décimer
@@ -1297,20 +1297,20 @@ fvform of décoder
 fvform of décoder
 fvform of décoder
 fvform of décoincer
-fvsecond-person plural imperfect indicative
+fvform of décoincer
 fvform of décolérer
 fvform of décolérer
 fvform of décolérer
 fvform of décolérer
 fvform of décoller
-fvfirst/third-person singular present…
-fvsecond-person plural present indicative
+fvform of décolleter
+fvform of décompiler
 fvpresent participle of décompter
 fvform of déconcerter
-fvfirst-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-fvfirst-person plural present indicative
+fvform of déconner
+fvform of découcher
+fvform of découpler
+fvform of décrasser
 fvto discredit, to disgrace, to bring into discredit
 fvform of décrier
 fvform of décrier
@@ -1323,14 +1323,14 @@ fvform of décroiser
 fvform of décrotter
 fvform of décrypter
 fvfeminine plural of dédaigné
-fvfirst-person plural present indicative
-fvfirst-person plural present indicative
-fvfirst-person plural present indicative
+fvform of dédicacer
+fvform of dédouaner
+fvform of dédoubler
 fvform of défaillir
 fvform of défaire
 fvpresent participle of défalquer
 fvfeminine plural of défaussé
-fvform of défenestrer¦svthird-person singular present indicative
+fvform of défenestrer¦svform of defenestrar
 fvform of déféquer
 fvform of défaire
 fvform of déférer
@@ -1341,17 +1341,17 @@ fnplural of défouloir
 fvform of défricher
 fnland-clearer
 fvfeminine singular of défroissé
-fvsecond-person plural present indicative
+fvform of défroisser
 fvpresent participle of défroquer
-fvfirst/third-person singular present subjunctive
+fvform of dégarnir
 fvform of dégeler
 fvform of dégeler
-fvfirst-person plural present indicative
-fvsecond-person plural present indicative
+fvform of dégénérer
+fvform of déglinguer
 fvfeminine singular of dégobillé
 fvform of dégommer
 fvform of dégommer
-fvsecond-person plural imperfect indicative
+fvform of dégonfler
 fvform of dégorger
 fvform of dégorger
 fvform of dégoter
@@ -1374,14 +1374,14 @@ fvform of déhancher
 fvform of déjanter
 fvform of déjouer
 fvform of déjouer
-fvfirst-person plural present indicative
+fvform of délaisser
 fvform of délasser
 fvform of délasser
 fvform of délecter
 fvform of déléguer
 fvform of déléguer
 fvform of délier
-fvfirst-person plural present indicative
+fvform of délibérer
 famasculine plural of délictuel
 fvform of délimiter
 fvform of délirer
@@ -1392,7 +1392,7 @@ fvform of délivrer
 fvform of déloger
 fvfeminine plural of démarché
 fvform of démarcher
-fvfirst-person plural present indicative
+fvform of démarcher
 fnmarking down
 fvform of démasquer
 fvform of démêler
@@ -1415,12 +1415,12 @@ fnplural of démoniste
 fvform of demonstrer
 fnplural of démontage
 fvform of démonter
-fvfirst-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
-fvfirst-person plural imperfect indicative
+fvform of démonter
+fvform of démontrer
+fvform of démordre
 fvform of démordre
 fndecline in the birth rate
-fvsecond-person plural imperfect indicative
+fvform of dénaturer
 fvform of déneiger
 fvpresent participle of déneiger
 fvform of dénicher
@@ -1440,17 +1440,17 @@ fvform of dépecer
 fvform of dépecer
 fvform of dépecer
 fvform of dépeindre
-fvfirst-person plural present indicative
+fvform of dépeindre
 fvform of dépérir
 fvform of dépérir
 fvform of dépêtrer
 fvform of dépeupler
 fvpresent participle of dépiauter
 fvform of dépiauter
-fvsecond-person plural imperfect indicative
+fvform of dépiauter
 fvform of dépister
 fvform of dépiter
-fvfirst-person plural present indicative
+fvform of déplaire
 fafeminine plural of dépliant
 fvform of déplorer
 fvform of déplumer
@@ -1461,9 +1461,9 @@ fvfeminine plural of déprécié
 fvform of déprimer
 fvform of dépuceler
 fvfeminine plural of dépucelé
-fvfirst-person plural present indicative
+fvform of dépuceler
 fvform of déraciner
-fvsecond-person plural imperfect indicative
+fvform of déraciner
 fvfeminine plural of déraillé
 fvform of dératiser
 fvform of dératiser
@@ -1471,7 +1471,7 @@ fvpresent participle of déréguler
 fvform of dériver
 fvform of dériver
 fvform of dériver
-fvsecond-person plural present indicative
+fvform of dérouiller
 fvform of dérouler
 fvform of dérouter
 fvform of désabuser
@@ -1482,16 +1482,16 @@ fvfeminine singular of désaltéré
 fvform of désapprendre
 fvform of désarmer
 fvform of désarmer
-fvfirst-person plural imperfect indicative
+fvform of désarmer
 fvfeminine singular of désarrimé
 fvpast participle of désassortir
 fvform of désavouer
-fvfirst-person plural present indicative
+fvform of désavouer
 fvpast participle of désendetter
 fvpast participle of désengorger
 fvto unequip
-fvfirst-person plural present indicative
-fvsecond-person plural present indicative
+fvform of désherber
+fvform of déshériter
 fvmasculine plural of désionisé
 fvform of désirer
 fvform of désister
@@ -1501,16 +1501,16 @@ fvform of désosser
 fvto ungirth, to loosen the girth
 fvform of desserrer
 fvform of desservir
-fvfirst-person plural present indicative
+fvform of desservir
 fvform of dessiller
 fvform of dessouder
-fvsecond-person plural imperfect indicative
+fvform of dessouler
 svform of destemplar
 fvform of destiner
 fvform of destituer
-fvsecond-person plural imperfect indicative
-fvsecond-person plural present indicative
-fvfirst-person plural imperfect indicative
+fvform of destituer
+fvform of déstresser
+fvform of détacher
 fvform of détaler
 fvto strip (the wallpaper)
 fvform of détecter
@@ -1525,7 +1525,7 @@ fvpresent participle of détraquer
 fvform of détraquer
 fvform of détremper
 fvpresent participle of détremper
-fvsecond-person plural imperfect indicative
+fvform of détromper
 fvform of détrôner
 fvform of dévaler
 fvform of dévaler
@@ -1545,7 +1545,7 @@ fvform of dézinguer
 fvform of dialoguer
 fvfeminine plural of dialogué
 fvform of dialoguer
-fvsecond-person plural imperfect indicative
+fvform of dialoguer
 fadichroic
 fadiegetic
 fndietitian
@@ -1556,11 +1556,11 @@ fvfeminine singular of diffracté
 fvto diffract
 fvform of digresser
 fvform of digresser
-fvfirst-person plural present indicative
+fvform of dilapider
 fvform of dilater
 fvform of dilater
 fvform of dilater
-fvfirst-person plural imperfect indicative
+fvform of diminuer
 faplural of dinatoire
 fvform of dîner
 fadioptric
@@ -1570,24 +1570,24 @@ snplural of diplopode
 fndipsomania
 fvpresent participle of discerner
 fvfeminine plural of discerné
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of discerner
+fvform of discerner
 fnplural of discobole
 fvform of discourir
-fvfirst-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of discourir
+fvform of disculper
 fadisjunctive
-fvsecond-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of dispatcher
+fvform of dispenser
 fvform of disserter
 fvform of disserter
 fvform of dissocier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dissocier
+fvform of dissocier
 fvfeminine plural of distancé
 fvform of distancer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of distancer
+fvform of distancer
 fvform of distendre
 fvform of distiller
 fvform of distordre
@@ -1608,7 +1608,7 @@ fvform of dompter
 fvform of dompter
 fvform of dompter
 fvform of doper
-fvfirst-person plural imperfect indicative
+fvform of dorloter
 fndosimetry
 fvform of doucher
 fvform of doucher
@@ -1622,19 +1622,19 @@ fvform of droguer
 faplural of droitiste
 fvform of dupliquer
 fvform of dynamiser
-fvfirst-person plural present indicative
+fvform of dynamiser
 fvform of dynamiter
 fnplural of dysplasie
 fvpresent participle of ébahir
 fvform of éblouir
 fvform of éblouir
-fvsecond-person plural present indicative
+fvform of ébouriffer
 fvform of ébrécher
 fvform of ébrouer
 fvform of ébruiter
-fvfirst-person plural imperfect indicative
+fvform of ébruiter
 fvform of écarteler
-fvfirst-person plural present indicative
+fvform of écarteler
 fvform of écarter
 fafeminine singular of ecclésial
 fvform of échancrer
@@ -1650,12 +1650,12 @@ fvform of échiner
 fnplural of échotière
 fvform of éclabousser
 fvform of éclairer
-fvfirst-person plural imperfect indicative
+fvform of éclipser
 fvform of écœurer
 fvmasculine plural of écorniflé
 fvform of écouler
 fvfeminine singular of écrapouti
-fvfirst/second-person singular present indicative
+fvform of écrapoutir
 faplural of ectopique
 fnectotherm
 fvform of édifier
@@ -1663,10 +1663,10 @@ fvform of édifier
 fvform of éduquer
 fvfeminine singular of effeuillé
 fvform of effeuiller
-fvsecond-person plural imperfect indicative
+fvform of effondrer
 fvform of effriter
 fvform of égaliser
-fvfirst-person plural imperfect indicative
+fvform of égaliser
 fvform of égorger
 fvform of égosiller
 famasculine plural of égrillard
@@ -1679,19 +1679,19 @@ fvform of élargir
 fvform of élargir
 fvform of électrifier
 faellipsoid¦dnform of Ellipsoid
-fvfirst-person plural imperfect indicative
+fvform of élucider
 fvform of émanciper
 fvpresent participle of émanciper
-fvsecond-person plural imperfect indicative
+fvform of émanciper
 fvform of émarger
 fvform of émasculer
 fvfeminine plural of émasculé
 fvform of émasculer
-fvfirst-person plural present indicative
+fvform of émasculer
 fvform of emballer
 fnhiring (of employees)
 fnhirer
-fvfirst-person plural imperfect indicative
+fvform of embaumer
 fvform of embellir
 fvform of embellir
 fvform of embêter
@@ -1700,11 +1700,11 @@ faplural of embolique
 fvform of embourber
 fvpresent participle of embourber
 fvform of embourber
-fvsecond-person plural present indicative
+fvform of embrancher
 fvform of embraser
-fvsecond-person plural present indicative
+fvform of embrigader
 fvfeminine plural of embroché
-fvsecond-person plural imperfect indicative
+fvform of embrocher
 fvform of émietter
 fvform of émigrer
 fvform of émigrer
@@ -1713,7 +1713,7 @@ fvfeminine plural of emmanché
 fvform of emmêler
 fvform of emménager
 fvfeminine plural of emménagé
-fvfirst-person plural imperfect indicative
+fvform of emmerder
 fvform of emmitoufler
 fvform of emmurer
 fnimmurement
@@ -1721,7 +1721,7 @@ fvform of emmurer
 fvform of emmurer
 fvform of émousser
 fvpresent participle of empailler
-fvfirst-person plural present indicative
+fvform of empailler
 fvform of empaler
 fvform of empaler
 fvform of empaler
@@ -1739,7 +1739,7 @@ fvform of empirer
 fvform of emplir
 fvform of emporter
 fvto make purple, to color purple, empurple
-fvsecond-person plural present indicative
+fvform of empreindre
 fvto imprint
 fvform of empresser
 fvpresent participle of empresser
@@ -1753,9 +1753,9 @@ fvpresent participle of enceinter
 fvform of encenser
 fnplural of encensoir
 fnplural of encéphale
-fvsecond-person plural imperfect indicative
+fvform of encercler
 fvform of enchanter
-fvsecond-person plural imperfect indicative
+fvform of enchanter
 fvform of enchâsser
 fvpresent participle of enchâsser
 fvfeminine plural of enchâssé
@@ -1777,29 +1777,29 @@ fvform of endosser
 fvform of endurer
 fvfeminine plural of énergisé
 fvform of énergiser
-fvfirst-person plural present indicative
+fvform of énergiser
 fvform of énerver
 fvform of énerver
 fvform of enfanter
-fvfirst-person plural imperfect indicative
+fvform of enfanter
 fvform of enfiévrer
 fvform of enfouir
 fvform of enfourner
 fvfeminine plural of enfourné
 fvform of enfourner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of enfourner
+fvform of enfourner
 fvform of enfreindre
 fvform of enfumer
 famasculine plural of engageant
 fvform of engendrer¦svform of engendrar
 fvform of engouffrer
-fvsecond-person plural present indicative
+fvform of engouffrer
 fvform of engrosser
 fvform of engrosser
 fvform of enivrer
 fvform of enjamber
-fvfirst-person plural present indicative
+fvform of enjoindre
 fafeminine plural of enjôleur
 fvpresent participle of enjoliver
 fnembellishment
@@ -1826,10 +1826,10 @@ fvform of enrôler
 fvform of enrouer
 fvform of enrouler
 fvform of enrubanner
-fvsecond-person plural present indicative
+fvform of enrubanner
 fnfemale equivalent of ensacheur
-fvsecond-person plural present indicative
-fvfirst-person plural present indicative
+fvform of ensemencer
+fvform of entailler
 fvform of entasser
 fvform of entériner
 fvform of entériner
@@ -1840,14 +1840,14 @@ fvform of enterrer
 fnplural of enterreur
 fvform of entonner
 fvform of entonner
-fvfirst-person plural imperfect indicative
+fvform of entonner
 fvform of entourer
 fvform of entourer
 fvform of entourer
 fnarmhole
 fvform of entraver
 fvform of entraver
-fvsecond-person plural present indicative
+fvform of entremêler
 fnplural of entrepont
 fvform of entuber
 fvform of énumérer
@@ -1859,7 +1859,7 @@ fvform of environner
 fvform of envouter
 fvform of épancher
 fvform of épancher
-fvfirst-person plural imperfect indicative
+fvform of épancher
 fafeminine singular of épargnant
 frsurprisingly
 fvform of épauler
@@ -1871,16 +1871,16 @@ fvform of éperonner
 fnepicurism, Epicureanism
 fnplural of épigraphe
 fvform of épiloguer
-fvfirst-person plural present indicative
+fvform of épiloguer
 fvform of épingler
 fnplural of éplucheur
-fvfirst-person plural imperfect indicative
+fvform of éplucher
 fvform of éponger
 fvpresent participle of épouiller
 fvform of époumoner
 fvpresent participle of époumoner
 fvform of époumoner
-fvsecond-person plural present indicative
+fvform of épouvanter
 fvform of éprendre
 fvform of épuiser
 fnplural of épuisette
@@ -1893,7 +1893,7 @@ fnescalator (mechanical device)
 fvfeminine plural of escamoté¦svform of escamotear
 fvform of escamoter
 fvform of escamoter
-fvfirst-person plural present indicative
+fvform of escamoter
 fvto enslave
 fvform of espacer
 fvform of espacer
@@ -1918,7 +1918,7 @@ fvform of étoffer
 fvform of étonner
 fvform of étonner
 fvform of étouffer
-fvfirst/third-person singular present subjunctive
+fvform of étourdir
 fvform of étrenner
 fvform of étriller
 fnetymologist
@@ -1934,9 +1934,9 @@ fvform of évertuer
 fvform of évertuer
 fvform of éviter
 fvform of évoluer
-fvfirst-person plural present indicative
+fvform of exacerber
 fvform of exagérer
-fvfirst-person plural imperfect indicative
+fvform of exagérer
 fvform of exalter
 fvform of examiner
 fvform of exaspérer
@@ -1949,13 +1949,13 @@ fvform of exercer
 fvform of exercer
 fvfeminine plural of exfiltré
 fvform of exfiltrer
-fvfirst-person plural present indicative
+fvform of exfiltrer
 fvform of exhaler
 fvpresent participle of exhausser
 fvfeminine plural of exhaussé
 fvform of exhausser
 fvform of exhausser
-fvfirst-person plural present indicative
+fvform of exhausser
 fvform of exhiber
 fvform of exhiber
 fvform of exhiber
@@ -1974,7 +1974,7 @@ fvform of explorer
 fvform of exporter
 dngenitive singular of Exporteur
 fvform of exprimer
-fvsecond-person plural present indicative
+fvform of exproprier
 saexpellable
 fvpresent participle of expurger
 fvform of exsuder
@@ -1982,19 +1982,19 @@ fvform of extasier
 fvform of extirper
 fvform of extorquer
 fvform of extrader
-fvfirst-person plural imperfect indicative
+fvform of extrader
 fafeminine singular of extrapolé
 fvpast participle of extravaguer
-fvfirst-person plural imperfect indicative
+fvform of extraire
 fvform of extuber
 fvform of exulter
 fvform of exulter
 fvform of fabuler
 fvform of façonner
-fvfirst-person plural imperfect indicative
+fvform of façonner
 fnthe office or factory of a colonial agent or…
-fvsecond-person plural present indicative
-fvfirst-person plural imperfect indicative
+fvform of factoriser
+fvform of facturer
 fafaculty (division of a university)
 fvform of faiblir
 fvform of faiblir

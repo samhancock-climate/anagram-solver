@@ -145,51 +145,39 @@
 
 
 
-epmobile phone company
-epstate
 
-epvideo game
 
-epCyrillic
 
-epalbum
 
-epsurname
-epUnix
 
 
 
+epInnermost Galilean moon of Jupiter
 
-epkana
 
 
-epcomplexity
-eppistol
-epcomplexity
-epriver
-epTaoism
-epband
 
-epinstrument
 
-eprapper
-epcompany
-epcontinent
-epfilm
 
-epstate
 
 
 
 
+epComplexity class used to classify decision problems
 
+epMeasure of the level of acidity or basicity of an aqueous solution
+epRiver in Italy
 
+epAncient Egyptian solar deity
 
 
 
 
+epToy company founded by Ty Warner
+epAncient Mesopotamian city-state
 
 
+epState during the Spring and Autumn period
 
 
 
@@ -240,55 +228,67 @@ epstate
 
 
 
-eppoetry
-epsong
-epcompany
-eprapper
-epTV series
 
 
-epmilitary
 
 
-epcigarette
 
-epsoftware
-epband
-epfilm
 
 
 
 
 
-epbiscuits
-epalbum
-eprecord producer
 
-epalbum
+epTopics referred to by the same term
 
-epfilm
 
 
-epHong Kong
-epcompany
-eprapper
-epfilm
 
-epspreadsheet calculator
-epalbum
 
-epdisambiguation
 
 
-epCyrillic
+epInformal term for U.S. military personnel
 
-epalbum
 
-epclothing
 
 
 
-epalbum
-epband
-epseries
+
+epPredynastic pharaoh of Upper Egypt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ep1999 live album and video by Metallica and the San Francisco Symphony
+
+epLetter of the Latin alphabet; used in the German language
+
+
+
+
+
+
+
+
+
+
+
+
+epVideo game series
 

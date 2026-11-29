@@ -5,7 +5,7 @@ dahaving heart-shaped leaves
 daheartfelt; heartwarming
 daform of herzhaft
 dasuperlative degree of herzhaft
-dastrong/mixed nominative masculine singular…
+daform of herzhaft
 daform of herzhaft
 dnplural of Herzogskrone
 snheteroblasty
@@ -32,14 +32,14 @@ saheteronomous
 fnplural of hétérophilie
 snheteroplasmy
 daform of heterotroph
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of heterotroph
+daform of heterotroph
 faplural of hétérotrophe¦daform of heterotroph
 fnheterotrophy
 fnplural of hétérotropie
 daform of heterozygot
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of heterozygot
+daform of heterozygot
 dnform of Hethiterin
 fnplural of heure-lumière
 daform of heuristisch
@@ -52,8 +52,8 @@ snhexacosichoron, 600-cell
 snplural of hexadecágono
 sahexadecanoic
 daform of hexadezimal
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hexadezimal
+daform of hexadezimal
 dndative plural of Hexafluorid
 fnplural of hexafluorure
 snplural of hexafluoruro
@@ -63,7 +63,7 @@ fvform of hexamériser
 fvform of hexamériser
 fvform of hexamériser
 fvform of hexamériser
-fvfirst-person plural imperfect indicative
+fvform of hexamériser
 snhexecontahedron
 dndative plural of Hexensabbat
 dngenitive singular of Hexenschuss
@@ -147,10 +147,10 @@ fvform of hiérarchiser
 fvform of hiérarchiser
 fvform of hiérarchiser
 fvform of hiérarchiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+fvform of hiérarchiser
+fvform of hiérarchiser
+daform of hieratisch
+daform of hieratisch
 snplural of hieroglífico
 dahierocratic
 svform of higienizar
@@ -171,7 +171,7 @@ fafeminine plural of hilbertien
 dngenitive singular of Hilbertraum
 dngenitive of Hildesheimer
 daform of hilfreich
-dastrong/mixed nominative masculine singular…
+daform of hilfreich
 daform of hilfreich
 daform of hilfreich
 dnform of Hilfsangebot
@@ -188,24 +188,24 @@ svform of hilvanar
 dna raspberry flavored fizzy drink
 daraspberry-coloured
 daform of himmelangst
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of himmelangst
+daform of himmelangst
 daform of himmelangst
 dnplural of Himmelfahrt
 dngenitive singular of Himmelreich
 dnplural of Himmelsachse
 dncardinal point, compass point
 dndative singular of Himmelslicht
-dnnominative/genitive/accusative plural
+dnform of Himmelsreich
 dndative singular of Himmelsstamm
 dnform of Himmelsstamm
 dna creature dancing in the sky
 dnutopian, idealist
-dastrong/mixed nominative/accusative feminine…
+daform of himmelweit
 dvto climb down (away from speaker)
 dvform of hinaufsteigen
 dvform of hinaufsteigen
-dvsecond-person singular dependent preterite
+dvform of hinaufsteigen
 dvpast participle of hinauslehnen
 dvform of hinausgehen
 dvform of hinauskommen
@@ -215,8 +215,8 @@ dnform of Hinauslaufen
 dvform of hinauslaufen
 dvform of hinauslehnen
 dvform of hinauslehnen
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of hinauslehnen
+dvform of hinauslehnen
 dvform of hinauslaufen
 dvform of hinauswerfen
 dvform of hinauswerfen
@@ -226,47 +226,47 @@ svgerund of henchir combined with las
 svgerund of henchir combined with les
 svgerund of henchir combined with los
 svgerund of henchir combined with nos
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hinderlich
+daform of hinderlich
 dvform of hindurchgehen
 dvform of hindurchgehen
-dvsecond-person plural dependent preterite
+dvform of hindurchgehen
 dvto ease in, to move in
 dvpast participle of hineinzoomen
 dvform of hineingehen
 dvform of hineinpassen
 dnform of Hineinpassen
 dvform of hineinpassen
-dvsecond-person plural dependent preterite
+dvform of hineinpassen
 dvform of hineinstecken
 dvform of hineinstecken
 dvform of hineinziehen
 dvform of hineinziehen
 dvform of hineinzoomen
 daform of hinfällig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hinfällig
+daform of hinfällig
 daform of hinfällig
 daform of hinfällig
 dasuperlative degree of hinfällig
-dastrong/mixed nominative masculine singular…
+daform of hinfällig
 daform of hinfällig
 daform of hingenommen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hingenommen
+daform of hingenommen
 daform of hingenommen
 dngenitive singular of Hinkelstein
 daform of hinlänglich
-dastrong genitive masculine/neuter singular
 daform of hinlänglich
-dvsecond-person singular dependent preterite
+daform of hinlänglich
+dvform of hinrichten
 dabereaved
 dvform of hinterfragen
-dvsecond-person plural preterite
+dvform of hinterfragen
 dnform of Hintergaumen
 dvform of hintergehen
 dvform of hinterlassen
-dvsecond-person singular preterite
+dvform of hinterlegen
 dvform of hinterlassen
 dndiminutive of Hinterrad
 dvform of hintertreiben
@@ -277,8 +277,8 @@ dvform of hinterziehen
 dvform of hinterziehen
 dvto be permitted or be able to move over…
 dvform of hinwegkommen
-dvfirst-person singular dependent present
-dvthird-person singular dependent present
+dvform of hinwegtäuschen
+dvform of hinwegtäuschen
 dndative plural of Hinweisgeber
 saform of hiperabrigado
 saoverdressed (for the weather)
@@ -339,7 +339,7 @@ svonly used in os hipertrofiéis, second-person…
 saplural of hipervalente
 sahypervariable
 svform of hiperventilar
-svthird-person plural present subjunctive
+svform of hiperventilar
 saform of hiperviolento
 saplural of hipervisible
 saform of hipervolémico
@@ -375,7 +375,7 @@ svform of hipotecar
 svform of hipotecar
 svform of hipotecar
 snplural of hipotensión
-svfirst-person plural present subjunctive
+svform of hipotetizar
 svform of hipotetizar
 svform of hipotetizar
 svfeminine plural of hipotetizado
@@ -407,7 +407,7 @@ samasculine plural of hipsométrico
 svinfinitive of hipsterizar combined with se
 dnoverthinking, overtheorizing
 dnform of Hirschhorner
-dastrong/mixed nominative/accusative feminine…
+daform of hirschledern
 dngenitive singular of Hirtensalat
 fvform of hispaniser
 fvform of hispaniser
@@ -467,12 +467,12 @@ svform of historificar
 svform of historificar
 svform of historificar
 svform of historificar
-svthird-person plural present subjunctive
+svform of historificar
 svform of historificar
 snfemale equivalent of historiógrafo
 snhistoriographer (historiography scholar)
 snhistoriology
-dastrong/mixed nominative/accusative feminine…
+daform of historisch
 svform of historizar
 snhistorization
 svform of historizar
@@ -486,81 +486,81 @@ fnplural of histrionisme
 famasculine plural of hitchcockien
 safeminine plural of hitchockiano
 samasculine plural of hitchockiano
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hitzköpfig
+daform of hitzköpfig
 fvform of hiverner
 fvform of hiverner
 dnamateur artist (male or of unspecified sex)
 daform of hobbymäßig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hobbymäßig
+daform of hobbymäßig
 daform of hobbymäßig
 dndative plural of Hobbymusiker
 dnform of Hobbymusiker
 daform of hochaktuell
-dastrong genitive masculine/neuter singular
+daform of hochaktuell
 dvform of hocharbeiten
-dastrong/mixed nominative/accusative feminine…
+daform of hochbeglückt
 daform of hochdeutsch
 dngenitive singular of Hochdeutsch
-dastrong/mixed nominative masculine singular
 daform of hochdeutsch
-dastrong/mixed nominative masculine singular
+daform of hochdeutsch
+daform of hochdosiert
 daform of hochelegant
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hochelegant
+daform of hochelegant
 daform of hochelegant
 daform of hocherfreut
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hocherfreut
+daform of hocherfreut
 daform of hocherfreut
 daform of hochgeboren
 daform of hochgeboren
 daform of hochgelegen
-dastrong/mixed nominative masculine singular
 daform of hochgelegen
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hochgelegen
+daform of hochherzig
+daform of hochherzig
 dnhyperinflation
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hochmögend
+daform of hochmögend
 damacromolecular; high-molecular weight
 daform of hochmütig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hochmütig
+daform of hochmütig
 daform of hochmütig
 daform of hochmütig
 dasuperlative degree of hochmütig
-dastrong/mixed nominative masculine singular…
+daform of hochmütig
 daform of hochmütig
 daform of hochnäsig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hochnäsig
+daform of hochnäsig
 daform of hochnäsig
 daform of hochnäsig
 dasuperlative degree of hochnäsig
-dastrong/mixed nominative masculine singular…
+daform of hochnäsig
 daform of hochnäsig
 dndative plural of Hochparkett
 dngenitive of Hochparkett
 dnplural of Hochparterre
 daform of hochreaktiv
-dastrong/mixed nominative masculine singular
+daform of hochreaktiv
 daof the High Rhine (Hochrhein)
 dnrollercoaster
 dnfemale equivalent of Hochspieler
 dnmaximum premium (e.g., for health insurance)
 daform of hochstehend
-dastrong/mixed nominative masculine singular
+daform of hochstehend
 daform of hochstehend
 dahighest possible, greatest possible, maximum
 dndative plural of Höchststand
 daform of hochtoxisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hochtoxisch
+daform of hochtoxisch
 daform of hochtoxisch
 daform of hochverehrt
-dastrong/mixed nominative/accusative feminine…
+daform of hochwarmfest
 svform of hociquear
 svgerund of hociquear combined with la
 svgerund of hociquear combined with le
@@ -578,8 +578,8 @@ dnform of Höckerschwan
 dnform of Höckerschwan
 fnhojatoleslam
 dngenitive of Hoffenheimer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hoheitlich
+daform of hoheitlich
 dngenitive singular of Höhenballon
 dnfemale equivalent of Hohenberger
 dnform of Hohensteiner
@@ -639,19 +639,19 @@ safeminine plural of homeostático
 fnplural of homéothermie
 frHomerically
 daform of homerisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of homerisch
+daform of homerisch
 daform of homerisch
 daform of homerisch
 dasuperlative degree of homerisch
-dastrong/mixed nominative masculine singular…
+daform of homerisch
 daform of homerisch
 fvform of homicider
 fvform of homicider
 fvform of homicider
 daform of homiletisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of homiletisch
+daform of homiletisch
 daform of homiletisch
 fnplural of hominisation
 fnmedicine man (shamanistic healer)
@@ -663,7 +663,7 @@ safeminine plural of homocigótico
 samasculine plural of homocigótico
 samasculine plural of homocinético
 fahomokinetic
-dastrong/mixed nominative/accusative feminine…
+daform of homocyclisch
 faplural of homœomorphe
 fnplural of homœopathie
 faplural of homœotherme
@@ -673,9 +673,9 @@ fvform of homoérotiser
 fvfeminine plural of homoérotisé
 fvform of homoérotiser
 fvform of homoérotiser
-fvsecond-person plural imperfect indicative
+fvform of homoérotiser
 snplural of homoerotismo
-fvfirst-person plural present indicative
+fvform of homoérotiser
 safeminine plural of homogamético
 samasculine plural of homogamético
 fahomogametic
@@ -686,14 +686,14 @@ fvform of homogénéiser
 fafeminine plural of homogénéisé
 fvform of homogénéiser
 fvform of homogénéiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of homogénéiser
+fvform of homogénéiser
 svform of homogeneizar
 svform of homogeneizar
 svform of homogeneizar
 svform of homogeneizar
 svform of homogeneizar
-dvfirst-person singular present
+dvform of homogenisieren
 dnform of Homogenität
 sahomogentisic
 faplural of homolactique
@@ -724,8 +724,8 @@ fnhomomorphism
 srhomonymously
 fahomonuclear
 daform of homonuklear
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of homonuklear
+daform of homonuklear
 daform of homonuklear
 dahomeostatic
 fahomophthalic
@@ -735,7 +735,7 @@ fnplural of homopolymère
 fnhomopolysaccharide
 fahomorhythmic
 svform of homosexualizar
-svthird-person singular present indicative
+svform of homosexualizar
 svform of homosexualizar
 fnhomosociality
 snhomotetramer
@@ -748,7 +748,7 @@ svgerund of honestar combined with los
 svgerund of honestar combined with nos
 svform of honestar
 daform of honigfarben
-dastrong genitive masculine/neuter singular
+daform of honigfarben
 daform of honigfarben
 fnplural of honorabilité
 fnplural of hooliganisme
@@ -756,7 +756,7 @@ dnhooliganism
 fvform of hoqueter
 fvform of hoqueter
 fvform of hoqueter
-dastrong/mixed nominative/accusative feminine…
+daform of hörenswert
 svform of horizontalizar
 fvform of horizontaliser
 fvform of horizontaliser
@@ -779,7 +779,7 @@ svform of hormiguear
 svform of hormiguear
 svform of hormiguear
 snplural of hormiguerito
-dastrong/mixed nominative/accusative feminine…
+daform of hormonhaltig
 snhormonization
 snplural of hornblendita
 fahorographic
@@ -820,7 +820,7 @@ saplural of hospitalense
 svform of hospitalizar
 fvform of hospitaliser
 fvform of hospitaliser
-fvsecond-person plural imperfect indicative
+fvform of hospitaliser
 svform of hospitalizar
 svform of hospitalizar
 svform of hospitalizar
@@ -854,12 +854,12 @@ snplural of huecograbado
 safeminine plural of huelguístico
 samasculine plural of huelguístico
 daform of hüftsteif
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hüftsteif
+daform of hüftsteif
 daform of hüftsteif
 daform of hüftsteif
 dasuperlative degree of hüftsteif
-dastrong/mixed nominative masculine singular…
+daform of hüftsteif
 daform of hüftsteif
 fnplural of huguenotisme
 dndative plural of Hühnergott
@@ -931,28 +931,28 @@ dnspider orchid; any plant of the species Ophrys…
 dnplural of Humoristin
 daform of humorlos
 dasuperlative degree of humorlos
-dastrong/mixed nominative masculine singular…
+daform of humorlos
 daform of humorlos
 daform of humorvoll
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of humorvoll
 daform of humorvoll
-dastrong/mixed nominative masculine singular…
 daform of humorvoll
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of humorvoll
+daform of humorvoll
+daform of humorvoll
+daform of humusreich
+daform of humusreich
+daform of hundeartig
+daform of hundeartig
 daform of hundertfach
-dastrong genitive masculine/neuter singular
+daform of hundertfach
 dahundred-year
 dahundred-headed
 daform of hundertstel
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of hundertstel
-dastrong/mixed nominative/accusative feminine…
+daform of hundertstel
+daform of hundertstel
+daform of hunderttägig
 daalternative form of hundertundzweite
 dndative plural of Hundeviech
 daform of hundsgemein
@@ -965,7 +965,7 @@ snHungarization
 dnintermittent fountain (fountain or source that…
 dnform of Hungerstreik
 dnform of Hungerwinter
-dastrong/mixed nominative/accusative feminine…
+daform of hunsrückisch
 snplural of hurgamandera
 svform of huronear
 famasculine plural of huron-wendat
@@ -987,12 +987,12 @@ fvform of hybrider
 dvto hybridize
 dvform of hybridisieren
 dvform of hybridisieren
-dastrong/mixed nominative/accusative feminine…
+daform of hybridisiert
 fahydnocarpic
 fnplural of hydrargyrure
 fvform of hydrater
 fvform of hydrater
-dastrong/mixed nominative/accusative feminine…
+daform of hydratisiert
 fnplural of hydraulicien
 dndative plural of Hydrauliköl
 dngenitive of Hydrauliköl
@@ -1026,27 +1026,27 @@ fvform of hydrolyser
 dvto hydrolyze / hydrolyse
 dvform of hydrolysieren
 dvform of hydrolysieren
-dvfirst/third-person singular preterite
+dvform of hydrolysieren
 fnplural of hydromorphie
 faplural of hydronymique
 fnhydroperoxide
 fnhydroperoxyl
 daform of hydrophil
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hydrophil
+daform of hydrophil
 daform of hydrophil
 daform of hydrophil
 dasuperlative degree of hydrophil
-dastrong/mixed nominative masculine singular…
+daform of hydrophil
 daform of hydrophil
 daform of hydrophob
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hydrophob
+daform of hydrophob
 daform of hydrophob
 farabid, hydrophobic
 daform of hydrophob
 dasuperlative degree of hydrophob
-dastrong/mixed nominative masculine singular…
+daform of hydrophob
 daform of hydrophob
 fnhydrophthalmia
 fnplural of hydroplanage
@@ -1058,7 +1058,7 @@ dnplural of Hydroxidion
 dnhydroxyl group; hydroxyl
 dnform of Hydroxyketon
 dnform of Hydroxylamin
-dastrong/mixed nominative/accusative feminine…
+daform of hygienisch
 fnhylomorphism (doctrine that every physical…
 fnhymenography
 fnplural of hyperalgésie
@@ -1069,7 +1069,7 @@ fahypercomplex
 fahyperconnected
 fareally efficient
 fnhyperesthesia
-dastrong/mixed nominative/accusative feminine…
+daform of hypergolisch
 dnform of Hyperhidrose
 faplural of hyperiodique
 fvform of hyperlier
@@ -1098,39 +1098,39 @@ fvform of hypnotiser
 fvform of hypnotiser
 fvform of hypnotiser
 daform of hypoäolisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hypoäolisch
+daform of hypoäolisch
 daform of hypoäolisch
 fafeminine plural of hypoazoteux
 faplural of hypoazotique
 fnplural of hypocalcémie
 faform of hypochloreux
 daform of hypochlorig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hypochlorig
+daform of hypochlorig
 daform of hypochlorig
 fahypochloric
 dndative plural of Hypochlorit
 daform of hypodorisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hypodorisch
+daform of hypodorisch
 daform of hypodorisch
 faplural of hypoéchogène
 daform of hypofluorig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hypofluorig
+daform of hypofluorig
 daform of hypofluorig
 fnplural of hypoglycémie
 daform of hypoionisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hypoionisch
+daform of hypoionisch
 daform of hypoionisch
 fnplural of hypokaliémie
 fnplural of hypolactasie
-dastrong/mixed nominative/accusative feminine…
+daform of hypolokrisch
 daform of hypolydisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hypolydisch
+daform of hypolydisch
 daform of hypolydisch
 dnform of Hypomanganat
 fnplural of hyponatrémie
@@ -1151,8 +1151,8 @@ dahypsometric
 faplural of hystérétique
 fvform of hystériser
 fvform of hystériser
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hysterisch
+daform of hysterisch
 fvform of hystériser
 fvform of hystériser
 fvform of hystériser
@@ -1163,12 +1163,12 @@ safeminine plural of iberorromano
 snIbero-Romance
 samasculine plural of iberorromano
 daform of ich-synton
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ich-synton
+daform of ich-synton
 daform of ich-synton
 daform of ich-synton
 dasuperlative degree of ich-synton
-dastrong/mixed nominative masculine singular…
+daform of ich-synton
 daform of ich-synton
 fnichthyochory
 fnplural of ichtyophagie
@@ -1183,7 +1183,7 @@ faform of idéalisateur
 fvform of idéaliser
 dvform of idealisieren
 dvform of idealisieren
-dvsecond-person plural preterite
+dvform of idealisieren
 svform of idealizar
 samasculine plural of idealizador
 svgerund of idealizar combined with le
@@ -1202,7 +1202,7 @@ svform of identificar
 svform of identificar
 daideographic
 fnconlanger (one who creates languages)
-svfirst-person plural present subjunctive
+svform of ideologizar
 svform of ideologizar
 svform of ideologizar
 svfeminine plural of ideologizado
@@ -1235,10 +1235,10 @@ daform of idiomatisch
 dnidiomaticity
 dnidiosyncrasy (individual reaction to a generally…
 daform of idiotisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of idiotisch
-dastrong/mixed nominative masculine singular…
+daform of idiotisch
+daform of idiotisch
+daform of idiotisch
 daform of idiotisch
 svform of idiotizar
 svgerund of idiotizar combined with la
@@ -1267,10 +1267,10 @@ fvform of idolâtrer
 svform of idolatrar
 fvform of idolâtrer
 daform of idyllisch
-dastrong/mixed nominative masculine singular…
 daform of idyllisch
 daform of idyllisch
-dastrong/mixed nominative masculine singular…
+daform of idyllisch
+daform of idyllisch
 daform of idyllisch
 fnplural of ignifugation
 fvform of ignifuger
@@ -1278,7 +1278,7 @@ fafeminine plural of ignifugeant
 fvform of ignifuger
 fvform of ignifuger
 daform of ignorant
-dastrong/mixed nominative masculine singular…
+daform of ignorant
 daform of ignorant
 dnplural of Ignorantin
 safeminine plural of igualadísimo
@@ -1313,15 +1313,15 @@ fvform of illégaliser
 fvform of illégaliser
 fvform of illégaliser
 fvform of illégaliser
-fvfirst-person plural imperfect indicative
+fvform of illégaliser
 fnplural of illégitimité
 daform of illiberal
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of illiberal
+daform of illiberal
 daform of illiberal
 daform of illiberal
 dasuperlative degree of illiberal
-dastrong/mixed nominative masculine singular…
+daform of illiberal
 daform of illiberal
 fnplural of illisibilité
 frunreadably
@@ -1332,18 +1332,18 @@ fvform of illuminer
 fnplural of illuminateur
 fnfemale equivalent of illuminateur
 fvform of illuminer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of illusionär
+daform of illusionär
 fvform of illusionner
 fvform of illusionner
 fvform of illusionner
 fvform of illusionner
 fvform of illusionner
 fvform of illusionner
-fvfirst-person plural imperfect indicative
+fvform of illusionner
 frillusorily
 daform of illusorisch
-dastrong genitive masculine/neuter singular
+daform of illusorisch
 daform of illusorisch
 daform of illusorisch
 fvform of illustrer
@@ -1351,7 +1351,7 @@ fvform of illustrer
 fvform of illustrer
 dvform of illustrieren
 dvform of illustrieren
-dvsecond-person plural preterite
+dvform of illustrieren
 svgerund of iluminar combined with les
 svform of ilusionar
 svgerund of ilusionar combined with la
@@ -1376,7 +1376,7 @@ svgerund of imaginar combined with las
 svgerund of imaginar combined with les
 fvform of imaginer
 faplural of imbâtissable
-svfirst-person plural present subjunctive
+svform of imbecilizar
 svform of imbecilizar
 svform of imbecilizar
 svfeminine plural of imbecilizado
@@ -1404,38 +1404,38 @@ fvform of imbriquer
 fvform of imbriquer
 fvform of imbriquer
 daform of immateriell
-dastrong/mixed nominative masculine singular
+daform of immateriell
 fvform of immatriculer
 fvform of immatriculer
 fvform of immatriculer
 fvform of immatriculer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of immatriculer
+fvform of immatriculer
 faplural of immensurable
 fvform of immerger
 fvform of immerger
 fvform of immerger
 daform of immergleich
-dastrong/mixed nominative masculine singular
+daform of immergleich
 daform of immergleich
 faplural of imméthodique
 fvform of immigrer
 dnplural of Immigration
-dvsecond-person singular preterite
+dvform of immigrieren
 fvform of immiscer
 fvform of immobiliser
 fvform of immobiliser
 fvform of immobiliser
-fvfirst-person plural imperfect indicative
+fvform of immobiliser
 frimmodestly
 fvform of immortaliser
-fvsecond-person plural imperfect indicative
+fvform of immortaliser
 fvform of immuniser
 fvform of immuniser
 fvform of immuniser
 dvform of immunisieren
 dvform of immunisieren
-dvsecond-person plural preterite
+dvform of immunisieren
 fnplural of immunochimie
 dndative plural of Immunsystem
 fnplural of immutabilité
@@ -1449,7 +1449,7 @@ svinfinitive of impacientar combined with le
 svinfinitive of impacientar combined with lo
 svform of impacientar
 svform of impacientar
-svfirst-person plural present subjunctive
+svform of impacientar
 snplural of impactación
 svgerund of impactar combined with las
 svgerund of impactar combined with les
@@ -1471,7 +1471,7 @@ svform of impartir
 svform of impartir
 fvform of impartir
 svform of impartir
-fvfirst-person plural imperfect indicative
+fvform of impartir
 fvform of impatienter
 fvform of impatienter
 fvform of impatienter
@@ -1493,8 +1493,8 @@ daimperatorial
 snplural of imperfectivo
 dnimperfect tense form (inflected form of a verb…
 daform of imperfektiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of imperfektiv
+daform of imperfektiv
 daform of imperfektiv
 saplural of imperforable
 frimperially
@@ -1545,14 +1545,14 @@ fvform of implémenter
 fvform of implémenter
 fvform of implémenter
 fvform of implémenter
-dvfirst-person singular present
-fvfirst-person plural imperfect indicative
+dvform of implementieren
+fvform of implémenter
 svgerund of implicar combined with las
 svgerund of implicar combined with les
 fvform of impliquer
 fvform of impliquer
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+dvform of implizieren
+dvform of implodieren
 svgerund of implorar combined with las
 svgerund of implorar combined with los
 svform of implorar
@@ -1577,7 +1577,7 @@ svgerund of importar combined with nos
 fvform of importer
 fafeminine plural of importateur
 fafeminine plural of importateur
-dvsecond-person singular preterite
+dvform of importieren
 svform of importunar
 svform of importunar
 svform of importunar
@@ -1588,7 +1588,7 @@ fvform of importuner
 saform of importunísimo
 sasuperlative degree of importuno
 daform of imposant
-dastrong/mixed nominative masculine singular…
+daform of imposant
 daform of imposant
 svform of imposibilitar
 svform of imposibilitar
@@ -1596,8 +1596,8 @@ svform of imposibilitar
 snplural of impostación
 svform of impostar
 dvform of imprägnieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of imprägnieren
+dvform of imprägnieren
 svgerund of imprecar combined with las
 svgerund of imprecar combined with les
 svgerund of imprecar combined with los
@@ -1705,8 +1705,8 @@ svform of inactivar
 fvform of inactiver
 snplural of inactividad
 daform of inadäquat
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of inadäquat
+daform of inadäquat
 daform of inadäquat
 svform of inadmitir
 svform of inadmitir
@@ -1720,8 +1720,8 @@ saplural of inadvertible
 faunconfrontable
 dvform of inaktivieren
 dvform of inaktivieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of inaktivieren
+dvform of inaktivieren
 frin an unfriendly way, unamicably
 fnunremovability
 faplural of inanalysable
@@ -1744,10 +1744,10 @@ fvform of inaugurer
 svform of inaugurar
 fvform of inaugurer
 daform of inbegriffen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of inbegriffen
-dastrong/mixed nominative/accusative feminine…
+daform of inbegriffen
+daform of inbegriffen
+daform of inbrünstig
 dnsocket hex head screw, Allen screw
 fvform of incanter
 fnplural of incantatrice
@@ -1761,11 +1761,11 @@ svinfinitive of incapacitar combined with os
 svform of incapacitar
 svform of incapacitar
 fvform of incapaciter
-svfirst-person plural present subjunctive
+svform of incapacitar
 fvform of incapaciter
 fvform of incapaciter
 fvform of incapaciter
-fvfirst-person plural imperfect indicative
+fvform of incapaciter
 fvform of incarcérer
 fvform of incarcérer
 fvform of incarcérer
@@ -1933,7 +1933,7 @@ fvform of incrémenter
 fvform of incrémenter
 fvform of incrémenter
 fvform of incrémenter
-fvfirst-person plural imperfect indicative
+fvform of incrémenter
 svgerund of increpar combined with las
 svgerund of increpar combined with les
 svgerund of increpar combined with los

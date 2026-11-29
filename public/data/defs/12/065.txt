@@ -1,8 +1,8 @@
 #1d4f04b
-dastrong/mixed nominative masculine singular
+daform of achtwertig
 daform of achtwertig
 daform of achtwöchig
-dastrong/mixed nominative masculine singular
+daform of achtwöchig
 dnform of Achtzehneck
 dngenitive singular of Achtzehneck
 daeighteenfold
@@ -102,8 +102,8 @@ svthird-person singular imperative of acidificar…
 svthird-person singular imperative of acidificar…
 faalternative form of acido-basique
 fnplural of acidocétose
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of acidophil
+daform of acidophil
 svform of acidular
 svform of acidular
 svform of acidular
@@ -222,7 +222,7 @@ svform of acolchonar
 svform of acolchonar
 svform of acolchonar
 svform of acolchonar
-svfirst-person plural present subjunctive
+svform of acolchonar
 svform of acolitar
 svform of acolitar
 svform of acolitar
@@ -280,7 +280,7 @@ svinfinitive of acomplejar combined with os
 svform of acomplejar
 svform of acomplejar
 svform of acomplejar
-svfirst-person plural present subjunctive
+svform of acomplejar
 svform of acondicionar
 safeminine plural of acondrítico
 samasculine plural of acondrítico
@@ -299,7 +299,7 @@ svform of aconductar
 svform of aconductar
 svform of aconductar
 svform of aconductar
-svfirst-person plural present subjunctive
+svform of aconductar
 svform of acongojar
 svform of acongojar
 svform of acongojar
@@ -334,7 +334,7 @@ svform of acontentar
 svform of acontentar
 svform of acontentar
 svform of acontentar
-svfirst-person plural present subjunctive
+svform of acontentar
 svgerund of acopiar combined with las
 svgerund of acopiar combined with les
 svgerund of acopiar combined with los
@@ -377,7 +377,7 @@ svform of acorazar
 safeminine plural of acorazonado
 samasculine plural of acorazonado
 svonly used in nos acorchábamos, first-person…
-svgerund
+svgerund of acorcharse
 svonly used in nos acorcháramos, first-person…
 svonly used in nos acorcháremos, first-person…
 svonly used in os acorcharíais, second-person…
@@ -467,7 +467,7 @@ fvform of acquiescer
 fvform of acquiescer
 fvform of acquiescer
 fvform of acquiescer
-fvfirst-person plural imperfect indicative
+fvform of acquiescer
 fafeminine plural of acquisitif
 faplural of acquittable
 fvform of acquitter
@@ -486,7 +486,7 @@ svinfinitive of acrecentar combined with te
 svform of acrecentar
 svform of acrecentar
 svform of acrecentar
-svfirst-person plural present subjunctive
+svform of acrecentar
 svform of acrecer
 svgerund of acrecer combined with la
 svgerund of acrecer combined with le
@@ -564,7 +564,7 @@ svinfinitive of acristalar combined with te
 svform of acristalar
 svform of acristalar
 svform of acristalar
-svfirst-person plural present subjunctive
+svform of acristalar
 safeminine plural of acroamático
 samasculine plural of acroamático
 faacroamatic
@@ -608,7 +608,7 @@ fvform of actualiser
 fvform of actualiser
 fvform of actualiser
 fvform of actualiser
-fvfirst-person plural imperfect indicative
+fvform of actualiser
 svform of actualizar
 svform of actualizar
 svform of actualizar
@@ -649,7 +649,7 @@ svinfinitive of acuartelar combined with te
 svform of acuartelar
 svform of acuartelar
 svform of acuartelar
-svfirst-person plural present subjunctive
+svform of acuartelar
 svform of acuatizar
 svform of acuatizar
 svform of acuatizar
@@ -748,14 +748,14 @@ svinfinitive of adamascar combined with les
 svinfinitive of adamascar combined with los
 svinfinitive of adamascar combined with nos
 svform of adamascar
-svfirst-person plural present subjunctive
+svform of adamascar
 svgerund of adaptar combined with les
 fvform of adapter
 fafeminine plural of adaptateur
-dvsecond-person singular preterite
+dvform of adaptieren
 daform of adäquat
 dasuperlative degree of adäquat
-dastrong/mixed nominative masculine singular…
+daform of adäquat
 daform of adäquat
 svform of adarvar
 sradaxially
@@ -872,7 +872,7 @@ svform of adietar
 svonly used in nos adinerábamos, first-person…
 svform of adinerarse
 svform of adinerarse
-svgerund
+svgerund of adinerarse
 svform of adinerarse
 svonly used in nos adineráramos, first-person…
 svonly used in nos adineraremos, first-person…
@@ -897,7 +897,7 @@ fvform of adjectiver
 fvform of adjectiver
 fvform of adjectiver
 fvform of adjectiver
-fvfirst-person plural imperfect indicative
+fvform of adjectiver
 daadjectival
 svform of adjetivar
 snadjectivization
@@ -944,7 +944,7 @@ fvform of adjurer
 dvform of adjustieren
 fnSenior non-commissioned officer or sub-officier…
 daform of adlerartig
-dastrong genitive masculine/neuter singular
+daform of adlerartig
 dacomparative degree of adlerartig
 daform of adlerartig
 dnlong-legged buzzard (Buteo rufinus)
@@ -966,7 +966,7 @@ fvform of admonester
 fvform of admonester
 fvform of admonester
 fvform of admonester
-fvfirst-person plural imperfect indicative
+fvform of admonester
 fnalternative form of admonestation
 safeminine plural of admonitorio
 samasculine plural of admonitorio
@@ -1007,7 +1007,7 @@ svgerund of adoptar combined with nos
 fvform of adopter
 fnadoptionism
 faadoptionist
-dvsecond-person singular preterite
+dvform of adoptieren
 svform of adoquinar
 svform of adoquinar
 svform of adoquinar
@@ -1030,7 +1030,7 @@ svform of adormecer
 svform of adormecer
 svform of adormecer
 svform of adormecer
-svfirst-person plural present subjunctive
+svform of adormecer
 svonly used in os adormilabais, second-person…
 svonly used in os adormilarais, second-person…
 svonly used in os adormilareis, second-person…
@@ -1067,9 +1067,9 @@ fvform of adresser
 dvform of adressieren
 dngenitive of Adressieren
 dvform of adressieren
-dvsecond-person plural preterite
+dvform of adressieren
 daform of adriatisch
-dastrong/mixed nominative masculine singular
+daform of adriatisch
 svform of adscribir
 saplural of adscribible
 svgerund of adscribir
@@ -1097,8 +1097,8 @@ svform of adsorber
 dvform of adsorbieren
 dngenitive of Adsorbieren
 dvform of adsorbieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of adsorbieren
+dvform of adsorbieren
 svform of adsorber
 svform of adsorber
 dnplural of Adstringens
@@ -1137,8 +1137,8 @@ svform of advenir
 snplural of adveración
 svform of adverar
 daform of adverbiell
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of adverbiell
+daform of adverbiell
 daform of adverbiell
 svform of adversar
 svgerund of adversar combined with la
@@ -1155,8 +1155,8 @@ svform of adversar
 svform of adversar
 safeminine plural of adversativo
 daform of adversativ
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of adversativ
+daform of adversativ
 samasculine plural of adversativo
 svform of advertir
 fvform of advenir
@@ -1251,7 +1251,7 @@ svinfinitive of afantasmar combined with te
 svform of afantasmar
 svform of afantasmar
 svform of afantasmar
-svfirst-person plural present subjunctive
+svform of afantasmar
 svgerund of afectar combined with las
 svform of afectar
 svgerund of afeitar combined with las
@@ -1295,11 +1295,11 @@ fvform of affacturer
 fvform of affacturer
 fvform of affacturer
 fvform of affacturer
-fvfirst-person plural imperfect indicative
+fvform of affacturer
 fvform of affadir
 fafeminine singular of affadissant
 famasculine plural of affadissant
-fvfirst-person plural imperfect indicative
+fvform of affadir
 fvform of affaiblir
 fvform of affairer
 fvform of affairer
@@ -1328,16 +1328,16 @@ fvform of affectionner
 fnplural of affectivité
 daform of affektiert
 fvform of affener
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of affengeil
+daform of affengeil
 fvform of affermer
 fvform of affermer
 fvform of affermer
 fvform of affermir
 fvform of affermir
 fvform of affermir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of affermir
+fvform of affermir
 fvform of afficher
 fvform of afficher
 fvform of afficher
@@ -1380,7 +1380,7 @@ fvform of afforester
 fvform of afforester
 fvform of afforester
 fvform of afforester
-fvfirst-person plural imperfect indicative
+fvform of afforester
 fadiggable, tillable
 fvform of affouiller
 fvform of affouiller
@@ -1388,22 +1388,22 @@ fvform of affouiller
 fvform of affouiller
 fvform of affouiller
 fvform of affouiller
-fvfirst-person plural imperfect indicative
+fvform of affouiller
 fvform of affourager
 fvform of affourager
 fvpresent participle of affourager
-fvfirst-person plural present indicative
 fvform of affourager
 fvform of affourager
 fvform of affourager
-fvfirst-person plural imperfect indicative
+fvform of affourager
+fvform of affourager
 fvform of affourcher
 fvform of affourcher
 fvform of affourcher
 fvform of affourcher
 fvform of affourcher
 fvform of affourcher
-fvfirst-person plural imperfect indicative
+fvform of affourcher
 fvform of affranchir
 fvform of affranchir
 fvform of affranchir
@@ -1418,7 +1418,7 @@ fvform of affriander
 fvform of affriander
 fvform of affriander
 fvform of affriander
-fvfirst-person plural imperfect indicative
+fvform of affriander
 fvform of affrioler
 fvform of affrioler
 fvform of affrioler
@@ -1476,7 +1476,7 @@ svinfinitive of aficionar combined with los
 svinfinitive of aficionar combined with nos
 svform of aficionar
 svonly used in nos afiebrábamos, first-person…
-svgerund
+svgerund of afiebrarse
 svonly used in nos afiebráramos, first-person…
 svonly used in nos afiebráremos, first-person…
 svonly used in os afiebraríais, second-person…
@@ -1579,7 +1579,7 @@ svinfinitive of afrancesar combined with te
 svform of afrancesar
 svform of afrancesar
 svform of afrancesar
-svfirst-person plural present subjunctive
+svform of afrancesar
 svform of afrentar
 svgerund of afrentar combined with la
 svgerund of afrentar combined with le
@@ -1599,10 +1599,10 @@ fvform of africaniser
 fvform of africaniser
 fvform of africaniser
 fvform of africaniser
-fvsecond-person plural imperfect indicative
+fvform of africaniser
 fnplural of africanisme
 snplural of africanismo
-fvfirst-person plural present indicative
+fvform of africaniser
 svform of africanizar
 svform of africanizar
 svform of africanizar
@@ -1615,7 +1615,7 @@ saAfroasiatic
 snfemale equivalent of afrochocoano
 saof African descent and from Chocó, Colombia
 fafeminine plural of afro-cubain
-dastrong/mixed nominative/accusative feminine…
+daform of afrodeutsch
 safeminine singular of afroespañol
 safeminine singular of afroguyanés
 snfemale equivalent of afromexicano
@@ -1727,14 +1727,14 @@ faagglomerative
 fvform of agglomérer
 fvform of agglomérer
 fvform of agglomérer
-fvfirst-person plural imperfect indicative
+fvform of agglomérer
 fvform of agglutiner
 fvform of agglutiner
 fvform of agglutiner
 fvform of agglutiner
 fvform of agglutiner
 fafeminine singular of agglutineux
-fvfirst-person plural imperfect indicative
+fvform of agglutiner
 fvform of aggraver
 fvform of aggraver
 fvform of aggraver
@@ -1814,7 +1814,7 @@ fvform of agneler
 fvform of agneler
 fvform of agneler
 daform of agnostisch
-dastrong genitive masculine/neuter singular
+daform of agnostisch
 daform of agnostisch
 fnplural of agnotologie
 svgerund of agobiar combined with las
@@ -1910,7 +1910,7 @@ fvform of agrémenter
 fvform of agrémenter
 fvform of agrémenter
 fvform of agrémenter
-fvfirst-person plural imperfect indicative
+fvform of agrémenter
 svform of agremiar
 svgerund of agremiar combined with la
 svgerund of agremiar combined with le

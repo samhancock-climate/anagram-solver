@@ -4,37 +4,37 @@ svform of ofertar
 dndative plural of Offenbacher
 dngenitive singular of Offenbacher
 daform of offenbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of offenbar
+daform of offenbar
 daform of offenbar
 daform of offenbar
 dasuperlative degree of offenbar
-dastrong/mixed nominative masculine singular…
+daform of offenbar
 daform of offenbar
 dvform of offenhalten
 dvform of offenhalten
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
 dvform of offenhalten
-dastrong/mixed nominative/accusative feminine…
+dvform of offenhalten
+dvform of offenhalten
+daform of offenkettig
 dvform of offenlassen
 fvform of offenser
 fvform of offenser
 fvform of offenser
 daform of offensiv
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of offensiv
+daform of offensiv
 daform of offensiv
 dnoffensive foul
 daform of offensiv
 dasuperlative degree of offensiv
-dastrong/mixed nominative masculine singular…
+daform of offensiv
 daform of offensiv
 dvform of offenstehen
 dvform of offenstehen
 dvform of offenstehen
 dvform of offenstehen
-dvsecond-person singular preterite
+dvform of offerieren
 fvform of officialiser
 fvform of officialiser
 fvform of officialiser
@@ -42,16 +42,16 @@ fnplural of officialité
 fvform of officier
 fvform of officier
 fvform of officier
-dastrong/mixed nominative/accusative feminine…
+daform of offiziell
 daform of offizinell
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of offizinell
+daform of offizinell
 daform of offizinell
 daform of offiziös
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of offiziös
-dastrong/mixed nominative/accusative feminine…
+daform of offiziös
+daform of offiziös
+daform of offiziös
 dnapproximant
 fvform of offusquer
 fvform of offusquer
@@ -102,26 +102,26 @@ fnhummingbird (any of various small American birds…
 dnplural of Okkupation
 saplural of oklahomense
 daform of oknophil
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of oknophil
+daform of oknophil
 daform of oknophil
 daform of oknophil
 dasuperlative degree of oknophil
-dastrong/mixed nominative masculine singular…
 daform of oknophil
-dastrong/mixed nominative/accusative feminine…
+daform of oknophil
+daform of oktaedrisch
 daoctaeteric
-dastrong/mixed nominative/accusative feminine…
+daform of oktaetrisch
 daquindecillionth
 dvform of oktroyieren
 dvform of oktroyieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of oktroyieren
+dvform of oktroyieren
 daform of ökumenisch
 dnA city spanning an entire planet.
 daform of okzidental
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of okzidental
+daform of okzidental
 daform of okzidental
 saof, from or relating to Olavarría Partido
 saplural of olduvayense
@@ -155,7 +155,7 @@ faplural of oligotrique
 saform of oligotrófico
 saoligotrophic
 daform of oligotroph
-dastrong genitive masculine/neuter singular
+daform of oligotroph
 dacomparative degree of oligotroph
 daform of oligotroph
 svgerund of oliscar combined with las
@@ -198,11 +198,11 @@ svgerund of omitir combined with las
 svgerund of omitir combined with les
 svgerund of omitir combined with los
 svgerund of omitir combined with nos
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of omnipotent
+daform of omnipotent
 daform of omniszient
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of omniszient
+daform of omniszient
 daform of omniszient
 snonchocerciasis
 fnoncogenicity
@@ -218,7 +218,7 @@ svgerund of ondular combined with nos
 svform of ondular
 fvform of onduler
 fvform of onduler
-dvsecond-person singular preterite
+dvform of ondulieren
 snonychomycosis
 snonychectomy
 froneirically
@@ -246,7 +246,7 @@ fvform of opacifier
 fvform of opacifier
 snoperability
 fnopéra comique
-svthird-person plural present subjunctive
+svform of operativizar
 svform of operativizar
 svform of operativizar
 svform of operativizar
@@ -299,7 +299,7 @@ froptatively
 dnplural of Optikerin
 froptimally
 svform of optimar
-dvsecond-person singular preterite
+dvform of optimieren
 fvform of optimiser
 fvform of optimiser
 fvform of optimiser
@@ -332,8 +332,8 @@ svform of oralizar
 dndative of Oralverkehr
 dngenitive of Oralverkehr
 daform of orangegelb
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of orangegelb
+daform of orangegelb
 daform of orangegelb
 dngenitive singular of Orangenbaum
 dngenitive singular of Orangenhain
@@ -352,7 +352,7 @@ fvform of orchestrer
 fvform of orchestrer
 fvform of orchestrer
 fvform of orchestrer
-dvfirst-person singular present
+dvform of orchestrieren
 srsuccessively
 snplural of ordinariato
 saform of ordinarísimo
@@ -364,8 +364,8 @@ fvform of ordonnancer
 fvfeminine plural of ordonnancé
 fvform of ordonnancer
 fvform of ordonnancer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ordonnancer
+fvform of ordonnancer
 fvform of ordonner
 fvform of ordonner
 fnfemale equivalent of ordonnateur
@@ -410,14 +410,14 @@ faplural of orgiastique
 dnsynonym of Orgon
 snoryctognosy
 svform of orientar
-svthird-person plural present subjunctive
+svform of orientalizar
 svform of orientalizar
 fvform of orientaliser
 fvform of orientaliser
 fvform of orientaliser
 fvfeminine singular of orientalisé
 fvto orientalise
-fvsecond-person plural present indicative
+fvform of orientaliser
 svform of orientalizar
 svform of orientalizar
 svto easternize
@@ -434,7 +434,7 @@ fvform of orienter
 dvform of orientieren
 dvform of orientieren
 daform of orientiert
-dvsecond-person plural preterite
+dvform of orientieren
 svform of orificar
 svform of orificar
 svform of orificar
@@ -444,14 +444,14 @@ svform of orificar
 svform of originar
 snplural of originadora
 daform of original
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of original
+daform of original
 daform of original
 snoriginalism
 snoriginalist
 daform of original
 dasuperlative degree of original
-dastrong/mixed nominative masculine singular…
+daform of original
 daform of original
 svgerund of originar combined with la
 svgerund of originar combined with lo
@@ -460,13 +460,13 @@ svgerund of originar combined with os
 svgerund of originar combined with te
 svform of originar
 daform of originär
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of originär
+daform of originär
 daform of originär
 svform of originar
 daform of originär
 dasuperlative degree of originär
-dastrong/mixed nominative masculine singular…
+daform of originär
 daform of originär
 svform of originar
 svform of originar
@@ -477,7 +477,7 @@ svgerund of orillar combined with nos
 svform of orillar
 saplural of orinoquense
 daform of orkanartig
-dastrong/mixed nominative masculine singular
+daform of orkanartig
 daform of orkanartig
 svform of ornamentar
 svform of ornamentar
@@ -498,14 +498,14 @@ svinfinitive of ornamentar combined with te
 svform of ornamentar
 svform of ornamentar
 svform of ornamentar
-svfirst-person plural present subjunctive
+svform of ornamentar
 fvform of ornementer
 fvform of ornementer
 fvform of ornementer
 fvform of ornementer
 fvform of ornementer
 fvform of ornementer
-fvfirst-person plural imperfect indicative
+fvform of ornementer
 fnplural of ornithogale
 fnplural of ornithopode
 snplural of ornitisquio
@@ -536,20 +536,20 @@ snplural of orquidólogo
 faorthorhombic
 fnplural of orthocinèse
 daform of orthodox
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of orthodox
-dastrong/mixed nominative/accusative feminine…
+daform of orthodox
+daform of orthodox
+daform of orthodox
 fnplural of orthodromie
 faorthohedric
 faplural of orthoépique
 daform of orthognath
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of orthognath
+daform of orthognath
 faplural of orthognathe¦daform of orthognath
 daform of orthogonal
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of orthogonal
+daform of orthogonal
 fafeminine plural of orthogonal¦daform of orthogonal
 dnplural of Orthografie
 fvform of orthographier
@@ -608,7 +608,7 @@ saorthorhombic
 safeminine plural of ortostático
 snplural of ortovoltaje
 dndative plural of Ortsbeirat
-dastrong/mixed nominative/accusative feminine…
+daform of ortsfremd
 daform of ortskundig
 daform of ortskundig
 dahaving no knowledge of a particular location
@@ -637,11 +637,11 @@ svform of oscurecer
 svform of oscurecer
 svform of oscurecer
 svform of oscurecer
-svfirst-person plural present subjunctive
+svform of oscurecer
 svonly used in nos osificábamos, first-person…
 svform of osificarse
 svform of osificarse
-svgerund
+svgerund of osificarse
 svform of osificarse
 svonly used in nos osificáramos, first-person…
 svonly used in nos osificaremos, first-person…
@@ -657,7 +657,7 @@ fvform of ossifier
 fvform of ossifier
 dnan East African (male or of unspecified gender)
 daform of ostalgisch
-dastrong genitive masculine/neuter singular
+daform of ostalgisch
 dacomparative degree of ostalgisch
 daform of ostalgisch
 daEast Asian
@@ -666,16 +666,16 @@ dndative plural of Ostberliner
 dngenitive singular of Ostberliner
 daform of ostdeutsch
 daform of ostelbisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ostelbisch
+daform of ostelbisch
 daform of ostelbisch
 daform of ostensiv
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ostensiv
+daform of ostensiv
 daform of ostensiv
 daform of ostensiv
 dasuperlative degree of ostensiv
-dastrong/mixed nominative masculine singular…
+daform of ostensiv
 daform of ostensiv
 svgerund of ostentar combined with la
 svgerund of ostentar combined with le
@@ -689,7 +689,7 @@ svform of ostentar
 svform of ostentar
 svform of ostentar
 daform of ostentativ
-dastrong genitive masculine/neuter singular
+daform of ostentativ
 dacomparative degree of ostentativ
 daform of ostentativ
 saform of ostentatorio
@@ -708,24 +708,24 @@ dngenitive singular of Ostermontag
 dnSwitzerland and Liechtenstein standard spelling…
 dngenitive singular of Osteuropäer
 daform of ostfälisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ostfälisch
+daform of ostfälisch
 daform of ostfälisch
 daEast Frisian
-dastrong/mixed nominative/accusative feminine…
+daform of ostjiddisch
 fvform of ostraciser
 fvform of ostraciser
 fvform of ostraciser
 fvform of ostraciser
 fvform of ostraciser
 fvform of ostraciser
-fvfirst-person plural imperfect indicative
+fvform of ostraciser
 daon the east (right) side of the Rhine
 daon the east side of the river Weser
 dnfemale equivalent of Ostwestfale
 dvform of oszillieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of oszillieren
+dvform of oszillieren
 dngenitive singular of Oszilloskop
 faotographic
 faplural of otolithique
@@ -772,19 +772,19 @@ fvform of ovationner
 fvform of ovationner
 fvform of ovationner
 fvform of ovationner
-fvfirst-person plural imperfect indicative
+fvform of ovationner
 fvform of overbooker
 fvform of overbooker
 fvform of overbooker
 fvform of overbooker
 fvform of overbooker
 fvform of overbooker
-fvfirst-person plural imperfect indicative
+fvform of overbooker
 svform of overclockear
 svform of overclockear
 svto overclock
 svform of overclockear
-svthird-person plural present subjunctive
+svform of overclockear
 svform of overclockear
 svform of ovillar
 svform of ovipositar
@@ -802,13 +802,13 @@ svform of ovipositar
 svform of ovipositar
 svform of ovipositar
 svform of ovipositar
-svfirst-person plural present subjunctive
+svform of ovipositar
 snoviraptorid
 snplural of ovoalbúmina
 safeminine plural of ovovivíparo
 daform of ovovivipar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ovovivipar
+daform of ovovivipar
 daform of ovovivipar
 samasculine plural of ovovivíparo
 snplural of oxalacetato
@@ -820,11 +820,11 @@ faoxalovinic
 dnform of Oxidfluorid
 dngenitive singular of Oxidfluorid
 daform of oxidierbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of oxidierbar
+daform of oxidierbar
 daform of oxidierbar
 daform of oxidierend
-dastrong/mixed nominative masculine singular
+daform of oxidierend
 daform of oxidierend
 svform of oxigenar
 svgerund of oxigenar combined with le
@@ -849,8 +849,8 @@ fvform of oxygéner
 fvform of oxygéner
 fnoxyhydroxide
 daform of ozonhaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ozonhaltig
+daform of ozonhaltig
 daform of ozonhaltig
 dnform of Ozonidanion
 dngenitive singular of Ozonidanion
@@ -877,7 +877,7 @@ svform of pachorrear
 svform of pachorrear
 svform of pachorrear
 svform of pachorrear
-svfirst-person plural present subjunctive
+svform of pachorrear
 safeminine plural of pachorrento
 samasculine plural of pachorrento
 snfemale equivalent of pachorriento
@@ -894,7 +894,7 @@ svform of pacificar
 svform of pacificar
 svform of pacificar
 fvform of pacifier
-svfirst-person plural present subjunctive
+svform of pacificar
 fvform of pactiser
 fvform of pactiser
 svform of padecer
@@ -908,26 +908,26 @@ svform of padecer
 svform of padecer
 dndative plural of Paderborner
 dngenitive singular of Paderborner
-dastrong/mixed nominative/accusative feminine…
+daform of pädosexuell
 sndiminutive of padrastro
 svform of padrear
 faobsolete form of pédagogique
 fnplural of pæderastie
 fvform of pagayer
-dastrong/mixed nominative/accusative feminine…
+daform of pagatorisch
 fvform of pagayer
 fvform of pagayer
 svform of paginar
 fvform of paginer
 fvform of paginer
-dvsecond-person singular preterite
+dvform of paginieren
 fvform of paillarder
 fvform of paillarder
 fvform of paillarder
 fvform of paillarder
 fvform of paillarder
 fvform of paillarder
-fvfirst-person plural imperfect indicative
+fvform of paillarder
 fvform of pailler
 fvform of pailler
 svform of pajarear
@@ -958,7 +958,7 @@ svform of pajaronear
 svform of pajaronear
 svform of pajaronear
 svform of pajaronear
-svfirst-person plural present subjunctive
+svform of pajaronear
 snalternative spelling of paja toquilla
 svform of pajuelear
 svform of pajuelear
@@ -1004,7 +1004,7 @@ fafeminine plural of palangrier
 saplural of palangrista
 dnpaleobotany
 dnpaleography
-dastrong/mixed nominative/accusative feminine…
+daform of paläozoisch
 svform of palatalizar
 svform of palatalizar
 svform of palatalizado
@@ -1053,7 +1053,7 @@ svform of palidecer
 svform of palidecer
 svform of palidecer
 svform of palidecer
-svfirst-person plural present subjunctive
+svform of palidecer
 fnpalingenesis
 snplural of palinología
 saform of palinológico
@@ -1068,7 +1068,7 @@ svinfinitive of paliquear combined with les
 svinfinitive of paliquear combined with los
 svinfinitive of paliquear combined with nos
 svform of paliquear
-dastrong/mixed nominative/accusative feminine…
+daform of palisandern
 fapalisadic
 fnplural of palissandre
 fvform of pallier
@@ -1138,7 +1138,7 @@ snplural of panarabista
 dvto split one's vote
 dvform of panaschieren
 dvform of panaschieren
-dvfirst/third-person singular preterite
+dvform of panaschieren
 safeminine plural of panatenaico
 samasculine plural of panatenaico
 snplural of pancartilla
@@ -1157,13 +1157,13 @@ svform of pandear
 fapandeistic
 dapandeistic
 daform of pandemisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of pandemisch
+daform of pandemisch
 daform of pandemisch
 saplural of pandigital
 snplural of pandillismo
 snplural of panegirista
-dastrong/mixed nominative/accusative feminine…
+daform of panegyrisch
 fnplural of panégyriste
 dnplural of Panelstudie
 dnplural of Panendeist
@@ -1195,9 +1195,9 @@ svform of panificar
 svform of panificar
 svform of panificar
 svform of panificar
-svfirst-person plural present subjunctive
+svform of panificar
 daform of panikartig
-dastrong genitive masculine/neuter singular
+daform of panikartig
 dacomparative degree of panikartig
 daform of panikartig
 dngenitive singular of Panikmacher
@@ -1231,7 +1231,7 @@ fnPan-Turkism
 snPan-Turkism
 snPan-Turkist
 fnPan-Turkist
-dastrong/mixed nominative/accusative feminine…
+daform of panzerartig
 dnform of Panzerglas
 dngenitive singular of Panzerjäger
 dnsynonym of Panzerturm
@@ -1251,8 +1251,8 @@ fafeminine singular of papilionacé
 famasculine plural of papilionacé
 fvfeminine plural of papillonné
 fvform of papillonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of papillonner
+fvform of papillonner
 fnplural of papillotage
 fvform of papilloter
 fvform of papilloter
@@ -1260,18 +1260,18 @@ fvform of papilloter
 fvform of papilloter
 fvform of papilloter
 fvform of papilloter
-fvfirst-person plural imperfect indicative
+fvform of papilloter
 fvform of papoter
 fvform of papoter
 dnalternative form of Pappdeckel
 dngenitive singular of Pappmaschee
 dnA type of charcuterie made by curing strips of…
 daform of papstfähig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of papstfähig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of papstfähig
+daform of papstfähig
+daform of päpstlich
+daform of päpstlich
 dngenitive singular of Papstwappen
 fnplural of papyrologue
 saform of paquidérmico
@@ -1296,8 +1296,8 @@ fvform of paraboliser
 fvfeminine plural of parabolisé
 fvform of paraboliser
 fvform of paraboliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of paraboliser
+fvform of paraboliser
 svform of parabolizar
 svform of parabolizado
 svpast participle of parabolizar
@@ -1318,13 +1318,13 @@ fvform of parachever
 fvform of parachever
 fvform of parachever
 fvform of parachever
-fvfirst-person plural imperfect indicative
+fvform of parachever
 fvform of parachuter
 fvform of parachuter
 fvform of parachuter
 fvform of parachuter
 fvform of parachuter
-fvfirst-person plural imperfect indicative
+fvform of parachuter
 snparacystitis
 faparacletic
 faparaclinical
@@ -1362,7 +1362,7 @@ fvform of paraffiner
 fvform of paraffiner
 fvform of paraffiner
 fvform of paraffiner
-fvfirst-person plural imperfect indicative
+fvform of paraffiner
 faparaffinic, aliphatic
 dndative plural of Paraffinöl
 dngenitive of Paraffinöl
@@ -1424,7 +1424,7 @@ fvform of paralléliser
 fvform of paralléliser
 fvfeminine singular of parallélisé
 fvto parallelize
-fvsecond-person plural present indicative
+fvform of paralléliser
 faplural of paralogique
 fnplural of paralogisme
 fnplural of paralympien
@@ -1436,8 +1436,8 @@ fvform of paralyser
 fvform of paralyser
 dvform of paralysieren
 dvform of paralysieren
-dvfirst/third-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of paralysieren
+daform of paralytisch
 faparamaleic
 sntablemat
 snparamedicine
@@ -1462,12 +1462,12 @@ svform of parametrar
 fvform of paramétrer
 svform of parametrar
 fvform of paramétrer
-svfirst-person plural present subjunctive
+svform of parametrar
 fvform of paramétrer
 fvform of paramétrer
 fvform of paramétrer
-svthird-person plural present subjunctive
-fvfirst-person plural imperfect indicative
+svform of parametrizar
+fvform of paramétrer
 daparametric
 svform of parametrizar
 svform of parametrizar
@@ -1503,22 +1503,22 @@ svform of parangonar
 fvform of parangoner
 svform of parangonar
 fvform of parangoner
-svfirst-person plural present subjunctive
+svform of parangonar
 fvform of parangoner
 fvform of parangoner
 fvform of parangoner
-fvfirst-person plural imperfect indicative
+fvform of parangoner
 fvform of parangonner
 fvform of parangonner
 fvform of parangonner
 fvfeminine plural of parangonné
 fvform of parangonner
 fvform of parangonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of parangonner
+fvform of parangonner
 daform of paranoid
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of paranoid
+daform of paranoid
 daform of paranoid
 fnpara-nordic; ellipsis of ski para-nordique
 fnplural of paranthrope
@@ -1549,7 +1549,7 @@ svform of parapetear
 svform of parapetear
 svform of parapetear
 svform of parapetear
-svfirst-person plural present subjunctive
+svform of parapetear
 fvform of parapher
 fvform of parapher
 fvform of parapher
@@ -1558,8 +1558,8 @@ famasculine plural of paraphernal
 fvfeminine plural of paraphrasé
 fvform of paraphraser
 fnparaphraser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of paraphraser
+fvform of paraphraser
 fnplural of paraphraste
 fnplural of paraphrénie
 saplural of parapodial
@@ -1594,8 +1594,8 @@ faplural of parasitique
 fnplural of parasitisme
 snfemale equivalent of parasitólogo
 daform of parasozial
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of parasozial
+daform of parasozial
 daform of parasozial
 famasculine plural of parasportif
 fafeminine singular of parasportif
@@ -1637,8 +1637,8 @@ fvform of parcelliser
 fvfeminine plural of parcellisé
 fvform of parcelliser
 fvform of parcelliser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of parcelliser
+fvform of parcelliser
 svform of parchar
 svform of parchear
 svgerund of parchear combined with la
@@ -1694,20 +1694,20 @@ fvform of parfumer
 dvform of parfümieren
 dvform of parfümieren
 daform of parfümiert
-dvsecond-person plural preterite
+dvform of parfümieren
 saform of paridigitado
 saeven-toed
 faparidigitate
 snfemale equivalent of parinacoteño
 saof, from or relating to Parinacota
-dastrong/mixed nominative/accusative feminine…
+daform of pariserisch
 fvform of parjurer
 fvform of parjurer
 fvform of parjurer
 dvto parquet
 dvform of parkettieren
 dvform of parkettieren
-dvfirst/third-person singular preterite
+dvform of parkettieren
 fnplural of parlabilité
 svform of parlamentado
 svform of parlamentar
@@ -1720,7 +1720,7 @@ fvform of parlementer
 fvform of parlementer
 fvform of parlementer
 fvfeminine plural of parlementé
-fvsecond-person plural imperfect indicative
+fvform of parlementer
 svform of parlotear
 svform of parlotear
 svform of parlotear
@@ -1742,7 +1742,7 @@ fvform of parodier
 fvform of parodier
 svform of parodiar
 fvform of parodier
-dvsecond-person singular preterite
+dvform of parodieren
 fnplural of parodontose
 safeminine plural of paroxístico
 samasculine plural of paroxístico
@@ -1780,7 +1780,7 @@ svform of parrandear
 svform of parrandear
 svform of parrandear
 svform of parrandear
-svfirst-person plural present subjunctive
+svform of parrandear
 svform of parsear
 fvform of parsemer
 fvform of parsemer
@@ -1814,7 +1814,7 @@ fvform of participer
 famasculine plural of participial
 dvObsolete spelling of partizipieren which was…
 safeminine plural of particulado
-svfirst-person plural present subjunctive
+svform of partidizar
 svform of partidizar
 svform of partidizar
 svfeminine plural of partidizado
@@ -1838,12 +1838,12 @@ svform of partidizar
 svform of partidizar
 svform of partidizar
 daform of partiell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of partiell
+daform of partiell
 daform of partiell
 daform of partiell
 dasuperlative degree of partiell
-dastrong/mixed nominative masculine singular…
+daform of partiell
 daform of partiell
 svgerund of partir combined with las
 dnseparable verb
@@ -1854,13 +1854,13 @@ fvform of partitionner
 fvform of partitionner
 fvfeminine singular of partitionné
 fvto partition
-fvsecond-person plural present indicative
+fvform of partitionner
 daparticipatory
 dngenitive singular of Partnerlink
 fnspessartine
 dna native or inhabitant of Partschins
 dngenitive singular of Partyspiel
-dastrong/mixed nominative/accusative feminine…
+daform of parvenühaft
 svinfinitive of parvificar combined with se
 snplural of parvifundio
 fvform of parvenir
@@ -1872,9 +1872,9 @@ snplural of pasivación
 snpassivization
 daform of passabel
 dasuperlative degree of passabel
-dastrong/mixed nominative masculine singular…
 daform of passabel
-dastrong/mixed nominative/accusative feminine…
+daform of passabel
+daform of Passargisch
 dnfemale equivalent of Passdeutscher
 fnpastification
 fnthe exposure of cut bunches of grapes to the sun…
@@ -1884,8 +1884,8 @@ fvform of passeriller
 fvfeminine plural of passerillé
 fvform of passeriller
 fvform of passeriller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of passeriller
+fvform of passeriller
 fnsubalpine warbler
 fnplural of passibilité
 fvform of passionner
@@ -1894,15 +1894,15 @@ fvform of passionner
 fvform of passionner
 fvform of passionner
 fvform of passionner
-fvfirst-person plural imperfect indicative
+fvform of passionner
 fvform of passiver
 fvform of passiver
 fvform of passiver
 dvform of passivieren
 dnpassivation (formation of a corrosion-inhibiting…
 daform of passivisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of passivisch
+daform of passivisch
 daform of passivisch
 fvform of passiviser
 fvform of passiviser
@@ -1923,7 +1923,7 @@ svform of pastelear
 dnpastel (color/colour)
 fnplural of pastelliste
 dnpencil from pastel
-svfirst-person plural present subjunctive
+svform of pasterizar
 svform of pasterizar
 svform of pasterizar
 svfeminine plural of pasterizado
@@ -1943,8 +1943,8 @@ fvform of pasteuriser
 fvform of pasteuriser
 fvform of pasteuriser
 fvform of pasteuriser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of pasteuriser
+fvform of pasteuriser
 svform of pasteurizar
 svform of pasteurizar
 svform of pasteurizar

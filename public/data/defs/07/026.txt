@@ -560,7 +560,7 @@ enplural of vollie
 enEllipsis of Volpino Italiano (“an Italian breed of dog”).
 enplural of volter
 enplural of vomica
-enplural of voting¦dngenitive singular
+enplural of voting¦dngenitive singular of Voting
 enplural of voulge
 enA Vietnamese martial art, practised with and without weapons.
 enplural of Wacker
@@ -782,12 +782,12 @@ enplural of rococo¦faplural of rococo¦saplural of rococó
 enplural of silex¦fnplural of silice¦snplural of sílice
 enAlternative form of tartuffe.¦fnhypocrite
 enplural of tremie¦fnplural of trémie
-enplural of vibron¦fvfirst-person plural present indicative
+enplural of vibron¦fvform of vibrer
 enAlternative form of viceroy.¦fnviceroy
 eaAble to be armed.¦saarmable
 enplural of botija¦snplural of botija
 enA medieval monophonic song, sometimes religious, characteristic of the Galician-Portuguese lyric.¦sncantiga
-evTo associate with.¦svfirst/third-person singular present subjunctive
+evTo associate with.¦svform of compañar
 enObsolete spelling of copperas.¦safeminine plural of copero
 enAny aliphatic aldehyde that has ten carbon atoms and one double bond¦sadecennial, ten-year
 enplural of dengue¦fnplural of dengue¦snplural of dengue
@@ -796,8 +796,8 @@ enObsolete form of spinel.¦sntrotline (long fishing line)
 enAny oxoanion of gallium.¦dnform of Gallat
 eaOf or pertaining to a lagoon.¦salacunary
 enplural of patena¦snplural of patena
-enA sheepskin cloak.¦svthird-person plural present subjunctive
-enOne who is shocked.¦svfirst/third-person singular present subjunctive
+enA sheepskin cloak.¦svform of postear
+enOne who is shocked.¦svform of shockear
 enplural of Tagala¦safeminine plural of tagalo
 enA guitar-like string instrument of 15th- and 16th-century Spain, usually with six courses or sets of strings…¦snvihuela
 enAny disease caused by a virus.¦snvirosis
@@ -816,12 +816,12 @@ evTo make or become frosted¦dndative plural of Frost
 enAlternative spelling of hajduk.¦dnhajduk
 enplural of helion¦fnplural of hélion
 enplural of hentai¦fnplural of hentai¦snplural of hentai
-evsecond-person singular simple present indicative of jet¦dvsecond-person singular present
+evsecond-person singular simple present indicative of jet¦dvform of jetten
 enDeath, such as from heart attack or stroke, brought on by overwork or job-related stress.¦fnkaroshi
 enSynonym of cathetus.¦dncathetus
 enAlternative form of monoxide.¦dnmonoxide
 enA ballroom dance that was popular at the beginning of the twentieth century¦fnone-step
-eaCharged with paint or colour, especially if impastoed.¦dastrong/mixed nominative/accusative feminine…
+eaCharged with paint or colour, especially if impastoed.¦daform of pastös
 enplural of peptid¦dngenitive singular of Peptid
 enAlternative form of piperine.¦fnpiperine
 enAn organic compound containing several double bonds, especially one containing a sequence of many…¦fnpolyene
@@ -852,7 +852,7 @@ enA custodian.¦fnpyx (small container used to hold the host)
 evthird-person singular simple present indicative of detax¦fnplural of détaxe
 enAlternative form of dragoman.¦fndragoman
 enA form of massage involving kneading and pressure against the muscles.¦fnpressing, crushing
-enA person who is ghosted or ignored by someone else.¦svfirst/third-person singular present subjunctive
+enA person who is ghosted or ignored by someone else.¦svform of ghostear
 enAn underground room, a cellar, a vault.¦fafeminine singular of hypogé
 eaThat enters or penetrates.¦fninput
 enplural of maremma¦fna coastal marshy plain of Italy
@@ -866,7 +866,7 @@ enplural of radoub¦fnplural of radoub
 enplural of remex¦fnplural of rémige
 enplural of sacque¦fvform of sacquer
 enplural of sellee¦fvfeminine plural of sellé
-enplural of semion¦fvfirst-person plural imperfect indicative
+enplural of semion¦fvform of semer
 enplural of speculum¦fvform of spéculer
 enplural of tam-tam¦fnplural of tam-tam
 enplural of toucha¦fvform of toucher
@@ -879,14 +879,14 @@ eaShaped like a cupule.¦sacupular
 enThe dilation or distention of a hollow or tubular part of the body, typically due to disease or injury.¦snectasis (the lengthening of a syllable from…
 enA stiff linen collar once worn in Spain.¦snruff (collar)
 enAn Ecuadorian tripe stew.¦sndiminutive of guata
-erironically¦svfirst/third-person singular present subjunctive
+erironically¦svform of ironizar
 eoIndicates the performance of a homicide.¦foindicates the performance of a homicide, khalass
 enA lacunar.¦svto lacquer
 enplural of linch¦svform of linchar
 enplural of mecate¦snplural of mecate
 enplural of Muisca¦saplural of muisca
 enplural of mulita¦snplural of mulita
-evTo make or become opaque.¦svthird-person plural present subjunctive
+evTo make or become opaque.¦svform of opacar
 enAlternative form of pompano.¦snshoot of a vine
 enSynonym of baryton.¦sna great save or stop
 eajoined in aspect by a perfect measure, with no variance¦svsecond-person singular voseo imperative of…
@@ -1237,7 +1237,7 @@ evsimple past and past participle of acraze
 evthird-person singular simple present indicative of acraze
 enAs much as an acre produces or uses.
 enA leader of a plowing team in medieval England.¦svform of acremar
-enplural of acreman¦svthird-person plural present subjunctive
+enplural of acreman¦svform of acremar
 eameticulous, painstaking, thorough
 enThe aromatic secondary amine 9,10-dihydroacridine related to acridine
 enAny member of the family Acrididae of locusts and related grasshoppers.
@@ -1344,7 +1344,7 @@ enplural of aderid
 enThe denial of the existence of gods, especially the legendary gods of Hinduism.
 enplural of adfix
 evsimple past of adfreeze
-evObsolete spelling of adhere.¦fvfirst/third-person singular present…
+evObsolete spelling of adhere.¦fvform of adhærer
 enplural of adhaka
 enplural of ADHDer
 evpresent participle and gerund of ADHD
@@ -1395,7 +1395,7 @@ enplural of adocid
 eaOf or pertaining to Adonis.
 eaOf or relating to the mythological Adonis.
 enplural of Adonic
-evTo embellish or adorn, especially in order to improve the appearance of.¦fvfirst/third-person singular present…
+evTo embellish or adorn, especially in order to improve the appearance of.¦fvform of adoniser
 enOne who maintains that the vowel points of the Tetragrammaton translated "Jehovah" are the vowel points that…
 enA pentitol found naturally in Adonis vernalis, used as a sweetener.
 evAlternative form of adonise.
@@ -1421,7 +1421,7 @@ enThe sort of language used in advertisements, typified by bold claims and optim
 enA technique for drying blood plasma.
 evObsolete typography of advance.
 eaCompletely grown; mature.
-enAn adulterer, especially a male one.¦dastrong/mixed nominative masculine singular
+enAn adulterer, especially a male one.¦daform of adult
 erIn an adult manner; not childishly.
 evTo overshadow or to obscure.
 evpresent participle and gerund of adure
@@ -1712,7 +1712,7 @@ eaCharacterised or marked by ailing; difficult, painful, or unpleasant.
 enA microgranite with a considerable amount of riebeckite ophitically developed in it.
 enAny member of the family Ailuridae.
 enplural of aimara¦saplural of aimará
-enplural of aimbot¦dnnominative/genitive/dative/accusative plural
+enplural of aimbot¦dnform of Aimbot
 enplural of aiming
 eoAlternative form of aincha (in non-rhotic pronunciation).
 enSynonym of Molucca berry

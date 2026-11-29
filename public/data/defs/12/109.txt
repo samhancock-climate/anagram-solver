@@ -1,22 +1,22 @@
 #h4ikyq
-fvfirst-person plural imperfect indicative
+fvform of spathifier
 fafeminine plural of spatialisé
-dastrong/mixed nominative/accusative feminine…
+daform of spätrömisch
 svform of spawnear
 svform of spawnear
 svform of spawnear
 svform of spawnear
 svform of spawnear
 svform of spawnear
-fvsecond-person plural imperfect indicative
+fvform of spécialiser
 fvform of spécier
 daform of speciell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of speciell
+daform of speciell
 daform of speciell
 daform of speciell
 dasuperlative degree of speciell
-dastrong/mixed nominative masculine singular…
+daform of speciell
 daform of speciell
 fvform of spécier
 fvform of spécifier
@@ -31,7 +31,7 @@ fvform of spéculer
 dndative plural of Speerwerfer
 dngenitive singular of Speerwerfer
 dnspoke head
-dvsecond-person singular preterite
+dvform of speichern
 dndative plural of Speierling
 fnspeirochory
 dngenitive singular of Speisepilz
@@ -42,19 +42,19 @@ dngenitive singular of Speisesalz
 dnplural of Speisetafel
 daform of speiübel
 dasuperlative degree of speiübel
-dastrong/mixed nominative masculine singular…
+daform of speiübel
 daform of speiübel
 dnform of Spektroskop
 dngenitive singular of Spektroskop
 daform of spekulativ
 dvform of spekulieren
-dvsecond-person plural preterite
+dvform of spekulieren
 safeminine plural of spenceriano
 samasculine plural of spenceriano
-dastrong/mixed nominative/accusative feminine…
 daform of spendabel
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of spendabel
+daform of spendabel
+daform of spendabel
 daform of spendabel
 safeminine plural of spenseriano
 samasculine plural of spenseriano
@@ -71,18 +71,18 @@ dnplural of Sperrylith
 dnform of Spesenbeleg
 dngenitive singular of Spesenbeleg
 daform of spesenfrei
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of spesenfrei
+daform of spesenfrei
 daform of spesenfrei
 dnplural of Speyrerin
 dnplural of Speziation
 daform of speziell
-dastrong/mixed nominative masculine singular…
 daform of speziell
-dastrong/mixed nominative masculine singular…
 daform of speziell
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of speziell
+daform of speziell
+daform of sphärisch
+daform of sphärisch
 fafeminine plural of sphénoïdal
 fnplural of sphéroforme
 fafeminine plural of sphéroïdal
@@ -100,31 +100,31 @@ dndative plural of Spielgeld
 dndative plural of Spielmann
 dndative plural of Spielsucht
 daform of spießig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of spießig
-dastrong/mixed nominative masculine singular…
 daform of spießig
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of spießig
+daform of spießig
+daform of spießig
+daform of spillerig
+daform of spillerig
 daform of spillrig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of spillrig
+daform of spillrig
 daform of spillrig
 daform of spillrig
 dasuperlative degree of spillrig
-dastrong/mixed nominative masculine singular…
+daform of spillrig
 daform of spillrig
 dnplural of Spindoktor
 dnfemale equivalent of Spindoktor
 fafeminine plural of spinescent
 daform of spinnert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of spinnert
+daform of spinnert
 daform of spinnert
 daform of spinnert
 dasuperlative degree of spinnert
-dastrong/mixed nominative masculine singular…
+daform of spinnert
 daform of spinnert
 dngenitive singular of Spinngewebe
 fnspinosaurid
@@ -145,7 +145,7 @@ daacute-angled, acute
 fasplanchnic
 famelancholic
 dashatterproof
-dvsecond-person singular preterite
+dvform of splittern
 fvform of spoiler
 fvform of spoiler
 fvform of spolier
@@ -154,16 +154,16 @@ dnantics, shenanigans, nonsense; useless or…
 fnspontaneism (revolutionary spontaneity)
 faspontaneist
 fnplural of spontanéité
-dastrong/mixed nominative masculine singular
+daform of sporadisch
 fnplural of sporozoaire
 dngenitive of Sportgerät
 dngenitive singular of Sportherz
 fnplural of sportswoman
-dastrong/mixed nominative/accusative feminine…
+daform of spottbillig
 dnplural of Spötterin
 dnsatirical poem
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of spöttisch
+daform of spöttisch
 daexcessively mocking
 dndative plural of Spottwort
 dnform of Sprachanruf
@@ -192,17 +192,17 @@ dngenitive singular of Sprachteil
 dnform of Sprachtheil
 dngenitive singular of Sprachtheil
 dnlanguage change
-dnnominative/genitive/accusative plural
+dnform of Sprachzweig
 dngenitive singular of Sprachzweig
 dngenitive of Sprechchor
 dnmouthpiece (part of a telephone)
 dndative plural of Spreestadt
 dnform of Sprengkraft
 dvform of sprenkelnd
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
 dvform of sprenkelnd
-dvsecond-person singular preterite
+dvform of sprenkelnd
+dvform of sprenkelnd
+dvform of sprenkeln
 dngenitive singular of Springpferd
 dndative plural of Springseil
 dngenitive singular of Springseil
@@ -222,8 +222,8 @@ dnBrussels sprout
 dngenitive singular of Spruchband
 dndiminutive of Spruch
 daform of spruchreif
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of spruchreif
+daform of spruchreif
 dngenitive singular of Sprühstoß
 dndative of Sprungbrett
 daform of sprunghaft
@@ -231,10 +231,10 @@ dngenitive singular of Sprungseil
 dngenitive singular of Sprungturm
 dngenitive singular of Sprungwurf
 daform of spukhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of spukhaft
-dastrong/mixed nominative/accusative feminine…
+daform of spukhaft
+daform of spukhaft
+daform of spukhaft
 dncoil whine
 fvform of squatter
 fvform of squatter
@@ -245,7 +245,7 @@ fvform of squattériser
 fvfeminine singular of squattérisé
 fvto squat, to illegally occupy a place
 fvform of squattériser
-fvsecond-person plural present indicative
+fvform of squattériser
 fnfeminine plural of Srilankais
 dastatelike
 daform of staatenlos
@@ -259,22 +259,22 @@ fnstabilimeter
 fvform of stabiliser
 fvform of stabiliser
 fvform of stabiliser
-fvfirst-person plural imperfect indicative
+fvform of stabiliser
 dnprickly cucumber (Echinocystis lobata; a plant…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of stachelig
+daform of stachelig
 dnprod, goad
 daform of stachlicht
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of stachlicht
+daform of stachlicht
 daform of stachlicht
 fnplural of stadiomètre
 dndative plural of Stadtbummel
 dngenitive singular of Stadtbummel
 dnthe dialect of a city
 dnA native or resident of Stadthagen (male or of…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of städtisch
+daform of städtisch
 fvform of staffer
 dngenitive singular of Staffellauf
 dnform of Staffelstab
@@ -283,7 +283,7 @@ fvform of staffer
 fvform of stagner
 dnplural of Stagnation
 fvform of stagner
-dvsecond-person singular preterite
+dvform of stagnieren
 dngenitive singular of Stahlgerüst
 fvform of staliniser
 fvform of staliniser
@@ -291,7 +291,7 @@ fvform of staliniser
 fvform of staliniser
 fvform of staliniser
 fvform of staliniser
-fvfirst-person plural imperfect indicative
+fvform of staliniser
 dnform of Stalinorgel
 svform of stalkear
 svform of stalkear
@@ -303,13 +303,13 @@ dngenitive singular of Stallgeruch
 fvform of standardiser
 fvform of standardiser
 fvform of standardiser
-fvsecond-person plural present indicative
+fvform of standardiser
 dnform of Ständehaus
 dngenitive singular of Ständehaus
 dnform of Ständerpilz
 dvform of standhalten
 dvform of standhalten
-dvsecond-person plural dependent preterite
+dvform of standhalten
 dvform of standhalten
 svform of stanear
 dnpolearm
@@ -327,12 +327,12 @@ fvform of stariser
 fnplural of starisation
 fvform of stariser
 daform of stärkend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stärkend
 daform of stärkend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of stärkend
+daform of stärkend
+daform of stärkend
+daform of stärkend
 daform of stärkend
 fvform of starter
 dngenitive singular of Startblock
@@ -348,25 +348,25 @@ fvform of stationner
 fvform of stationner
 fvform of stationner
 fvform of stationner
-fvfirst-person plural imperfect indicative
+fvform of stationner
 dastationwide
 daform of statisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of statisch
+daform of statisch
 daform of statisch
 daform of statisch
 dasuperlative degree of statisch
-dastrong/mixed nominative masculine singular…
+daform of statisch
 daform of statisch
 dndative plural of Statistiker
 dngenitive singular of Statistiker
 dvform of stattfinden
 dvform of stattfinden
-dvsecond-person singular dependent present
-dastrong/mixed nominative/accusative feminine…
+dvform of stattfinden
+daform of statthaft
 fvform of statuer
 fvform of statuer
-dvsecond-person singular preterite
+dvform of statuieren
 dastatutory
 daTending to clog up (of roads)
 dadust-laden
@@ -377,7 +377,7 @@ dndative plural of Staubmantel
 dngenitive of Staubmantel
 dvform of staubsaugen
 dvform of staubsaugen
-dvsecond-person plural preterite
+dvform of staubsaugen
 dngenitive singular of Staubzucker
 dnbilberry, blueberry, huckleberry, whortleberry,…
 dnform of Staugefahr
@@ -386,12 +386,12 @@ fnstaurolatry
 dnstearin candle
 dngenitive singular of Stechbeitel
 daform of stechend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of stechend
+daform of stechend
 daform of stechend
 daform of stechend
 dasuperlative degree of stechend
-dastrong/mixed nominative masculine singular…
+daform of stechend
 daform of stechend
 dnplural of Stecherin
 dnplural of Stegeinlage
@@ -399,8 +399,8 @@ fnstegocephalian
 dndative plural of Stehpinkler
 dngenitive singular of Stehpinkler
 daform of steigerbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of steigerbar
+daform of steigerbar
 daform of steigerbar
 dngenitive singular of Steigerlied
 dndative plural of Steildach
@@ -421,8 +421,8 @@ dngenitive singular of Steinmarder
 dnAcinos gen. et spp.
 daform of steinreich
 daform of steinreich
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of steirisch
+daform of steirisch
 dndative plural of Steißbein
 dngenitive singular of Steißbein
 dncoccygeal vertebra
@@ -433,7 +433,7 @@ fvform of stellifier
 fvform of stellifier
 fvform of stellifier
 fvform of stellifier
-fvfirst-person plural imperfect indicative
+fvform of stellifier
 faplural of stelliforme
 dngenitive of Stellplatz
 dnbrilliant uncirculated (BU) / fleur de coin (FDC)
@@ -442,8 +442,8 @@ fnplural of sténocardie
 fnplural of sténogramme
 fvform of sténographier
 daform of stenohalin
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of stenohalin
+daform of stenohalin
 fafeminine plural of sténohalin¦daform of stenohalin
 faplural of sténotherme
 fnstenothermy
@@ -463,8 +463,8 @@ fvform of stéréotyper
 fvform of stéréotyper
 fvform of stéréotyper
 fvform of stéréotyper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of stéréotyper
+fvform of stéréotyper
 fvform of stériliser
 fafeminine singular of stérilisant
 fvform of stériliser
@@ -491,13 +491,13 @@ dngenitive singular of Steuerbord
 daform of steuerfrei
 dngenitive singular of Steuergerät
 daform of steuerlich
-dastrong/mixed nominative masculine singular
+daform of steuerlich
 dnform of Steuerrecht
 dngenitive singular of Steuerrecht
 dndative plural of Steuerstab
 dngenitive singular of Steuerstab
 dngenitive singular of Steuerwagen
-dastrong/mixed nominative/accusative feminine…
+daform of stichfest
 fnstichomythia
 dngenitive singular of Stichpunkt
 dngenitive singular of Stickstoff
@@ -506,41 +506,41 @@ dncollegiate church
 fvform of stigmatiser
 fvform of stigmatiser
 dvform of stigmatisieren
-fvsecond-person plural imperfect indicative
+fvform of stigmatiser
 fnplural of stigmatisme
 fastigmergic
 daform of stilisiert
 dvform of stillhalten
 dvform of stillhalten
-dvfirst/third-person plural dependent preterite
-dvsecond-person plural dependent preterite
+dvform of stillhalten
+dvform of stillhalten
 dvform of stillhalten
 fnpipette
 daform of stillos
 dasuperlative degree of stillos
-dastrong/mixed nominative masculine singular…
+daform of stillos
 daform of stillos
 dvform of stillsitzen
 dvform of stillsitzen
 dvform of stillsitzen
 dvform of stillstehen
 daform of stilmäßig
-dastrong genitive masculine/neuter singular
+daform of stilmäßig
 dacomparative degree of stilmäßig
 daform of stilmäßig
 daform of stilsicher
-dastrong genitive masculine/neuter singular
+daform of stilsicher
 dacomparative degree of stilsicher
 daform of stilsicher
 daform of stilvoll
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stilvoll
-dastrong/mixed nominative masculine singular…
+daform of stilvoll
+daform of stilvoll
+daform of stilvoll
 daform of stilvoll
 dnvoice onset
 dncontact by voice (the phenomenon that animals…
-dastrong/mixed nominative/accusative feminine…
+daform of stimmhaft
 dnform of Stimmumfang
 dngenitive singular of Stimmumfang
 dngenitive singular of Stimmzettel
@@ -550,7 +550,7 @@ fvform of stimuler
 dvform of stimulieren
 daform of stimuliert
 daform of stimuliert
-dvsecond-person plural preterite
+dvform of stimulieren
 daform of stinkreich
 daform of stinkreich
 fvform of stipendier
@@ -558,20 +558,20 @@ fvform of stipendier
 fvform of stipendier
 fvform of stipendier
 fvform of stipendier
-fvfirst-person plural imperfect indicative
+fvform of stipendier
 dngenitive plural of Stipendium
 fvform of stipuler
 fvform of stipuler
 daform of stipulativ
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of stipulativ
+daform of stipulativ
 daform of stipulativ
 fvform of stipuler
 dnform of Stocherkahn
 dngenitive of Stocherkahn
 fvform of stocker
 daextremely stupid
-dastrong/mixed nominative/accusative feminine…
+daform of stockdunkel
 fvform of stocker
 dngenitive singular of Stockfehler
 dndative plural of Stockfisch
@@ -579,43 +579,43 @@ dngenitive singular of Stockfisch
 damoldy
 dnform of Stockflinte
 daform of stocksteif
-dastrong/mixed nominative masculine singular
+daform of stocksteif
 dnplural of Stoffgruppe
 dnplural of Stoffklasse
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of stofflich
+daform of stofflich
 faplural of stolonifère
 faplural of stomachique
 fvform of stopper
 dnstubble field (A field with only the stalks of…
 dngenitive singular of Störenfried
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
-dvfirst/third-person singular preterite
+dvform of stornieren
+daform of störrisch
+dvform of stoßlüften
 dnshock ventilation
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of stotterig
+daform of stotterig
 daform of stottrig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of stottrig
+daform of stottrig
 daform of stottrig
 daform of stottrig
 dasuperlative degree of stottrig
-dastrong/mixed nominative masculine singular…
+daform of stottrig
 daform of stottrig
 fnstradograph
 daenforced by penalty
 dnform of Strafgesetz
 dnplural of Strafkammer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sträflich
+daform of sträflich
+daform of strafmündig
 dndative plural of Strafrecht
 dngenitive singular of Strafrecht
 dngenitive singular of Strafstoß
 dndative plural of Straftritt
 dngenitive singular of Straftritt
-dastrong/mixed nominative/accusative feminine…
+daform of strahlend
 dngenitive singular of Stralsunder
 dndative plural of Strandbad
 dngenitive singular of Strandfloh
@@ -631,7 +631,7 @@ fvform of stratifier
 fvform of stratifier
 fvform of stratifier
 fvform of stratifier
-fvfirst-person plural imperfect indicative
+fvform of stratifier
 dnalternative spelling of Stratigraphie
 fnstratocracy
 dashrubby
@@ -644,25 +644,25 @@ fvform of streamer
 dngenitive singular of Strebebogen
 dngenitive singular of Strebewerk
 daform of strebsam
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of strebsam
 daform of strebsam
-dastrong/mixed nominative masculine singular…
+daform of strebsam
+daform of strebsam
+daform of strebsam
 daform of strebsam
 dnform of Streckenzug
 dngenitive singular of Streckenzug
 daform of streichbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of streichbar
+daform of streichbar
 daform of streichbar
 dvform of streicheln
-dvsecond-person plural preterite
+dvform of streicheln
 dndative of Streichholz
 dnspleenwort (Asplenium)
 dngenitive singular of Streikgeld
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of streitbar
+daform of streitbar
 fnmarmalade bush (of genus Streptosolen)
 fvform of stresser
 fvform of stresser
@@ -670,33 +670,33 @@ fvform of stresser
 daform of stressfrei
 dnstress hormone
 daform of stressig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stressig
-dastrong/mixed nominative masculine singular…
+daform of stressig
+daform of stressig
+daform of stressig
 daform of stressig
 daform of streufähig
-dastrong genitive masculine/neuter singular
+daform of streufähig
 dacomparative degree of streufähig
 daform of streufähig
 dndiminutive of Strich
-dvsecond-person singular preterite
+dvform of stricheln
 dnplural of Strichfarbe
-dastrong/mixed nominative/accusative feminine…
+daform of strichliert
 dngenitive singular of Strichpunkt
 dndative plural of Strichvogel
 dngenitive singular of Strichvogel
 dnform of Strickerei
 daform of strittig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of strittig
+daform of strittig
 daform of strittig
 daform of strittig
 dasuperlative degree of strittig
-dastrong/mixed nominative masculine singular…
+daform of strittig
 daform of strittig
 fnstroboscopy
-dastrong/mixed nominative masculine singular
+daform of strohblond
 dndative plural of Strohdach
 dnstromatoporoid (†Stromatoporoidea)
 famasculine plural of strombolien
@@ -718,21 +718,21 @@ fvform of structurer
 fvform of structurer
 fvform of structurer
 fvform of structurer
-fvfirst-person plural imperfect indicative
+fvform of structurer
 dnparse tree
-dvsecond-person singular preterite
+dvform of strullern
 daform of strunzdumm
 daform of strunzdumm
 daform of struppig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of struppig
+daform of struppig
 daform of struppig
 daform of struppig
 dasuperlative degree of struppig
-dastrong/mixed nominative masculine singular…
+daform of struppig
 daform of struppig
 daform of struwwelig
-dastrong genitive masculine/neuter singular
+daform of struwwelig
 dacomparative degree of struwwelig
 daform of struwwelig
 daform of stubenrein
@@ -742,7 +742,7 @@ fafeminine plural of studentisé
 dngenitive singular of Studiengang
 dnstep drill
 daform of stufenweise
-dastrong/mixed nominative masculine singular
+daform of stufenweise
 daform of stufenweise
 dnplural of Stumpfheit
 dngenitive singular of Stundenbuch
@@ -751,7 +751,7 @@ fvform of stupéfier
 fvform of stupéfier
 fvform of stupéfier
 daform of stupsnasig
-dastrong genitive masculine/neuter singular
+daform of stupsnasig
 dacomparative degree of stupsnasig
 daform of stupsnasig
 dngenitive singular of Sturmgewehr
@@ -765,11 +765,11 @@ dndative plural of Stuttgarter
 fvform of styliser
 fvform of styliser
 daform of stylisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of stylisch
 daform of stylisch
-dastrong/mixed nominative masculine singular…
+daform of stylisch
+daform of stylisch
+daform of stylisch
 daform of stylisch
 fvform of styliser
 fnstylistician
@@ -795,13 +795,13 @@ svform of subalimentar
 svform of subalimentar
 svto undernourish
 svform of subalimentar
-svthird-person plural present subjunctive
+svform of subalimentar
 svform of subalimentar
 svform of subalquilar
 svform of subalquilar
 svform of subalquilar
 svform of subalternizar
-svthird-person singular present indicative
+svform of subalternizar
 svform of subalternizar
 snplural of subapartado
 dasubaquatic, underwater
@@ -810,7 +810,7 @@ sasubshrubby
 svform of subarrendar
 svform of subarrendar
 svform of subarrendar
-svthird-person plural present subjunctive
+svform of subarrendar
 svform of subastar
 snplural of subastadora
 svgerund of subastar combined with le
@@ -836,7 +836,7 @@ snsubcommunity
 snfemale equivalent of subcontador (“subaccountant”)
 sndeputy comptroller
 svform of subcontratar
-svthird-person plural present subjunctive
+svform of subcontratar
 safeminine plural of subcoriáceo
 samasculine plural of subcoriáceo
 safeminine plural of subcuadrado
@@ -856,7 +856,7 @@ sasubdesertic
 snsubdeacon
 saof or pertaining to a subdistrict
 snplural of subdistrito
-svfirst-person plural present subjunctive
+svform of subdividir
 svform of subdividir
 svform of subdividir
 svform of subdividir
@@ -908,7 +908,7 @@ svform of subenfriar
 svform of subenfriar
 svform of subenfriar
 svform of subenfriar
-svfirst-person plural present subjunctive
+svform of subenfriar
 svform of subentender
 svform of subentender
 svform of subentender
@@ -917,7 +917,7 @@ svform of subentender
 svform of subentender
 svpast participle of subentender
 snplural of subentidad
-svthird-person plural present subjunctive
+svform of subentender
 svform of subentender
 svform of subentender
 svform of subentender
@@ -951,8 +951,8 @@ snplural of subgenotipo
 snplural of subgerencia
 saplural of subglacial
 daform of subglazial
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of subglazial
+daform of subglazial
 daform of subglazial
 snfemale equivalent of subgoleador
 safeminine plural of subgraduado
@@ -975,8 +975,8 @@ fvform of subjuguer
 fnplural of subjugueuse
 dasubconscious
 daform of subkrustal
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of subkrustal
+daform of subkrustal
 daform of subkrustal
 dasubcultural
 svform of sublevar
@@ -1008,7 +1008,7 @@ fvform of sublimer
 snplural of sublimidad
 dvform of sublimieren
 dvform of sublimieren
-dvsecond-person plural preterite
+dvform of sublimieren
 saform of subliterario
 sasubliterary
 saplural of sublitoral
@@ -1022,10 +1022,10 @@ fvform of submerger
 svform of subministrar
 svform of subministrar
 svarchaic form of suministrar
-svthird-person plural present subjunctive
 svform of subministrar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+svform of subministrar
+daform of submissiv
+daform of submissiv
 snplural of submuestreo
 snplural of subobjetivo
 snsuboccupation
@@ -1059,8 +1059,8 @@ fvform of subordonner
 fvform of subordonner
 fvform of subordonner
 fvform of subordonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of subordonner
+fvform of subordonner
 snsub-body
 fvform of suborner
 fvform of suborner
@@ -1116,7 +1116,7 @@ svform of subsanar
 snplural of subsargento
 safeminine plural of subsaturado
 samasculine plural of subsaturado
-svfirst-person plural present subjunctive
+svform of subscribir
 svform of subscribir
 svform of subscribir
 svform of subscribir
@@ -1182,7 +1182,7 @@ fvform of substantiver¦safeminine plural of substantivo
 fvform of substantiver
 fafeminine singular of substantivé
 fvto substantivize, nominalize
-fvsecond-person plural present indicative
+fvform of substantiver
 samasculine plural of substantivo
 fasubstitutable
 fvform of substituer
@@ -1193,9 +1193,9 @@ fvform of substituer
 fvform of substituer
 fvform of substituer
 svform of substituir
-dvfirst-person singular present
+dvform of substituieren
 dvpast participle of substituieren
-fvfirst-person plural imperfect indicative
+fvform of substituer
 svinfinitive of substituir combined with os
 saform of substitutivo
 sasubstitutive
@@ -1253,7 +1253,7 @@ fvform of subtiliser
 fvform of subtiliser
 fvform of subtiliser
 snplural of subtilisina
-fvfirst-person plural imperfect indicative
+fvform of subtiliser
 dnplural of Subtilität
 svform of subtitular
 svform of subtitular
@@ -1270,7 +1270,7 @@ svinfinitive of subtitular combined with se
 svinfinitive of subtitular combined with te
 svform of subtitular
 svform of subtitular
-svfirst-person plural present subjunctive
+svform of subtitular
 dvform of subtrahieren
 famasculine plural of subtropical
 fasuburbicary
@@ -1295,7 +1295,7 @@ svform of subvalorar
 svform of subvalorar
 svform of subvalorar
 svform of subvalorar
-svfirst-person plural present subjunctive
+svform of subvalorar
 svform of subvaluar
 svform of subvaluar
 svform of subvaluar
@@ -1309,7 +1309,7 @@ svform of subvenir
 svform of subvenir
 fvform of subventionner
 dnplural of Subversion
-dastrong/mixed nominative/accusative feminine…
+daform of subversiv
 svform of subvertir
 snsubwindow
 fvform of subvertir
@@ -1324,7 +1324,7 @@ svinfinitive of subvertir combined with nos
 fvform of subvertir
 fvform of subvertir
 fvform of subvertir
-fvsecond-person plural present indicative
+fvform of subvertir
 fvform of subvenir
 fvform of subvenir
 svform of subvenir
@@ -1389,11 +1389,11 @@ svform of suceder
 svform of suceder
 svform of suceder
 saplural of sucesional
-dnnominative/genitive/accusative plural
+dnform of Suchbegriff
 dngenitive singular of Suchbegriff
 daform of suchtartig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of suchtartig
+daform of suchtartig
 daform of suchtartig
 daform of suchtkrank
 daform of suchtkrank
@@ -1416,18 +1416,18 @@ famasculine plural of sud-africain
 snsudamericid
 dnplural of Sudanesin
 fnSouth Asian
-dastrong/mixed nominative/accusative feminine…
+daform of südbairisch
 fafeminine plural of sud-coréen
 daform of süddeutsch
 daform of süddeutsch
 dato the south of the Danube; South Danubian
 daform of süddünisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of süddünisch
+daform of süddünisch
 daform of süddünisch
 daform of südelbisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of südelbisch
+daform of südelbisch
 daform of südelbisch
 dndative plural of Sudelbuch
 dngenitive singular of Südeuropäer
@@ -1442,12 +1442,12 @@ samasculine plural of sudsudanés
 dnfemale equivalent of Südtiroler
 snplural of sueldecillo
 dnsuffixation
-dastrong/mixed nominative/accusative feminine…
+daform of süffisant
 fvform of suffixer
 fvform of suffixer
 fvform of suffixer
 daform of suffizient
-dastrong genitive masculine/neuter singular
+daform of suffizient
 dacomparative degree of suffizient
 daform of suffizient
 fvform of suffoquer
@@ -1478,8 +1478,8 @@ svform of sugestionar
 fvform of suggérer
 fvform of suggérer
 fvform of suggérer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of suggestiv
+daform of suggestiv
 svgerund of sugerir combined with la
 svgerund of sugerir combined with os
 svform of sugerir
@@ -1498,12 +1498,12 @@ fvform of suiffer
 fvform of suiffer
 fvform of suinter
 daform of suizidal
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of suizidal
+daform of suizidal
 daform of suizidal
 daform of suizidal
 dasuperlative degree of suizidal
-dastrong/mixed nominative masculine singular…
+daform of suizidal
 daform of suizidal
 snplural of sujetación
 svgerund of sujetar combined with las
@@ -1521,8 +1521,8 @@ svform of sujuzgar
 svform of sujuzgar
 svform of sujuzgar
 svform of sujuzgar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sukzessiv
+daform of sukzessiv
 snsulbutiamine
 fasulfacetic
 svform of sulfatar
@@ -1541,8 +1541,8 @@ safeminine plural of sulfhídrico
 snplural of sulfhidrilo
 fnplural of sulfhydryle
 daform of sulfidisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of sulfidisch
+daform of sulfidisch
 daform of sulfidisch
 dnplural of Sulfinsäure
 dndative plural of Sulfonamid
@@ -1592,8 +1592,8 @@ svform of sumergir
 svform of sumergir
 svform of sumergir
 snalternative form of sumerograma
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of sumerisch
+daform of sumerisch
 snplural of sumerograma
 fnSumerogram (a Sumerian cuneiform symbol used as…
 fnplural of sumérologue
@@ -1612,8 +1612,8 @@ saplural of sunchalense
 dngenitive singular of Sündenbock
 dngenitive singular of Sündenfall
 daform of sündhaft
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sündhaft
+daform of sündhaft
 daform of sündhaft
 dngenitive singular of Sunnitentum
 sasuperlative degree of suntuoso
@@ -1637,7 +1637,7 @@ svform of supercargar
 svform of supercargar
 svform of supercargar
 svform of supercargar
-svthird-person plural present subjunctive
+svform of supercargar
 svform of supercargar
 samasculine plural of superceloso
 saform of supercilioso
@@ -1701,7 +1701,7 @@ snplural of superprecio
 fnplural of superpréfet
 svform of superpoblar
 svform of superpoblar
-svthird-person plural present subjunctive
+svform of superpoblar
 svform of superpoblar
 svform of superponer
 svform of superponer
@@ -1711,15 +1711,15 @@ dasuperstitious
 snplural of supersueldo
 snplural of supertierra
 snplural of supertifón
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of supertoll
+daform of supertoll
 snSuper Touring
 saform of supervacáneo
 sasupervacaneous
 svform of supervalorar
 svform of supervalorar
 svform of supervalorar
-svthird-person plural present subjunctive
+svform of supervalorar
 svform of supervalorar
 saform of supervariado
 sahighly varied
@@ -1735,7 +1735,7 @@ svform of supervigilar
 svform of supervigilar
 svto surveil; to oversee
 svform of supervigilar
-svthird-person plural present subjunctive
+svform of supervigilar
 svform of supervigilar
 svform of supervenir
 svform of supervenir
@@ -1749,7 +1749,7 @@ svform of supervisar
 svform of supervisar
 fvform of superviser
 fvform of superviser
-svfirst-person plural present subjunctive
+svform of supervivir
 svform of supervivir
 svfeminine plural of supervivido
 svmasculine plural of supervivido
@@ -1803,7 +1803,7 @@ fvform of supplanter
 fvform of supplanter
 fvform of supplanter
 fvform of supplanter
-fvfirst-person plural imperfect indicative
+fvform of supplanter
 fvform of suppléer
 fvform of suppléer
 fvform of suppléer
@@ -1813,7 +1813,7 @@ fvform of supplémenter
 fvform of supplémenter
 fvfeminine singular of supplémenté
 fvform of supplémenter
-fvsecond-person plural present indicative
+fvform of supplémenter
 faplural of supplétoire
 fvform of supplier
 fvform of supplier
@@ -1822,16 +1822,16 @@ fvform of supplicier
 fvform of supplicier
 fvform of supplicier
 fvform of supplicier
-fvfirst-person plural imperfect indicative
+fvform of supplicier
 fvform of supplier
-dvsecond-person singular preterite
+dvform of supplieren
 fvform of supporter
 fnplural of supporteuse
 fvform of supposer
 fvform of supposer
 fvform of supposer
 daform of suppressiv
-dastrong genitive masculine/neuter singular
+daform of suppressiv
 dacomparative degree of suppressiv
 fvform of supprimer
 fvform of supprimer
@@ -1846,8 +1846,8 @@ sasupraaortic
 fasupracallosal.¦sasupracallosal
 snsuperentity
 sasuprastate
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of suprafluid
+daform of suprafluid
 sasupraglottal
 dasuperconducting
 dnsuperconductivity
@@ -1879,7 +1879,7 @@ fvform of surabonder
 fvform of surabonder
 fvform of surabonder
 fvform of surabonder
-fvfirst-person plural imperfect indicative
+fvform of surabonder
 fnplural of suractivité
 safeminine plural of surafricano
 fvform of surajouter
@@ -1888,7 +1888,7 @@ fvform of surajouter
 fvform of surajouter
 fvform of surajouter
 fvform of surajouter
-fvfirst-person plural imperfect indicative
+fvform of surajouter
 fvform of suralimenter
 fvform of suralimenter
 fvform of suralimenter
@@ -1924,14 +1924,14 @@ samasculine plural of surcarolino
 fvform of surcharger
 fvform of surcharger
 fvform of surcharger
-fvfirst-person plural imperfect indicative
+fvform of surcharger
 fvform of surchauffer
 fvform of surclasser
 fvform of surclasser
 fvform of surclasser
 fvform of surclasser
 fvform of surclasser
-fvfirst-person plural imperfect indicative
+fvform of surclasser
 fvform of surcouper
 fvform of surcouper
 fvform of surcouper
@@ -1957,7 +1957,7 @@ fvform of surédifier
 fvform of surédifier
 fvform of surédifier
 fvform of surédifier
-fvfirst-person plural imperfect indicative
+fvform of surédifier
 fvform of surélever
 fvform of surélever
 fvform of surélever
@@ -1977,14 +1977,14 @@ fvform of surestimer
 fvform of surestimer
 fvform of surestimer
 fvform of surestimer
-fvfirst-person plural imperfect indicative
+fvform of surestimer
 fvform of surévaluer
 fvform of surévaluer
 fvform of surévaluer
 fvform of surévaluer
 fvform of surévaluer
 fvform of surévaluer
-fvfirst-person plural imperfect indicative
+fvform of surévaluer
 faoverexcitable
 fvform of surexciter
 fvform of surexciter
@@ -1992,10 +1992,10 @@ fvform of surexciter
 fvform of surexciter
 fvform of surexciter
 fvform of surexciter
-fvfirst-person plural imperfect indicative
+fvform of surexciter
 fvform of surexploiter
 fvform of surexploiter
 fvform of surexploiter
-fvsecond-person plural present indicative
+fvform of surexploiter
 fvform of surexposer
 fvform of surexposer

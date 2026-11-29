@@ -1,8 +1,8 @@
 // Bump CACHE when any file changes so installed copies pick up the update.
-const CACHE = "anagram-wheel-v21";
+const CACHE = "anagram-wheel-v22";
 // The word lists and definitions live in their own cache, so a code update does not make everyone download ~40 MB again.
 // tools/bump-cache.mjs data bumps this when public/data changes.
-const DATA_CACHE = "xword-data-v3";
+const DATA_CACHE = "xword-data-v4";
 // Note: "privacy" (not privacy.html): Cloudflare redirects *.html to the clean URL, and a service worker must never
 // answer a page navigation with a redirected response.
 const FILES = [

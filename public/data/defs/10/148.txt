@@ -1,5 +1,5 @@
 #edcqow
-svfirst-person plural present subjunctive
+svform of sumariar
 svform of sumarizar
 svfeminine singular of sumarizado
 svpast participle of sumarizar
@@ -19,27 +19,27 @@ svform of sumir
 svform of sumir
 dasummary
 daform of summativ
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of summativ
+daform of summativ
 dvpresent participle of summieren
 dvform of summieren
-dvsecond-person plural preterite
+dvform of summieren
 fvform of sumoyler
 fvform of sumoyler
 fvform of sumoyler
 fvform of sumoyler
 fvform of sumoyler
-fvfirst-person plural imperfect indicative
+fvform of sumoyler
 daform of sündig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of sündig
+daform of sündig
 daform of sündig
 daform of sündig
 dasuperlative degree of sündig
-dastrong/mixed nominative masculine singular…
 daform of sündig
-dvsecond-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+daform of sündig
+dvform of sündigen
+daform of sündteuer
 fvform of super
 svform of supeditar
 svform of supeditar
@@ -67,8 +67,8 @@ snplural of superfilo
 fafeminine plural of superfin
 snsuperfruit
 daform of supergen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of supergen
+daform of supergen
 svform of superimponer
 fasuperlight
 snplural of superliga
@@ -100,25 +100,25 @@ fnsuper-Earth
 snsupertyphoon
 snsupertribe
 saof a price range in certain government-run…
-svfirst/third-person singular present subjunctive
+svform of supervenir
 svform of supervenir
 svform of supervenir
 svform of supervenir
 svto happen, to arise
-svsecond-person singular voseo present indicative
+svform of supervenir
 svform of supervenir
 fvform of superviser
 fvform of superviser
-svthird-person plural present subjunctive
 svform of supervivir
 svform of supervivir
 svform of supervivir
 svform of supervivir
 svform of supervivir
 svform of supervivir
-svsecond-person singular voseo present indicative
+svform of supervivir
+svform of supervivir
 daform of superzäh
-dastrong/mixed nominative masculine singular
+daform of superzäh
 daform of superzäh
 svform of saber
 svform of suplantar
@@ -136,35 +136,35 @@ svinfinitive of suponer combined with las
 svinfinitive of suponer combined with los
 dnfood coma (the state of feeling tired and…
 daform of suppig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of suppig
+daform of suppig
 daform of suppig
 daform of suppig
 dasuperlative degree of suppig
-dastrong/mixed nominative masculine singular…
+daform of suppig
 daform of suppig
 fvform of supplanter
 fvform of supplanter
 fvform of supplanter
-fvsecond-person plural present indicative
+fvform of supplanter
 fvform of suppléer
 fvform of suppléer
 fvform of suppléer
 fvform of suppléer
 fvform of suppléer
 fvform of suppléer
-fvfirst-person plural imperfect indicative
+fvform of suppléer
 fvform of supplier
 fvform of supplier
 fvform of supplicier
 fvform of supplicier
 fvform of supplicier
-fvsecond-person plural present indicative
+fvform of supplicier
 dvto add
 dvform of supplieren
 dvform of supplieren
-dvfirst/third-person singular preterite
-fvfirst-person plural imperfect indicative
+dvform of supplieren
+fvform of supplier
 fvform of supposer
 fvform of supposer
 fvform of supposer
@@ -175,13 +175,13 @@ fasuppurative
 fvform of suppurer
 fvform of suppurer
 fvform of suppurer
-fvfirst-person plural imperfect indicative
+fvform of suppurer
 fvform of supputer
 fvform of supputer
 fvform of supputer
 fvform of supputer
 fvform of supputer
-fvfirst-person plural imperfect indicative
+fvform of supputer
 snsuperpower (someone with a huge amount of power)
 svform of suprimir
 svform of suprimir
@@ -209,14 +209,14 @@ fvform of surabonder
 fvfeminine singular of surabondé
 fvto abound (in)
 fvform of surabonder
-fvsecond-person plural present indicative
+fvform of surabonder
 fvform of surajouter
 fvform of surajouter
 fvform of surajouter
 fvfeminine singular of surajouté
 fvto superadd
 fvmasculine plural of surajouté
-fvsecond-person plural present indicative
+fvform of surajouter
 safeminine plural of surandino
 samasculine plural of surandino
 fafeminine plural of surbaisé
@@ -227,23 +227,23 @@ fvform of surbasser
 fvpresent participle of surbasser
 fvform of surbasser
 fvform of surbasser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surbasser
+fvform of surbasser
 fvform of surbooker
 fvform of surbooker
 fvpresent participle of surbooker
 fvform of surbooker
 fvform of surbooker
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surbooker
+fvform of surbooker
 fvform of surbroder
 fvform of surbroder
 fvpresent participle of surbroder
 fvfeminine plural of surbrodé
 fvform of surbroder
 fvform of surbroder
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surbroder
+fvform of surbroder
 svgerund of surcar combined with la
 svgerund of surcar combined with le
 svgerund of surcar combined with lo
@@ -273,8 +273,8 @@ fvpresent participle of surcouper
 fvfeminine plural of surcoupé
 fvform of surcouper
 fvform of surcouper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surcouper
+fvform of surcouper
 fvform of surcuire
 fvform of surcuire
 fvform of surcuire
@@ -283,8 +283,8 @@ fvform of surcuire
 fvform of surcuire
 fvform of surcuire
 fvpresent participle of surcuire
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surcuire
+fvform of surcuire
 fnovercrowding
 fvto overdirect
 fnplural of surdosage
@@ -294,14 +294,14 @@ fvform of surdoser
 fvform of surdoser
 fvform of surdoser
 fvform of surdoser
-fvfirst-person plural imperfect indicative
+fvform of surdoser
 fnhigh giftedness (especially intellectual)
 fvform of surédifier
 fvform of surédifier
 fvform of surédifier
 fvto build on top of
 fvform of surédifier
-fvsecond-person plural present indicative
+fvform of surédifier
 fvform of surélever
 fvform of surélever
 fasupereminent
@@ -319,14 +319,14 @@ fvform of surexciter
 fvform of surexposer
 fvform of surexposer
 fvform of surexposer
-fvsecond-person plural present indicative
+fvform of surexposer
 fvform of surfacer
 fvform of surfacer
 fvform of surfacer
 fvform of surfacer
 fvform of surfacer
 fvform of surfacer
-fvfirst-person plural imperfect indicative
+fvform of surfacer
 fasurface; surficial
 fvform of surfer
 fvform of surfer
@@ -346,7 +346,7 @@ fvform of surfiler
 fvform of surfiler
 fvform of surfiler
 fvform of surfiler
-fvfirst-person plural imperfect indicative
+fvform of surfiler
 fvoverstrike (to strike or stamp a coin again)
 fvto overbrake
 fnplural of surfusion
@@ -356,7 +356,7 @@ fvform of surgeler
 fvform of surgeler
 fvform of surgeler
 fvform of surgeler
-fvfirst-person plural imperfect indicative
+fvform of surgeler
 snplural of surgencia
 snplural of surgidero
 svform of surgir
@@ -369,7 +369,7 @@ fvform of surimposer
 fvfeminine singular of surimposé
 fvto overtax
 fvmasculine plural of surimposé
-fvsecond-person plural present indicative
+fvform of surimposer
 fvform of surimprimer
 fna Surinamese person
 dndative plural of Surinamer
@@ -382,17 +382,17 @@ fvform of suriner
 fvform of suriner
 famasculine plural of surjectif
 dnsurjection, surjective function
-dastrong/mixed nominative/accusative feminine…
+daform of surjektiv
 fvform of surjouer
 fvform of surjouer
 fvform of surjouer
 fvform of surjouer
 fvform of surjouer
 fvform of surjouer
-fvfirst-person plural imperfect indicative
+fvform of surjouer
 fron the spot, immediately, right away
 fvform of surligner
-fvfirst-person plural present indicative
+fvform of surligner
 fafeminine singular of surmaturé
 famasculine plural of surmaturé
 fvform of surmener
@@ -401,14 +401,14 @@ fvform of surmener
 fvform of surmener
 fvform of surmener
 fvform of surmener
-fvfirst-person plural imperfect indicative
+fvform of surmener
 fvform of surmiser
 fvform of surmiser
 fvform of surmiser
 fvform of surmiser
 fvform of surmiser
 fvform of surmiser
-fvfirst-person plural imperfect indicative
+fvform of surmiser
 safeminine singular of surmontado
 sasurmounted
 fvform of surmotiver
@@ -416,10 +416,10 @@ fvform of surmotiver
 fvform of surmotiver
 fvfeminine singular of surmotivé
 fvto charge, spur on
-fvsecond-person plural present indicative
+fvform of surmotiver
 fvform of surnager
 fvform of surnager
-fvfirst-person plural imperfect indicative
+fvform of surnager
 fnplural of surnombre
 snsoutheast, southeastern area
 safeminine plural of surosetio
@@ -431,25 +431,25 @@ fvform of surpayer
 fvform of surpayer
 fvform of surpayer
 fvform of surpayer
-fvfirst-person plural imperfect indicative
+fvform of surpayer
 fvform of surpeupler
 fvform of surpeupler
 fvform of surpeupler
-fvsecond-person plural present indicative
+fvform of surpeupler
 fvform of surpiquer
 fvform of surpiquer
 fvpresent participle of surpiquer
 fvfeminine plural of surpiqué
 fvform of surpiquer
 fvform of surpiquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surpiquer
+fvform of surpiquer
 fvform of surplomber
 fvform of surplomber
 fvform of surplomber
 fvform of surprendre
-fvfirst/second-person singular present indicative
-dastrong/mixed nominative/accusative feminine…
+fvform of surproduire
+daform of surreal
 fnplural of surrisque
 fnbonus (extra money to the salary)
 fvform of sursaturer
@@ -457,9 +457,9 @@ fvform of sursaturer
 fvform of sursaturer
 fvto supersaturate
 fvform of sursaturer
-fvsecond-person plural present indicative
+fvform of sursaturer
 fvfeminine plural of sursauté
-fvfirst-person plural present indicative
+fvform of sursauter
 fnplural of sursolide
 svfirst-person plural imperative of surtir…
 svfirst-person plural imperative of surtir…
@@ -472,7 +472,7 @@ fvform of surtaxer
 fvform of surtaxer
 fvform of surtaxer
 fvform of surtaxer
-fvfirst-person plural imperfect indicative
+fvform of surtaxer
 snplural of surtidora
 svform of surtir
 svform of surtir
@@ -485,15 +485,15 @@ fvpresent participle of surtitrer
 fvfeminine plural of surtitré
 fvform of surtitrer
 fvform of surtitrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of surtitrer
+fvform of surtitrer
 fvform of surtraiter
 fvform of surtraiter
 fvform of surtraiter
 fvfeminine singular of surtraité
 fvto overtreat
 fvmasculine plural of surtraité
-fvsecond-person plural present indicative
+fvform of surtraiter
 fnSurplus labour
 famasculine plural of surtseyen
 fvform of surutiliser
@@ -503,9 +503,9 @@ fvform of surveiller
 fvform of surveiller
 fahappenable
 fafeminine singular of survenant
-fvfirst-person plural imperfect indicative
+fvform of survenir
 fvform of survêtir
-fvfirst-person plural imperfect indicative
+fvform of survêtir
 fvform of survêtir
 fvform of survêtir
 fvform of survêtir
@@ -520,7 +520,7 @@ fvform of survirer
 fvform of survirer
 fvform of survirer
 fvform of survirer
-fvfirst-person plural imperfect indicative
+fvform of survirer
 fnTechnique of adding a second pane in an old…
 fvform of survoler
 fvform of survoler
@@ -529,8 +529,8 @@ fvform of survolter
 fvform of survolter
 fvform of survolter
 fvform of survolter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of survolter
+fvform of survolter
 fasupercarpal
 svform of suscitar
 fvform of susciter
@@ -575,9 +575,9 @@ daform of süßlich
 dngenitive singular of Süßstoff
 svform of sustanciar
 svform of sustanciar
-svthird-person plural present subjunctive
 svform of sustanciar
-svfirst/third-person singular present subjunctive
+svform of sustanciar
+svform of sustantivar
 svform of sustentar
 svform of sustentar
 svform of sustentar
@@ -585,7 +585,7 @@ svform of sustituir
 snsubtrahend
 svform of sustraer
 svform of sustraer
-svthird-person plural present subjunctive
+svform of sustraer
 svform of sustraer
 svform of sustraer
 svform of sustraer
@@ -599,7 +599,7 @@ svform of susurrar
 fvform of susurrer
 fvform of susurrer
 fvform of susurrer
-fvfirst-person plural imperfect indicative
+fvform of susurrer
 svform of sutilizar
 svform of sutilizar
 svfeminine singular of sutilizado
@@ -626,8 +626,8 @@ fvform of suturer
 snplural of suzeranía
 fnplural of sveltesse
 daform of swasisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of swasisch
+daform of swasisch
 daform of swasisch
 fvform of swinguer
 fvform of swinguer
@@ -635,13 +635,13 @@ fvform of swinguer
 fvform of swinguer
 fvform of swinguer
 fvform of swinguer
-fvfirst-person plural imperfect indicative
+fvform of swinguer
 fnsyllabism
 fvform of syllogiser
 fvform of syllogiser
 fvform of syllogiser
 fvfeminine singular of syllogisé
-fvsecond-person plural present indicative
+fvform of syllogiser
 faplural of sylvicole
 fafeminine plural of sylvien
 dndative plural of Sylvinit
@@ -670,13 +670,13 @@ fvform of syncoper
 fvform of syncoper
 fvform of syncoper
 fvform of syncoper
-fvfirst-person plural imperfect indicative
+fvform of syncoper
 fnsyndesmosis
 dasyndetic
 fvform of syndiquer
 fvform of syndiquer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of syndiquer
+fvform of syndiquer
 fnsynechism
 fasynectic
 dnsynecdoche (certain type of metaphor)
@@ -692,7 +692,7 @@ fvform of syntoniser
 fvform of syntoniser
 dasyntonic
 fvfeminine singular of syntonisé
-fvsecond-person plural present indicative
+fvform of syntoniser
 dngenitive singular of Synzytium
 faSyracusan
 dnplural of Syrerin
@@ -702,19 +702,19 @@ fvto Syrianize
 dnSyriarchate
 fnSyriarchate
 fnsyssarcosis
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of systemlos
+daform of systemoid
 dasystemwide
 daform of szenig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of szenig
+daform of szenig
 daform of szenig
 daform of szenig
 dasuperlative degree of szenig
-dastrong/mixed nominative masculine singular…
+daform of szenig
 daform of szenig
 daform of szenisch
-dastrong genitive masculine/neuter singular
+daform of szenisch
 daform of szenisch
 fnplural of tabagisme
 snplural of tabaibal
@@ -728,7 +728,7 @@ fvform of tabarnaker
 fvform of tabarnaker
 fvto deal a blow
 fvform of tabarnaker
-fvsecond-person plural present indicative
+fvform of tabarnaker
 fnalternative form of tabarnak
 snfemale equivalent of tabasqueño
 saof, from or relating to the state of Tabasco,…
@@ -736,7 +736,7 @@ fvform of tabasser
 fvform of tabasser
 fvform of tabasser
 fvform of tabasser
-fvfirst-person plural imperfect indicative
+fvform of tabasser
 fatabular (organized as a table or list)
 snfemale equivalent of tabernario
 sarude, coarse
@@ -751,7 +751,7 @@ svinfinitive of tabicar combined with les
 svinfinitive of tabicar combined with los
 svinfinitive of tabicar combined with nos
 svform of tabicar
-svfirst-person plural present subjunctive
+svform of tabicar
 svform of tablar
 snplural of tablajera
 snplural of tablajero
@@ -780,7 +780,7 @@ svform of tabletear
 svform of tabletear
 svform of tabletear
 svform of tabletear
-dvfirst-person singular present
+dvform of tabuisieren
 svform of tabular
 fvform of tabuler
 faplural of tabulaire
@@ -824,7 +824,7 @@ fvform of tacheter
 fvform of tacheter
 fvform of tacheter
 fvform of tacheter
-fvfirst-person plural imperfect indicative
+fvform of tacheter
 fnplural of tacheture
 snplural of tachicón
 saof, from or relating to Táchira
@@ -839,7 +839,7 @@ svform of tachonar
 svform of tachonar
 svform of tachonar
 svform of tachonar
-svfirst-person plural present subjunctive
+svform of tachonar
 svform of tacer
 svform of tacer
 svform of tacer
@@ -858,7 +858,7 @@ svform of tacklear
 svform of tacklear
 svform of tacklear
 svform of tacklear
-svfirst-person plural present subjunctive
+svform of tacklear
 fvform of tackler
 fvform of tackler
 fvform of tackler
@@ -908,8 +908,8 @@ safeminine singular of tafonómico
 sataphonomic
 snplural of tafurería
 daform of tagaktiv
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of tagaktiv
+daform of tagaktiv
 daform of tagaktiv
 snplural of tagasaste
 dngenitive singular of Tagedieb
@@ -917,11 +917,11 @@ dnfemale equivalent of Tagedieb
 dncollapse of unfilled, usually abandoned, tunnels…
 dnplural of Tagesende
 dngenitive of Tagesende
-dastrong/mixed nominative/accusative feminine…
+daform of tageshell
 dnperson who ascribes good or bad luck to specific…
 daform of tageweise
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of tageweise
+daform of tageweise
 daform of tageweise
 dngenitive singular of Tagfalter
 fvform of tagger
@@ -952,9 +952,9 @@ fntakfirism
 fatakfirist
 dvpresent participle of taktieren
 dvform of taktieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of taktieren
+dvform of taktieren
+daform of taktlos
 snplural of talabarte
 svform of taladrar
 svform of taladrar
@@ -1006,7 +1006,7 @@ fvform of talonner
 fvform of talonner
 fvform of talonner
 fnOne of a pair of talaria
-fvfirst-person plural imperfect indicative
+fvform of talonner
 snplural of tamaleada
 fntamarisk
 svform of tambalear
@@ -1058,8 +1058,8 @@ svform of tamponar
 svform of tamponar
 svform of tamponar
 svform of tamponar
-svfirst-person plural present subjunctive
-fvfirst-person plural present indicative
+svform of tamponar
+fvform of tamponner
 fvform of tancer
 fvform of tancer
 fvform of tancer
@@ -1121,7 +1121,7 @@ svinfinitive of tanquear combined with te
 svform of tanquear
 svform of tanquear
 svform of tanquear
-svfirst-person plural present subjunctive
+svform of tanquear
 dngenitive singular of Tansanier
 daTanzanian
 dnform of Tantalerz
@@ -1137,9 +1137,9 @@ svform of tantear
 snplural of tantrismo
 snplural of tanzanita
 dngenitive singular of Tanzball
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of tanzbar
+daform of tanzbar
+dvform of tänzeln
 dndative plural of Tanzkurs
 dnform of Tanzlied
 dngenitive singular of Tanzlied
@@ -1167,7 +1167,7 @@ svform of tapear
 sntapejarid
 dvform of tapezieren
 daform of tapfer
-dastrong/mixed nominative masculine singular…
+daform of tapfer
 daform of tapfer
 daform of tapfer
 daform of tapfer
@@ -1214,7 +1214,7 @@ fvform of tapisser
 fvform of tapisser
 fvform of tapisser
 fvform of tapisser
-fvfirst-person plural imperfect indicative
+fvform of tapir
 svform of tapizar
 svform of tapizar
 svform of tapizar
@@ -1246,14 +1246,14 @@ svform of taponear
 svform of taponear
 svform of taponear
 svform of taponear
-svfirst-person plural present subjunctive
+svform of taponear
 fvform of tapoter
 fvform of tapoter
 fvform of tapoter
 fvform of tapoter
 fvform of tapoter
 daform of täppisch
-dastrong genitive masculine/neuter singular
+daform of täppisch
 dacomparative degree of täppisch
 daform of täppisch
 svform of taquear
@@ -1277,7 +1277,7 @@ svform of taquillar
 fvform of taquiner
 fvform of taquiner
 fvform of taquiner
-fvfirst-person plural imperfect indicative
+fvform of taquiner
 snplural of taquipnea
 snplural of taquirari
 svform of taquitear
@@ -1307,7 +1307,7 @@ svform of taracear
 svform of taracear
 svform of taracear
 svform of taracear
-svfirst-person plural present subjunctive
+svform of taracear
 snplural of tarantín
 sasingable, catchy
 svform of tararear
@@ -1328,7 +1328,7 @@ fvform of tarauder
 fvform of tarauder
 fvform of tarauder
 fvform of tarauder
-fvfirst-person plural imperfect indicative
+fvform of tarauder
 snplural of taravilla
 svgerund of tardar combined with la
 svgerund of tardar combined with le
@@ -1388,16 +1388,16 @@ svform of tarificar
 fvform of tarifier
 fvform of tarifier
 fvform of tarifier
-fvfirst-person plural imperfect indicative
-svthird-person plural present subjunctive
+fvform of tarifier
 svform of tarificar
-dastrong/mixed nominative/accusative feminine…
+svform of tarificar
+daform of tariflich
 dnplural of Tarifzone
 snA contributor to Taringa, a news and discussion…
 fvform of tarir
 faplural of taririque
 faexhaustable
-fvfirst-person plural imperfect indicative
+fvform of tarir
 svform of tarjar
 svgerund of tarjar combined with la
 svgerund of tarjar combined with le
@@ -1434,7 +1434,7 @@ fvform of tartiner
 fvform of tartiner
 fvform of tartiner
 fvform of tartiner
-fvfirst-person plural imperfect indicative
+fvform of tartiner
 sntartrazine
 fafeminine plural of tartreux
 faplural of tartrique
@@ -1465,7 +1465,7 @@ fnplural of tassergal
 fvform of tasser
 dngenitive singular of Tastsinn
 snplural of tatadiós
-dastrong/mixed nominative/accusative feminine…
+daform of tatarisch
 fvform of tâter
 svform of tatemar
 svform of tatemar
@@ -1474,7 +1474,7 @@ svform of tatemar
 svform of tatemar
 svform of tatemar
 daform of tatenlos
-dastrong/mixed nominative masculine singular
+daform of tatenlos
 daform of tatenlos
 fvform of tâter
 dngenitive singular of Tätervolk
@@ -1485,7 +1485,7 @@ fvform of tâtonner
 fvform of tâtonner
 fvform of tâtonner
 fvform of tâtonner
-fvfirst-person plural imperfect indicative
+fvform of tâtonner
 fvform of tatouer
 fvform of tatouer
 fvform of tatouer
@@ -1500,7 +1500,7 @@ dnform of Tatterich
 dngenitive of Tatterich
 daform of tatterig
 daform of tatterig
-dvsecond-person singular preterite
+dvform of tattern
 svform of tatuar
 snplural of tatuadora
 svgerund of tatuar combined with la
@@ -1520,7 +1520,7 @@ snfemale equivalent of taumaturgo
 daform of taumelig
 dacomparative degree of taumelig
 daform of taumelig
-dvsecond-person singular preterite
+dvform of taumeln
 faplural of tauonique
 fnplural of taupicide
 dndative plural of Taupunkt
@@ -1546,7 +1546,7 @@ svform of taxiar
 svform of taxiar
 svform of taxiar
 fntaxicatin
-dvsecond-person singular preterite
+dvform of taxieren
 fnplural of taxinomie
 snplural of taxirruta
 fnplural of taxi-auto
@@ -1568,12 +1568,12 @@ fvform of tchatter
 fvform of tchatter
 fvform of tchatter
 fvform of tchatter
-fvfirst-person plural imperfect indicative
+fvform of tchatter
 fvto Czechize
 focheers, chin chin (said as a toast to drinking)
-dastrong/mixed nominative/accusative feminine…
+daform of teamfähig
 dndative of Teamgeist
-svfirst/third-person singular present subjunctive
+svform of teatralizar
 svform of teatralizar
 sntheatre expert
 fnplural of tébioctet
@@ -1592,7 +1592,7 @@ svform of techar
 svform of techar
 svform of techar
 dngenitive singular of Technetat
-dastrong/mixed nominative/accusative feminine…
+daform of technogen
 dntechnolect
 svform of teclear
 svform of teclear
@@ -1607,7 +1607,7 @@ svform of tecnificar
 svform of tecnificar
 svto modernise, update (with technology)
 svform of tecnificar
-svfirst/third-person singular present subjunctive
+svform of tecnificar
 safeminine singular of tecnoético
 satechnoetic
 sntechnophilia
@@ -1628,12 +1628,12 @@ dnsmooth newt
 dnplural of Teichrose
 dnplural of Teighülle
 daform of teigig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of teigig
+daform of teigig
 daform of teigig
 daform of teigig
 dasuperlative degree of teigig
-dastrong/mixed nominative masculine singular…
+daform of teigig
 daform of teigig
 dnspatula, dough scraper
 dnbench knife, dough cutter
@@ -1671,18 +1671,18 @@ fnplural of télébenne
 sntelevision channel
 snplural of teleclase
 snplural of telefonía
-dastrong/mixed nominative/accusative feminine…
+daform of telegen
 snplural of telegenia
-dastrong/mixed nominative/accusative feminine…
+daform of telegen
 fvform of téléguider
 fvform of téléguider
 fvform of téléguider
-fvsecond-person plural present indicative
+fvform of téléguider
 snplural of telemando
 sntelemetry
 satelemeasured
 dndative plural of Telemeter
-dastrong/mixed nominative/accusative feminine…
+daform of teleoklin
 snteleology
 fnteleology¦dnteleology
 snteleomorph
@@ -1705,14 +1705,14 @@ fvform of télescoper
 fvform of télescoper
 fvform of télescoper
 fvfeminine singular of télescopé
-fvsecond-person plural present indicative
+fvform of télescoper
 snplural of teletexto
 fnplural of télévente
 fvform of téléverser
 fvform of téléverser
 fvform of téléverser
 fvform of téléverser
-fvsecond-person plural present indicative
+fvform of téléverser
 fvform of téléviser¦svform of televisar
 fvpresent participle of téléviser
 svform of televisar
@@ -1720,7 +1720,7 @@ svform of televisar
 svform of televisar
 fvform of téléviser
 fvform of téléviser
-fvsecond-person plural imperfect indicative
+fvform of téléviser
 fvform of télexer
 fvform of télexer
 fvform of télexer
@@ -1762,7 +1762,7 @@ svinfinitive of telonear combined with te
 svform of telonear
 svform of telonear
 svform of telonear
-svfirst-person plural present subjunctive
+svform of telonear
 fnplural of télotaxie
 fafeminine plural of télougou
 svfirst-person plural imperative of temer combined…
@@ -1818,15 +1818,15 @@ svform of temperar
 svform of temperar
 fvform of tempérer
 svform of temperar
-svfirst-person plural present subjunctive
+svform of temperar
 fvform of tempérer
 fvform of tempérer
-fvfirst-person plural imperfect indicative
+fvform of tempérer
 svform of tempestear
 svform of tempestear
 svto storm; to be stormy
 svform of tempestear
-svthird-person plural present subjunctive
+svform of tempestear
 svform of tempestear
 fvform of tempêter
 fvform of tempêter
@@ -1834,7 +1834,7 @@ fvform of tempêter
 fvform of tempêter
 fvform of tempêter
 fvform of tempêter
-fvfirst-person plural imperfect indicative
+fvform of tempêter
 svform of templar
 svform of templar
 svform of templar
@@ -1847,7 +1847,7 @@ fafeminine plural of templier
 dndative plural of Tempomat
 daform of temporär
 safeminine plural of temporero
-svthird-person plural present subjunctive
+svform of temporizar
 svform of temporizar
 fvform of temporiser
 fvform of temporiser
@@ -1859,7 +1859,7 @@ svform of tempranear
 svform of tempranear
 svto get up early
 svform of tempranear
-svthird-person plural present subjunctive
+svform of tempranear
 svform of tempranear
 safeminine singular of tempranito
 saof, from or relating to Temuco
@@ -1868,7 +1868,7 @@ fvform of tenailler
 fvpresent participle of tenailler
 fvfeminine plural of tenaillé
 fvform of tenailler
-fvsecond-person plural imperfect indicative
+fvform of tenailler
 snalternative spelling of tenamaste
 snicicle cholla (Cylindropuntia tunicata)
 svfirst-person plural imperative of tender…
@@ -1878,7 +1878,7 @@ svform of tender
 svform of tender
 svform of tender
 dvform of tendieren
-dvsecond-person plural preterite
+dvform of tendieren
 svform of tender
 fafeminine singular of tendineux
 fvform of tendre
@@ -1925,8 +1925,8 @@ fvform of tenter
 fvform of tenter
 svform of tentar
 daform of tentativ
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of tentativ
+daform of tentativ
 safeminine plural of tenuísimo
 samasculine plural of tenuísimo
 snplural of teocracia
@@ -1976,7 +1976,7 @@ sntert-Butanol
 fvform of tercer
 fvform of tercer
 snplural of tercelete
-svthird-person plural present subjunctive
+svform of tercerizar
 svform of tercerizar
 fvform of tercer
 svform of tercerizar

@@ -16,7 +16,7 @@ svform of gorronear
 svform of gorronear
 fafeminine plural of gorzien
 daform of goschert
-dastrong genitive masculine/neuter singular
+daform of goschert
 dacomparative degree of goschert
 daform of goschert
 sngoserelin
@@ -38,22 +38,22 @@ svform of gotear
 svform of gotear
 svform of gotear
 fvfeminine singular of gothicisé
-fvsecond-person plural present indicative
+fvform of gothiciser
 fnplural of gothicité
 snplural of goticismo
 snplural of goticista
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of gotisch
+daform of gotisch
 snfemale equivalent of gotlandés
 dnold Germanic epic poem about the deeds of gods
 dndeicide
 daform of gottfroh
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of gottfroh
-dnnominative plural
+daform of gottfroh
+daform of gottfroh
+dnnominative plural of Göttibub
 dnGod class
-dastrong/mixed nominative/accusative feminine…
+daform of gottlos
 dnGod object
 fvform of gouacher
 fvform of gouacher
@@ -61,15 +61,15 @@ fvform of gouacher
 fvform of gouacher
 fvform of gouacher
 fvform of gouacher
-fvfirst-person plural imperfect indicative
+fvform of gouacher
 fvform of gouailler
 fvform of gouailler
 fvpresent participle of gouailler
 fvfeminine plural of gouaillé
 fvform of gouailler
 fvform of gouailler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of gouailler
+fvform of gouailler
 fvform of goualer
 fafeminine plural of goualant
 fvform of goualer
@@ -93,7 +93,7 @@ fvform of goupiller
 fvpresent participle of goupiller
 fvfeminine plural of goupillé
 fvform of goupiller
-fvsecond-person plural imperfect indicative
+fvform of goupiller
 fnplural of goupillon
 fvform of gourer
 fvform of gourer
@@ -104,14 +104,14 @@ fvform of gourmander
 fvform of gourmander
 fvform of gourmander
 fvfeminine singular of gourmandé
-fvsecond-person plural present indicative
+fvform of gourmander
 fvform of goûter
 fvform of goûter
 fvform of goûter
 dvpresent participle of goutieren
 dvform of goutieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of goutieren
+dvform of goutieren
 fvform of goutter
 fvform of goutteler
 fvform of goutteler
@@ -119,8 +119,8 @@ fvpresent participle of goutteler
 fvfeminine plural of gouttelé
 fvform of goutteler
 fvform of goutteler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of goutteler
+fvform of goutteler
 fvform of goutter
 fvform of goutter
 fvform of goutter
@@ -134,8 +134,8 @@ svgerund of gozar combined with los
 svgerund of gozar combined with nos
 svform of grabar
 dvform of grabbeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of grabbeln
+dvform of grabbeln
 dndative plural of Grabhügel
 dngenitive singular of Grabhügel
 dngenitive of Grablicht
@@ -167,7 +167,7 @@ fvform of graduer
 svform of graffitear
 svalternative spelling of grafitear
 svform of graffitear
-svthird-person plural present subjunctive
+svform of graffitear
 snfemale equivalent of graffitero
 svform of grafiar
 svform of grafiar
@@ -210,7 +210,7 @@ fvform of grailler
 fvform of grailler
 fvform of grailler
 fvform of grailler
-fvfirst-person plural imperfect indicative
+fvform of grailler
 fvform of grainer
 fvform of grainer
 fvform of grainer
@@ -224,7 +224,7 @@ fvform of graisser
 fvform of graisser
 fvform of graisser
 fvform of graisser
-fvfirst-person plural imperfect indicative
+fvform of graisser
 safeminine plural of graminoso
 samasculine plural of graminoso
 dnform of Grammofon
@@ -233,8 +233,8 @@ saGramscian
 fnGramscism, Gramscianism
 faGramscian
 daform of gramvoll
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gramvoll
+daform of gramvoll
 svform of granar
 snplural of granadazo
 samasculine plural of granadino
@@ -269,12 +269,12 @@ svform of granear
 svform of granear
 safeminine plural of granerino
 samasculine plural of granerino
-svfirst-person plural present subjunctive
+svform of granizar
 safeminine plural of granífugo
 samasculine plural of granífugo
 daform of graniten
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of graniten
+daform of graniten
 daform of graniten
 fagranitoidal¦sngranitoid
 safeminine plural of granívoro
@@ -304,11 +304,11 @@ svinfinitive of granjear combined with lo
 svinfinitive of granjear combined with os
 svform of granjear
 svform of granjear
-svfirst-person plural present subjunctive
+svform of granjear
 snplural of granjería
 saplural of granmense
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of grantig
+daform of grantig
 svform of granular
 svform of granular
 fvform of granuler
@@ -330,11 +330,11 @@ svform of granular
 fvform of granuler
 svform of granular
 dndative plural of Granulat
-svfirst-person plural present subjunctive
+svform of granular
 fvform of granuler
 fvform of granuler
 fvform of granuler
-fvfirst-person plural imperfect indicative
+fvform of granuler
 snplural of granulita
 svform of grapar
 svform of grapar
@@ -349,7 +349,7 @@ fvform of grappiller
 fvfeminine singular of grappillé
 dvpresent participle of grapschen
 dvform of grapschen
-dvsecond-person plural preterite
+dvform of grapschen
 sngraptolite
 dnform of Grasdach
 dngenitive singular of Grasdach
@@ -363,8 +363,8 @@ fvpresent participle of grasseyer
 fvfeminine plural of grasseyé
 fvform of grasseyer
 fvform of grasseyer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of grasseyer
+fvform of grasseyer
 dngrass steppe, grassland
 svform of gratar
 svform of gratar
@@ -374,14 +374,14 @@ svform of gratar
 svform of gratar
 snplural of gratícula
 svform of gratificar
-fvsecond-person plural imperfect indicative
+fvform of gratifier
 daform of grätig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of grätig
+daform of grätig
 daform of grätig
 daform of grätig
 dasuperlative degree of grätig
-dastrong/mixed nominative masculine singular…
+daform of grätig
 daform of grätig
 svform of gratinar
 svform of gratinar
@@ -402,16 +402,16 @@ svform of gratinar
 svform of gratinar
 fvform of gratiner
 svform of gratinar
-svfirst-person plural present subjunctive
+svform of gratinar
 fvform of gratiner
 fvform of gratiner
 fvform of gratiner
-fvfirst-person plural imperfect indicative
+fvform of gratiner
 fngratiolin
 samasculine plural of gratísimo
 fvform of gratouiller
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of grätschen
+dvform of grätschen
 fvform of gratter
 fnskyscraper
 fnplural of gratte-cul
@@ -419,7 +419,7 @@ fvform of gratter
 fnfreeware
 dnplural of Grauammer
 daform of graublau
-dastrong/mixed nominative masculine singular
+daform of graublau
 daform of graublau
 dndative plural of Graubrot
 dngenitive singular of Graubrot
@@ -428,13 +428,13 @@ dagrey (in colour)
 dnform of Graufuchs
 dndative plural of Graugans
 daform of graugelb
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of graugelb
+daform of graugelb
 daform of graugelb
 dnplural of Graukatze
 daform of gräulich
 dngenitive singular of Gräuplein
-dastrong/mixed nominative/accusative feminine…
+daform of grausig
 svform of gravar
 svgerund of gravar combined with la
 svgerund of gravar combined with le
@@ -457,8 +457,8 @@ safeminine plural of gravídico
 samasculine plural of gravídico
 dngravidity
 dvform of gravieren
-dvsecond-person plural preterite
-fvsecond-person plural imperfect indicative
+dvform of gravieren
+fvform of gravir
 svform of gravitar
 svfeminine plural of gravitado
 svmasculine plural of gravitado
@@ -471,19 +471,19 @@ fvform of graviter
 svform of gravitar
 dnform of Gravität
 dagravitational
-svfirst-person plural present subjunctive
+svform of gravitar
 fvform of graviter
 fvform of graviter
 fvform of graviter
-fvfirst-person plural imperfect indicative
-daform of grazil
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+fvform of graviter
 daform of grazil
 daform of grazil
-dastrong/mixed nominative masculine singular…
 daform of grazil
-dastrong/mixed nominative/accusative feminine…
+daform of grazil
+daform of grazil
+daform of grazil
+daform of grazil
+daform of graziös
 svform of graznar
 svform of graznar
 svform of graznar
@@ -497,7 +497,7 @@ fvform of gréciser
 fvform of gréciser
 fvform of gréciser
 fvform of gréciser
-fvfirst-person plural imperfect indicative
+fvform of gréciser
 dngreenockite
 fvform of gréer
 fvform of greffer
@@ -512,9 +512,9 @@ snplural of greguería
 sna kind of breeches in fashion in Spain in the…
 daform of greis
 dasuperlative degree of greis
-dastrong/mixed nominative masculine singular…
 daform of greis
-dastrong/mixed nominative/accusative feminine…
+daform of greis
+daform of greislich
 fvform of grêler
 fvform of greloter
 fvform of greloter
@@ -522,9 +522,9 @@ fvform of greloter
 fvform of greloter
 fvform of greloter
 fvform of greloter
-fvfirst-person plural imperfect indicative
+fvform of greloter
 fvfeminine plural of grelotté
-fvfirst-person plural present indicative
+fvform of grelotter
 fvform of grenader
 fvform of grenader
 fvform of grenader
@@ -534,23 +534,23 @@ fvform of grenader
 dnfemale Grenadian
 fnplural of Grenadien
 fafeminine singular of grenadin
-fvfirst-person plural imperfect indicative
+fvform of grenader
 daof Grenada; Grenadian
 snplural of grenetina
 dngenitive singular of Grenzfall
 dndative singular of Grenzland
 daform of grenznah
-dastrong/mixed nominative masculine singular
+daform of grenznah
 daform of grenznah
 safeminine plural of grequiano
 samasculine plural of grequiano
 fvform of grésiller
 fvfeminine plural of grésillé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of grésiller
+fvform of grésiller
 daform of greulich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of greulich
+daform of greulich
 daform of greulich
 safeminine plural of greutungo
 samasculine plural of greutungo
@@ -561,8 +561,8 @@ fvform of grever
 fnplural of grévillée
 dndative plural of Greyerzer
 dngenitive singular of Greyerzer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of griawig
+daform of griawig
 dnform of Griesgram
 dngenitive of Griesgram
 dnsemolina pudding
@@ -570,19 +570,19 @@ fvform of griffer
 fvform of griffer
 fvform of griffer
 fvform of griffer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of grifffest
+daform of griffig
+daform of griffig
 fvform of griffonner
 fvform of griffonner
-fvsecond-person plural imperfect indicative
+fvform of grignoter
 svform of grillar
 fvform of grillager
 fvform of grillager
 fvform of grillager
 fvform of grillager
 fvform of grillager
-fvsecond-person plural imperfect indicative
+fvform of grillager
 svform of grillar
 svform of grillar
 svform of grillar
@@ -593,19 +593,19 @@ fntoaster
 fvform of griller
 dvform of grillieren
 dvform of grillieren
-dvfirst/third-person singular preterite
+dvform of grillieren
 fvform of grimacer
 fvform of grimacer
 fvform of grimacer
 fvform of grimacer
 fvform of grimacer
 fvform of grimacer
-fvfirst-person plural imperfect indicative
+fvform of grimacer
 dngrimaldiite
 fvform of grimer
 fvform of grimer
 fvform of grimer
-dastrong/mixed nominative/accusative feminine…
+daform of grimmig
 fvform of grimper
 fvform of grimper
 fvform of grincer
@@ -613,8 +613,8 @@ fvform of grincer
 fvform of grincer
 fvform of grincer
 fvform of grincer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of grindig
+daform of grindig
 dndative plural of Grindwal
 dngenitive singular of Grindwal
 safeminine singular of gringolado
@@ -634,7 +634,7 @@ svform of griñotar
 svform of griñotar
 svform of griñotar
 svform of griñotar
-svfirst-person plural present subjunctive
+svform of griñotar
 faplural of griotique
 svform of gripar
 svform of gripar
@@ -653,23 +653,23 @@ fvform of gripper
 fnplural of grippe-sou
 fnplural of grippette
 daform of grippoid
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of grippoid
-dastrong/mixed nominative/accusative feminine…
+daform of grippoid
+daform of grippoid
+daform of grippös
 fvform of griser
 fvform of griser
 fvform of griser
 fvform of grisonner
 fvfeminine plural of grisonné
 fvform of grisonner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of grisonner
+fvform of grisonner
 svform of gritar
 svfirst-person plural imperative of gritar…
 svfirst-person plural imperative of gritar…
 dawhite mottled with grey
-dastrong/mixed nominative/accusative feminine…
+daform of grobporig
 fnplural of grognarde
 fvform of grogner
 fvform of grogner
@@ -678,8 +678,8 @@ fvform of grogner
 fvform of grommeler
 fvfeminine plural of grommelé
 fvform of grommeler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of grommeler
+fvform of grommeler
 fvform of gronder
 fvform of gronder
 fvform of gronder
@@ -697,17 +697,17 @@ fngrossulin
 dndative singular of Großwild
 dngenitive of Großwild
 sngrossular
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of grotesk
+daform of grottig
 fvfeminine plural of grouillé
-fvsecond-person plural imperfect indicative
+fvform of grouiller
 fvform of grouper
 fvform of grouper
 fvform of grouper
 fvform of grouper
 fvform of grouper
 dvform of grübelnd
-dvsecond-person singular preterite
+dvform of grübeln
 dnpithouse
 safeminine singular of gruesísimo
 sasuperlative degree of grueso
@@ -716,15 +716,15 @@ fvform of gruger
 fvform of gruger
 dnplural of Grumbeere
 daform of grünblau
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of grünblau
+daform of grünblau
 daform of grünblau
 dnwildlife crossing, green bridge, ecoduct
 dnform of Grünbuch
 dngenitive singular of Grünbuch
 daform of grundbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of grundbar
+daform of grundbar
 daform of grundbar
 dnpotato
 dngenitive singular of Grundbuch
@@ -748,8 +748,8 @@ svform of gruñir
 svform of gruñir
 dngenitive singular of Grünfink
 daform of grüngelb
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of grüngelb
+daform of grüngelb
 daform of grüngelb
 svform of gruñir
 svform of gruñir
@@ -767,17 +767,17 @@ samasculine plural of grupiento
 dngenitive singular of Grüppchen
 dvform of gruppieren
 dvform of gruppieren
-dvfirst/third-person singular preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of gruppieren
+daform of gruslig
 daform of grußlos
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of grußlos
+daform of grußlos
 daform of grußlos
 fvform of gruter
 fvform of gruter
 fvform of gruter
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of gschert
+daform of gschert
 svform of guabinear
 svfeminine singular of guabineado
 svpast participle of guabinear
@@ -823,7 +823,7 @@ svform of guadañar
 svform of guadañar
 svform of guadañar
 snplural of guadañazo
-svfirst-person plural present subjunctive
+svform of guadañar
 snplural of guademecí
 safeminine plural of guadijeño
 samasculine plural of guadijeño
@@ -859,7 +859,7 @@ svform of guantear
 svform of guantear
 svform of guantear
 svform of guantear
-svfirst-person plural present subjunctive
+svform of guantear
 snplural of guantilla
 svform of guapear
 svform of guapear
@@ -877,7 +877,7 @@ snplural of guapinol
 svform of guarachear
 svform of guarachear
 svform of guarachear
-svthird-person plural present subjunctive
+svform of guarachear
 svform of guarachear
 snfemale equivalent of guarachudo
 snrude remark or action
@@ -916,7 +916,7 @@ svform of guarnecer
 svform of guarnecer
 svform of guarnecer
 svform of guarnecer
-svthird-person plural present subjunctive
+svform of guarnecer
 svform of guarnecer
 svform of guarnir
 svgerund of guarnir
@@ -946,7 +946,7 @@ svform of guataquear
 svform of guataquear
 svto hoe
 svform of guataquear
-svthird-person plural present subjunctive
+svform of guataquear
 svform of guataquear
 safeminine plural of guatireño
 samasculine plural of guatireño
@@ -1001,11 +1001,11 @@ svform of guerrear
 svform of guerrear
 svform of guerrear
 svform of guerrear
-svfirst-person plural present subjunctive
+svform of guerrear
 fvform of guerroyer
 fvform of guerroyer
 fvform of guerroyer
-fvsecond-person plural imperfect indicative
+fvform of guerroyer
 fnplural of guesdisme
 faplural of guesdiste
 fnplural of guet-apens
@@ -1081,12 +1081,12 @@ svform of guinchar
 fvform of guincher
 svform of guinchar
 fvform of guincher
-svfirst-person plural present subjunctive
+svform of guinchar
 fvform of guincher
 fvform of guincher
 fvform of guincher
 snplural of güinchil
-fvfirst-person plural imperfect indicative
+fvform of guincher
 svform of guindar
 fvform of guindailler
 fnStudents' end of exams party
@@ -1100,7 +1100,7 @@ svinfinitive of guindar combined with los
 svinfinitive of guindar combined with nos
 svform of guindar
 fafeminine plural of guinéen
-dastrong/mixed nominative/accusative feminine…
+daform of guineisch
 snplural of guingambó
 svform of guionar
 svform of guionar
@@ -1133,7 +1133,7 @@ snplural of güisquil
 svform of guitarrear
 svform of guitarrear
 svform of guitarrear
-svthird-person plural present subjunctive
+svform of guitarrear
 svform of guitarrear
 snplural of gülenista
 svform of gulusmear
@@ -1147,8 +1147,8 @@ svform of gulusmear
 dndative singular of Gummiband
 dngenitive of Gummiband
 dnground-ivy, plant of the genus Glechoma,…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of gunstvoll
+dvform of gurgeln
 snplural of gusanería
 dngenitive singular of Gusseisen
 dnform of Gussstück
@@ -1159,29 +1159,29 @@ svgerund of gustar combined with la
 svgerund of gustar combined with lo
 svgerund of gustar combined with os
 daform of gustativ
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of gustativ
+daform of gustativ
 dvpresent participle of gustieren
 dvform of gustieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of gustieren
+dvform of gustieren
+daform of gustiös
 safeminine plural of gustosito
 samasculine plural of gustosito
 snplural of gutagamba
 daform of gutartig
 dawell-attended, well-frequented or visited
 dngenitive singular of Güterzug
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of gütlich
+daform of gütlich
+daform of gutmüthig
 dasnug, well-fitting
 daform of guttural
-dastrong genitive masculine/neuter singular
+daform of guttural
 fafeminine plural of guttural¦daform of guttural
 fafeminine plural of guyanais
 fafeminine singular of guyanien
-dastrong/mixed nominative/accusative feminine…
+daform of guyanisch
 fagymnasic
 fagymnocarpous
 fngynogenesis
@@ -1190,19 +1190,19 @@ fvform of gypser
 fvform of gypser
 fvform of gypser
 dngenitive of Gyroskop
-dastrong/mixed nominative/accusative feminine…
+daform of haarartig
 dndative plural of Haarband
 dngenitive of Haarband
 daform of haarig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of haarig
 daform of haarig
-dastrong/mixed nominative masculine singular…
+daform of haarig
+daform of haarig
+daform of haarig
 daform of haarig
 dndative singular of Haarkleid
 dngenitive of Haarkleid
-dastrong/mixed nominative/accusative feminine…
+daform of haarklein
 dnplural of Haarmücke
 dngenitive singular of Haarnetz
 dndative of Haarrauch
@@ -1217,8 +1217,8 @@ svform of habilitar
 svform of habilitar
 fvform of habiliter
 fvform of habiliter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of habiliter
+fvform of habiliter
 fvform of habiller
 fvform of habiller
 fvform of habiller
@@ -1271,7 +1271,7 @@ svinfinitive of hacendar combined with te
 svform of hacendar
 svform of hacendar
 svform of hacendar
-svfirst-person plural present subjunctive
+svform of hacendar
 saplural of hacendera
 sneconomist
 svinfinitive of hacer combined with indirect…
@@ -1298,7 +1298,7 @@ fvform of hachurer
 fvform of hachurer
 fvform of hachurer
 fvform of hachurer
-fvfirst-person plural imperfect indicative
+fvform of hachurer
 svform of hacinar
 svform of hacinar
 svform of hacinar
@@ -1330,13 +1330,13 @@ fvform of hæsiter
 fvform of hæsiter
 fvform of hæsiter
 fvform of hæsiter
-fvfirst-person plural imperfect indicative
+fvform of hæsiter
 dngenitive singular of Haferfeld
 dngenitive singular of Haferkorn
 dnform of Hafermehl
 dngenitive singular of Hafermehl
 dnoat milk (milky liquid from oats)
-dastrong/mixed nominative/accusative feminine…
+daform of haftfähig
 dngenitive singular of Häftling
 dncontact lens
 dndative plural of Hagedorn
@@ -1347,13 +1347,13 @@ snhagiographer
 fnhagiology
 dnplural of Hainbuche
 fnfeminine plural of haïsseur
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hakelig
+daform of hakelig
 svform of halagar
 svform of halagar
 svform of halagar
 svform of halagar
-svfirst-person plural present subjunctive
+svform of halagar
 svgerund of halar combined with las
 svgerund of halar combined with les
 svgerund of halar combined with los
@@ -1366,14 +1366,14 @@ dnray, half-line
 dngenitive singular of Halbgott
 dvpresent participle of halbieren
 dvform of halbieren
-dvsecond-person plural preterite
+dvform of halbieren
 dndative plural of Halbjahr
 dnform of Halbkreis
 daunfunny
 fafeminine plural of halbrené
 dngenitive singular of Halbsatz
 dngenitive singular of Halbschuh
-dastrong/mixed nominative/accusative feminine…
+daform of halbtägig
 dnform of Halbvokal
 dngenitive singular of Halbvokal
 daform of halbvoll
@@ -1402,8 +1402,8 @@ dnhall house
 dngenitive singular of Hallenser
 dnhoney fungus, armillaria
 daform of hallisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hallisch
+daform of hallisch
 daform of hallisch
 fvform of halluciner
 fvform of halluciner
@@ -1426,16 +1426,16 @@ fvform of halogéner
 fvform of halogéner
 dngenitive singular of Halogenid
 dvform of halogenieren
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of halogéner
+fvform of halogéner
 snhalide
-dastrong/mixed nominative/accusative feminine…
-dngenitive/dative/accusative singular
+daform of haloniert
+dnform of Halophyt
 dnform of Halsbruch
 dngenitive singular of Halsbruch
-dastrong/mixed nominative/accusative feminine…
+daform of haltbar
 daform of haltig
-dastrong/mixed nominative/accusative feminine…
+daform of haltlos
 svform of hamacar
 svform of hamacar
 svform of hamacar
@@ -1454,7 +1454,7 @@ svform of hamaquear
 svform of hamaquear
 svform of hamaquear
 svform of hamaquear
-svfirst-person plural present subjunctive
+svform of hamacar
 svform of hambrear
 svform of hambrear
 sahunger-causing
@@ -1474,24 +1474,24 @@ svinfinitive of hambrear combined with te
 svform of hambrear
 svform of hambrear
 svform of hambrear
-svfirst-person plural present subjunctive
+svform of hambrear
 saplural of hamdánida
 dnhemidrosis, haematidrosis
 dnalternative form of Hämhidrosis
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of hämisch
+daform of hämisch
 safeminine singular of hamletiano
 saHamletian
-dastrong/mixed nominative/accusative feminine…
+daform of hämmerbar
 dngenitive of Hammerhai
-dvsecond-person singular preterite
+dvform of hämmern
 faplural of hammudite
 dnhemocyanin
 dnhemopathy
-dvsecond-person singular preterite
+dvform of hampeln
 dvform of hamstern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of hamstern
+dvform of hamstern
 dngenitive singular of Handball
 dngenitive singular of Handbesen
 dnrare form of Handelsware
@@ -1501,27 +1501,27 @@ dnpalmar crease
 dngenitive singular of Handgriff
 dngenitive singular of Handhaber
 dvform of handhaben
-dvsecond-person plural preterite
+dvform of handhaben
 fvform of handicaper
 fvform of handicaper
 fvform of handicaper
-fvsecond-person plural present indicative
+fvform of handicaper
 daform of händisch
-dastrong/mixed nominative masculine singular
+daform of händisch
 daform of händisch
 dngenitive singular of Handkuss
 dngenitive singular of Handlesen
 dngenitive singular of Handmixer
 dnsynonym of Handrührgerät
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of handsam
+daform of handsam
 dngenitive singular of Handspiel
 dna stroke with the hand
 dngenitive singular of Handtuch
 dndiminutive of Handwagen; handcart
-dastrong genitive masculine/neuter singular
+daform of handwarm
 daform of handzahm
-dastrong/mixed nominative masculine singular
+daform of handzahm
 daform of handzahm
 fnplural of hanéfisme
 dndative plural of Hänfling
@@ -1541,26 +1541,26 @@ svform of hanguear
 svform of hanguear
 svform of hanguear
 svform of hanguear
-svfirst-person plural present subjunctive
+svform of hanguear
 saplural of hanoiense
 saHanseatic
 daform of hansisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of hansisch
+daform of hansisch
 daform of hansisch
 fvform of hanter
 fvform of hanter
 fvform of hanter
 dvpresent participle of hantieren
 dvform of hantieren
-dvsecond-person plural preterite
+dvform of hantieren
 daform of hantig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hantig
+daform of hantig
 daform of hantig
 daform of hantig
 dasuperlative degree of hantig
-dastrong/mixed nominative masculine singular…
+daform of hantig
 daform of hantig
 fnhauntology
 snplural of haploidía
@@ -1570,17 +1570,17 @@ fvform of happer
 fvform of happer
 fvform of happer
 daform of happig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of happig
+daform of happig
 daform of happig
 daform of happig
 dasuperlative degree of happig
-dastrong/mixed nominative masculine singular…
+daform of happig
 daform of happig
 snhapticity
 fnplural of hapticité
 daform of haptisch
-dastrong/mixed nominative masculine singular
+daform of haptisch
 daform of haptisch
 snplural of haptofita
 faplural of haptogène
@@ -1592,7 +1592,7 @@ fvform of haranguer
 fvpresent participle of haranguer
 fvfeminine plural of harangué
 fvform of haranguer
-fvfirst-person plural present indicative
+fvform of haranguer
 fafeminine singular of harapéen
 fvform of harasser
 fvform of harasser
@@ -1603,14 +1603,14 @@ fvform of harasser
 fvform of harceler
 fvform of harceler
 fvform of harceler
-fvfirst-person plural imperfect indicative
+fvform of harceler
 fvform of harder
 fvform of harder
 sna fan or player of hardcore punk
 fvform of harder
 fnplural of hardiesse
 dngenitive singular of Häretiker
-dastrong/mixed nominative/accusative feminine…
+daform of häretisch
 fnplural of haridelle
 snplural of harmatán
 fnharmolodics
@@ -1622,8 +1622,8 @@ fvform of harnacher
 fvform of harnacher
 fvform of harnacher
 fnharnesser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of harnacher
+fvform of harnacher
 dnplural of Harnblase
 svform of harnear
 svform of harnear
@@ -1641,20 +1641,20 @@ fnfemale equivalent of harpagon
 fvform of harper
 fvform of harper
 fvform of harper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of harponner
+fvform of harponner
 daform of harsch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of harsch
-dastrong/mixed nominative/accusative feminine…
+daform of harsch
+daform of harsch
+daform of harsch
 svgerund of hartar combined with la
 svgerund of hartar combined with le
 svgerund of hartar combined with lo
 svgerund of hartar combined with os
 svform of hartar
 svform of hartar
-dngenitive singular
+dngenitive singular of Härtetest
 dnform of Härtewert
 dngenitive singular of Härtewert
 dna native or inhabitant of Hartheim
@@ -1674,11 +1674,11 @@ fvform of hasarder
 fvform of hasarder
 dnform of Hasardeur
 dngenitive singular of Hasardeur
-fvfirst-person plural imperfect indicative
+fvform of hasarder
 dvto hash
 dvform of haschieren
 dvform of haschieren
-dvfirst/third-person singular preterite
+dvform of haschieren
 fnplural of haschisch
 dndative singular of Haselhuhn
 dngenitive of Haselhuhn
@@ -1697,12 +1697,12 @@ svinfinitive of hastiar combined with les
 svinfinitive of hastiar combined with nos
 svform of hastiar
 daform of hastig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of hastig
+daform of hastig
 daform of hastig
 daform of hastig
 dasuperlative degree of hastig
-dastrong/mixed nominative masculine singular…
+daform of hastig
 daform of hastig
 fvform of hâter
 fnhatchettite
@@ -1713,10 +1713,10 @@ dnfelling maturity
 dnform of Hauchlaut
 dngenitive singular of Hauchlaut
 daform of häufig
-dastrong/mixed nominative masculine singular…
 daform of häufig
 daform of häufig
-dastrong/mixed nominative masculine singular…
+daform of häufig
+daform of häufig
 dnplural of Hauhechel
 dndative singular of Hauptfeld
 dngenitive of Hauptfeld
@@ -1741,8 +1741,8 @@ dahouse shaped
 dndomestic peace
 dnhouse cricket
 daform of haushoch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of haushoch
+daform of haushoch
 daform of haushoch
 dngenitive singular of Haushund
 dngenitive singular of Hausmann
@@ -1766,7 +1766,7 @@ dnform of Hautkrebs
 fnhigh relief
 dnplural of Hautwunde
 fvform of havir
-fvfirst-person plural imperfect indicative
+fvform of havir
 svfirst-person plural imperative of haber combined…
 svfirst-person plural imperative of haber combined…
 svfirst-person plural imperative of haber combined…
@@ -1794,8 +1794,8 @@ fvfeminine plural of hébraïsé
 fnplural of hébraïste
 dnHebraistics, Hebrew studies (academic study of…
 dnfemale equivalent of Hebraist
-dvsecond-person singular preterite
-svfirst-person plural present subjunctive
+dvform of hecheln
+svform of hechizar
 svform of hechizar
 svform of hechizar
 svinfinitive of hechizar combined with se
@@ -1808,13 +1808,13 @@ fvform of hectarer
 fvform of hectarer
 fvform of hectarer
 fvform of hectarer
-fvfirst-person plural imperfect indicative
+fvform of hectarer
 snhectometre
 svform of heder
 svform of heder
 svform of heder
 svform of heder
-dastrong/mixed nominative/accusative feminine…
+daform of hedonisch
 fnplural of hédonisme
 snplural of hedonismo
 dndative of Heerrauch
@@ -1825,14 +1825,14 @@ dndative plural of Hefeteig
 dngenitive singular of Hefeteig
 saplural of heftalita
 daform of heftig
-dastrong/mixed nominative masculine singular…
+daform of heftig
 safeminine plural of hegeliano
 daform of hegelsch
-dastrong/mixed nominative masculine singular
+daform of hegelsch
 daform of hegelsch
 snplural of hegemonía
 svform of hegemonizar
-svthird-person singular present indicative
+svform of hegemonizar
 svform of hegemonizar
 fafeminine singular of hégirien
 dndative of Hehrrauch
@@ -1842,23 +1842,23 @@ dnsynonym of Höhenrauch
 dndative singular of Heiermann
 dngenitive of Heiermann
 daform of heikel
-dastrong/mixed nominative masculine singular…
+daform of heikel
 daform of heikel
 dndative plural of Heilbutt
 dngenitive of Heilbutt
 daform of heilfroh
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of heilfroh
+daform of heilfroh
 daform of heilfroh
 daform of heilig
 daform of heilig
-dvsecond-person singular preterite
+dvform of heiligen
 dndative singular of Heilkraut
 dvto be allowed to go home
 dvpresent participle of heimgehen
 dvform of heimgehen
 dvform of heimgehen
-dvsecond-person singular dependent preterite
+dvform of heimgehen
 dnplural of Heimorgel
 dnagent noun of heimsuchen
 dvform of heimsuchen
@@ -1866,25 +1866,25 @@ dngenitive singular of Heimtier
 dntreacherous person
 dnagent noun of heimzahlen
 dvpresent participle of heirathen
-dvsecond-person singular present
-dvfirst/third-person singular preterite
-dvsecond-person singular preterite
+dvform of heirathen
+dvform of heirathen
+dvform of heischen
 daform of heiser
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of heiser
+daform of heiser
 daform of heiser
 daform of heiser
 dasuperlative degree of heiser
-dastrong/mixed nominative masculine singular…
+daform of heiser
 daform of heiser
 dvform of heißend
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
+dvform of heißend
+dvform of heißend
 dvform of heißend
 daform of heiter
-dastrong/mixed nominative masculine singular…
 daform of heiter
-dastrong/mixed nominative masculine singular…
+daform of heiter
+daform of heiter
 daform of heiter
 dnform of Heizdraht
 dngenitive singular of Heizdraht
@@ -1922,26 +1922,26 @@ dnform of Heliostat
 fvform of héliporter
 fvform of héliporter
 fvform of héliporter
-fvsecond-person plural present indicative
+fvform of héliporter
 dnhelium atom
 dngenitive singular of Hellbraun
 fvform of helléniser
 fvform of helléniser
 fvform of helléniser
 fvfeminine singular of hellénisé
-fvsecond-person plural present indicative
+fvform of helléniser
 fnHellenism
 dabrightly coloured
 daform of hellgelb
-dastrong genitive masculine/neuter singular
+daform of hellgelb
 daform of hellgelb
 daform of hellgrau
 daform of hellgrün
-dastrong/mixed nominative/accusative feminine…
+daform of hellhörig
 safeminine plural of hellinero
 samasculine plural of hellinero
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of helllicht
+daform of hellrosa
 daform of hellwach
 daform of hellwach
 dnform of Helmdach

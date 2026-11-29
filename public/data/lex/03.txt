@@ -635,6 +635,7 @@
 3moi	efdn
 3dem	edn
 3tut	efdn
+3ali	dn
 3bis	efsdn
 3aux	ef
 3han	esdn
@@ -671,7 +672,6 @@
 3leo	esdn
 3rem	efn
 3cid	esn
-3ali	dn
 3lux	esdn
 3ann	en
 3dix	fn
@@ -1290,6 +1290,7 @@
 5ven	esn
 5mec	ef
 5bbc	en
+5paz	sn
 5rai	efsn
 5cho	esn
 5kam	edn
@@ -1317,7 +1318,6 @@
 5pbs	en
 5fbi	en
 5nas	efsn
-5paz	sn
 5dna	esdn
 5jai	n
 5rey	sn
@@ -1613,6 +1613,7 @@
 5icq	en
 5taz	efn
 5riz	ef
+5rua	fsn
 5bau	efdn
 5moy	en
 5lod	efn
@@ -7125,7 +7126,6 @@
 7daz	d
 7qcm	f
 7exs	f
-7rua	fsn
 7lik	d
 7khe	s
 7eig	d

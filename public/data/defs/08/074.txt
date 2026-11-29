@@ -181,7 +181,7 @@ epA surname from Dutch.
 epA surname.
 epA village in Maescar community, Powys, Wales (OS grid ref SN9227).
 fvform of déganter¦epplural of Degante
-fvfirst-person plural present indicative¦epplural of Degazon
+fvform of dégazer¦epplural of Degazon
 epA language spoken of Papua New Guinea.
 epA surname from Dutch.¦fpa surname from Dutch
 epplural of DeGidio
@@ -481,7 +481,7 @@ epA surname.
 epplural of Disbrow
 epplural of Discher
 epA surname.
-svsecond-person singular voseo present indicative¦epA village and municipality in Graubünden canton, Switzerland officially named Disentis/Mustér.
+svform of disentir¦epA village and municipality in Graubünden canton, Switzerland officially named Disentis/Mustér.
 epplural of Dishman
 epplural of Dishmon
 epplural of Dishner
@@ -1145,7 +1145,7 @@ epA town of Boeotia situated a little south of the Asopus
 fpErythrae, Beotia
 epThe homeland of the Esan people in southwestern Nigeria.
 epA surname.
-svthird-person singular present indicative¦epA surname from Spanish.
+svform of escalonar¦epA surname from Spanish.
 epplural of Escalon
 epA surname.
 epA surname.
@@ -1559,7 +1559,7 @@ epA surname.
 epA surname.
 epA surname.
 epplural of Fithian
-dastrong/mixed nominative masculine singular…¦epA surname.
+daform of fit¦epA surname.
 epA surname.
 epA surname originating as a patronymic.
 epA surname transferred from the given name.

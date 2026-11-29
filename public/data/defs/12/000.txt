@@ -25,8 +25,8 @@ erIn an accidental manner; by chance, unexpectedly.¦erUnintentionally.
 enA medical doctor specializing in psychiatry.
 enThe act of presenting, or something presented.¦enThe outward appearance or representation of a person or thing to the human mind.¦fnthe act of presenting
 eaCompleted; effected; established.¦evsimple past and past participle of accomplish — To finish successfully.
-enA competition to determine a champion, especially the final of a series of competitions.¦epthe EFL Championship (the second-highest division of English football)
-enThe quality or state of being independent; lack of dependence; the state of not being reliant on, or…¦epAn unincorporated community in Calaveras County, California.
+enA competition to determine a champion, especially the final of a series of competitions.¦epthe EFL Championship (the second-highest division of English football)¦epSecond tier of Indonesian football
+enThe quality or state of being independent; lack of dependence; the state of not being reliant on, or…¦epAn unincorporated community in Calaveras County, California.¦epWhen the occurrence of one event does not affect the likelihood of another
 enThe act of transmitting, e.g. data (signals) or electric power.¦enThe fact of being transmitted.¦fntransmission
 evTo express one’s sympathetic pleasure or joy to the person(s) it is felt for¦evTo consider oneself fortunate in some matter.¦svsecond-person singular voseo imperative of…
 evpresent participle and gerund of interrupt — To disturb or halt (an ongoing process or action, or the person performing it) by…
@@ -195,7 +195,7 @@ erIn a convenient manner, form, or situation; without difficulty.¦erIn a manner
 enOne who causes trouble, especially one who does so deliberately.¦enA complainer.
 evpresent participle and gerund of compromise — To bind by mutual agreement.¦eaWilling or able to make a compromise.
 enplural of participant — One who participates.¦fnplural of participant
-enplural of contraction — An act of incurring debt; also (generally), an act of acquiring something (generally negative).¦fvfirst-person plural imperfect indicative
+enplural of contraction — An act of incurring debt; also (generally), an act of acquiring something (generally negative).¦fvform of contracter — to engage via a formal or informal contract; to…
 enplural of alternative — A situation which allows a mutually exclusive choice between two or more…¦fafeminine plural of alternatif — alternating¦daform of alternativ — alternative
 enA poisoning, as by a spirituous or a narcotic substance.¦enThe state of being intoxicated or drunk.¦fnpoisoning
 eoAn inadequate quantity of; not enough.¦eaNot sufficient; of a type or kind that does not suffice, that does not satisfy…
@@ -530,7 +530,7 @@ enA shop that sells cooked or prepared foods ready for serving.¦sndelicatessen
 evpresent participle and gerund of recuperate — To recover, especially from an illness; to get better from an illness or from…
 evpresent participle and gerund of guarantee — To give an assurance that something will be done right.
 evsimple past and past participle of refrigerate — To make (someone or something) cool; to cool down.
-enplural of transfusion — The transfer of blood or blood products from one individual to another.¦fvfirst-person plural imperfect indicative
+enplural of transfusion — The transfer of blood or blood products from one individual to another.¦fvform of transfuser — to transfuse
 enplural of inseparable — Something that cannot be separated from something else.¦faplural of inséparable — inseparable¦saplural of inseparable
 enplural of blackberry — A fruit-bearing shrub of the aggregate species Rubus fruticosus and some hybrids.¦evform of blackberry — To gather or forage for blackberries.
 erIn an incoherent manner.
@@ -853,7 +853,7 @@ evpresent participle and gerund of assimilate — To incorporate nutrients into 
 evform of commemorate — To honour the memory of someone or something with a ceremony or object.¦fvform of commémorer — to commemorate
 enplural of sociologist — A scientist studying the field of sociology; a social scientist.
 eaCausing or tending to cause cancer.¦enSynonym of carcinogen.
-enplural of persecution — The act of persecuting, especially a specific group of people; an instance of persecution.¦fvfirst-person plural imperfect indicative
+enplural of persecution — The act of persecuting, especially a specific group of people; an instance of persecution.¦fvform of persécuter — to persecute
 eaUnable to be obtained: not able to be acquired or reached.¦enSomeone or something that cannot be obtained.
 enAlternative spelling of colonization — The process of establishing a colony.¦fncolonization
 evpresent participle and gerund of disinfect — To sterilize by the use of cleaning agent.
@@ -1024,7 +1024,7 @@ enA silent or passive assent or submission, or a submission with apparent consen
 evpresent participle and gerund of camouflage — To hide or disguise something by covering it up or changing its appearance.
 evsimple past and past participle of necessitate — To make necessary; to behove; to require (something) to be brought about.
 enThe quality of deserving applause, praiseworthiness; something worthy of praise.¦enThe appearance of truth, especially when deceptive; speciousness.
-enplural of subdivision — A division into smaller pieces of something that has already been divided.¦fvfirst-person plural imperfect indicative
+enplural of subdivision — A division into smaller pieces of something that has already been divided.¦fvform of subdiviser — to subdivide
 enThe application of whitewash.¦evpresent participle and gerund of whitewash — To paint (a building, a wall, etc.) a bright white with whitewash.
 eaOf, pertaining to, or involving a contribution.¦enA person or thing that contributes.
 erIn such a manner that is capable of being demonstrated, shown, or proved (without doubt).
@@ -1339,7 +1339,7 @@ evsimple past and past participle of instrument — To apply measuring devices.
 enplural of kitchenette — A small kitchen or area for preparing food, often just a part of a room.
 enplural of mantelpiece — A shelf that is affixed to the wall above a fireplace.
 evform of misconstrue — To interpret erroneously, to understand incorrectly; to misunderstand.
-enplural of reformation — An improvement (or an intended improvement) in the existing form or condition of institutions or…¦fvfirst-person plural imperfect indicative
+enplural of reformation — An improvement (or an intended improvement) in the existing form or condition of institutions or…¦fvform of reformater — to reformat
 evpresent participle and gerund of shipwreck — To wreck a boat through a collision or other mishap.
 enplural of superscript — A type of lettering form that appears as a number, figure, or symbol above the normal line of type,…¦evform of superscript
 evpresent participle and gerund of trademark — To register something as a trademark.
@@ -1371,7 +1371,7 @@ eaThat provides recompense; rewarding, compensatory.¦enThe act of rewarding or 
 evform of refrigerate — To make (someone or something) cool; to cool down.¦fvform of réfrigérer — to cool; cool down (artificially)
 enplural of reiteration — The act of reiterating.¦fnplural of réitération — reiteration
 evpresent participle and gerund of resubmit — To submit again.
-enplural of supervision — The act or instance of supervising.¦fvfirst-person plural imperfect indicative
+enplural of supervision — The act or instance of supervising.¦fvform of superviser — to supervise
 evform of discontinue — To interrupt the continuance of; to put an end to, especially as regards commercial productions; to stop…¦fafeminine plural of discontinu — discontinuous, intermittent¦svform of discontinuar — to discontinue
 evpresent participle and gerund of blackjack — To strike with a blackjack or similar weapon.
 evpresent participle and gerund of blacktop — To pave with blacktop.
@@ -1464,7 +1464,7 @@ enplural of cheerleader — A person, usually a young, attractive female, who en
 enA person who sets up a business; generally, a person who owns and manages a business and assumes its…¦enA person who organizes concerts, plays, or other entertainments; the manager…¦fnentrepreneur (person who organizes and operates…
 enThe act or process of augmenting.¦enAn addition or extra, something that is added to something else.¦fnan increase, a raise
 enA steroid hormone that stimulates development of male secondary sexual characteristics, produced mainly in…¦enManly behavior, often of an aggressive or foolishly reckless nature.¦fntestosterone (steroid hormone that stimulates…
-eaUsing manipulation purposefully.¦enA manipulable object designed to demonstrate a mathematical concept.¦dastrong/mixed nominative/accusative feminine…
+eaUsing manipulation purposefully.¦enA manipulable object designed to demonstrate a mathematical concept.¦daform of manipulativ — manipulative
 eaUnable to be imagined; inconceivable or mind-boggling; beyond belief.
 eaOf or pertaining to neurology.
 enAny chemical treatment intended to be therapeutic with respect to a disease state.¦enchemical treatment to kill or halt the replication and/or spread of cancerous…
@@ -1553,7 +1553,7 @@ enA person trained to shoot precisely with a rifle; a marksman.¦enA proconiine 
 eaOf a police officer, wearing ordinary civilian clothes instead of a uniform, in order to avoid detection.¦enOrdinary civilian clothes, rather than uniform.
 enA person who experiments.¦fvto experiment
 enA gossip.¦enA person who talks excessively.
-eaCharacterized by or causing degeneration.¦fafeminine singular of dégénératif — degenerative¦dastrong/mixed nominative/accusative feminine…
+eaCharacterized by or causing degeneration.¦fafeminine singular of dégénératif — degenerative¦daform of degenerativ — degenerative, decaying, morbid
 eaExtended or stretched out.¦evsimple past and past participle of outstretch — To extend by stretching.
 enThe surgical procedure for the removal of the vermiform appendix.
 enThe ability to shoot accurately at a target.

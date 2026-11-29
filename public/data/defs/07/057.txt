@@ -9,7 +9,7 @@ svsecond-person singular voseo imperative of…
 snalternative form of cannabis
 svform of cansar
 svform of causar
-svfirst/third-person singular present subjunctive
+svform of cautivar
 saslow, slow-witted
 snstarter
 svinfinitive of ceder combined with la
@@ -17,8 +17,8 @@ saalternative spelling of cervuno
 svform of cesar
 snplural of changa
 snplural of chanza
-svthird-person singular present indicative
-svthird-person plural present subjunctive
+svform of chispear
+svform of cegar
 sagallbladder, urinary bladder; cystic
 svform of codiciar
 svform of colgar
@@ -26,20 +26,20 @@ snquaver
 snrattlesnake
 satoothy
 safeminine singular of diáfano
-svfirst/third-person singular present subjunctive
+svform of diferir
 svform of difundir
-svthird-person singular present indicative
+svform of dislocar
 svform of disolver
-svfirst-person singular preterite indicative
+svform of disuadir
 svform of donar
-svthird-person singular present indicative
+svform of ensalzar
 samasculine plural of eólico
 snshark
 snkraft (paper)
 samasculine plural of etéreo
 svform of exportar
 safabian; Fabian
-svthird-person singular present indicative
+svform of facultar
 svform of faltar
 saferric
 snfibrin
@@ -50,11 +50,11 @@ sanasal, that speaks nasally
 svform of gatillar
 svform of graznar
 snguanine
-fvform of hiberner¦svthird-person singular present indicative
+fvform of hiberner¦svform of hibernar
 safeminine singular of hirsuto
 safeminine singular of huidizo
-svthird-person plural present subjunctive
-svthird-person singular present indicative
+svform of husmear
+svform of impugnar
 svto have influence or affect on, to have bearing on
 svform of intuir
 svto labor, work
@@ -69,7 +69,7 @@ svto clarify a concept, to be more specific
 svinfinitive of medir combined with le
 safeminine singular of mellado
 svfeminine plural of minado
-svfirst-person plural present subjunctive
+svform of molar
 svinfinitive of moler combined with me
 famonastic¦samonastic
 samasculine plural of moravo
@@ -94,8 +94,8 @@ svform of probar
 svinfinitive of pulir combined with te
 snplural of putón
 svinfinitive of rapar combined with te
-fvform of réfréner¦svthird-person singular present indicative
-svthird-person plural present subjunctive
+fvform of réfréner¦svform of refrenar
+svform of rehusar
 svform of remendar
 svform of renacer
 svsecond-person singular voseo imperative of…
@@ -106,13 +106,13 @@ saplural of shiita
 svform of shockear
 snplural of sifón
 snplural of siluro
-svthird-person plural present subjunctive
+svform of simular
 svmasculine plural of solado
 snplural of sopapo
 svform of sudar
 svform of sudar
-svfirst-person singular preterite indicative
-svthird-person singular present indicative
+svform of suprimir
+svform of teorizar
 sntrachoma
 sacore, main
 snvacuole
@@ -130,7 +130,7 @@ epA surname.
 epA surname from Arabic.
 epAlternative form of Abaddon.
 snplural of abadí¦epplural of Abadie
-fvfirst-person plural present indicative¦epplural of Abadon
+fvform of abader¦epplural of Abadon
 epA barangay of Tapaz, Capiz, Philippines.
 epFormer name of Euboea.
 epplural of Abanto
@@ -753,7 +753,7 @@ epA surname from Polish.
 epA son of Aesyetes
 epOne of the Charites worshipped in Athens.
 epplural of Antico
-svfirst/third-person singular present subjunctive¦fpalternative form of Antigua (Antigua, an island…
+svform of antiguar¦fpalternative form of Antigua (Antigua, an island…
 epplural of Antill
 epAn Amazon, daughter of Ares and sister to Melanippe and Hippolyte, (and possibly Orithyia), queens of the…
 epAlternative spelling of Antirrio.
@@ -947,7 +947,7 @@ epArchaic form of Aragon.
 epA surname.
 epAlternative form of Raqqa.
 epA surname from Spanish.
-fvfirst/third-person singular present…¦epAlternative spelling of Arrernte.
+fvform of arrenter¦epAlternative spelling of Arrernte.
 epA surname.
 epA village and civil parish in the centre of the Isle of Wight, England (OS grid ref SZ5486).
 dpa municipality of Carinthia, Austria
@@ -1455,7 +1455,7 @@ epA surname.
 epA surname.
 epplural of Bardin
 epA village and civil parish with a group parish council in West Lindsey district, Lincolnshire, England (OS…
-fvfirst-person plural present indicative¦epplural of Bardon
+fvform of barder¦epplural of Bardon
 epA coastal village in Urswick parish, Westmorland and Furness, Cumbria, England, previously in South Lakeland…
 epA surname.
 epplural of Barela
@@ -1678,7 +1678,7 @@ epplural of Beckum
 epplural of Becnel
 epA surname.
 epA locality in the Tamworth council area, north eastern New South Wales, Australia.
-fvfirst-person plural present indicative¦epplural of Becton
+fvform of becter¦epplural of Becton
 epA locality in the Temora council area, central New South Wales, Australia.
 epplural of Bedard
 epA surname from Welsh.

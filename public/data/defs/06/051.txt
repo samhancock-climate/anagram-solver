@@ -25,12 +25,12 @@ fvform of nitrer¦svform of nitrar
 snjournalist
 svform of novelar
 faNumidian
-svsecond-person singular voseo present indicative
+svform of nutrir
 snplural of óbito
-dvsecond-person plural preterite
+dvform of obsen
 svform of obviar
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of ocluir
+svform of ocluir
 daform of öd
 snbrittlestar
 safeminine singular of óhmico
@@ -69,14 +69,14 @@ safeminine plural of overo
 svform of oír
 svform of pacer
 svform of pacer
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
-fvfirst/third-person singular present…¦svfirst/third-person singular present subjunctive
+svform of padrear
+svform of padrear
+fvform of paginer¦svform of paginar
 fvform of pailler
 sastrawlike
 svform of paliar
 svform of palpar
-svfirst/third-person singular present subjunctive
+svform of pandear
 safeminine singular of pánico
 safeminine singular of pañoso
 fvform of panser
@@ -93,10 +93,10 @@ snany curassow of the genus Crax
 svform of pausar
 snspark (small glowing particle emanated from…
 safaint, shy (easily frightened)
-svthird-person singular present indicative
+svform of pavonar
 snplural of peana
 snplural of pebre
-svthird-person plural present subjunctive¦dndative plural of Pech
+svform of pechar¦dndative plural of Pech
 svinfinitive of peer combined with te
 svform of peer
 svform of peer
@@ -161,14 +161,14 @@ svfeminine singular of preado
 svform of predar
 svform of pregar
 svto fix; to join
-svfirst/third-person singular present subjunctive
+svform of pregar
 svform of premir¦dnplural of Prima
 svform of premir
 fvform of priser
 snporridge
 svform of pudir
 svform of pudrir
-svsecond-person singular voseo present indicative
+svform of pudrir
 svform of pujar
 svsecond-person singular voseo imperative of pulir…
 svsecond-person singular voseo imperative of pulir…
@@ -180,7 +180,7 @@ snplural of puñao
 saof, from or relating to the region of Puno, Peru
 svpast participle of punir
 snmega-slut
-svthird-person plural present subjunctive
+svform of putear
 svpast participle of puyar
 daform of quer
 fvform of quêter¦snplural of queta
@@ -192,7 +192,7 @@ svform of raer
 svinfinitive of raer combined with se
 dngenitive singular of Rahm
 svto take root
-fvsecond-person plural present indicative
+fvform of rainer
 saramous; branchy
 svsecond-person singular voseo imperative of rapar…
 svform of rapear
@@ -204,7 +204,7 @@ svform of raspar
 svform of ratear
 svform of ratonar
 dnform of Reala
-svthird-person singular present indicative
+svform of recatar
 svform of recocer
 fvform of récrier¦snrearing (of livestock)
 svform of recudir
@@ -215,22 +215,22 @@ svform of rehuir
 svfeminine plural of reído
 svmasculine plural of reído
 sagrilled; barred
-svfirst/third-person singular present subjunctive
+svform of relamer
 svform of releer
-svfirst/third-person singular present subjunctive
+svform of remanir
 svform of remar
 svform of remar
-svthird-person singular present indicative
+svform of remirar
 svform of reptar
 svform of reptar
-svthird-person singular present indicative
+svform of repujar
 svform of resacar
 svform of resonar
 svform of restar
 svform of retar
 svform of retar
 svform of rever
-svfirst/third-person singular present subjunctive
+svform of rezumar
 samasculine plural of richo
 svform of rielar
 svform of rimar
@@ -250,7 +250,7 @@ svform of roscar
 svto turn pink
 svform of rostir
 saof, from or relating to Rota, Andalusia
-dastrong genitive masculine/neuter singular
+daform of roth
 farotund, round (shape)
 svform of roturar
 svform of ruinar
@@ -259,14 +259,14 @@ svform of rular
 svfeminine singular of rulado
 svsecond-person singular voseo imperative of rular…
 snhair roller
-svthird-person singular present indicative
 svform of rumbear
-svthird-person plural present subjunctive
+svform of rumbear
+svform of rumiar
 svform of rumorar
 svto route
 snfemale equivalent of ruteno
 snplural of ruteo
-svthird-person singular present indicative
+svform of sablear
 snrip-off
 svform of sajar
 svform of salar¦dnform of Salär
@@ -295,15 +295,15 @@ sndry leaves
 svto observe (“to obey”)
 svto speak in an accent that pronounces the letter…
 snplural of seseo
-svfirst/third-person singular present subjunctive
+svform of sesgar
 svto set; to put; to place
-svthird-person singular present indicative
+svform of sestear
 svform of setear
 sasexy
-svthird-person singular present indicative
+svform of sextear
 fvform of shooter
 snsifaka
-svfirst/third-person singular present subjunctive
+svform of singar
 svform of sentir
 svform of sisar
 svfeminine singular of sisado
@@ -316,7 +316,7 @@ sadrunk
 snsoda seller or distributor
 snpagoda tree (Styphnolobium japonicum)
 svform of solapar
-svthird-person singular present indicative
+svform of solazar
 fvform of solder¦svform of soldar
 svform of solear
 snpatch (for clothing)
@@ -348,7 +348,7 @@ svform of tajar
 snplural of tajea
 svform of tañer
 svform of tapear
-svthird-person plural present subjunctive
+svform of tacar
 svform of tarar
 snplural of tarja
 svform of tarjar
@@ -382,7 +382,7 @@ svform of timar
 svform of timar
 svform of tincar
 snnoddy (bird)
-fntank¦svfirst/third-person singular present subjunctive
+fntank¦svform of tincar
 snplural of tiol
 sntheorbo
 fvform of tiquer
@@ -414,7 +414,7 @@ svform of tranzar
 fvform of trapper
 snplural of traro
 svform of trazar
-svthird-person plural present subjunctive
+svform of tremer
 svform of tremer
 snthreose
 svform of trozar
@@ -423,7 +423,7 @@ svform of trozar
 svform of trucar
 svform of trocar
 sntubule
-svthird-person plural present subjunctive
+svform of tullir
 svpast participle of tunar
 snplural of tupla
 snpeat bog
@@ -443,7 +443,7 @@ snplural of usura
 svform of vagar
 svsecond-person plural imperative of valer…
 svform of valuar
-svthird-person plural present subjunctive
+svform of valuar
 svform of varar
 svto hit with a pole
 svform of varar
@@ -458,8 +458,8 @@ svform of velar
 snclothing that is worn under the armor.
 safeminine singular of venudo
 savarriated
-svthird-person singular present indicative
-svthird-person singular present indicative
+svform of verdear
+svform of versear
 svform of versear
 svform of verter
 svform of vetar
@@ -470,14 +470,14 @@ svfeminine singular of vezado
 snplural of viage
 fnplural of vichy
 fvform of vicier¦svform of viciar
-svthird-person plural present subjunctive
-svthird-person singular present indicative
+svform of viciar
+svform of vidriar
 svform of vidriar
 snvinasse
 snlow-quality wine
 sndiminutive of vino
 svform of vistear
-svthird-person plural present subjunctive
+svform of vocear
 snvodyanoy
 svform of volcar
 snplural of wacha
@@ -492,7 +492,7 @@ snhead
 sncanoe paddle
 fafeminine plural of zain¦dngenitive singular of Zain
 safeminine plural of zambo
-svthird-person plural present subjunctive
+svform of zampar
 sagreedy
 snvulture
 sngrackle
@@ -505,12 +505,12 @@ snmetal loop, clamp or ring
 dvpresent participle of aalen
 dngenitive of Aalen
 dvform of aalen
-dvsecond-person plural preterite
+dvform of aalen
 dvpresent participle of aasen
 dngenitive of Aasen
 dvform of aasen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of aasen
+dvform of aasen
 snplural of ababa
 snthe flower of the red poppy (Papaver rhoeas)
 sntallowwood, mountain plum, (Ximenia americana)
@@ -519,37 +519,37 @@ fvform of abader
 fvform of abader
 fvfeminine singular of abadé
 fvto allow out; to remove the restraints from
-fvsecond-person plural present indicative
+fvform of abader
 fvform of abaïer
 fvform of abaïer
 fvform of abaïer
 fvfeminine singular of abaïé
 fvalternative form of abayer
 fvform of abaïer
-fvsecond-person plural present indicative
+fvform of abaïer
 svform of abajar
 svform of abajar
 svform of abajar
 fvform of abaler
 fvform of abaler
 fvform of abaler
-fvfeminine singular of abalé¦svfirst/third-person singular present subjunctive
+fvfeminine singular of abalé¦svform of abalear
 fvto bring down
 fvform of abaler
-fvsecond-person plural present indicative
+fvform of abaler
 svform of abanar
 svform of abanar
-svthird-person plural present subjunctive
 svform of abanar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of abanar
+svform of abarrar
+svform of abarrar
 svform of abarrar
 fnabasia¦dnabasia (incapacity to walk)
 svform of abastar
 fvform of abayer
 fvarchaic spelling of aboyer
 fvform of abayer
-fvsecond-person plural present indicative
+fvform of abayer
 sncheek pouch (pouch in the cheek)
 dvform of abbinden
 dvform of abbiegen
@@ -559,7 +559,7 @@ dncanopy
 svform of abducir
 svform of abducir
 svform of abejear
-svfirst/third-person singular present subjunctive
+svform of abejear
 svform of abejear
 svform of abeldar
 svform of abeldar
@@ -568,7 +568,7 @@ fnalternative form of abélia
 snebony
 fvform of abérier
 fvpast participle of abérier
-fvform of aberrer¦svthird-person singular present indicative
+fvform of aberrer¦svform of aberrar
 svform of aberrar
 snplural of abete
 dvform of abgeben
@@ -579,10 +579,10 @@ sncattle stealer; rustler
 fvform of abîmer
 fvform of abîmer
 fvform of abîmer
-dvfirst-person singular dependent present
-svfirst/third-person singular present subjunctive
+dvform of abirren
+svform of abismar
 fvform of abisser
-fvfirst/third-person singular present…
+fvform of abisser
 snvives (disease of animals)
 safeminine singular of abjaso
 saalternative form of abjasio
@@ -599,20 +599,20 @@ fvform of abluer
 fvfeminine singular of ablué
 fvto wash
 fvform of abluer
-fvsecond-person plural present indicative
+fvform of abluer
 svform of abluir
 svform of abluir
 svto ablute, wash
-svsecond-person singular voseo present indicative
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of abluir
+svform of abluir
+svform of abluir
 svform of abluir
 dvform of abmessen
-svthird-person singular present indicative
+svform of abnegar
 svform of abobar
 svform of abobar
 svform of abobar
-svthird-person plural present subjunctive
+svform of abobar
 svform of abobar
 snpumpkin, squash (any vegetable belonging to the…
 svform of abocar
@@ -620,14 +620,14 @@ svform of abofar
 svform of abofar
 svto swell up
 svform of abofar
-svthird-person plural present subjunctive
+svform of abofar
 svform of abofar
 fvform of aboler
 fvform of aboler
 fvfeminine singular of abolé
 fvalternative form of abolir
-fvsecond-person plural present indicative
-svfirst/third-person singular present subjunctive
+fvform of aboler
+svform of abombar
 svform of abonar
 fvpast participle of abonnir
 fvform of aborner
@@ -645,8 +645,8 @@ fvform of abrier
 fvfeminine singular of abrié
 fvto cover with a bedcover; to tuck in
 fvform of abrier
-fvsecond-person plural present indicative
-svthird-person singular present indicative
+fvform of abrier
+svform of abrogar
 dnform of Abruf
 faabrupt
 dvform of absehen
@@ -654,7 +654,7 @@ dvform of absehen
 dvform of absehen
 snalternative form of ábside
 svonly used in te ... abstén, syntactic variant of…
-dvfirst-person singular dependent present
+dvform of abtöten
 dvform of abtragen
 dngenitive of Abtun
 sngrandparent
@@ -671,11 +671,11 @@ snabzyme
 dvform of abziehen
 dvform of abziehen
 snplural of acal
-svfirst/third-person singular present subjunctive
+svform of acalmar
 svform of acalmar
 svform of acamar
 svform of acamar
-svthird-person plural present subjunctive
+svform of acamar
 svform of acamar
 safeminine singular of acarpo
 faacarpous
@@ -689,13 +689,13 @@ fvform of accoter
 fnplural of accot
 fvform of accouer
 fvpast participle of accouer
-svthird-person plural present subjunctive
+svform of acezar
 svform of acezar
 svform of acedar
 svform of acedar
 svto make sour; to sour
 safeminine plural of acedo
-svthird-person plural present subjunctive
+svform of acedar
 svform of acedar
 fnacedia
 snsummertime ghazwa (Moorish raids into Christian…
@@ -704,40 +704,40 @@ svform of acender
 svform of acender
 snplural of aceno
 svform of acensar
-svfirst/third-person singular present subjunctive
+svform of acensar
 fvform of acérer
 svform of acerar
 svto harden, to steel
 fvform of acérer
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
-svfirst/third-person singular present subjunctive
+svform of acerar
+fvform of acérer
+svform of acervar
 svform of acetar
 svform of acetar
 dnacetate
 fafeminine singular of acété
-svthird-person plural present subjunctive
+svform of acetar
 snsitula
 svform of acezar
 svform of acezar
 svform of acezar
 dnachene (small, dry fruit)
 snfemale equivalent of achín
-svfirst/third-person singular present subjunctive
+svform of achinar
 svform of acholar
 svform of acholar
 snshame
 svform of achorar
-svfirst/third-person singular present subjunctive
+svform of achorar
 svform of achorar
 dvform of ächzen
 svform of aciemar
-svfirst/third-person singular present subjunctive
+svform of aciemar
 svform of aciemar
 fvform of aciérer
 fvadjective and past participle of aciérer: steely
 svto acylate
-svthird-person plural present subjunctive
+svform of acilar
 samasculine plural of acilo
 safeminine plural of ácimo
 snplural of acino
@@ -752,26 +752,26 @@ svform of acolar
 svto arrange, unite
 svform of acolar
 fafeminine singular of acolé
-svthird-person plural present subjunctive
+svform of acolar
 svform of acolar
 svform of acollar
-svfirst/third-person singular present subjunctive
+svform of acollar
 svform of acollar
 faplural of acône
 svform of acorar
 svform of acorar
 svto distress
 svform of acorar
-svthird-person plural present subjunctive
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of acorar
+svform of acorrer
+svform of acorrer
 svform of acorrer
 svform of acorrer
 svform of acosar
 svform of acossar
 svform of acotar
 fnacquisition
-svthird-person plural present subjunctive
+svform of acreer
 svform of acreer
 svform of acrecer
 svform of acrecer
@@ -779,8 +779,8 @@ svform of acreer
 svform of acreer
 svto accredit
 svform of acreer
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of acremar
+svform of acremar
 svform of acremar
 svform of acreer
 satimeless
@@ -789,17 +789,17 @@ fvform of acter
 fvfeminine plural of acté
 fvform of acter
 fvform of acter
-fvsecond-person plural imperfect indicative
-svfirst/third-person singular present subjunctive
+fvform of acter
+svform of acuciar
 svform of acuciar
 safeminine plural of ácueo
 samasculine plural of ácueo
-svthird-person singular present indicative
+svform of acuitar
 svform of acuitar
 svform of acular
 svform of acular
 svform of acular
-svthird-person plural present subjunctive
+svform of acular
 saplural of açul
 svform of acunar
 snplural of acuyo
@@ -809,22 +809,22 @@ fvform of acyler
 fvfeminine singular of acylé
 fvto acylate
 fnplural of acyle
-fvsecond-person plural present indicative
+fvform of acyler
 svform of adamar
 svto love vehemently
-svthird-person plural present subjunctive
 svform of adamar
-svthird-person singular present indicative
+svform of adamar
+svform of adarvar
 sndefense wall
 svform of adarvar
-dvfirst/third-person singular preterite
+dvform of adden
 fnadduct
 dnadduct (the product of an addition reaction)
 safeminine plural of adeco
 dvform of adeln
 dvpresent participle of adeln
 dngenitive of Adeln
-svthird-person plural present subjunctive
+svform of ademar
 snadenyl
 fnplural of adent
 snHebedernia excelsa
@@ -837,7 +837,7 @@ svform of adiar
 svform of adiar
 svform of adiar
 svform of adiar
-svfirst/third-person singular present subjunctive
+svform of adietar
 svform of adietar
 saAdyghe
 faadic
@@ -846,7 +846,7 @@ fvform of adirer
 fvfeminine singular of adiré
 fvto lose, misplace
 fvform of adirer
-fvsecond-person plural present indicative
+fvform of adirer
 svto add (something)
 fvform of adjurer
 dvform of adeln
@@ -856,10 +856,10 @@ safeminine singular of adnato
 saadnate
 fafeminine plural of adné
 svform of adobar
-svthird-person plural present subjunctive
+svform of adobar
 snaugmentative of adobe
 fvform of adorer
-svfirst-person singular preterite indicative
+svform of adormir
 svform of adosar
 fvform of adosser
 fvform of adouber
@@ -872,7 +872,7 @@ svform of adujar
 svform of adujar
 svto coil a rope or cable; to fake
 svform of adujar
-svthird-person plural present subjunctive
+svform of adujar
 svform of adujar
 svform of adular
 fvform of aduler
@@ -881,27 +881,27 @@ svform of adunar
 svform of adunar
 svto unite; to combine
 saadunc
-svthird-person plural present subjunctive
 svform of adunar
-svthird-person plural present subjunctive
+svform of adunar
+svform of adurir
 svform of adurir
 svform of adurir
 svform of adurir
 svform of adurir
 svform of adurir
 svto burn
-svsecond-person singular voseo present indicative
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of adurir
+svform of aducir
+svform of adverar
+svform of adverar
 svform of adverar
 faadverse
 fvform of advenir
-svthird-person singular present indicative
 svform of advocar
-svthird-person singular present indicative
+svform of advocar
 svform of adyacer
-svfirst/third-person singular present subjunctive
+svform of adyacer
+svform of adyacer
 svform of adyacer
 fnplural of adyte
 dnobsolete spelling of Aachen
@@ -922,7 +922,7 @@ snaphagia (the condition of difficulty in…
 svform of afamar
 svform of afamar
 svform of afamar
-svthird-person plural present subjunctive
+svform of afamar
 svform of afamar
 svform of afanar
 fafeminine plural of afar
@@ -931,7 +931,7 @@ svfeminine singular of afeado
 svform of afear
 svform of afear
 svform of afear
-svthird-person singular present indicative
+svform of afelpar
 svform of afelpar
 svform of afelpar
 snaphemia (a type of aphasia in which the ability…
@@ -945,14 +945,14 @@ faaffected, stilted
 fvform of affiner
 famasculine plural of affin
 fvform of affixer
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of äffen
+dvform of äffen
 fvform of affurer
 fvform of affuter
 svto affix
 samasculine plural of afilo
 svform of afluir
-svsecond-person singular voseo present indicative
+svform of afluir
 svalternative form of ahogar
 safeminine plural of áfono
 samasculine plural of áfono
@@ -960,11 +960,11 @@ svform of aforar
 svthird-person plural present indicative of aforar…
 svto gauge, measure
 svsecond-person singular present indicative of…
-svthird-person plural present subjunctive
+svform of aforar
 svsecond-person singular present subjunctive of…
 snplural of aforo
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of aforrar
+svform of aforrar
 svform of aforrar
 snmount (of a weapon)
 fvform of agacer
@@ -998,16 +998,16 @@ faMohawk
 fnplural of agnom
 svto shorten, to take in the sails
 dndative plural of Agon
-fvfirst/second-person singular present indicative
-fvthird-person singular present indicative
+fvform of agonir
+fvform of agonir
 svform of agorar
 svto predict or announce something, especially a…
 svform of agorar
-svfirst/third-person singular present subjunctive
+svform of agostar
 fvform of agrafer¦safeminine singular of ágrafo
 sailliterate
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of agramar
+svform of agramar
 svform of agramar
 fvform of agréer
 fvform of agréer
@@ -1028,14 +1028,14 @@ sncattail
 svform of aguapar
 svform of aguapar
 snfluid (from a tumor)
-svthird-person plural present subjunctive
 svform of aguzar
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of aguzar
+svform of agorar
+svform of agüevar
+svform of agüevar
 svform of aguijar
-svthird-person singular present indicative
+svform of aguijar
+svform of aguisar
 svform of aguisar
 snslough, gloom (state of depression)
 svonly used in se agüitó, third-person singular…
@@ -1045,43 +1045,43 @@ svform of ahajar
 svform of ahajar
 svarchaic form of ajar
 svform of ahajar
-svthird-person plural present subjunctive
+svform of ahajar
 svform of ahajar
 fvform of ahaner
 fvform of ahaner
 fvform of ahaner
 fvfeminine singular of ahané
 fvmasculine plural of ahané
-fvsecond-person plural present indicative
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+fvform of ahaner
+svform of ahechar
+svform of ahechar
 svform of ahechar
 svform of ahijar
 svform of ahijar
 svto adopt someone's child
 svform of ahijar
-svthird-person plural present subjunctive
+svform of ahijar
 svform of ahijar
 svform of ahilar
 svform of ahilar
 svto line up
 svform of ahilar
-svthird-person plural present subjunctive
+svform of ahilar
 svform of ahilar
 svform of ahitar
 svform of ahitar
 svto surfeit, to satiate
 safeminine plural of ahíto
-svthird-person plural present subjunctive
+svform of ahitar
 svform of ahitar
 dvform of ahnen
 dvform of ähneln
-dvsecond-person plural preterite
-svfirst/third-person singular present subjunctive
+dvform of ahnen
+svform of ahormar
 svform of ahormar
 sna slender, hairlike thorn (villus) such as that…
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of ahuciar
+svform of ahuciar
 svform of ahuciar
 svform of ahuevar
 svform of ahuevar
@@ -1089,14 +1089,14 @@ fvto astound, dumbfound, stun
 svform of ahusar
 svform of ahusar
 svform of ahusar
-svthird-person plural present subjunctive
+svform of ahusar
 svform of ahusar
 fvform of aicher
 fvform of aicher
 fvform of aicher
 fvfeminine singular of aiché
 fvmasculine plural of aiché
-fvsecond-person plural present indicative
+fvform of aicher
 fna young apple tree or pear tree
 fvform of ailler
 fvform of ailler
@@ -1110,11 +1110,11 @@ svform of airar
 fvform of airer
 fvform of airer
 fna type of flat and grassy terrain used for small…
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of airer
+fvform of airer
 fvform of aiser
 fvform of aiser
-fvsecond-person plural imperfect indicative
+fvform of aiser
 famasculine plural of aisif
 fafeminine singular of aisif
 fnfemale equivalent of aisné
@@ -1124,7 +1124,7 @@ fnplural of aitre
 fnresident or native of any of the towns/cities in…
 svform of ajar
 svform of ajar
-svfirst-person plural present subjunctive
+svform of agir
 svgerund of ajar
 svform of ajar
 snplural of ajar
@@ -1147,25 +1147,25 @@ snbirdlime
 svto hurry, rush
 fvform of ajourer
 fnplural of ajour
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of ajuarar
+svform of ajuarar
 svform of ajuarar
 svonly used in se ajuman, third-person plural…
 svonly used in se ... ajumen, syntactic variant of…
 svonly used in te ajumes, second-person singular…
-svthird-person singular present indicative
-dastrong/mixed nominative/accusative feminine…
-svthird-person singular present indicative
+svform of ajuntar
+daform of akral
+svform of alabear
 svform of alabear
 faalternative form of allable
 snspurred anoda (Anoda cristata)
-svthird-person singular present indicative
+svform of alaciar
 svform of alaciar
 fnItalian buckthorn (Rhamnus alaternus)
 snplural of alajú
 soUsed to express that it is very cold.
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of alampar
+svform of alampar
 svform of alampar
 saobsolete spelling of árabe
 saplural of alar
@@ -1179,7 +1179,7 @@ svform of albear
 svform of albear
 svto whiten
 svform of albear
-svthird-person plural present subjunctive
+svform of albear
 dngenitive singular of Albit
 snalternative spelling of alboka
 snalkane
@@ -1201,7 +1201,7 @@ svform of alelar
 svform of alelar
 svto stupefy
 svform of alelar
-svthird-person plural present subjunctive
+svform of alelar
 fafeminine singular of alêné
 snplural of aleno
 fvpast participle of alentir
@@ -1210,7 +1210,7 @@ fvform of aléser
 fvform of aléser
 fvform of aléser
 fvfeminine singular of alésé
-fvsecond-person plural present indicative
+fvform of aléser
 snalternative form of lezna
 snmudguard
 snplural of aleto.
@@ -1219,7 +1219,7 @@ fafeminine singular of alévi
 snplural of aleya
 fafeminine singular of alézé
 famasculine plural of alézé
-svthird-person singular present indicative
+svform of aleznar
 svfirst-person singular present indicative of…
 sngranary; barn
 snalphorn
@@ -1242,23 +1242,23 @@ svform of alijar
 svform of alijar
 svto lighten
 svform of alijar
-svthird-person plural present subjunctive
+svform of alijar
 svform of alijar
 snplural of alilo
 svform of aliñar
-svfirst/third-person singular present subjunctive
+svform of alindar
 svform of alindar
 snserved alcoholic drink
 fnwater plantain
 fvform of aliter
 snnursehound (Scyliorhinus stellaris)
 fvform of aliter
-fvsecond-person plural present indicative
+fvform of aliter
 sndoublet (clothing)
 dngenitive singular of Alkan
 dngenitive singular of Alken
 fvform of alkyler
-svthird-person singular present indicative
+svform of allegar
 svform of allegar
 fvform of alléser
 fvpast participle of alléser
@@ -1271,7 +1271,7 @@ fvform of allyler
 fnallyl
 snany of a number of plants
 fnplural of almée
-svfirst/third-person singular present subjunctive
+svform of almenar
 snhelmet
 snhackberry (fruit)
 snalternative form of almez
@@ -1296,9 +1296,9 @@ sasomeone from El Alto, Bolivia
 fnflea beetle (of tribe Alticini)
 dvform of altern
 dared that is slightly faded as if with age
-svthird-person plural present subjunctive
+svform of aluzar
 svform of aludir
-svsecond-person singular voseo present indicative
+svform of aludir
 samasculine plural of aludo
 snstudent
 fvform of aluner
@@ -1306,7 +1306,7 @@ fvform of aluner
 fvfeminine singular of aluné
 fvto alum
 fvform of aluner
-fvsecond-person plural present indicative
+fvform of aluner
 fvfeminine singular of aluni
 svform of aluzar
 svform of aluzar
@@ -1316,16 +1316,16 @@ snplural of álveo
 fnplural of alyte
 svform of amañar
 svform of amarar
-svthird-person singular present indicative
+svform of amarcar
 svform of amarcar
 fvpast participle of amarsir
 svform of amasar
 svform of amatar
 svform of amatar
-svthird-person plural present subjunctive
+svform of amatar
 fvfeminine singular of amati
 fvto give gold or silver a matte finish
-fvthird-person singular present indicative
+fvform of amatir
 snmum
 svform of amblar
 fvform of ambler
@@ -1334,12 +1334,12 @@ svto amble (to move along by using both legs on…
 fvform of ambler¦svform of amblar
 fvform of ambler
 fvfeminine singular of amblé
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of amblar
+fvform of ambler
 fvform of ambrer
 fvform of ambrer
 fvform of ambrer
-fvsecond-person plural present indicative
+fvform of ambrer
 fvpast participle of ambuler¦svform of ambular
 faamoebean
 fvpast participle of amenuir
@@ -1357,7 +1357,7 @@ snplural of amir
 snplural of amix
 dnplural of Ammer
 svform of amoblar
-fvform of amocher¦svthird-person singular present indicative
+fvform of amocher¦svform of amochar
 fvform of amodier
 fvpast participle of amodier
 fnobsolete form of amibe
@@ -1386,17 +1386,17 @@ samasculine plural of amplo
 svform of amprar
 svto lend, to borrow
 svform of amprar
-svthird-person plural present subjunctive
 svform of amprar
-svfirst/third-person singular present subjunctive
+svform of amprar
+svform of amover
 svform of amover
 svform of amugar
 svform of amugar
 svof a mount, to throw back (one's ears)
 svform of amugar
-svfirst/third-person singular present subjunctive
+svform of amugar
 fvform of amuïr
-svthird-person singular present indicative
+svform of amuinar
 svform of amuinar
 svform of amuinar
 fvform of amuïr
@@ -1405,17 +1405,17 @@ svto tack (sail against the wind)
 fvform of amurer
 fvfeminine singular of amuré
 fvto tack (sail against the wind)
-fvsecond-person plural present indicative
+fvform of amurer
 svonly used in te ... amurrá, syntactic variant of…
 svonly used in se amurre, third-person singular…
 svonly used in se amurró, third-person singular…
 fvform of amuser
-svthird-person singular present indicative
+svform of amusgar
 snfemale equivalent of amuzgo
 dnpentene, amylene (C₅H₁₀)
 sncelebration, party, jubilation
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of anadear
+svform of anadear
 snplural of anafe
 snstove
 sna neighborhood of a town or village divided by a…
@@ -1424,7 +1424,7 @@ snplural of anata
 sncoral tree
 snblueberry
 svform of anchar
-svthird-person plural present subjunctive
+svform of anchar
 svform of ancorar
 fvform of ancrer
 fvform of ancrer
@@ -1443,18 +1443,18 @@ svform of añejar
 faplural of anème
 fnplural of aneth
 svform of anexar
-svthird-person plural present subjunctive
+svform of anexar
 snopium
-dvfirst-person singular dependent present
+dvform of anfügen
 dnshore
 dvform of angeben
 dvform of angeben
 dndative plural of Anger
 fvform of angler
 fvfeminine singular of anglé
-fvsecond-person plural present indicative
+fvform of angler
 sngrief; anguish
-faangulate¦svfirst/third-person singular present subjunctive
+faangulate¦svform of angular
 dvform of anheben
 dvform of anheben
 dvform of anheben
@@ -1463,14 +1463,14 @@ svform of añidir
 svform of añidir
 svform of añidir
 svalternative form of añadir
-svsecond-person singular voseo present indicative
+svform of añidir
 snflooding
-fntendril¦svfirst/third-person singular present subjunctive
+fntendril¦svform of anillar
 svform of aniñar
 svform of aniñar
 svto cause to be childlike
 svform of aniñar
-svthird-person plural present subjunctive
+svform of aniñar
 svform of aniñar
 dnform of Anion
 svform of anisar
@@ -1479,12 +1479,12 @@ svform of anisar
 snanise field
 fvform of aniser¦svform of anisar
 fvform of aniser
-svthird-person plural present subjunctive
+svform of anisar
 fvto flavour with aniseed
-fvsecond-person plural present indicative
+fvform of aniser
 dralternative form of anjetzt
 dvform of ankern
-dvfirst-person singular dependent present
+dvform of anmuten
 famasculine plural of annal
 fvform of anneler
 fvform of annoter
@@ -1504,26 +1504,26 @@ fvpresent participle of anser
 fvform of anser
 fvform of anser
 svform of ansiar
-fvsecond-person plural imperfect indicative
+fvform of anser
 dnform of Antal
 dngenitive singular of Antal
 fnplural of antan
 dnform of Antel
 dngenitive singular of Antel
-svthird-person singular present indicative
+svform of antever
 svform of antever
 dnalternative form of Antal
 dvform of anthun
 dnalternative form of Antal
-dvfirst-person singular dependent present
+dvform of anthun
 dvObsolete spelling of antun which was deprecated…
-dvsecond-person plural dependent present
+dvform of anthun
 faobsolete form of ancien
 dngenitive of Antun
-svthird-person singular present indicative
+svform of anublar
 svform of anublar
 svform of anudar
-svthird-person plural present subjunctive
+svform of anudar
 fvform of anuiter
 fvpast participle of anuiter
 faobsolete form of ancien
@@ -1540,7 +1540,7 @@ fvform of aoûter
 fvfeminine singular of aoûté
 fvto ripen or harden in the August heat
 fvmasculine plural of aoûté
-fvsecond-person plural present indicative
+fvform of aoûter
 svform of aovar
 svfeminine singular of aovado
 svpast participle of aovar
@@ -1552,7 +1552,7 @@ svform of aovar
 svform of apachar
 svform of apañar
 svform of apandar
-svfirst/third-person singular present subjunctive
+svform of apandar
 svform of apandar
 svform of aparar
 svform of aparar
@@ -1563,7 +1563,7 @@ dnapatite
 svform of apear
 svform of apear
 svform of apedrar
-svfirst/third-person singular present subjunctive
+svform of apedrar
 svform of apedrar
 svform of apear
 svform of apegar
@@ -1590,7 +1590,7 @@ fvform of apiquer
 dnplural of Apex
 svform of aplegar
 svform of aplegar
-svthird-person singular present indicative
+svform of aplomar
 svform of apocar
 svform of apocar
 svto shorten; to curtail
@@ -1599,7 +1599,7 @@ svform of apodar
 svform of aponer
 svform of aponer
 svform of aponer
-svfirst/third-person singular present subjunctive
+svform of aponer
 svform of aponer
 fvform of aponter
 fnaporia¦dnaporia (insoluble contradiction)
@@ -1608,7 +1608,7 @@ fvform of appâter
 fvform of appéter
 fvpast participle of appéter
 fvform of apposer
-svfirst/third-person singular present subjunctive
+svform of apremir
 svform of apremir
 svform of aptar
 svfeminine singular of aptado
@@ -1624,9 +1624,9 @@ faApuan
 svTo develop altitude sickness
 fvform of apurer
 fvfeminine singular of apuré
-fvsecond-person plural present indicative
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+fvform of apurer
+svform of apurrir
+svform of apurrir
 svform of apurrir
 faplural of apyre
 safeminine plural of aqueo
@@ -1650,13 +1650,13 @@ fvform of araser
 fvfeminine singular of arasé
 svform of arar
 fvform of araser¦svform of arar
-fvsecond-person plural present indicative
+fvform of araser
 dnplural of Arate
 snplural of arazá
 svform of arbolar
 fnbrass
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of arcinar
+svform of arcinar
 svform of arcinar
 snarkose
 svsecond-person singular voseo imperative of arder…
@@ -1679,10 +1679,10 @@ fvform of arguer
 fvform of arguer
 fvform of arguer
 svform of argüir
-svsecond-person singular voseo present indicative
+svform of argüir
 snarity
 daform of arid
-dastrong genitive masculine/neuter singular
+daform of arid
 svform of arietar
 snplural of arilo
 snArinto
@@ -1703,40 +1703,40 @@ snAromanian
 safeminine singular of arpado
 saserrated, saw-toothed
 fnfoot
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of arponar
+svform of arponar
 svform of arponar
 fvform of arquer
 fvform of arquer
 fvform of arquer
-fvsecond-person plural present indicative
+fvform of arquer
 snplural of arqui
 snboss; chief (of Moors or other Arabic people)
-svfirst-person singular preterite indicative
+svform of arrecir
 snhurrah
 fvform of arrher
 fvform of arrher
 fvform of arrher
 fvfeminine singular of arrhé
 fvto give down payment
-fvsecond-person plural present indicative
+fvform of arrher
 fvform of arriser
-fvfirst/third-person singular present…
-svthird-person singular present indicative
+fvform of arriser
 svform of arrizar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of arrizar
+svform of arromar
+svform of arromar
 svform of arromar
 svform of arroyar
 svform of arruar
 svform of arruar
 svto grunt
 svform of arruar
-svthird-person plural present subjunctive
+svform of arruar
 svform of arruar
 snsheer (curve of deck)
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of arrumar
+svform of arrumar
 svform of arrumar
 dngenitive singular of Arsan
 dngenitive singular of Arsen
@@ -1745,7 +1745,7 @@ fnArchi (language)
 snknuckle
 svform of aruñar
 svform of aruñar
-svthird-person plural present subjunctive
+svform of aruñar
 svform of aruñar
 sncommon vetch, garden vetch, tare, vetch (Vicia…
 fnplural of aryle
@@ -1774,7 +1774,7 @@ fvform of asiner
 fvform of asiner
 fvfeminine singular of asiné
 fvto play the fool
-fvsecond-person plural present indicative
+fvform of asiner
 faasinine
 svsecond-person singular voseo imperative of asir…
 svform of asir
@@ -1786,8 +1786,8 @@ svform of asolar
 svform of asonar
 svform of asonar
 svform of asonar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of asordar
+svform of asordar
 svform of aspar
 svfeminine singular of aspado
 svpast participle of aspar
@@ -1805,20 +1805,20 @@ snalternative spelling of azquel
 fnplural of asque
 fna form of polenta made from pine kernels
 daform of assi
-dastrong genitive masculine/neuter singular
-fvfirst/third-person singular present…
+daform of assi
+fvform of assoler
 fvform of assoner
-fvfirst/third-person singular present…
-fvfirst/second-person singular present indicative
+fvform of assoner
+fvform of assortir
 safeminine singular of astado
 dngenitive singular of Astat
 fralternative form of à cette heure (“presently”)
 fnplural of astic
 faastomatous
-svfirst/third-person singular present subjunctive
 svform of asolar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of asolar
+svform of asonar
+svform of asonar
 svform of asonar
 safeminine singular of asueto
 dndative plural of Asyl
@@ -1826,18 +1826,18 @@ snpig-out
 snplural of átame
 snwater pipe
 svform of atarear
-svthird-person plural present subjunctive
+svform of atezar
 svform of atezar
 svform of atener
 svform of aterir
 svform of aterir
-svsecond-person singular voseo present indicative
+svform of aterir
 snrefuge; shelter
 svform of atesar
 svform of atesar
 svsynonym of tesar
 svform of atesar
-svthird-person plural present subjunctive
+svform of atesar
 svform of atesar
 svto breastfeed, to suckle
 svform of atezar
@@ -1849,10 +1849,10 @@ dngenitive singular of Äthyl
 svform of atibar
 svto backfill
 svform of atibar
-svthird-person plural present subjunctive
+svform of atibar
 svform of atibar
 safeminine plural of ático
-svfirst/third-person singular present subjunctive
+svform of atiesar
 svform of atiesar
 svform of atildar
 svform of atildar
@@ -1875,33 +1875,33 @@ svdated form of atronar (“to stun”)
 safeminine plural of átono
 samasculine plural of átono
 svform of atorar
-svthird-person singular present indicative
+svform of atorgar
 svform of atorrar
-svfirst/third-person singular present subjunctive
+svform of atorrar
 svform of atorrar
 fna type of round sausage made with pork liver and…
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of atrojar
+svform of atrojar
 svform of atrojar
 svform of atronar
 fvform of attifer
-fvfirst/third-person singular present…
+fvform of attiger
 fvform of attenir
 svform of atufar
-svthird-person plural present subjunctive
+svform of atufar
 svform of atufar
 svform of aturar
-svthird-person plural present subjunctive
+svform of aturar
 svform of atusar
 svform of atusar
-svthird-person plural present subjunctive
+svform of atusar
 svform of atusar
 sntutty
 fnatypia
 dngenitive singular of Ätzen
 dvform of ätzen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of ätzen
+dvform of ätzen
 faof Aube
 frbeneath; below
 faof the French department of Aude
@@ -1911,9 +1911,9 @@ dvform of aufwiegen
 fvform of auger
 fvform of auger
 fvfeminine plural of augé
-dvfirst-person singular present
+dvform of äugeln
 fvform of auger
-fvsecond-person plural imperfect indicative
+fvform of auger
 snaugite
 dvform of äugeln
 safeminine singular of áulico
@@ -1924,7 +1924,7 @@ svform of aunar
 fvfeminine plural of auné
 fvform of auner
 fvform of auner
-fvsecond-person plural imperfect indicative
+fvform of auner
 svform of aupar
 svfeminine singular of aupado
 svform of aupar
@@ -1933,27 +1933,27 @@ snplural of auqui
 famasculine plural of aural
 faaurous
 fnauride
-dvfirst-person singular dependent present
+dvform of aussäen
 dndriver (of a motor vehicle)
 snauxin
 fnauxin
 svto emit vapor
 fvform of avaler
 svform of avaluar
-svthird-person plural present subjunctive
+svform of avezar
 svobsolete spelling of habéis
 fahazelnut (in colour)
 svform of haber
 svform of avenar
 svform of avenar
-svthird-person plural present subjunctive
+svform of avenar
 svform of avenar
 svform of avenir
-svsecond-person singular voseo present indicative
+svform of avenir
 fvform of avérer
 svform of averar
 svobsolete form of adverar
-svthird-person plural present subjunctive
+svform of averar
 saaverse
 fvpast participle of aveulir
 svform of avezar
@@ -1964,16 +1964,16 @@ sndill
 svform of aviar
 snhummingbird
 svform of aviar
-svform of aviar¦dastrong/mixed nominative/accusative feminine…
+svform of aviar¦daform of aviär
 svform of aviar
 svform of aviar
 famasculine plural of avien
 svform of avilar
-svthird-person plural present subjunctive
+svform of avilar
 fvform of aviner
 fvform of aviner
 fvto drink wine
-fvsecond-person plural present indicative
+fvform of aviner
 fvform of aviver
 fvform of aviver
 fvfeminine singular of avivé

@@ -10,7 +10,7 @@ eaCaused to disappear by someone, often for political reasons.¦enA desaparecido
 enA father of someone's parent.¦evTo be, or act as, a grandfather to.
 enThe action of competing.¦enA contest for a prize or award.¦fncompetition
 eaDifficult or convoluted.¦evsimple past and past participle of complicate — To make complex; to modify so as to make something intricate or difficult.
-enA Eurasian and African songbird, Luscinia megarhynchos, family Muscicapidae, famed for its beautiful singing…¦epA surname.
+enA Eurasian and African songbird, Luscinia megarhynchos, family Muscicapidae, famed for its beautiful singing…¦epSurname of Florence Nightingale, English founder of modern nursing; Willow Nightingale, American professional wrestler; Mary Nightingale, English journalist and television presenter
 enThe act of appointing a person to hold an office or to have a position of trust — Confidence in or reliance on some person or…¦enThe state of being appointed to a service or office; an office to which one is…
 enA mother of someone's parent.¦enA female ancestor or progenitor.
 enThe act of performing; carrying into execution or action; execution; achievement; accomplishment;…¦enThat which is performed or accomplished; a thing done or carried through; an…¦fnperformance
@@ -72,7 +72,7 @@ enThe place set for the end of a journey or to which something is sent; place or
 enThe act of arranging.¦enThe manner of being arranged.¦fnarrangement
 erIn a fortunate manner.¦erIt is (or was, etc) fortunate that.
 evpresent participle and gerund of engineer — To employ one's abilities and knowledge as an engineer to design, construct,…¦enThe application of mathematics and the physical sciences to the needs of…
-enplural of connection — The act of connecting.¦fvfirst-person plural imperfect indicative
+enplural of connection — The act of connecting.¦fvform of connecter — to connect
 enThe act of prosecuting a scheme or endeavor.¦enThe institution of legal proceedings (particularly criminal) against a person.
 enplural of politician — One engaged in politics, especially an elected or appointed government official.
 enplural of experiment — A test under controlled conditions made to either demonstrate a known truth, examine the validity of a…¦evform of experiment — To conduct an experiment.¦dngenitive singular of Experiment
@@ -97,7 +97,7 @@ enplural of girlfriend — A female partner in an unmarried romantic relationshi
 enThe art and technology of producing images on photosensitive surfaces, and its digital counterpart.¦enThe occupation of taking (and often printing) photographs.
 enA long-established organization or type of organization, particularly one involved with education, public…¦enA custom or practice of a society or community.¦fninstitution
 erIn a desperate manner; without regard to danger or safety; recklessly.¦erExtremely.
-enA flash of lightning accompanied by a crash of thunder.¦evTo strike with a thunderbolt.¦epinterface
+enA flash of lightning accompanied by a crash of thunder.¦evTo strike with a thunderbolt.¦epComputer hardware interface
 erIn an emotional manner; displaying emotion.¦erRegarding emotions.
 eaNot needed or necessary.¦eaDone in addition to requirements; unrequired.
 enActions performed to keep some machine or system functioning or in service.¦evTo perform maintenance on a machine or system.¦fnmaintenance
@@ -162,8 +162,8 @@ enplural of condolence — Comfort, support or sympathy.¦eoExpressing sympathy 
 enThe act of humiliating or humbling someone; abasement of pride; mortification.¦enThe state of being humiliated, humbled or reduced to lowliness or submission.¦fna humiliation, active or passive
 enA piece of work that has been given much critical praise, especially one that is considered the greatest…¦enA work of outstanding creativity, skill or workmanship.
 enA room, or section, or chamber, typically within a vehicle.¦evTo arrange in separate compartments.
-enGoods which are or were offered or intended for sale.¦evTo engage in trade; to carry on commerce.¦fvfirst/third-person singular present…
-enThe process of bringing an object back to its original state; the process of restoring something.¦epThe events of 1660 when English, Scottish and Irish monarchies were restored…
+enGoods which are or were offered or intended for sale.¦evTo engage in trade; to carry on commerce.¦fvform of merchandiser — to optimize the profitability of a point of sale…
+enThe process of bringing an object back to its original state; the process of restoring something.¦epThe events of 1660 when English, Scottish and Irish monarchies were restored…¦epPeriod in the history of Spain, 1874–1931
 enThe act of achieving or performing; a successful performance; accomplishment.¦enA great or heroic deed or feat; something accomplished by valor or boldness.
 enplural of journalist — The keeper of a personal journal, who writes in it regularly.
 eaDiscouraging; causing annoyance or anger by excessive difficulty.¦evpresent participle and gerund of frustrate — To disappoint or defeat; to vex by depriving of something expected or desired.
@@ -191,7 +191,7 @@ eaCausing astonishment.¦evpresent participle and gerund of astonish — To surp
 enplural of celebrity — A rite or ceremony.
 eaGiving courage, confidence or hope; auspicious.¦evpresent participle and gerund of encourage — To mentally support; to motivate, give courage, hope or spirit.
 enAn abstract representational system studying numbers, shapes, structures, quantitative change and…¦enA person's ability to count, calculate, and use different systems of…
-enThe state of being singular, distinct, peculiar, uncommon or unusual.¦epThe technological singularity.
+enThe state of being singular, distinct, peculiar, uncommon or unusual.¦epThe technological singularity.¦ep2010 video game
 enThe act of disturbing, being disturbed.¦enSomething that disturbs.
 evpresent participle and gerund of introduce — To cause (someone) to be acquainted (with someone else).
 eaOf or relating to operations, especially military operations.¦eaFunctioning and ready for use.
@@ -684,7 +684,7 @@ evpresent participle and gerund of register — To enter in a register; to enlis
 enA small, one-wheeled (or rarely, two-wheeled) cart with handles at one end for transporting small loads.¦evTo convey in a wheelbarrow.
 enThe state of being punctual
 eaExhibiting symmetry; having harmonious or proportionate arrangement of parts; having corresponding parts or…
-evform of correspond — To be equivalent or similar in character, quantity, quality, origin, structure, function etc.¦fvfirst/second-person singular present indicative
+evform of correspond — To be equivalent or similar in character, quantity, quality, origin, structure, function etc.¦fvform of correspondre — to correspond
 eaIrradiated by light, lit.¦evsimple past and past participle of illuminate — To shine light on something.
 eaOf, containing, generating, or reminiscent of drug-induced altered awareness, distortions of perception…¦enAny psychoactive substance (such as LSD or psilocybin) which, when consumed,…
 enplural of repetition — The act or an instance of repeating or being repeated.¦fnplural of répétition — repetition
@@ -799,7 +799,7 @@ evpresent participle and gerund of document — To record in documents.
 eaNot efficient; not producing the effect intended or desired; inefficacious.¦enA person who cannot or does not work efficiently.
 enplural of vegetarian — A person who does not eat animal flesh, or, in some cases, use any animal products.
 enA process of compensation for losses.¦enThe act of making good or compensating for loss or injury.¦fnrestitution
-enplural of inspection — The act of examining something, often closely.¦fvfirst-person plural imperfect indicative
+enplural of inspection — The act of examining something, often closely.¦fvform of inspecter — to inspect
 eaNot finally established, settled or confirmed.¦eaNot having undergone the ritual of confirmation.
 enThe presence of a large number of pest organisms in an area or field, on the surface of a host or anything…¦fninfestation
 evpresent participle and gerund of contract¦eaGetting smaller; drawing itself together into a smaller area.
@@ -812,7 +812,7 @@ enplural of pedestrian — A walker; one who walks or goes on foot, especially a
 evpresent participle and gerund of multiply — To increase the amount, degree or number of (something).¦enAn act of multiplication.
 enplural of comestible — Anything that can be eaten; food.¦faplural of comestible¦saplural of comestible
 enA display museum in which images of stars and other astronomical phenomena are projected onto a domed ceiling.¦enAn orrery.¦fnplanetarium
-enplural of profession — A promise or vow made on entering a religious order.¦fvfirst-person plural imperfect indicative
+enplural of profession — A promise or vow made on entering a religious order.¦fvform of professer — to profess
 enThe act of restricting, or the state of being restricted.¦enA regulation or limitation that restricts.¦fnrestriction (limitation; constraint)
 enThe state or quality of being nervous.
 evsimple past and past participle of overpower — To subdue someone by superior force.¦eaSubdued by superior force.
@@ -1045,7 +1045,7 @@ eapermitted.¦enAny tool or device permitted for use in potentially explosive mi
 evsimple past and past participle of overwork — To make (someone or something) work too hard.¦eaExcessively nervous, excited, tense, angry, anxious, or upset; overemotional;…
 evpresent participle and gerund of persecute — To pursue in a manner to do harm or cruelty to; especially, because of the victim's…
 enplural of programmer — One who writes computer programs.
-enplural of transition — The process of change from one form, state, style or place to another.¦fvfirst-person plural imperfect indicative
+enplural of transition — The process of change from one form, state, style or place to another.¦fvform of transiter — to transit
 enThe racemic freebase of 1-phenylpropan-2-amine; an equal parts mixture of levoamphetamine and…¦enAny mixture of the two amphetamine enantiomers, dextroamphetamine and…¦fnamphetamine
 erIn a delicious manner.
 ev3rd person singular present of embarrass — To disrupt someone's composure or comfort with acting publicly or freely.¦fvform of embarrasser — embarrass
@@ -1070,7 +1070,7 @@ evpresent participle and gerund of disagree — To fail to agree; to have a diff
 evform of exaggerate — To overstate, to describe more than the fact.
 evpresent participle and gerund of reproduce — To produce an image or copy of.¦enreproduction
 enplural of playground — A large open space for children to play in, usually having dedicated play equipment (such as swings and…
-evTo arrange into a new configuration.¦fvfirst/third-person singular present…¦svfirst/third-person singular present subjunctive
+evTo arrange into a new configuration.¦fvform of reconfigurer — to reconfigure¦svform of reconfigurar — to reconfigure
 eaBetween or among two or more different races.¦fainterracial¦sainterracial
 eaCharacteristic of a patriarch; venerable.¦eaRelating to a system run by males, rather than females; relating to a…
 enThe practice of keeping secrets.¦enThe condition of being hidden or concealed.
@@ -1110,7 +1110,7 @@ evpresent participle and gerund of decipher — To convert a code or cipher to p
 enThe state of two or more things existing together, usually in a temporal or spatial sense, with or without…¦fncoexistence
 enThe state or quality of being strange, odd or weird.¦enThe product or result of being strange.
 eaUsed to reinforce.¦enSomething that reinforces.
-evNon-Oxford British English standard spelling of hospitalize — To send to hospital; to admit (a person) to hospital.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of hospitalize — To send to hospital; to admit (a person) to hospital.¦fvform of hospitaliser — to hospitalise
 enA feeling of contented self-satisfaction, especially when unaware of upcoming trouble.¦enAn instance of self-satisfaction.
 enOne of a group that acts in harmony to do something unlawful and unethical; a person who is part of a…
 enA person whose job is to sell things, often in a shop or store.
@@ -1295,7 +1295,7 @@ enplural of intricacy — The state or quality of being intricate or entangled.
 enThe sport or activity of jumping with a parachute.¦evpresent participle and gerund of parachute — To jump, fall, descend, etc. using such a device.
 enNausea, dizziness, etc. caused by the motion of a ship; a form of motion sickness.
 enplural of wholesaler — A person or company that buys merchandise from manufacturers, importers, or distributors and resells the…
-evNon-Oxford British English standard spelling of synchronize — To occur at the same time or with coordinated timing.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of synchronize — To occur at the same time or with coordinated timing.¦fvform of synchroniser — to synchronize
 eaCooperating.¦enA constant by which an algebraic term is multiplied.¦fncoefficient
 eaRebuilt or replenished with all new material; or, restored to its original (or a better) working order and…¦evsimple past and past participle of refurbish — To rebuild or replenish with entirely new material; to restore to original (or…
 evsimple past and past participle of degenerate
@@ -1365,7 +1365,7 @@ enplural of greenhouse — A building used to grow plants, particularly one with
 enplural of microscope — An optical instrument used for observing small objects.¦fnplural of microscope
 enplural of shoplifter — A person who shoplifts, one who steals from shops.
 enplural of allocation — The process or procedure for allocating things, especially money or other resources.¦fnplural of allocation
-enplural of compulsion — An irrational need or irresistible urge to perform some action, often despite negative consequences.¦fvfirst-person plural imperfect indicative
+enplural of compulsion — An irrational need or irresistible urge to perform some action, often despite negative consequences.¦fvform of compulser — to consult
 eaMade by the deposition and compression of small particles.¦enA rock of this kind.
 enA meaning of a word or phrase that is (subjectively) suggested or implied (implicit), as contrasted with a…¦enThe attribute or aggregate of attributes connoted by a term, as contrasted…¦fnconnotation
 evsimple past and past participle of replenish — To refill; to renew; to supply again or to add a fresh quantity to.¦eaImbued, fully infused (with) some quality.
@@ -1375,7 +1375,7 @@ evform of accumulate — To heap up in a mass; to pile up; to collect or bring t
 enplural of affliction — A state of pain, suffering, distress or agony.
 evsimple past and past participle of repatriate — To restore (a person) to their own country.
 enThe act or an instance of importing.¦enThe act or an instance of carrying or conveying, especially into some system,…¦fnimportation
-enplural of disruption — An interruption to the regular flow or sequence of something.¦fvfirst-person plural imperfect indicative
+enplural of disruption — An interruption to the regular flow or sequence of something.¦fvform of disrupter — to disrupt an economic model by disruptive…
 evpresent participle and gerund of splinter — To come apart into long sharp fragments.¦enThe process or result of something being splintered.
 eaOf, pertaining to, or resembling, a tempest; also, of a place: frequently experiencing tempests; (very)…¦eaCharacterized by disorderly, frenetic, or violent activity; stormy,…
 evsimple past and past participle of guillotine — To execute (someone) with a guillotine.
@@ -1391,7 +1391,7 @@ enAny adversity; a trying period or event.¦fntribulation¦ep(A period of) perse
 evpresent participle and gerund of catalogue — To put into a catalogue.¦enThe act of arranging in, or as if in, a catalogue.
 eaSad, discouraged, in low spirits, unhappy, having no hope
 enplural of indignity — degradation, debasement or humiliation
-evNon-Oxford British English standard spelling of materialize — To cause to take physical form, or to cause an object to appear.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of materialize — To cause to take physical form, or to cause an object to appear.¦fvform of matérialiser — to realize, to make happen, to materialize (to…
 enAn ornament to be placed in the centre, as of a table, ceiling, etc.¦enA central article or figure.
 enA small kitchen or area for preparing food, often just a part of a room.
 eaShowing the qualities of a friendly and helpful neighbour.
@@ -1730,7 +1730,7 @@ eaSo many as to be incapable of being counted.¦enA noun that is uncountable.
 evform of accentuate — To pronounce with an accent or vocal stress.¦fvform of accentuer — to accentuate (emphasize)
 enplural of clothespin — A clip or fastener used to secure garments to a clothesline while drying, and sometimes for other…¦evform of clothespin — To affix with a clothespin.
 eathat dehydrates.¦evpresent participle and gerund of dehydrate — To remove water from; to dry up.
-evNon-Oxford British English standard spelling of familiarize — To make or become familiar with something or someone.¦fvfirst/third-person singular present…
+evNon-Oxford British English standard spelling of familiarize — To make or become familiar with something or someone.¦fvform of familiariser — to familiarize
 eaGoverned by (or as if by) a matriarch.¦eaGoverned by females, rather than by males.
 enThe setting of written material into type.¦evpresent participle and gerund of typeset — to set or compose written material into type
 enplural of adversity — The state of adverse conditions; state of misfortune or calamity.
@@ -1809,7 +1809,7 @@ evsimple past and past participle of interlock — To fit or clasp together secu
 enplural of newsletter — A periodically sent publication containing current events or the like, generally on a particular topic or…
 eaOf descriptions or distinctions based on some quality rather than on some quantity.¦enSomething qualitative.¦fafeminine singular of qualitatif — qualitative (concerned with quality rather…
 evpresent participle and gerund of subscribe — To write (one’s name) at the bottom of a document; to sign (one's name).¦enA subscription.
-enplural of complexion — The quality, colour, or appearance of the skin on the face.¦fvfirst-person plural imperfect indicative
+enplural of complexion — The quality, colour, or appearance of the skin on the face.¦fvform of complexer — to form or establish a complex (in any sense)
 enplural of copperhead — A venomous pit viper of species Agkistrodon contortrix, found in parts of North America.
 evpresent participle and gerund of forewarn — To warn in advance.¦enAn advance warning; an omen.
 enfragmentation¦evpresent participle and gerund of fragment — To break apart.
@@ -1833,7 +1833,7 @@ enplural of pocketbook — A purse or handbag.
 enThe act of storing goods in a warehouse.¦evpresent participle and gerund of warehouse — To store in a warehouse or similar.
 evform of annihilate — To reduce to nothing, to destroy, to eradicate.¦fvform of annihiler — to annihilate (to reduce to nothing, to destroy,…
 enplural of auctioneer — An individual who conducts an auction on behalf of a vendor, accepting bids to find the best price for the…¦evform of auctioneer — To sell at an auction; to auction.
-evform of comprehend — To understand or grasp fully and thoroughly; to plumb.¦fvfirst/second-person singular present indicative
+evform of comprehend — To understand or grasp fully and thoroughly; to plumb.¦fvform of comprehendre
 enplural of confection — A food item prepared very sweet, frequently decorated in fine detail, and often preserved with sugar, such…¦fnplural of confection — making, creation, development, confection
 evform of confiscate — To use one's authority to lay claim to and separate a possession from its holder.
 eaUK standard spelling of discolored — Deprived of color, or given the wrong color; pale, stained.¦evsimple past and past participle of discolour

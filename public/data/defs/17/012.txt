@@ -10,7 +10,7 @@ dncombine driver
 fnplural of maître-chanteuse
 dnplural of Majuskelschrift
 daform of makroökonomisch
-dastrong/mixed nominative masculine singular
+daform of makroökonomisch
 daform of makroökonomisch
 svform of malacostumbrar
 svform of malacostumbrar
@@ -33,12 +33,12 @@ dnmandolin concert (musical event)
 dnmandolin player, mandoliner, mandolinist
 dndative plural of Manganhalogenid
 daform of manganometrisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of manganometrisch
+daform of manganometrisch
 daform of manganometrisch
 dnmanipulability
 dnplural of Manipuliererin
-dastrong/mixed nominative/accusative feminine…
+daform of manisch-depressiv
 dnplural of Männerhasserin
 dnform of Mannschaftsraum
 dnplural of Mannschaftsriege
@@ -75,8 +75,8 @@ dnplural of Marienfelderin
 dnplural of Marienthalerin
 dapuppet
 daform of markenrechtlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of markenrechtlich
+daform of markenrechtlich
 daform of markenrechtlich
 dnform of Marketenderwagen
 dnform of Marketenderzelt
@@ -93,11 +93,11 @@ dnform of Maschendrahtzaun
 dnplural of Maschinenfabrik
 dnform of Maschinengewehr
 daform of maschinenlesbar
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of maschinenlesbar
+daform of maschinenlesbar
 daform of maschinenlesbar
 daform of maschinenmäßig
-dastrong genitive masculine/neuter singular
+daform of maschinenmäßig
 daform of maschinenmäßig
 daform of maschinenmäßig
 dnplural of Maschinensprache
@@ -112,40 +112,40 @@ svform of masculinizar
 dnantimasker (one who refuses to wear a mask in…
 dnfemale equivalent of Maskenverweigerer
 daform of masochistisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of masochistisch
 daform of masochistisch
 daform of masochistisch
-dastrong/mixed nominative masculine singular…
+daform of masochistisch
+daform of masochistisch
+daform of masochistisch
 daform of masochistisch
 daform of maßeinheitslos
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of maßeinheitslos
+daform of maßeinheitslos
 daform of maßeinheitslos
 dnplural of Massendifferenz
 dnplural of Massenerhaltung
 dnform of Massenfertigung
 dnform of Massenkunststoff
 dnform of Massenkunststoff
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of massentauglich
+daform of massentauglich
 dnmass difference, mass defect
 dnmass immigration
 dnplural of Maßgeblichkeit
 daform of maßstabgerecht
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of maßstabgerecht
-dastrong/mixed nominative/accusative feminine…
+daform of maßstabgerecht
+daform of maßstabgerecht
+daform of maßstabsgerecht
 daform of maßstabsgetreu
 daform of masturbatorisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of masturbatorisch
+daform of masturbatorisch
 daform of masturbatorisch
 dnsample case
 fvform of matérialiser
-dvsecond-person singular preterite
+dvform of materialisieren
 svgerund of materializar combined with les
 svgerund of materializar combined with los
 svgerund of materializar combined with nos
@@ -178,7 +178,7 @@ faplural of mécanothérapique
 fnplural of mécanothérapiste
 faform of mecklembourgeois
 daform of mecklenburgisch
-dastrong/mixed nominative masculine singular
+daform of mecklenburgisch
 daform of mecklenburgisch
 snplural of medellinización
 svform of medellinizar
@@ -190,19 +190,19 @@ dnplural of Medienexpertin
 dnplural of Mediengeschichte
 dnform of Medienhistoriker
 dnform of Medienhistoriker
-dastrong/mixed nominative/accusative feminine…
+daform of medienhistorisch
 daform of medienpolitisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of medienpolitisch
-dastrong/mixed nominative masculine singular
-daform of medienwirksam
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
-daform of medienwirksam
+daform of medienpolitisch
+daform of medienpolitisch
+daform of medienrechtlich
 daform of medienwirksam
 daform of medienwirksam
-dastrong/mixed nominative masculine singular…
+daform of medienwirksam
+daform of medienwirksam
+daform of medienwirksam
+daform of medienwirksam
+daform of medienwirksam
 daform of medienwirksam
 dnform of Medikalisierung
 srmediolaterally
@@ -211,15 +211,15 @@ snplural of meduloepitelioma
 dnplural of Meerwassersaline
 snmassive investigation
 daform of megalomanisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of megalomanisch
 daform of megalomanisch
 daform of megalomanisch
-dastrong/mixed nominative masculine singular…
+daform of megalomanisch
+daform of megalomanisch
+daform of megalomanisch
 daform of megalomanisch
 daform of mehrdimensional
-dastrong/mixed nominative masculine singular
+daform of mehrdimensional
 daform of mehrdimensional
 dnplural of Mehrfachbindung
 dnform of Mehrfachrasierer
@@ -228,8 +228,8 @@ dnmultiple inheritance
 dndative of Mehrfamilienhaus
 dnmulti-channel distribution, multi-channel…
 daform of mehrkomponentig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of mehrkomponentig
+daform of mehrkomponentig
 daform of mehrkomponentig
 dnform of Mehrwegfeuerzeug
 dnform of Mehrwegfeuerzeug
@@ -241,19 +241,19 @@ dnform of Meinungsforscher
 dnform of Meinungskorridor
 dnform of Meinungskorridor
 daform of melancholisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of melancholisch
 daform of melancholisch
 daform of melancholisch
-dastrong/mixed nominative masculine singular…
+daform of melancholisch
+daform of melancholisch
+daform of melancholisch
 daform of melancholisch
 danotifiable
 snmelissopalynology (study of honey)
 fvform of mélodramatiser
 fvform of mélodramatiser
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of melodramatisch
+daform of melodramatisch
 fvform of mélodramatiser
 fvform of mélodramatiser
 fvform of mélodramatiser
@@ -272,10 +272,10 @@ svgerund of menospreciar combined with les
 svgerund of menospreciar combined with los
 svform of menospreciar
 daform of menschenähnlich
-dastrong/mixed nominative masculine singular
+daform of menschengemacht
 daanthropomorphic
 dnfemale equivalent of Menschenhändler (“human…
-dastrong/mixed nominative/accusative feminine…
+daform of menschenunwürdig
 dnform of Menschenversuch
 dnchange of mentality, change of attitude
 svform of mercantilizar
@@ -296,26 +296,26 @@ fvform of merchandiser
 saplural of mesangiocapilar
 saform of mesoproterozoico
 saform of mesoproterozoico
-dastrong/mixed nominative/accusative feminine…
+daform of messingummantelt
 saform of metabidisminuido
 saform of metabidisminuido
 snplural of metaconocimiento
 faplural of métalinguistique
 daform of metallähnlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of metallähnlich
 daform of metallähnlich
 daform of metallähnlich
-dastrong/mixed nominative masculine singular…
+daform of metallähnlich
+daform of metallähnlich
+daform of metallähnlich
 daform of metallähnlich
 dndative plural of Metallgeschmack
 dnplural of Metallgewinnung
 dnplural of Metalloberfläche
 faplural of métalloplastique
 daform of metallorganisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of metallorganisch
+daform of metallorganisch
 daform of metallorganisch
 dndative plural of Metallothionein
 faform of métallotolérant
@@ -351,8 +351,8 @@ fametapsychological
 saform of metasedimentario
 svform of metastatizar
 daform of metatheoretisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of metatheoretisch
+daform of metatheoretisch
 daform of metatheoretisch
 faplural of météorographique
 fnmethylsiloxane
@@ -420,22 +420,22 @@ snplural of microvasculatura
 fnplural of microzooplancton
 daform of mikrobiologisch
 daform of mikrokristallin
-dastrong/mixed nominative masculine singular
+daform of mikrokristallin
 daform of mikrokristallin
 daform of mikromechanisch
-dastrong/mixed nominative masculine singular
+daform of mikromechanisch
 daform of mikromechanisch
 daform of mikroökonomisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of mikroökonomisch
+daform of mikroökonomisch
 daform of mikroökonomisch
 daform of mikroskopisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of mikroskopisch
 daform of mikroskopisch
 daform of mikroskopisch
-dastrong/mixed nominative masculine singular…
+daform of mikroskopisch
+daform of mikroskopisch
+daform of mikroskopisch
 daform of mikroskopisch
 dnmicrowave filter
 dndative plural of Mikrowellenherd
@@ -448,11 +448,11 @@ dnform of Militärbündnis
 dnform of Militärfahrzeug
 dnform of Militärflugplatz
 dvform of militarisierend
-dvstrong genitive masculine/neuter singular
-dvstrong/mixed nominative masculine singular
 dvform of militarisierend
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of militarisierend
+dvform of militarisierend
+daform of militaristisch
+daform of militaristisch
 dndative plural of Milliardenmarkt
 dnform of Millardenmarkt
 dnform of Millimeterpapier
@@ -460,7 +460,7 @@ daform of millionenschwer
 svform of mimeografiar
 dnplural of Mindelheimerin
 dnminority owner, minority shareholder (a person…
-dastrong/mixed nominative/accusative feminine…
+daform of minderqualitativ
 dnform of Minenministerium
 dnmineral concentrate
 frmineralogically (with respect to mineralogy)
@@ -476,8 +476,8 @@ svgerund of miniaturizar combined with nos
 svform of miniaturizar
 dnform of Miniaturporträt
 snmini-concentration
-dastrong/mixed nominative/accusative feminine…
-svfirst-person plural present subjunctive
+daform of minimalistisch
+svform of ministerializar
 svform of ministerializar
 svform of ministerializar
 svform of ministerializado
@@ -501,21 +501,21 @@ svform of minusvalorar
 dnform of Mischkunststoff
 dnform of Mischpolymerisat
 dnform of Mischpolymerisat
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of missionarisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of missbräuchlich
+daform of missbräuchlich
 daform of missionarisch
 daform of missionarisch
 daform of missionarisch
-dastrong/mixed nominative masculine singular…
+daform of missionarisch
+daform of missionarisch
+daform of missionarisch
+daform of missionarisch
 daform of missionarisch
 dnsynonym of Fehlkommunikation (“miscommunication”)
 dngenitive of Misstrauensvotum
 daform of missvergnügt
 daform of missvergnügt
-dastrong/mixed nominative masculine singular…
+daform of missvergnügt
 daform of missvergnügt
 dnmember function
 fvform of mithridatiser
@@ -526,18 +526,18 @@ dnform of Mitleidenschaft
 dnform of Mittelaltermarkt
 dnform of Mittelamerikaner
 daform of mittelfränkisch
-dastrong/mixed nominative masculine singular
+daform of mittelfränkisch
 daform of mittelfränkisch
 dnform of Mittelgewichtler
-dastrong/mixed nominative/accusative feminine…
+daform of mittelgriechisch
 daMiddle Neolithic (of or pertaining to a time…
 daform of mittelozeanisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of mittelozeanisch
+daform of mittelozeanisch
 daform of mittelozeanisch
 daform of mittelrheinisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of mittelrheinisch
+daform of mittelrheinisch
 daform of mittelrheinisch
 daform of mittelständisch
 dnfemale equivalent of Mittelstreckler
@@ -548,18 +548,18 @@ dnplural of Mödlareutherin
 dnform of Molkereibetrieb
 dnform of Molkereiprodukt
 dnform of Molybdändisulfid
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-daform of molybdänreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of molybdänhaltig
+daform of molybdänhaltig
 daform of molybdänreich
 daform of molybdänreich
 daform of molybdänreich
-dastrong/mixed nominative masculine singular…
 daform of molybdänreich
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of molybdänreich
+daform of molybdänreich
+daform of molybdänreich
+daform of molybdänreich
+daform of molybdathaltig
+daform of molybdathaltig
 dndative plural of Molybdophosphat
 dnform of Monatsverdienst
 dnA native or resident of Mönchengladbach
@@ -571,7 +571,7 @@ fvform of monochromatiser
 fvform of monochromatiser
 fvform of monochromatiser
 fvform of monochromatiser
-fvfirst-person plural imperfect indicative
+fvform of monochromatiser
 fnplural of monochromatopsie
 faplural of monoélectronique
 faform of monofonctionnel
@@ -581,14 +581,14 @@ fvform of monophosphoryler
 fvform of monophosphorylé
 fvform of monophosphoryler
 fvform of monophosphoryler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of monophosphoryler
+fvform of monophosphoryler
 dnmonophthongization
 fvform of monophtonguer
 fvform of monophtonguer
 fvform of monophtonguer
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of monopolistisch
+daform of monopolistisch
 fnmonoprogramming
 dnform of Montagnachmittag
 dngenitive of Montagnachmittag
@@ -635,7 +635,7 @@ famulticulturalist
 saplural of multidispositivo
 samultispeciality
 faform of multifactoriel
-dastrong/mixed nominative/accusative feminine…
+daform of multifunktionell
 dnmultifunction watch
 frmultilaterally
 fnplural of multilatéralisme
@@ -649,7 +649,7 @@ fvform of multiprogrammer
 fvform of multiprogrammer
 fvform of multiprogrammer
 fvform of multiprogrammer
-fvfirst-person plural imperfect indicative
+fvform of multiprogrammer
 famulti-owner
 saform of multirreflector
 saform of multirreflector
@@ -681,16 +681,16 @@ dnform of Muskatgeschmack
 dnplural of Muskeldystrophie
 dnsynonym of Prototyping
 dnplural of Mustererkennung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of mutterfadennackt
+daform of muttersprachlich
 dnplural of Nachbearbeitung
 daform of nachdrücklich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of nachdrücklich
 daform of nachdrücklich
 daform of nachdrücklich
-dastrong/mixed nominative masculine singular…
+daform of nachdrücklich
+daform of nachdrücklich
+daform of nachdrücklich
 dnfollow-on treaty
 dndative plural of Nachfolgemodell
 dnform of Nachfolgermodell
@@ -701,16 +701,16 @@ dnexcess demand (a situation where the quantity of…
 dnform of Nachkommaanteil
 dnheir
 daform of nachsasanidisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of nachsasanidisch
-dastrong/mixed nominative/accusative feminine…
+daform of nachsasanidisch
+daform of nachsasanidisch
+daform of nachsassanidisch
 dnnightingale floor
 dnform of Nachtjagdflieger
 dnsupplementary budget (an additional budget plan…
 daform of nachtschwarz
 daform of nachtschwarz
-dastrong/mixed nominative masculine singular…
+daform of nachtschwarz
 daform of nachtschwarz
 dnsynonym of Nachtspeicherheizung
 dnnight watchman state
@@ -728,7 +728,7 @@ svgerund of nacionalizar combined with nos
 svform of nacionalizar
 dnform of Nacktnasenwombat
 dnnail wedge resection, partial nail avulsion…
-dastrong/mixed nominative/accusative feminine…
+daform of nährstoffreich
 dnplural of Nährstoffzufuhr
 dnform of Nahrungsaufnahme
 dnform of Nahtoderlebnis
@@ -744,14 +744,14 @@ snplural of narcoinvernadero
 snplural of narcolaboratorio
 dnform of Nasenscheidewand
 daform of nationalbewusst
-dastrong genitive masculine/neuter singular
+daform of nationalbewusst
 daform of nationalbewusst
 daform of nationalbewusst
 dndative plural of Nationalgericht
 dnform of Nationalgericht
 fvform of nationaliser
 fvform of nationaliser
-dvsecond-person singular preterite
+dvform of nationalisieren
 dnnational literature (the entirety of a nation's…
 dnplural of Nationalökonomie
 dnfemale national player (female member of a…
@@ -767,33 +767,33 @@ dnform of Natriumhyperoxid
 dnplural of Natriummineral
 dnsodium tetraborate
 dnsodium compounds
-dastrong/mixed nominative/accusative feminine…
-daform of naturbelassen
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of naturalistisch
 daform of naturbelassen
 daform of naturbelassen
 daform of naturbelassen
-dastrong/mixed nominative masculine singular…
+daform of naturbelassen
+daform of naturbelassen
+daform of naturbelassen
+daform of naturbelassen
 daform of naturbelassen
 dnnaturalist (expert in natural history)
 daform of naturhistorisch
 dnplural of Naturkundlerin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of nazifreundlich
+daform of nazifreundlich
 dnplural of Neandertalerin
 dnform of Nebenläufigkeit
 dnform of Nebennierenmark
 dnplural of Nebennierenrinde
 daform of nebensächlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of nebensächlich
 daform of nebensächlich
-dastrong/mixed nominative masculine singular…
+daform of nebensächlich
+daform of nebensächlich
+daform of nebensächlich
 daform of nebensächlich
 dndative plural of Nebenschauplatz
-dastrong/mixed nominative/accusative feminine…
+daform of nebenwirkungsarm
 dnplural of Neckarsulmerin
 saform of nefroesclerótico
 saform of nefroesclerótico
@@ -804,7 +804,7 @@ svgerund of neocolonizar combined with les
 svgerund of neocolonizar combined with los
 svgerund of neocolonizar combined with nos
 svform of neocolonizar
-dastrong/mixed nominative/accusative feminine…
+daform of neodarwinistisch
 saplural of neoexpresionista
 daneo-Lamarckian
 snNeo-Malthusianism
@@ -817,14 +817,14 @@ saform of neotestamentario
 saform of neotestamentario
 faform of néo-traditionnel
 daform of neovitalistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of neovitalistisch
+daform of neovitalistisch
 daform of neovitalistisch
 dnform of Netzaktivistin
 dnneuropterid (Neuropterida)
 dnform of Neujahrsvorsatz
 dnplural of Neuleiningerin
-dastrong/mixed nominative masculine singular
+daform of neunhundertfach
 danine-hundred-year
 daeighty-ninth
 drfifty-nine times
@@ -835,14 +835,14 @@ daseventy-ninth
 drforty-nine times
 daforty-ninth
 drtwenty-nine times
-dastrong/mixed nominative masculine singular
-dastrong/mixed nominative/accusative feminine…
+daform of neunzehnstündig
+daform of neunzigprozentig
 drninety thousand times
 daninety-thousandth
 dnplural of Neuorientierung
 daform of neuroanatomisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of neuroanatomisch
+daform of neuroanatomisch
 daform of neuroanatomisch
 faplural of neurobiochimique
 saplural of neuroconductual
@@ -859,7 +859,7 @@ fnplural of neuropsychologie
 snneurosporaxanthin
 snplural of neurotoxicología
 dnplural of Neuseeländerin
-dastrong/mixed nominative/accusative feminine…
+daform of neutestamentlich
 dnplural of Neutralisierung
 dnneutron bombardment
 dndative of Neutroneneinfang
@@ -869,99 +869,99 @@ dna female retail salesperson who sells new cars
 dnplural of Nicaraguanerin
 dnform of Nichteisenmetall
 dnform of Nichteisenmetall
-dastrong/mixed nominative/accusative feminine…
+daform of nichtenzymatisch
 danon-working, not employed
 daform of nichtessentiell
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nichtessentiell
+daform of nichtessentiell
 daform of nichtessentiell
 daform of nichteuklidisch
-dastrong/mixed nominative masculine singular
+daform of nichteuklidisch
 daform of nichteuklidisch
 danoninstrumental
 daform of nichtkristallin
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nichtkristallin
+daform of nichtkristallin
 daform of nichtkristallin
 daform of nichtmagnetisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nichtmagnetisch
+daform of nichtmagnetisch
 daform of nichtmagnetisch
 daform of nichtmenschlich
 daform of nichtmetallisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nichtmetallisch
+daform of nichtmetallisch
 dndative plural of Nichtmetalloxid
 dnform of Nichtmetalloxid
 daform of nichtoxidierend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of nichtoxidierend
-dastrong/mixed nominative/accusative feminine…
+daform of nichtoxidierend
+daform of nichtoxidierend
+daform of nichtperturbativ
 dnplural of Nichtraucherin
 dnplural of Nichtswisserin
-dastrong/mixed nominative/accusative feminine…
+daform of nichtsymbiotisch
 dndative plural of Nickelarsenkies
 dnform of Nickelarsenkies
 dnnickel production
 daform of niederbayerisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of niederbayerisch
+daform of niederbayerisch
 daform of niederbayerisch
 dalow-energy
 dareferring to High German ~ Standard German as…
 dnplural of Niederländerin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of niederländisch
+daform of niederländisch
 dnform of Niedermacherin
 daform of niedermolekular
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of niedermolekular
+daform of niedermolekular
 daform of niederrheinisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of niederrheinisch
+daform of niederrheinisch
 daform of niederrheinisch
 daform of niedersächsisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
 daform of niedersächsisch
-dastrong/mixed nominative/accusative feminine…
+daform of niedersächsisch
+daform of niedersächsisch
+daform of niederschlagsarm
 darainless, free of precipitation
 dnform of Niederstotzinger
-dastrong/mixed nominative/accusative feminine…
-daform of nierentoxisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of niederträchtig
 daform of nierentoxisch
 daform of nierentoxisch
 daform of nierentoxisch
-dastrong/mixed nominative masculine singular…
 daform of nierentoxisch
-daform of nikotinhaltig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of nierentoxisch
+daform of nierentoxisch
+daform of nierentoxisch
+daform of nierentoxisch
 daform of nikotinhaltig
 daform of nikotinhaltig
 daform of nikotinhaltig
-dastrong/mixed nominative masculine singular…
+daform of nikotinhaltig
+daform of nikotinhaltig
+daform of nikotinhaltig
+daform of nikotinhaltig
 daform of nikotinhaltig
 dnplural of Nitroverbindung
 svform of nixtamalizar
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative masculine singular
+daform of nobelpreiswürdig
+daform of nomenklatorisch
 dnplural of Nordeuropäerin
 dnplural of Nordhausenerin
-dastrong/mixed nominative masculine singular
+daform of norditalienisch
 daNorth Low German
 danortheast-Chinese; Manchurian
 dnsomeone from North Rhine-Westphalia
 daform of nordwestdeutsch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nordwestdeutsch
+daform of nordwestdeutsch
 daform of nordwestdeutsch
 dnplural of Normalbedingung
 daform of normalgewichtig
-dastrong/mixed nominative masculine singular
+daform of normalgewichtig
 daform of normalgewichtig
 dndative plural of Normalpotential
 snplural of normativización
@@ -974,13 +974,13 @@ saform of norsantandereano
 saform of norsantandereano
 dnplural of Nostrifizierung
 faneo-testamentary, New Testament
-dastrong/mixed nominative/accusative feminine…
+daform of nowomoskowskisch
 saform of nucleoenergético
 saform of nucleoenergético
 dnform of Nuklearbrennstab
 daform of nulldimensional
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nulldimensional
+daform of nulldimensional
 daform of nulldimensional
 dnform of Nullenergiehaus
 dnform of Nullenergiehaus
@@ -989,8 +989,8 @@ dnplural of Nullpunktenergie
 dnutility maximization
 dnutility minimization
 daform of nutznießerisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of nutznießerisch
+daform of nutznießerisch
 daform of nutznießerisch
 dnplural of Nutztierhaltung
 dnterms and conditions
@@ -1000,22 +1000,22 @@ dnplural of Oberaufseherin
 dnsurface chemistry
 dnprotective coating (surface protection)
 daform of oberflächlich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of oberflächlich
 daform of oberflächlich
-dastrong/mixed nominative masculine singular…
+daform of oberflächlich
+daform of oberflächlich
+daform of oberflächlich
 daform of oberflächlich
 dnplural of Oberhausenerin
 daform of oberlausitzisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of oberlausitzisch
+daform of oberlausitzisch
 daform of oberlausitzisch
 dnform of Oberneukirchener
 dnform of Oberösterreicher
 dnform of Oberstaatsanwalt
 dnplural of Oberwalliserin
-dastrong/mixed nominative/accusative feminine…
+daform of objektorientiert
 faform of observationnel
 snplural of obstaculización
 svgerund of obstaculizar combined with las
@@ -1051,8 +1051,8 @@ dnoctacyanomolybdate
 snplural of oligarquización
 snplural of oligomerización
 daform of oligopolistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of oligopolistisch
+daform of oligopolistisch
 daform of oligopolistisch
 snplural of oligopolización
 fnomnibenevolence
@@ -1062,11 +1062,11 @@ saform of oncohematológico
 saform of onfalomesentérico
 saomphalomesenteric
 daform of onomasiologisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of onomasiologisch
+daform of onomasiologisch
 daform of onomasiologisch
 daform of onomatopoetisch
-dastrong/mixed nominative masculine singular
+daform of onomatopoetisch
 daform of onomatopoetisch
 fnplural of ontogénéticienne
 snplural of operativización
@@ -1078,12 +1078,12 @@ faplural of opisthogastrique
 fropotherapeutically, in an opotherapeutic way
 daform of opportunistisch
 daform of oppositionell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of oppositionell
 daform of oppositionell
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of oppositionell
+daform of oppositionell
+daform of oppositionell
+daform of oppositionell
 daform of oppositionell
 fnplural of optoélectronique
 dnplural of Orangenmarmelade
@@ -1118,7 +1118,7 @@ fvform of orthonormaliser
 fvform of orthonormaliser
 fvform of orthonormaliser
 fvform of orthonormaliser
-fvfirst-person plural imperfect indicative
+fvform of orthonormaliser
 faorthophosphoric
 fnorthophoto, orthophotograph
 faplural of orthosympathique
@@ -1131,11 +1131,11 @@ dnplural of Ostafrikanerin
 daform of ostchinesisch
 snplural of osteoprotegerina
 dnplural of Österreicherin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of österreichisch
+daform of österreichisch
 daform of ostgrönländisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ostgrönländisch
+daform of ostgrönländisch
 daform of ostgrönländisch
 daEast Austrian
 dnoutdoor clothing
@@ -1151,7 +1151,7 @@ fnplural of oxytétrafluorure
 dnsynonym of Paläoanthropologie
 dnpalaeoclimatology
 daform of paläontologisch
-dastrong/mixed nominative masculine singular
+daform of paläontologisch
 daform of paläontologisch
 dnkeffiyeh
 daform of palästinensisch
@@ -1169,8 +1169,8 @@ saform of paleosismológico
 saform of paleosismológico
 dndative plural of Palladiumgehalt
 daform of palladiumhaltig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of palladiumhaltig
+daform of palladiumhaltig
 daform of palladiumhaltig
 fnplural of panier-entonnoir
 dnform of Panzerkampfwagen
@@ -1180,15 +1180,15 @@ daPapua New Guinean
 snplural of parabenzoquinona
 saform of parabidisminuido
 saform of parabidisminuido
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of paradigmatisch
+daform of paradigmatisch
 dnform of Paragrafenreiter
 dnform of Paragrafenreiter
-dastrong/mixed nominative/accusative feminine…
+daform of paralinguistisch
 frparallactically
 fvform of paralléliser
 fvform of paralléliser
-dvsecond-person singular preterite
+dvform of parametrisieren
 snplural of parametrización
 svgerund of parametrizar combined with las
 svgerund of parametrizar combined with les
@@ -1203,8 +1203,8 @@ faform of paratuberculeux
 saform of parauniversitario
 sauniversity-level (but not at a university)
 daform of parenchymatisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of parenchymatisch
+daform of parenchymatisch
 daform of parenchymatisch
 frparliamentarily
 svform of parroquializar
@@ -1243,12 +1243,12 @@ svform of particularizar
 dnsynonym of Existenzquantor
 fvform of partitionner
 fvform of partitionner
-dastrong/mixed nominative/accusative feminine…
+daform of partizipatorisch
 dnform of Partschinserin
 dndative plural of Passagierschiff
 daform of patentrechtlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of patentrechtlich
+daform of patentrechtlich
 daform of patentrechtlich
 srpaternalistically
 daform of paternalistisch
@@ -1257,7 +1257,7 @@ daform of patriarchalisch
 daform of patriarchalisch
 frpatrilaterally
 snplural of patrilinealidad
-svfirst-person plural present subjunctive
+svform of patrimonializar
 svform of patrimonializar
 svform of patrimonializar
 saable to be part of the heritage
@@ -1279,7 +1279,7 @@ svgerund of peatonalizar combined with les
 svgerund of peatonalizar combined with los
 svgerund of peatonalizar combined with nos
 svform of peatonalizar
-dastrong/mixed nominative/accusative feminine…
+daform of pechrabenschwarz
 fapectocellulosic
 fnplural of pédopornographie
 fvform of peinturlurer
@@ -1297,7 +1297,7 @@ fvform of perfectionner
 fvform of perfectionner
 fvform of perfectionner
 srform of perfectamente
-dvsecond-person singular preterite
+dvform of perfektionieren
 snperfluorodecalin
 snplural of performatividad
 saform of pericardiofrénico
@@ -1328,7 +1328,7 @@ fvform of perquisitionner
 fvform of perquisitionner
 fvform of perquisitionner
 fvform of perquisitionner
-fvfirst-person plural imperfect indicative
+fvform of perquisitionner
 fvform of perroqueter
 svgerund of personalizar combined with las
 svgerund of personalizar combined with les
@@ -1344,23 +1344,23 @@ svgerund of personificar combined with les
 svgerund of personificar combined with los
 svform of personificar
 dnplural of Personifikation
-dvsecond-person singular preterite
+dvform of personifizieren
 fvform of personnaliser
 fvform of personnaliser
 fvform of personnaliser
 fvform of personnifier
 fvform of personnifier
 daform of perspektivlos
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of perspektivlos
-dastrong/mixed nominative/accusative feminine…
+daform of perspektivlos
+daform of perspektivlos
+daform of perspektivlos
 daform of pessimistisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of pessimistisch
 daform of pessimistisch
-dastrong/mixed nominative masculine singular…
+daform of pessimistisch
+daform of pessimistisch
+daform of pessimistisch
 daform of pessimistisch
 dnplural of Petersburgerin
 dnplural of Petersiliensoße
@@ -1374,29 +1374,29 @@ dnform of Pflanzenwachstum
 daform of pflegebedürftig
 daform of pflegebedürftig
 daform of pflegeleicht
-dastrong/mixed nominative masculine singular…
 daform of pflegeleicht
-dastrong/mixed nominative/accusative feminine…
-daform of pflichtmäßig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of pflegeleicht
+daform of pflichtbewusst
 daform of pflichtmäßig
 daform of pflichtmäßig
 daform of pflichtmäßig
-dastrong/mixed nominative masculine singular…
+daform of pflichtmäßig
+daform of pflichtmäßig
+daform of pflichtmäßig
+daform of pflichtmäßig
 daform of pflichtmäßig
 daform of pflichtschuldig
-dastrong genitive masculine/neuter singular
+daform of pflichtschuldig
 daform of pflichtschuldig
 daform of pflichtschuldig
 dacompulsorily insured
 daform of pflichtwidrig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of pflichtwidrig
 daform of pflichtwidrig
 daform of pflichtwidrig
-dastrong/mixed nominative masculine singular…
+daform of pflichtwidrig
+daform of pflichtwidrig
+daform of pflichtwidrig
 daform of pflichtwidrig
 faphallogocentric
 fnphallogocentrism
@@ -1408,14 +1408,14 @@ dapharmacokinetic
 daform of pharmakologisch
 dvform of pharyngalisieren
 dvform of pharyngalisieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of pharyngalisieren
+dvform of pharyngalisieren
 dnpharyngealization
 fnplural of phénoménologiste
 fnplural of phéochromocytome
 daform of philatelistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of philatelistisch
+daform of philatelistisch
 daform of philatelistisch
 dnform of Philippinenadler
 dnform of Philippinenadler
@@ -1459,8 +1459,8 @@ fvform of photopolymériser
 fvform of photopolymérisé
 fvform of photopolymériser
 fvform of photopolymériser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of photopolymériser
+fvform of photopolymériser
 fnplural of photosensibilité
 svform of photoshopear
 frphrenologically
@@ -1487,8 +1487,8 @@ dnplural of Plastproduktion
 dnplatinum catalyst
 dnplural of Plattbauchspinne
 daform of plättchenförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of plättchenförmig
+daform of plättchenförmig
 daform of plättchenförmig
 dndative plural of Plattengeschäft
 dnform of Plattengeschäft
@@ -1497,12 +1497,12 @@ dnplatform economy (an economic system where…
 snplural of pleuronectiforme
 dnplum pudding model
 daform of pluralistisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of pluralistisch
 daform of pluralistisch
 daform of pluralistisch
-dastrong/mixed nominative masculine singular…
+daform of pluralistisch
+daform of pluralistisch
+daform of pluralistisch
 daform of pluralistisch
 snmulticulturality
 snmulticulturalism
@@ -1514,7 +1514,7 @@ svgerund of pluriemplear combined with nos
 svform of pluriemplear
 saform of plurilingüístico
 saform of plurilingüístico
-svthird-person plural present subjunctive
+svform of plurinacionalizar
 svform of plurinacionalizar
 svform of plurinacionalizar
 svform of plurinacionalizar
@@ -1532,8 +1532,8 @@ dnform of Podiumsgespräch
 fnsurgeonfish
 snplural of polarizabilidad
 daform of polarographisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of polarographisch
+daform of polarographisch
 daform of polarographisch
 snplural of poliadenilación
 saform of polifarmacológico
@@ -1549,11 +1549,11 @@ saform of politransfundido
 saform of politraumatizado
 dndative plural of Polizeiaufgebot
 dnform of Polizeiaufgebot
-dastrong/mixed nominative/accusative feminine…
+daform of polizeibekannt
 dnform of Polizeidirektor
 daform of polizeitaktisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of polizeitaktisch
+daform of polizeitaktisch
 daform of polizeitaktisch
 fvform of polychromiser
 fvform of polychromiser
@@ -1573,7 +1573,7 @@ fvform of polyploïdiser
 fvform of polyploïdiser
 fvform of polyploïdiser
 daform of polysynthetisch
-dastrong genitive masculine/neuter singular
+daform of polysynthetisch
 daform of polysynthetisch
 daform of polysynthetisch
 faform of polytechnicien
@@ -1585,15 +1585,15 @@ svgerund of pormenorizar combined with los
 svgerund of pormenorizar combined with nos
 svform of pormenorizar
 daform of pornografisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of pornografisch
 daform of pornografisch
 daform of pornografisch
-dastrong/mixed nominative masculine singular…
 daform of pornografisch
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of pornografisch
+daform of pornografisch
+daform of pornografisch
+daform of pornographisch
+daform of pornographisch
 snhelicopter carrier
 snseaplane tender
 fnhelicopter carrier
@@ -1603,19 +1603,19 @@ fvform of portraiturer
 fvform of portraiturer
 dnform of Porträtmedaillon
 daform of portugiesisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of portugiesisch
 daform of portugiesisch
 daform of portugiesisch
-dastrong/mixed nominative masculine singular…
+daform of portugiesisch
+daform of portugiesisch
+daform of portugiesisch
 daform of portugiesisch
 saform of poscontemporáneo
 saform of poscontemporáneo
 saform of posestreptocócico
 sapoststreptococcal
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of positivistisch
+daform of positivistisch
 fvform of postaccélérer
 fvform of postaccélérer
 fvform of postaccélérer
@@ -1642,8 +1642,8 @@ fvform of postsynchroniser
 fvform of postsynchronisé
 fvform of postsynchroniser
 fvform of postsynchroniser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of postsynchroniser
+fvform of postsynchroniser
 dapostulatory
 svform of potencializar
 svgerund of potencializar combined with la
@@ -1662,20 +1662,20 @@ fvform of potentialiser
 fvform of potentialiser
 fnplural of potentialisation
 fvform of potentialiser
-dastrong/mixed nominative/accusative feminine…
+daform of potentiometrisch
 daform of potenzsteigernd
-dastrong genitive masculine/neuter singular
+daform of potenzsteigernd
 daform of potenzsteigernd
 daform of potenzsteigernd
 dnplural of Präantepänultima
 daform of präfaschistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of präfaschistisch
+daform of präfaschistisch
 daform of präfaschistisch
 dnform of Prambachkirchner
 daform of präpubertierend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of präpubertierend
+daform of präpubertierend
 daform of präpubertierend
 dnpluperfect
 dnplural of Prätorianergarde
@@ -1762,12 +1762,12 @@ svform of preinscribir
 svform of preinscribir
 daform of preisbewusst
 daform of preisbewusst
-dastrong/mixed nominative masculine singular…
+daform of preisbewusst
 daform of preisbewusst
 dnprice determination; fixing (the process of…
 daform of preisgekrönt
 daform of preisgekrönt
-dastrong/mixed nominative masculine singular…
+daform of preisgekrönt
 daform of preisgekrönt
 daform of preisverdächtig
 snplural of prejudicialidad
@@ -1807,7 +1807,7 @@ fvform of présélectionner
 fvform of présélectionner
 fvform of présélectionner
 fvform of présélectionner
-fvfirst-person plural imperfect indicative
+fvform of présélectionner
 srpreservatively
 saplural of presidencialista
 fvform of présidentialiser
@@ -1816,12 +1816,12 @@ fvform of présidentialiser
 fvform of présidentialisé
 fvform of présidentialiser
 fvform of présidentialiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of présidentialiser
+fvform of présidentialiser
 frpre-Socratically
 svform of presolicitar
 frpresumptuously
-dastrong/mixed nominative/accusative feminine…
+daform of pressesprachlich
 dncafetière
 snplural of prestidigitadora
 snplural of presupuestación
@@ -1867,23 +1867,23 @@ svform of principalizar
 svform of principalizar
 saform of principeduardino
 saform of principeduardino
-dastrong/mixed nominative masculine singular
+daform of privatrechtlich
 srin a privileged manner
 daform of privilegiert
-dastrong/mixed nominative masculine singular…
+daform of privilegiert
 daform of privilegiert
 daform of probabilistisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of probabilistisch
+daform of probabilistisch
 daform of probabilistisch
 fvform of problématiser
 fvform of problématiser
 daform of problematisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of problematisch
 daform of problematisch
-dastrong/mixed nominative masculine singular…
+daform of problematisch
+daform of problematisch
+daform of problematisch
 daform of problematisch
 fvform of problématiser
 svform of problematizar
@@ -1900,14 +1900,14 @@ dnform of Produktionsland
 dnform of Produktvergleich
 dnform of Produktvergleich
 daform of proeuropäisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of proeuropäisch
 daform of proeuropäisch
 daform of proeuropäisch
-dastrong/mixed nominative masculine singular…
 daform of proeuropäisch
-svfirst-person plural present subjunctive
+daform of proeuropäisch
+daform of proeuropäisch
+daform of proeuropäisch
+svform of profesionalizar
 snplural of profesionalidad
 svform of profesionalizar
 svform of profesionalizar
@@ -1932,25 +1932,25 @@ svform of profesionalizar
 svform of profesionalizar
 daform of professionell
 daform of professionell
-dastrong/mixed nominative masculine singular…
+daform of professionell
 daform of professionell
 fvform of professionnaliser
 fvform of professionnaliser
 fvform of professionnaliser
-fvsecond-person plural present indicative
+fvform of professionnaliser
 snplural of profibrinolisina
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of prognostizierbar
+dvform of prognostizieren
 fapro-government
 snplural of programabilidad
 srprogrammatically
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of programmatisch
+daform of programmatisch
+daform of programmierbar
+daform of programmierbar
 dnsoftware framework
 fnplural of prohibitionnisme
-dvsecond-person singular preterite
+dvform of prokrastinieren
 snplural of proletarización
 svgerund of proletarizar combined with las
 svgerund of proletarizar combined with les
@@ -1968,14 +1968,14 @@ svform of pronominalizar
 fvform of pronostiquer
 fvform of pronostiquer
 daform of propädeutisch
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of propädeutisch
 daform of propädeutisch
 daform of propädeutisch
-dastrong/mixed nominative masculine singular…
 daform of propädeutisch
-dastrong/mixed nominative/accusative feminine…
+daform of propädeutisch
+daform of propädeutisch
+daform of propädeutisch
+daform of propagandistisch
 faform of propalestinien
 frpropaedeutically
 dna companion of Muhammed, i.e. one of his…
@@ -1989,8 +1989,8 @@ fnplural of propriorécepteur
 fvform of prosélytiser
 fvform of prosélytiser
 daform of prosopografisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of prosopografisch
+daform of prosopografisch
 daform of prosopografisch
 faplural of prosopographique
 snplural of protagonización

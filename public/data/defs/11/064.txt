@@ -1376,7 +1376,7 @@ svinfinitive of archivar combined with los
 svthird-person plural imperative of arrastrar…
 svform of arrebatar
 saplural of asfixiante
-svthird-person plural present subjunctive
+svform of aterrorizar
 svform of atiborrar
 snplural of audiolibro
 svfeminine singular of autenticado
@@ -1415,7 +1415,7 @@ svform of desempacar
 svonly used in te ... desentiende, syntactic…
 svform of desesperar
 svgerund of desfalcar
-svfirst/third-person singular present subjunctive
+svform of deshabilitar
 svinfinitive of deshacer combined with las
 svform of deshonrar
 safeminine singular of deslenguado
@@ -1576,7 +1576,7 @@ fvform of comporter
 fvform of condamner
 fvform of conformer
 fvform of contrevenir
-fvfirst-person plural present indicative
+fvform of coordonner
 fvform of corroborer
 fncryptology
 fvfeminine singular of décarcassé
@@ -1591,12 +1591,12 @@ fvform of déraisonner
 fvform of dérouiller
 fvpast participle of désescalader
 fvform of déverser
-fvsecond-person plural imperfect indicative
+fvform of distribuer
 fvform of éclaircir
 fvform of éclairer
 fvform of écrouler
 fvform of effectuer
-fvfirst-person plural imperfect indicative
+fvform of emménager
 fremotively
 fafeminine plural of empaqueté
 fvform of encaisser
@@ -1636,7 +1636,7 @@ fndrug trafficking
 fanaturopathic
 fafeminine plural of obéissant
 faplural of orgasmique
-fvfirst-person plural imperfect indicative
+fvform of parcourir
 fafeminine plural of percutant
 faperforating
 fafeminine singular of phénicien
@@ -1671,7 +1671,7 @@ fvform of répercuter
 fvform of reprendre
 fvform of respirer
 fvform of respirer
-fvfirst/second-person singular present indicative
+fvform of retranscrire
 fvform of réutiliser
 fafeminine plural of révoltant
 fnriboflavin
@@ -1751,10 +1751,10 @@ svgerund of colocar combined with la
 svinfinitive of comprimir combined with lo
 saprovable
 svinfinitive of conducir combined with les
-svthird-person singular present indicative
+svform of confeccionar
 svgerund of conmover
 svinfinitive of consentir combined with le
-svfirst-person plural present subjunctive
+svform of contener
 sna type of collective housing
 snconvocation
 samasculine plural of correctivo
@@ -1771,7 +1771,7 @@ samasculine plural of demoledor
 svform of demoler
 svform of derribar
 svinfinitive of derrochar combined with lo
-svfirst-person plural present subjunctive
+svform of derrocar
 svmasculine plural of derrumbado
 svform of desafiar
 svpast participle of desagradar
@@ -1790,7 +1790,7 @@ svinfinitive of desplazar combined with lo
 svform of desplomar
 svfeminine plural of desplumado
 svinfinitive of desplumar combined with lo
-svfirst/third-person singular present subjunctive
+svform of despotricar
 samasculine plural of desprolijo
 safeminine plural of desterrado
 svform of destruir
@@ -1803,7 +1803,7 @@ svgerund of dormir combined with me
 svpast participle of eclosionar
 svinfinitive of eliminar combined with les
 svfeminine singular of embadurnado
-svfirst-person plural present subjunctive
+svform of embarcar
 svmasculine plural of embelesado
 svgerund of enarbolar
 svform of encabezar
@@ -1891,7 +1891,7 @@ svform of practicar
 svinfinitive of practicar combined with se
 svgerund of prejuzgar
 svform of presentir
-svfirst-person plural present subjunctive
+svform of preservar
 snprevalence
 svinfinitive of producir combined with las
 svform of prohibir
@@ -1900,7 +1900,7 @@ svform of proponer
 svgerund of provenir
 snpointillism
 svform of quebrantar
-svthird-person singular present indicative
+svform of racionalizar
 snreabsorption
 svinfinitive of reafirmar combined with se
 svform of reagrupar
@@ -1928,7 +1928,7 @@ svinfinitive of silenciar combined with te
 svform of servir
 svform of sobresaltar
 svalternative form of sobreestimar
-svfirst-person plural present subjunctive
+svform of sospechar
 snalternative form of suscriptor
 svmasculine plural of subsidiado
 svgerund of sujetar combined with le
@@ -1941,22 +1941,22 @@ daform of abgebrüht
 dacomparative degree of abgehackt
 dvperfect participle of abmildern
 dvform of abschreiben
-dastrong genitive masculine/neuter singular
+daform of abstinent
 dvto wipe off, to scrape off
 dvzu-infinitive of abspalten
-dastrong genitive masculine/neuter singular
+daform of achteckig
 dvperfect participle of achtgeben
 dngenitive singular of Ackerland
-dastrong genitive masculine/neuter singular
+daform of akribisch
 daacrobatic
 dacomparative degree of algerisch
 daalcoholic
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dnstrong genitive/accusative singular
+daform of altgedient
+daform of amniotisch
+dnform of Anklagender
 dvto nestle, to snuggle
 dnplural of Anschrift
-dastrong/mixed nominative/accusative feminine…
+daform of antisozial
 dvzu-infinitive of anblicken
 dvzu-infinitive of ansammeln
 dnapple peel
@@ -1967,15 +1967,15 @@ daform of aufbauend
 daform of auffällig
 dvperfect participle of aufklappen
 dvpresent participle of aufheitern
-dvfirst/third-person plural dependent preterite
+dvform of auflauern
 dnplural of Auflösung
 dngenitive singular of Aufschwung
 daobvious, evident, conspicuous
 dvto investigate
 dnplural of Auslegung
 dvto blurt
-dvfirst/third-person plural dependent preterite
-dvfirst/third-person plural dependent preterite
+dvform of ausreichen
+dvform of ausstellen
 dndative plural of Babylonier
 dnriver trout (Salmo trutta fario)
 dnrally (sequence of plays over the net, until a…
@@ -1984,18 +1984,18 @@ dacomparative degree of bedächtig
 daform of bedeutend
 daform of bedürftig
 daform of beiläufig
-dastrong/mixed nominative/accusative feminine…
+daform of bengalisch
 dnform of Besäufnis
 dvto coat, cover
-dastrong/mixed nominative/accusative feminine…
+daform of besondere
 dnform of Besorgnis
 dndative plural of Bestseller
 dvform of bevorstehen
 dnpliability
 dnsheet cake, tray bake
-dvfirst-person singular present
+dvform of bombardieren
 dngenitive singular of Busbahnhof
 dnchauffeur (female)
 daform of chronisch
 dntightness
-dastrong/mixed nominative/accusative feminine…
+daform of disloziert

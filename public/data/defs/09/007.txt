@@ -281,7 +281,7 @@ enA woman from the Isle of Man.
 enplural of Manxwoman — A woman from the Isle of Man.
 epA male given name from Latin.
 enThe theological study of the Virgin Mary.
-enA native or inhabitant of the Maritime provinces.¦dastrong/mixed nominative masculine singular
+enA native or inhabitant of the Maritime provinces.¦daform of maritim — maritime
 epThe capital city of the Marrakesh-Safi region, Morocco.¦fpMarrakech (the capital city of the…¦spMarrakech (the capital city of the…
 epA surname from French.¦fpa surname
 enSt Martin's Day, 11th November. A Scottish quarter day.
@@ -424,7 +424,7 @@ enAlternative spelling of shoveler — One who, or that which, shovels.¦epA sur
 
 enplural of Silesian — An inhabitant of Silesia.
 epAncient Greek lyric poet from the island of Ceos.¦spSimonides
-epcompany
+
 epA surname.
 epThe marine passage between Norway and Denmark, formerly also including the passage between Sweden and Denmark…
 enplural of skilling — A Scandinavian monetary unit and coin up to the 19th century. (A subdivision…¦epAn English surname that originated in Norfolk, of unknown derivation.
@@ -768,7 +768,7 @@ enA type of traditional French-Canadian meat pie, usually made with pork.¦fnpie
 eaOf or pertaining to being controllable; able to be made subject to regulation.¦saadjustable
 enplural of presidio — A garrisoned place, especially one that is or was once under Spanish control.¦snplural of presidio — prison
 enThe gallery of arches above the side-aisle vaulting in the nave of a church.¦fntriforium
-eagustatory¦fafeminine singular of gustatif — gustatory¦dastrong/mixed nominative/accusative feminine…
+eagustatory¦fafeminine singular of gustatif — gustatory¦daform of gustativ — taste; gustatory
 eaCausing privation; depriving.¦ensomething that causes privation or indicates an absence¦fafeminine singular of privatif — privative (all senses)
 enplural of actinide — Any of the 15 radioactive elements of the periodic table from actinium to lawrencium that are positioned…
 enSuffocating gases present in a coal mine after an explosion caused by firedamp, consisting of carbon…
@@ -1222,7 +1222,7 @@ enplural of cadastre — A public survey of land, originally for the purpose of 
 enplural of eclosion — The emergence of an insect from the pupa case, or of a larva from the egg.¦fnplural of éclosion — eclosion; hatching; the act of an egg hatching
 enplural of rocaille — Artificial rockwork made of rough stones and cement, as for gardens.¦fnplural of rocaille — rocks; rockery
 evthird-person singular simple present indicative of tetanise¦fvform of tétaniser — to tetanize
-enplural of appellee — A respondent.¦fvfeminine plural of appellé — first/third-person singular present…
+enplural of appellee — A respondent.¦fvfeminine plural of appellé
 enplural of luxation — The act of luxating, or the state of being luxated; a dislocation or displacement.¦fnplural of luxation — dislocation
 fnplural of natation — swimming, natation
 enplural of rondelet — A metric verse (form), modeled after the rondeau, in two rhymes over seven lines, the first (in four…¦famasculine plural of rondelet — quite round; roundish
@@ -1659,7 +1659,7 @@ enA state of suspended animation, especially during extreme drought; the act of 
 enAn unstressed syllable at the start of a verse.¦enAn unstressed note or notes before the first strong beat (or downbeat) of a…
 enplural of andesite — Any of a class of fine-grained intermediate igneous rock, of volcanic origin, containing mostly plagioclase…¦fnplural of andésite — andesite
 evsimple past and past participle of ankylose — To cause bony structures to fuse or stiffen as a result of ankylosis.¦eaStiffened or inflexible.
-evAlternative form of anonymize — To make or render anonymous (especially to remove personally identifying data).¦fvfirst/third-person singular present…
+evAlternative form of anonymize — To make or render anonymous (especially to remove personally identifying data).¦fvform of anonymiser — anonymize (to render anonymous)
 enAlternative spelling of antinovel.
 eaThat does not recur periodically.¦eaThat does not have a periodic vibration
 eaThat feeds on bees

@@ -7,8 +7,8 @@ datomographic
 snplural of tonadillera
 snplural of tonadillero
 dnplural of Tongaerin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of tongaisch
+daform of tongaisch
 svform of tongonear
 svform of tongonear
 svform of tongonear
@@ -19,8 +19,8 @@ svinfinitive of tongonear combined with les
 svinfinitive of tongonear combined with los
 svinfinitive of tongonear combined with nos
 svform of tongonear
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of tonhaltig
+daform of tonhaltig
 fvform of tonifier
 fvform of tonifier
 svform of tonificar
@@ -34,7 +34,7 @@ svinfinitive of tonificar combined with los
 svinfinitive of tonificar combined with nos
 svform of tonificar
 fvform of tonifier
-svfirst-person plural present subjunctive
+svform of tonificar
 sathunderous
 fvform of tonitruer
 fvform of tonitruer
@@ -72,8 +72,8 @@ fvform of tontiner
 svform of topetar
 dnpottery, piece of pottery
 daform of topfförmig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of topfförmig
+daform of topfförmig
 daform of topfförmig
 fafeminine plural of topinambou
 dnplural of Topinambur
@@ -90,7 +90,7 @@ fvform of topographier
 fvform of topographier
 fvfeminine singular of topographié
 fvto survey topographically
-fvsecond-person plural present indicative
+fvform of topographier
 faplural of toponymique
 svform of toquetear
 svform of toquetear
@@ -111,8 +111,8 @@ saof, from or relating to Tordesillas
 dngoal difference
 snsuitability for a bull of being used in a…
 daform of toreutisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of toreutisch
+daform of toreutisch
 daform of toreutisch
 snplural of toricantano
 fnplural of tormentille
@@ -131,7 +131,7 @@ svform of tormientar
 svform of tormientar
 svform of tormientar
 svform of tormientar
-svfirst-person plural present subjunctive
+svform of tormientar
 svform of tornear
 snplural of tornillería
 snfemale equivalent of torontoniano
@@ -146,7 +146,7 @@ svinfinitive of torpedear combined with les
 svform of torpedear
 dvform of torpedieren
 dvform of torpedieren
-dvsecond-person plural preterite
+dvform of torpedieren
 fvform of torpiller
 fvform of torpiller
 fvform of torpiller
@@ -164,12 +164,12 @@ fvform of torréfier
 fvform of torréfier
 fvform of torréfier
 daform of torreich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of torreich
+daform of torreich
 daform of torreich
 daform of torreich
 dasuperlative degree of torreich
-dastrong/mixed nominative masculine singular…
+daform of torreich
 daform of torreich
 safeminine plural of torrejonero
 samasculine plural of torrejonero
@@ -220,15 +220,15 @@ svform of totemizar
 svform of totemizar
 svform of totemizar
 daform of totenblass
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of totenblass
+daform of totenblass
 daform of totenblass
 dnform of Totenkleid
 dngenitive singular of Totenkleid
 dndative plural of Totenreich
 dngenitive singular of Totenreich
 daform of totgeboren
-dastrong/mixed nominative masculine singular
+daform of totgeboren
 safeminine plural of totipalmado
 samasculine plural of totipalmado
 fnplural of totipotence
@@ -240,7 +240,7 @@ dvform of totschlagen
 dngenitive singular of Totschläger
 dna person who wastes everybody's time by talking…
 fvform of toucher
-dvsecond-person singular preterite
+dvform of touchieren
 fvform of touffer
 fvform of touffer
 fvform of touiller
@@ -257,15 +257,15 @@ fvform of tourmenter
 fvform of tourmenter
 fvform of tourmenter
 fnfemale equivalent of tourmenteur
-fvfirst-person plural imperfect indicative
+fvform of tourmenter
 fvform of tournailler
 fvform of tournailler
 fvform of tournailler
 fvfeminine plural of tournaillé
 fvform of tournailler
 fvform of tournailler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of tournailler
+fvform of tournailler
 saform of tournaisiano
 saTournaisian
 fvform of tourner
@@ -275,15 +275,15 @@ fvform of tournicoter
 fvform of tournicoter
 fvfeminine plural of tournicoté
 fvform of tournicoter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of tournicoter
+fvform of tournicoter
 fvform of tourniquer
 fvform of tourniquer
 fvform of tourniquer
 fvform of tourniquer
 fvform of tourniquer
 fvform of tourniquer
-fvfirst-person plural imperfect indicative
+fvform of tourniquer
 fvform of tournoyer
 fvform of tournoyer
 fvform of tournoyer
@@ -314,7 +314,7 @@ svinfinitive of toxificar combined with les
 svinfinitive of toxificar combined with los
 svinfinitive of toxificar combined with nos
 svform of toxificar
-svfirst-person plural present subjunctive
+svform of toxificar
 snplural of toxodóntido
 snplural of trabajadera
 svform of trabajar
@@ -358,7 +358,7 @@ svinfinitive of traccionar combined with te
 svform of traccionar
 svform of traccionar
 svform of traccionar
-svfirst-person plural present subjunctive
+svform of traccionar
 fafeminine singular of trachélien
 faplural of trachytique
 fvform of tracter
@@ -366,10 +366,10 @@ fvform of tracter
 sntractor unit, prime mover
 sntractography
 daform of tradiert
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of tradiert
-dastrong/mixed nominative/accusative feminine…
+daform of tradiert
+daform of tradiert
+daform of tradiert
 satranslationary
 fvform of traduire
 fvform of traduire
@@ -389,21 +389,21 @@ snMexican boa constrictor
 dnplural of Trägerhemd
 dngenitive singular of Trägerhemd
 dnplural of Trägerwelle
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of tragfähig
+daform of tragfähig
 fntragicomedy (drama that combines elements of…
 fatragicomic (related to tragicomedy)
 datragicomic
 daform of tragischer
-dastrong/mixed nominative masculine singular
+daform of tragischer
 daform of tragisch
 daform of tragisch
 svform of traicionar
 fvform of traînailler
 fvfeminine plural of traînaillé
 fvform of traînailler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of traînailler
+fvform of traînailler
 fvform of traînasser
 fvform of traînasser
 fvform of traînasser
@@ -411,7 +411,7 @@ fvform of traînasser
 fvform of traînasser
 fvform of traîner
 snplural of trainerilla
-dvsecond-person singular preterite
+dvform of trainieren
 fvform of traiter
 svform of trajear
 svform of trajinar
@@ -420,7 +420,7 @@ svform of trajinar
 svform of trajinar
 svform of trajinar
 svform of trajinar
-dvsecond-person singular preterite
+dvform of traktieren
 dnplural of Traktorist
 svform of tramitar
 snplural of tramitadora
@@ -464,11 +464,11 @@ fvform of trancher
 fvform of trancher
 dvform of tranchieren
 dvform of tranchieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of tranchieren
+dvform of tranchieren
 daform of tränennass
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of tränennass
+daform of tränennass
 safeminine plural of tranexámico
 samasculine plural of tranexámico
 svform of tranquear
@@ -514,7 +514,7 @@ svform of tranquilar
 svthird-person singular imperative of tranquilar…
 svthird-person singular imperative of tranquilar…
 svthird-person singular imperative of tranquilar…
-svfirst-person plural present subjunctive
+svform of tranquilar
 svthird-person plural imperative of tranquilar…
 svthird-person plural imperative of tranquilar…
 svthird-person plural imperative of tranquilar…
@@ -523,8 +523,8 @@ svthird-person singular imperative of tranquilar…
 svthird-person plural imperative of tranquilar…
 safeminine plural of transalpino
 daform of transalpin
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of transalpin
+daform of transalpin
 samasculine plural of transalpino
 safeminine plural of transandino
 fafeminine plural of transandin
@@ -538,7 +538,7 @@ fvform of transbahuter
 fvform of transbahuter
 fvform of transbahuter
 fvfeminine singular of transbahuté
-fvsecond-person plural present indicative
+fvform of transbahuter
 svform of transbordar
 svpast participle of transbordar
 fvform of transborder¦svform of transbordar
@@ -547,8 +547,8 @@ fvform of transborder
 svform of transbordar
 fvfeminine plural of transbordé
 svform of transbordar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of transborder
+fvform of transborder
 faTranscaspian
 satranscellular
 fvform of transcender¦svform of transcender
@@ -559,11 +559,11 @@ svsecond-person singular voseo imperative of…
 svform of transcender
 svform of transcender
 svform of transcendido
-fvsecond-person plural imperfect indicative
+fvform of transcender
 dvform of transchieren
 dvform of transchieren
-dvfirst/third-person singular preterite
-svthird-person plural present subjunctive
+dvform of transchieren
+svform of transcender
 svform of transcender
 svform of transcender
 sntranscytosis
@@ -573,7 +573,7 @@ fvform of transcoder
 fvform of transcoder
 fvform of transcoder
 fvform of transcoder
-fvfirst-person plural imperfect indicative
+fvform of transcoder
 saidentifying as a Korean rather than the race…
 svform of transcribir
 svthird-person singular imperative of transcribir…
@@ -584,8 +584,8 @@ fvform of transcrire
 fvform of transcrire
 fvform of transcrire
 fvform of transcrire
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of transcrire
+fvform of transcrire
 svform of transcurrir
 svform of transcurrir
 svform of transcurrir
@@ -632,12 +632,12 @@ fvform of transfigurer
 svto transfigure
 fvform of transfigurer¦svform of transfigurar
 fvform of transfigurer
-svthird-person plural present subjunctive
-fvsecond-person plural present indicative
+svform of transfigurar
+fvform of transfigurer
 safeminine plural of transfinito
 daform of transfinit
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of transfinit
+daform of transfinit
 samasculine plural of transfinito
 svform of transferir
 svform of transferir
@@ -666,11 +666,11 @@ fvform of transhumer
 fvform of transhumer
 fvform of transhumer
 fvform of transhumer
-fvfirst-person plural imperfect indicative
+fvform of transhumer
 svform of transicionar
 svform of transicionar
 svform of transicionar
-svthird-person plural present subjunctive
+svform of transicionar
 svform of transir
 svform of transir
 svform of transir
@@ -695,7 +695,7 @@ svinfinitive of transigir combined with los
 svinfinitive of transigir combined with nos
 fvform of transir
 svform of transir
-fvfirst-person plural imperfect indicative
+fvform of transir
 saform of transístmico
 satransisthmic
 svform of transitar
@@ -739,10 +739,10 @@ svto transliterate
 fvform of translitérer¦svform of transliterar
 fvform of translitérer
 fvfeminine singular of translitéré
-svthird-person plural present subjunctive
+svform of transliterar
 fvto transliterate
 fvform of translitérer¦svform of transliterar
-fvsecond-person plural present indicative
+fvform of translitérer
 fvform of translittérer
 fvpast participle of translittérer
 svform of translocar
@@ -768,7 +768,7 @@ svinfinitive of translocar combined with te
 svform of translocar
 svform of translocar
 svform of translocar
-dvfirst-person singular present
+dvform of translozieren
 dvpast participle of translozieren
 svform of translucir
 svform of translucir
@@ -786,7 +786,7 @@ svinfinitive of translucir combined with os
 svinfinitive of translucir combined with te
 svform of translucir
 svform of translucir
-dastrong/mixed nominative/accusative feminine…
+daform of transluzent
 faplural of transmanche
 svform of transmigrar
 svpast participle of transmigrar
@@ -799,8 +799,8 @@ fvfeminine plural of transmigré
 svform of transmigrar
 fvform of transmigrer
 fvform of transmigrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of transmigrer
+fvform of transmigrer
 fvform of transmettre
 famasculine plural of transmissif
 sntransferor
@@ -842,10 +842,10 @@ svform of transmutar
 fvform of transmuter
 fvform of transmuter
 fvform of transmuter
-fvfirst-person plural imperfect indicative
+fvform of transmuter
 saform of transovárico
 satransovarian
-fvfirst-person plural present indicative
+fvform of transpercer
 fvform of transpirer
 svform of transpirar
 svform of transpirar
@@ -876,7 +876,7 @@ fvform of transposer
 fvform of transposer
 fvform of transposer
 fvform of transposer
-fvfirst-person plural imperfect indicative
+fvform of transposer
 saform of transpresivo
 satranspressive
 svform of transponer
@@ -925,19 +925,19 @@ svform of transvasar
 svform of transvasar
 fvform of transvaser
 svform of transvasar
-svfirst-person plural present subjunctive
+svform of transvasar
 fvform of transvaser
 fvform of transvaser
 fvform of transvaser
 fnplural of transvaseur
-fvfirst-person plural imperfect indicative
+fvform of transvaser
 fvform of transvider
 fvform of transvider
 fvform of transvider
 fvform of transvider
 fvform of transvider
 fvform of transvider
-fvfirst-person plural imperfect indicative
+fvform of transvider
 fafeminine singular of transylvain
 svgerund of tranzar combined with las
 svgerund of tranzar combined with les
@@ -979,7 +979,7 @@ svform of trapichear
 svform of trapichear
 svform of trapichear
 svform of trapichear
-svfirst-person plural present subjunctive
+svform of trapichear
 fvform of trapper
 fvform of trapper
 fvform of traquer
@@ -996,7 +996,7 @@ svform of traquetear
 svform of traquetear
 svform of traquetear
 svform of traquetear
-svfirst-person plural present subjunctive
+svform of traquetear
 srthree days ago
 svform of trasbordar
 svform of trasbordar
@@ -1018,7 +1018,7 @@ svinfinitive of trasbordar combined with te
 svform of trasbordar
 svform of trasbordar
 svform of trasbordar
-svfirst-person plural present subjunctive
+svform of trasbordar
 svinfinitive of trascender combined with le
 svinfinitive of trascender combined with me
 svinfinitive of trascender combined with os
@@ -1027,7 +1027,7 @@ svform of trascender
 svfeminine plural of trascendido
 svform of trascender
 svform of trascender
-svfirst-person plural present subjunctive
+svform of trascribir
 svform of trascribir
 svform of trascribir
 svform of trascribir
@@ -1046,7 +1046,7 @@ svinfinitive of trascribir combined with te
 svform of trascribir
 saform of trascriptivo
 saalternative form of transcriptivo
-svfirst-person plural present subjunctive
+svform of trascurrir
 svform of trascurrir
 svfeminine plural of trascurrido
 svform of trascurrir
@@ -1100,8 +1100,8 @@ svinfinitive of trasformar combined with os
 svinfinitive of trasformar combined with te
 svform of trasformar
 svform of trasformar
-svfirst-person plural present subjunctive
-svfirst-person plural present subjunctive
+svform of trasformar
+svform of trasgredir
 svform of trasgredir
 svfeminine plural of trasgredido
 svmasculine plural of trasgredido
@@ -1148,7 +1148,7 @@ svform of traslocar
 svform of traslocar
 svform of traslocar
 svform of traslocar
-svfirst-person plural present subjunctive
+svform of traslocar
 svform of trasluchar
 svform of trasluchar
 snplural of trasluchada
@@ -1172,7 +1172,7 @@ svform of traslucir
 svform of traslucir
 svform of traslucir
 svform of traslucir
-svfirst-person plural present subjunctive
+svform of traslucir
 svthird-person plural imperative of traslucir…
 svform of trasmigrar
 svform of trasmigrar
@@ -1189,7 +1189,7 @@ svform of trasmigrar
 svform of trasmigrar
 svform of trasmigrar
 svform of trasmigrar
-svfirst-person plural present subjunctive
+svform of trasmigrar
 saplural of trasmisible
 svform of trasmitir
 svform of trasmitir
@@ -1223,7 +1223,7 @@ svinfinitive of trasmontar combined with te
 svform of trasmontar
 svform of trasmontar
 svform of trasmontar
-svfirst-person plural present subjunctive
+svform of trasmontar
 svform of trasmutar
 snalternative form of transmutación
 svform of trasmutar
@@ -1260,7 +1260,7 @@ svform of trasparentar
 svform of trasparentar
 svalternative form of transparentar
 svform of trasparentar
-svthird-person plural present subjunctive
+svform of trasparentar
 svform of traspasar
 saplural of traspasable
 sntrespassing
@@ -1284,7 +1284,7 @@ svform of traspeinar
 svform of traspeinar
 svform of traspeinar
 svform of traspeinar
-svfirst-person plural present subjunctive
+svform of traspeinar
 svform of traspillar
 svform of traspillar
 svfeminine plural of traspillado
@@ -1307,7 +1307,7 @@ svinfinitive of traspillar combined with te
 svform of traspillar
 svform of traspillar
 svform of traspillar
-svfirst-person plural present subjunctive
+svform of traspillar
 svform of traspirar
 saplural of traspirable
 svform of traspirar
@@ -1325,7 +1325,7 @@ svinfinitive of trasponer combined with las
 svinfinitive of trasponer combined with les
 svinfinitive of trasponer combined with los
 svinfinitive of trasponer combined with nos
-svfirst-person plural present subjunctive
+svform of trasponer
 svform of trasponer
 svform of trasportar
 svfeminine plural of trasportado
@@ -1339,7 +1339,7 @@ svinfinitive of trasportar combined with os
 svform of trasportar
 svform of trasportar
 svform of trasportar
-svfirst-person plural present subjunctive
+svform of trasportar
 snplural of trasportín
 svform of trasponer
 svform of trasponer
@@ -1365,10 +1365,10 @@ svinfinitive of trasquilar combined with te
 svform of trasquilar
 svform of trasquilar
 svform of trasquilar
-svfirst-person plural present subjunctive
+svform of trasquilar
 svform of trastabillar
 svform of trastabillar
-svfirst/third-person singular present subjunctive
+svform of trastabillear
 snstumble
 svgerund of trastear combined with la
 svgerund of trastear combined with le
@@ -1393,7 +1393,7 @@ svinfinitive of trastocar combined with les
 svinfinitive of trastocar combined with los
 svinfinitive of trastocar combined with nos
 svform of trastocar
-svfirst-person plural present subjunctive
+svform of trastocar
 svform of trastornar
 svform of trastornar
 svform of trastornar
@@ -1427,7 +1427,7 @@ svform of trastrocar
 svform of trastrocar
 svform of trastrocar
 svform of trastrocar
-svthird-person plural present subjunctive
+svform of trastrocar
 svform of trastrocar
 snplural of trastuzumab
 svform of trasudar
@@ -1471,12 +1471,12 @@ dnmourning edge, mourning border (a black border…
 dnform of Trauerspiel
 dngenitive singular of Trauerspiel
 daform of traulich
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of traulich
+daform of traulich
 daform of traulich
 daform of traulich
 dasuperlative degree of traulich
-dastrong/mixed nominative masculine singular…
+daform of traulich
 daform of traulich
 svgerund of traumar combined with las
 svgerund of traumar combined with les
@@ -1484,14 +1484,14 @@ svgerund of traumar combined with los
 svgerund of traumar combined with nos
 svform of traumar
 svform of traumatizar
-fvsecond-person plural imperfect indicative
+fvform of traumatiser
 svform of traumatizar
 svform of traumatizar
 svform of traumatizar
-dastrong/mixed nominative/accusative feminine…
+daform of traumhaft
 dndream speech
 dngenitive singular of Traumurlaub
-dvthird-person singular present
+dvform of traumwandeln
 fvform of travailler
 fvform of travailler
 fvform of travailler
@@ -1536,10 +1536,10 @@ svform of trechar
 doquinvigintillion (10⁷⁸)
 daform of treffend
 daform of treffend
-dastrong/mixed nominative masculine singular…
 daform of treffend
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of treffend
+daform of trefflich
+daform of trefflich
 svform of trefilar
 svgerund of trefilar combined with la
 svgerund of trefilar combined with le
@@ -1557,11 +1557,11 @@ dndative plural of Treibholz
 fvform of treillager
 fvform of treillager
 fvpresent participle of treillager
-fvfirst-person plural present indicative
 fvform of treillager
 fvform of treillager
 fvform of treillager
-fvfirst-person plural imperfect indicative
+fvform of treillager
+fvform of treillager
 fnsynonym of treillageur
 souncommon form of treinta y ocho (“thirty-eight”)
 souncommon form of treinta y tres (“thirty-three”)
@@ -1576,7 +1576,7 @@ fvform of trembloter
 fvform of trembloter
 fvform of trembloter
 fvform of trembloter
-fvfirst-person plural imperfect indicative
+fvform of trembloter
 snplural of tremendismo
 svform of tremolar
 svgerund of tremolar combined with la
@@ -1596,7 +1596,7 @@ fvform of trémousser
 fvform of trémousser
 fvform of trémousser
 fvform of trémousser
-fvfirst-person plural imperfect indicative
+fvform of trémousser
 fnhardenability, temperability
 fvform of tremper
 fvform of trémuler
@@ -1644,7 +1644,7 @@ fvform of trépigner
 dnform of Treppenwitz
 fvform of tressaillir
 fvfeminine plural of tressailli
-fvsecond-person plural imperfect indicative
+fvform of tressaillir
 fvform of tressaillir
 fvform of tresser
 fvform of tressauter
@@ -1653,15 +1653,15 @@ fvform of tressauter
 fvform of tressauter
 fvform of tressauter
 fvform of tressauter
-fvfirst-person plural imperfect indicative
+fvform of tressauter
 fvform of tresser
 daform of treudoof
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of treudoof
+daform of treudoof
 daform of treudoof
 daform of treudoof
 dasuperlative degree of treudoof
-dastrong/mixed nominative masculine singular…
+daform of treudoof
 daform of treudoof
 fvform of treuiller
 fvform of treuiller
@@ -1673,7 +1673,7 @@ fvform of treuiller
 fvform of treuiller
 daform of treulos
 dasuperlative degree of treulos
-dastrong/mixed nominative masculine singular…
+daform of treulos
 daform of treulos
 snplural of triamputado
 svform of triangular
@@ -1687,7 +1687,7 @@ svform of triangular
 fvform of trianguler
 fvform of trianguler
 fvform of trianguler
-fvfirst-person plural imperfect indicative
+fvform of trianguler
 fafeminine singular of triaperturé
 famasculine plural of triaperturé
 faplural of triatomique
@@ -1745,8 +1745,8 @@ snplural of trifluoruro
 fvform of trifouiller
 fvform of trifouiller
 fvform of trifouiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of trifouiller
+fvform of trifouiller
 satrifunctional
 fatrigastric
 saplural of trigeminal
@@ -1756,7 +1756,7 @@ fvform of trigonaliser
 fvfeminine singular of trigonalisé
 fvto triangularize
 fvmasculine plural of trigonalisé
-fvsecond-person plural present indicative
+fvform of trigonaliser
 fnplural of triholoside
 fafeminine plural of trihydraté
 faplural of trihydrique
@@ -1773,7 +1773,7 @@ fvform of triller
 fvform of triller
 dasextillionth
 doform of trillionste
-dostrong/mixed nominative masculine singular
+doform of trillionste
 doform of trillionste
 samasculine plural of trilobulado
 fatrilocular
@@ -1793,7 +1793,7 @@ fvform of trimériser
 fvform of trimériser
 fvform of trimériser
 fvform of trimériser
-fvfirst-person plural imperfect indicative
+fvform of trimériser
 svgerund of trincar combined with las
 svgerund of trincar combined with les
 svgerund of trincar combined with los
@@ -1817,15 +1817,15 @@ fvform of tringler
 snfemale equivalent of trinidadiano
 saTrinidadian
 daform of trinkbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of trinkbar
+daform of trinkbar
 daform of trinkbar
 daform of trinkbar
 dasuperlative degree of trinkbar
-dastrong/mixed nominative masculine singular…
+daform of trinkbar
 daform of trinkbar
 dngenitive singular of Trinkbecher
-dastrong/mixed nominative/accusative feminine…
+daform of trinkfest
 dnform of Trinkgefäß
 dndative plural of Trinkglas
 dngenitive singular of Trinkspiel
@@ -1958,7 +1958,7 @@ svgerund of trocear combined with les
 svgerund of trocear combined with los
 svgerund of trocear combined with nos
 daform of trochäisch
-dastrong/mixed nominative masculine singular
+daform of trochäisch
 daform of trochäisch
 fafeminine plural of trochléen
 dndried flower

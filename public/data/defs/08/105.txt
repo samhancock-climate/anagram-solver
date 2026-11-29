@@ -1,5 +1,5 @@
 #vwg6xs
-fvsecond-person plural present indicative
+fvform of créneler
 svform of creosotar
 svform of crepar
 svform of crepar
@@ -16,14 +16,14 @@ svform of crepar
 svform of crepar
 svform of crepar
 svform of crepar
-svfirst-person plural present subjunctive
+svform of crepar
 fnplural of crépide
 fvform of crépir
 fnplural of crépine
 fvform of crépir
 fvform of crépir
 fvform of crépir
-fvfirst/third-person singular present subjunctive
+fvform of crépir
 svform of crepitar
 fvform of crépiter
 fvform of crépiter¦svform of crepitar
@@ -72,7 +72,7 @@ svform of crevar
 fvform of crevasser
 svform of crevar
 fvform of crever
-svfirst-person plural present subjunctive
+svform of crevar
 svform of creer
 svform of criar
 faplural of criable
@@ -103,7 +103,7 @@ samasculine plural of criboso
 saCrimean
 svform of criminar
 svform of criminar
-svthird-person plural present subjunctive
+svform of criminar
 svform of crimpar
 svfeminine singular of crimpado
 svpast participle of crimpar
@@ -134,7 +134,7 @@ svinfinitive of crinar combined with te
 svform of crinar
 svform of crinar
 svform of crinar
-svfirst-person plural present subjunctive
+svform of crinar
 fna minor crisis, a mini-crisis
 svform of crismar
 svfeminine singular of crismado
@@ -150,11 +150,11 @@ svform of crispar
 svform of crispar
 fvform of crisper
 snpopcorn
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crisper
+fvform of crisper
 fvform of crisser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crisser
+fvform of crisser
 snfemale equivalent of cristero
 fnplural of crithme
 svform of criticar
@@ -188,7 +188,7 @@ svform of cromar
 svform of cromar
 svform of cromar
 svform of cromar
-svfirst-person plural present subjunctive
+svform of cromar
 safeminine plural of crómico
 samasculine plural of crómico
 snplural of cromita
@@ -201,26 +201,26 @@ fvpresent participle of crooner
 fvfeminine plural of crooné
 fvform of crooner
 fvform of crooner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of crooner
+fvform of crooner
 fvform of crosser
 fvform of crosser
 fvpresent participle of crosser
 fvfeminine plural of crossé
 fvform of crosser
 fvform of crosser
-fvsecond-person plural imperfect indicative
+fvform of crosser
 svform of crotorar
 svform of crotorar
 svto make the sound of a stork, a clattering of…
 svform of crotorar
-svthird-person singular present indicative
 svform of crotorear
-svthird-person plural present subjunctive
+svform of crotorear
+svform of crotorar
 svform of crotorear
 svform of crotorar
 fvfeminine plural of croulé
-fvsecond-person plural imperfect indicative
+fvform of crouler
 fvfeminine plural of croupi
 fnarchaic form of croûton
 fncrusting (of bread)
@@ -228,7 +228,7 @@ fvform of crouter
 fvform of crouter
 fvpresent participle of crouter
 fvfeminine plural of crouté
-fvsecond-person plural imperfect indicative
+fvform of crouter
 safeminine plural of cruceño
 samasculine plural of cruceño
 snplural of crucera
@@ -237,9 +237,9 @@ fvform of cruiser
 fvpresent participle of cruiser
 fvfeminine plural of cruisé
 fvform of cruiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-svfirst-person plural present subjunctive
+fvform of cruiser
+fvform of cruiser
+svform of crujir
 svform of crujir
 svfeminine plural of crujido
 svform of crujir
@@ -256,7 +256,7 @@ famasculine plural of crustal
 safeminine singular of crustoso
 sacrustose
 svform of cruzar
-fvsecond-person plural imperfect indicative
+fvform of crypter
 sactenoid
 samasculine plural of ctónico
 svform of cuadrar
@@ -277,7 +277,7 @@ svinfinitive of cuajar combined with te
 svform of cuajar
 svform of cuajar
 svform of cuajar
-svfirst-person plural present subjunctive
+svform of cuajar
 saplural of cualque
 snplural of cuantía
 svform of cuantizar
@@ -288,9 +288,9 @@ safeminine singular of cuarraco
 sahobbling; limping
 svform of cuartear
 svform of cuartear
-svthird-person plural present subjunctive
 svform of cuartear
-svthird-person singular present indicative
+svform of cuartear
+svform of cuartelar
 svform of cuartelar
 safeminine singular of cuártico
 snalternative form of cuarcita
@@ -304,8 +304,8 @@ sna young bull between four and five years old
 snagouti (Dasyprocta sp.)
 fvform of cuber
 snplural of cubanía
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of cubanizar
+svform of cubanizar
 svform of cubanizar
 fvform of cuber
 fvform of cuber
@@ -330,7 +330,7 @@ svform of cubijar
 svform of cubijar
 svform of cubijar
 svform of cubijar
-svthird-person plural present subjunctive
+svform of cubicar
 fnplural of cubisme
 snfemale equivalent of cubiteño
 saof, from or relating to Sierra de Cubitas
@@ -355,7 +355,7 @@ svinfinitive of cuchar combined with se
 svinfinitive of cuchar combined with te
 svform of cuchar
 svform of cuchar
-svfirst-person plural present subjunctive
+svform of cuchar
 sothe cry of a partridge
 snThe act of saving an amount of money among…
 sncoati
@@ -407,7 +407,7 @@ svform of cuerpear
 svform of cuerpear
 svto dodge a blow
 svform of cuerpear
-svthird-person plural present subjunctive
+svform of cuerpear
 svform of cuerpear
 snriverbed
 svform of cuetear
@@ -429,19 +429,19 @@ fvform of cuider
 fvform of cuider
 fvform of cuider
 fvform of cuider
-fvfirst-person plural imperfect indicative
+fvform of cuider
 sntropical ground squirrel (Notocitellus adocetus)
 fvform of cuirer
 fvform of cuirer
 fvform of cuirer
 fvform of cuirer
 fvform of cuirer
-fvfirst-person plural imperfect indicative
+fvform of cuirer
 fvform of cuire
 fvform of cuisiner
 fvform of cuisiner
 fvform of cuisiner
-fvfirst-person plural imperfect indicative
+fvform of cuire
 fvform of cuire
 fvform of cuire
 svform of cuitar
@@ -463,17 +463,17 @@ svform of cuitar
 fvform of cuiter
 svform of cuitar
 fvform of cuiter
-svfirst-person plural present subjunctive
+svform of cuitar
 fvform of cuiter
 fvform of cuiter
-fvfirst-person plural imperfect indicative
+fvform of cuiter
 fvform of cuivrer
 fvform of cuivrer
 fvpresent participle of cuivrer
 fvform of cuivrer
 fvform of cuivrer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of cuivrer
+fvform of cuivrer
 fvform of culer
 fna Holy Joe, a Holy Mary, a zealot, a bigot, a…
 fvform of culbuter
@@ -496,9 +496,9 @@ svinfinitive of culear combined with os
 svform of culear
 svform of culear
 svform of culear
-svfirst/third-person singular present subjunctive
+svform of culebrear
 snplural of culebro
-svfirst-person plural present subjunctive
+svform of culear
 svthird-person plural imperative of culear…
 fvform of culer
 fvform of culer
@@ -517,7 +517,7 @@ svform of culiar
 svform of culiar
 svform of culiar
 saplural of culichi
-svfirst-person plural present subjunctive
+svform of culiar
 safeminine singular of culincho
 sahaving big buttocks
 snplural of culmen
@@ -533,7 +533,7 @@ snplural of cultora
 svform of culturar
 svform of culturar
 svto cultivate
-svthird-person plural present subjunctive¦dnform of Cultur
+svform of culturar¦dnform of Cultur
 saof, from or relating to Cumaná
 snfemale equivalent of cumbiero
 sncumbia musician
@@ -561,7 +561,7 @@ svinfinitive of cuñar combined with los
 svinfinitive of cuñar combined with nos
 svform of cuñar
 snplural of cuncuna
-svfirst-person plural present subjunctive
+svform of cundir
 svform of cundir
 svfeminine plural of cundido
 svmasculine plural of cundido
@@ -592,7 +592,7 @@ svinfinitive of cunear combined with te
 svform of cunear
 svform of cunear
 svform of cunear
-svfirst-person plural present subjunctive
+svform of cunear
 svform of cuotear
 svfeminine singular of cuoteado
 svpast participle of cuotear
@@ -650,7 +650,7 @@ svform of currar
 svform of currar
 svform of currelar
 svform of currelar
-svthird-person plural present subjunctive
+svform of currelar
 svsecond-person singular voseo imperative of…
 snstudent (on a course)
 svform of cursar
@@ -662,11 +662,11 @@ svform of cursar
 svform of cursar
 safeminine singular of curseado
 sacursed, bizarre
-svfirst-person plural present subjunctive
+svform of cursar
 saaugmentative of cursi
 snplural of cursito
 snplural of cursor
-svfirst-person plural present subjunctive
+svform of curtir
 svform of curtir
 svform of curtir
 svform of curtir
@@ -689,7 +689,7 @@ svform of curvear
 svform of curvear
 svform of curvear
 svform of curvear
-svfirst-person plural present subjunctive
+svform of curvar
 snplural of curvina
 snplural of curvón
 snplural of cuscuta
@@ -714,7 +714,7 @@ svform of cutear
 svform of cutear
 svform of cutear
 svform of cutear
-svfirst-person plural present subjunctive
+svform of cutear
 snplural of cutrez
 sntackiness, cheesiness
 fnalternative form of cuvage
@@ -735,7 +735,7 @@ fvform of cyanurer
 fvform of cyanurer
 fvform of cyanurer
 fvto cyanate (treat or react with cyanide)
-fvsecond-person plural present indicative
+fvform of cyanurer
 fnplural of cyclane
 fvform of cycliser
 fvform of cycliser
@@ -744,7 +744,7 @@ daobsolete spelling of zyklisch (“cyclic”)
 fvfeminine singular of cyclisé
 fvto cyclize
 fvmasculine plural of cyclisé
-fvsecond-person plural present indicative
+fvform of cycliser
 daalternative form of zyklisch
 fvform of cylindrer
 fnplural of cymaise
@@ -758,7 +758,7 @@ dngenitive singular of Cytokin
 dngenitive singular of Cytosin
 famasculine plural of czarien
 dvform of dableiben
-dvsecond-person plural dependent preterite
+dvform of dableiben
 dnroof shape
 dnroof rabbit; cat meat
 dndiminutive of Dach
@@ -795,7 +795,7 @@ svform of dallar
 fvform of daller
 svform of dallar
 fvform of daller
-svfirst-person plural present subjunctive
+svform of dallar
 fvform of daller
 fvform of daller
 fvform of daller
@@ -809,16 +809,16 @@ fvform of damer
 fvform of damer
 fvform of damer
 fnplural of dameuse
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+daform of dämmrig
+dvform of dämmen
 fvform of damner
 fvform of damner
 fvform of damner
 fvform of damner
 fvform of damner
-fvfirst-person plural imperfect indicative
+fvform of damner
 dvform of dämpfen
-dvsecond-person plural preterite
+dvform of dämpfen
 dndative singular of Damwild
 dngenitive singular of Damwild
 svform of dañar
@@ -832,12 +832,12 @@ svform of dañinear
 svform of dañinear
 svsynonym of dañar
 svform of dañinear
-svthird-person plural present subjunctive
+svform of dañinear
 svform of dañinear
 dvform of danisieren
 fvform of danser
 fvform of danser
-dastrong/mixed nominative/accusative feminine…
+daform of dantesk
 snBasque dancer
 faDanube; Danubian
 svfeminine plural of danzado
@@ -870,7 +870,7 @@ fvform of darder
 fvform of darder
 fvform of darder
 safeminine plural of dárdico
-fvfirst-person plural imperfect indicative
+fvform of darder
 frdouble-quick
 safeminine plural of dariano
 samasculine plural of dariano
@@ -882,7 +882,7 @@ svform of darlusar
 svform of darlusar
 svto greet
 svform of darlusar
-svthird-person plural present subjunctive
+svform of darlusar
 svform of darlusar
 snDarod
 faherpetic
@@ -928,7 +928,7 @@ svinfinitive of datear combined with te
 svform of datear
 svform of datear
 svform of datear
-svfirst-person plural present subjunctive
+svform of datear
 svfirst-person plural imperative of datar combined…
 svthird-person plural imperative of datar combined…
 svthird-person plural imperative of datar combined…
@@ -951,9 +951,9 @@ fvform of dauber
 fvform of dauber
 fvform of dauber
 fvform of dauber
-fvfirst-person plural imperfect indicative
+fvform of dauber
 dvform of dauern
-dvsecond-person plural preterite
+dvform of dauern
 safeminine plural of dauleño
 samasculine plural of dauleño
 dndiminutive of Daumen
@@ -969,7 +969,7 @@ fvform of débâcler
 fvform of débâcler
 fvform of débâcler
 fvfeminine singular of débâclé
-fvsecond-person plural present indicative
+fvform of débâcler
 dndative plural of Debakel
 fvform of déballer
 fvform of déballer
@@ -989,12 +989,12 @@ fvform of débarder
 fvfeminine singular of débardé
 fvto transport logs
 fvform of débarder
-fvsecond-person plural present indicative
+fvform of débarder
 fvform of débarrer
 fvform of débarrer
 fvform of débarrer
 fvfeminine plural of débâté
-fvsecond-person plural imperfect indicative
+fvform of débâter
 svsecond-person singular voseo imperative of…
 fvform of débattre
 fvform of débecter
@@ -1015,8 +1015,8 @@ svform of debelar
 svform of deber
 fvfeminine plural of débiné
 fndenigrator
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of débiner
+fvform of débiner
 svform of debitar
 svfeminine singular of debitado
 svform of debitar
@@ -1033,11 +1033,11 @@ fvform of déboguer
 fvform of déboguer
 fvform of déboguer
 fvform of déboguer
-fvsecond-person plural present indicative
+fvform of déboguer
 fvform of déboiser
 fvform of déboiser
 fvform of déboiser
-fvsecond-person plural present indicative
+fvform of déboiser
 fvform of déboiter
 fvform of déboiter
 fvform of déboiter
@@ -1047,7 +1047,7 @@ fvform of débonder
 fvfeminine singular of débondé
 fvto unbung, uncork
 fvform of débonder
-fvsecond-person plural present indicative
+fvform of débonder
 fvform of déborder
 fvform of déborder
 fvform of débotter
@@ -1056,7 +1056,7 @@ fvform of débotter
 fvfeminine singular of débotté
 fvto remove the boots of
 fvform of débotter
-fvsecond-person plural present indicative
+fvform of débotter
 fvform of déboucler
 fvform of débouler
 fvform of débouler
@@ -1072,7 +1072,7 @@ fvform of débraser
 fvfeminine singular of débrasé
 fvto unsolder
 fvform of débraser
-fvsecond-person plural present indicative
+fvform of débraser
 fvform of débrayer
 svform of debrayar
 svto ramble
@@ -1087,13 +1087,13 @@ fvform of débrûler
 fvform of débrûler
 fvfeminine singular of débrûlé
 fvmasculine plural of débrûlé
-fvsecond-person plural present indicative
+fvform of débrûler
 fv"to clear off the rough; to polish (gems)"
 fndebugging; action of debugging
 svfeminine singular of debutado
 svform of debutar
 svform of debutar
-svthird-person singular present indicative
+svform of decacarar
 svform of decacarar
 svform of decacarar
 fvform of décadrer
@@ -1102,7 +1102,7 @@ fvform of décadrer
 fvfeminine singular of décadré
 fvto unframe
 fvform of décadrer
-fvsecond-person plural present indicative
+fvform of décadrer
 fndecahedron
 sndecahedron
 svinfinitive of decaer combined with la
@@ -1123,7 +1123,7 @@ fnplural of décanat
 svform of decantar
 fvform of décanter
 fvform of décanter
-fvsecond-person plural present indicative
+fvform of décanter
 svform of decapar
 svfeminine singular of decapado
 svform of decapar
@@ -1132,8 +1132,8 @@ svform of decapar
 svsecond-person singular voseo imperative of…
 svform of decapar
 fnscourer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of décaper
+fvform of décaper
 fndecarch
 fafeminine plural of décavé
 svform of decaer
@@ -1143,19 +1143,19 @@ svfeminine singular of decebido
 svpast participle of decebir
 svform of decebir
 svform of decebir
-fvsecond-person plural imperfect indicative
+fvform of déceler
 fnplural of décence
 svform of decentar
 svform of decentar
 svto start
 svform of decentar
-svthird-person plural present subjunctive
+svform of decentar
 fvform of décentrer
 fadeceptive
 fvform of décerner
 fvform of décerner
 fvform of décerner
-fvsecond-person plural present indicative
+fvform of décerner
 fvform of déchanter
 fnplural of déchant
 fvform of décharner
@@ -1176,15 +1176,15 @@ fvform of déciller
 fvform of déciller
 fvfeminine singular of décillé
 fvpost-1990 spelling of dessiller
-fvsecond-person plural present indicative
+fvform of déciller
 snnovemdecillion
 snjester, comedian
-fvsecond-person plural imperfect indicative
+fvform of décimer
 safeminine singular of decisor
 dvform of deckeln
 dvpresent participle of deckeln
 dvform of deckeln
-dvfirst/third-person singular preterite
+dvform of deckeln
 dvform of deckeln
 svform of declamar
 fvform of déclamer
@@ -1198,13 +1198,13 @@ fvform of décliver
 fvform of décliver
 fvfeminine singular of déclivé
 fvto tilt
-fvsecond-person plural present indicative
+fvform of décliver
 snslope
 fvform of déclouer
 fvform of déclouer
 fvform of déclouer
 fvform of déclouer
-fvsecond-person plural present indicative
+fvform of déclouer
 fvform of décocher
 fvform of décocher
 fvform of décocher
@@ -1231,19 +1231,19 @@ fvform of décorder
 fvfeminine singular of décordé
 fvto unrope (remove from a rope)
 fvform of décorder
-fvsecond-person plural present indicative
+fvform of décorder
 svform of decorar
 sndecorine
 fvform of décorner
 fvform of décorner
 fvform of décorner
-fvsecond-person plural present indicative
+fvform of décorner
 fvform of découcher
 fvform of découler
 fvform of découler
 fvform of découler
 fvform of découler
-fvsecond-person plural present indicative
+fvform of découler
 fvform of découper
 fvform of découper
 fvform of découpler
@@ -1253,8 +1253,8 @@ svform of decrecer
 fvform of décréter
 fvform of décrier
 fvform of décrier
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of décrier
+fvform of décrier
 fvform of décrisper
 fvform of décrisser
 fvform of décroiser
@@ -1268,7 +1268,7 @@ fvform of décuire
 fvform of décuire
 fvform of décuire
 fvform of décuire
-fvsecond-person plural present indicative
+fvform of décuire
 fvform of décuire
 fvform of décuire
 fvfeminine plural of décuit
@@ -1279,7 +1279,7 @@ svform of decuplar
 svto decuple (to multiply by ten)
 fvform of décupler¦safeminine plural of décuplo
 fvform of décupler
-svthird-person plural present subjunctive
+svform of decuplar
 fvform of décevoir
 snplural of decurso
 svform of decusar
@@ -1295,8 +1295,8 @@ fvform of décevoir
 fndevatting (removal of wine from the fermentation…
 fvfeminine plural of décuvé
 fvform of décuver
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of décuver
+fvform of décuver
 famazy
 svform of dedear
 svform of dedear
@@ -1329,7 +1329,7 @@ svform of dedear
 svthird-person singular imperative of dedear…
 svthird-person singular imperative of dedear…
 svthird-person singular imperative of dedear…
-svfirst-person plural present subjunctive
+svform of dedear
 svthird-person plural imperative of dedear…
 svthird-person plural imperative of dedear…
 svthird-person plural imperative of dedear…
@@ -1341,7 +1341,7 @@ fvform of dédier
 fvform of dédier
 fvform of dédier
 fvform of dédier
-fvfirst-person plural imperfect indicative
+fvform of dédier
 fvform of dédire
 fvform of dédire
 fvform of dédire
@@ -1351,8 +1351,8 @@ fvform of dédire
 fvform of dédire
 fvpresent participle of dédire
 fvform of dédire
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dédire
+fvform of dédire
 fvform of dédire
 fafeminine plural of dédopé
 fvform of dédorer
@@ -1361,8 +1361,8 @@ fvpresent participle of dédorer
 fvfeminine plural of dédoré
 fvform of dédorer
 fvform of dédorer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dédorer
+fvform of dédorer
 fvform of dédouaner
 fvform of dédoubler
 svsecond-person singular voseo imperative of…
@@ -1380,8 +1380,8 @@ fvpresent participle of défaner
 fvfeminine plural of défané
 fvform of défaner
 fvform of défaner
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of défaner
+fvform of défaner
 fvform of défausser
 svform of defecar
 svform of defecar
@@ -1390,7 +1390,7 @@ dadefective
 svform of defender
 svform of defensar
 svform of defensar
-svthird-person plural present subjunctive
+svform of defensar
 dndefense (of a thesis, of a dissertation, for a…
 fvform of déféquer
 fvform of déféquer
@@ -1412,30 +1412,30 @@ fvform of défier
 fvform of défier
 fvform of déficeler
 fvpast participle of déficeler
-svthird-person plural present subjunctive
+svform of deferir
 svform of deferir
 svform of deferir
 dnplural of Defilee
 svthird-person singular imperative of definir…
 svform of deferir
 fvform of défaire
-svfirst/third-person singular present subjunctive
 svform of deflactar
-fvpast participle of déflagrer¦svfirst/third-person singular present subjunctive
+svform of deflactar
+fvpast participle of déflagrer¦svform of deflagrar
 svform of deflagrar
 fvform of déflater
 fvform of déflater
 fvform of déflater
 fvfeminine singular of déflaté
-fvsecond-person plural present indicative
-svfirst/third-person singular present subjunctive
+fvform of déflater
+svform of deflectar
 svform of deflorar
 fvform of déflorer
 svform of deflorar
 svto deflower, to take away the sexual virginity
 fvform of déflorer¦svform of deflorar
 fvform of déflorer
-svthird-person plural present subjunctive
+svform of deflorar
 svform of defoliar
 fvform of défolier
 svform of defoliar
@@ -1443,9 +1443,9 @@ svto defoliate
 fvform of défolier¦svform of defoliar
 fvform of défolier
 fvfeminine singular of défolié
-svthird-person plural present subjunctive
+svform of defoliar
 fvform of défolier¦svform of defoliar
-fvsecond-person plural present indicative
+fvform of défolier
 fvform of défoncer
 fvform of défoncer
 fvform of défoncer
@@ -1468,11 +1468,11 @@ fvform of défriper
 fvfeminine singular of défripé
 fvto smooth out
 fvform of défriper
-fvsecond-person plural present indicative
+fvform of défriper
 fvform of défriser
 fvform of défriser
 fvform of défriser
-fvsecond-person plural present indicative
+fvform of défriser
 fvform of défroquer
 fvform of défruiter
 fvpast participle of défruiter
@@ -1485,7 +1485,7 @@ fvform of dégainer
 fvform of déganter
 fvform of déganter
 fvform of déganter
-fvsecond-person plural present indicative
+fvform of déganter
 fvpast participle of dégauchir
 fvform of dégausser
 fvpast participle of dégausser
@@ -1495,14 +1495,14 @@ fvpresent participle of dégazer
 fvfeminine plural of dégazé
 fvform of dégazer
 fvform of dégazer
-fvsecond-person plural imperfect indicative
+fvform of dégazer
 fvform of dégeler
-fvsecond-person plural imperfect indicative
+fvform of dégeler
 fvform of dégivrer
 fvform of dégivrer
 fvform of dégivrer
 fvfeminine singular of dégivré
-fvsecond-person plural present indicative
+fvform of dégivrer
 fvform of déglacer
 fvfeminine singular of déglacé
 fvform of dégluer
@@ -1511,9 +1511,9 @@ fvpresent participle of dégluer
 fvfeminine plural of déglué
 fvform of dégluer
 fvform of dégluer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-svthird-person plural present subjunctive
+fvform of dégluer
+fvform of dégluer
+svform of deglutir
 svform of deglutir
 svform of deglutir
 svform of deglutir
@@ -1530,7 +1530,7 @@ fvform of dégommer
 fvform of dégommer
 fvform of dégorger
 fvfeminine singular of dégorgé
-fvsecond-person plural imperfect indicative
+fvform of dégoter
 fvform of dégotter
 fvform of dégotter
 fvform of dégotter
@@ -1548,7 +1548,7 @@ fvform of dégrayer
 fvform of dégrayer
 fvform of dégrayer
 fvto take off one's outer garments (such as coat,…
-fvsecond-person plural present indicative
+fvform of dégrayer
 fvform of dégréer
 fvform of dégréer
 fvpresent participle of dégréer
@@ -1556,14 +1556,14 @@ snplural of degredo
 fvfeminine plural of dégréé
 fvform of dégréer
 fvform of dégréer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dégréer
+fvform of dégréer
 fvform of dégrever
 fvform of dégrever
 fvform of dégrever
 fvto unburden
 fvform of dégrever
-fvsecond-person plural present indicative
+fvform of dégrever
 fvform of dégriffer
 fvform of dégriser
 fvform of dégriser
@@ -1576,16 +1576,16 @@ fvform of déguster
 fvform of déguster
 fvform of déhancher
 svarchaic form of hender
-dvstrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
+dvform of dehnend
+dvform of dehnen
 safeminine singular of deíctico
 sadeictic
 fvform of déifier
 fvform of déifier
 fvpresent participle of déifier
 svform of deificar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of déifier
+fvform of déifier
 fvform of déjanter
 fvform of déjanter
 fvform of déjanter
@@ -1595,34 +1595,34 @@ fvform of déjeuner
 fvform of déjeuner
 fvform of déjeusner
 fvpast participle of déjeusner
-fvsecond-person plural imperfect indicative
+fvform of déjouer
 fvform of déjuger
 fvform of déjuger
 fvform of déjuger
 fvfeminine plural of déjugé
 fvform of déjuger
-fvsecond-person plural imperfect indicative
+fvform of déjuger
 dndative plural of Dekret
 dnplural of Dekubitus
 fvform of délabrer
 fvform of délabrer
 fvform of délabrer
-fvsecond-person plural present indicative
+fvform of délabrer
 fvform of délacer
 fvform of délacer
 fvpresent participle of délacer
 fvform of délacer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of délacer
+fvform of délacer
 fvform of délaiter
 fvform of délaiter
 fvform of délaiter
 fvfeminine singular of délaité
 fvto skim off buttermilk
 fvform of délaiter
-fvsecond-person plural present indicative
+fvform of délaiter
 fvform of délaminer¦svform of delaminar
-fvpast participle of délaminer¦svfirst/third-person singular present subjunctive
+fvpast participle of délaminer¦svform of delaminar
 svform of delaminar
 fvto splay
 fvform of délasser
@@ -1634,8 +1634,8 @@ fvto unlath
 fnthe process of fading
 fvform of délaver
 fvform of délaver
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of délaver
+fvform of délaver
 fvform of délayer
 fvpresent participle of délayer
 fvfeminine plural of délayé
@@ -1650,11 +1650,11 @@ fvform of déléguer
 fvform of délester
 fvform of délester
 fvform of délester
-dastrong/mixed nominative/accusative feminine…
+daform of deletär
 svform of deletear
 svform of deletear
 svform of deletear
-svthird-person plural present subjunctive
+svform of deletear
 svonly used in os ... deleznad, syntactic variant…
 svonly used in se deleznan, third-person plural…
 svto slide, to slip
@@ -1664,7 +1664,7 @@ svonly used in te deleznés, second-person singular…
 safeminine plural of délfico
 sadelphinal (of or relating to a dauphin)
 snplural of delfina
-svthird-person plural present subjunctive
+svform of delgazar
 svform of delgazar
 svform of delgazar
 svform of delgazar
@@ -1674,7 +1674,7 @@ saplural of delhita
 fvform of délier
 fvform of délier
 fvform of délier
-fvfirst-person plural imperfect indicative
+fvform of délier
 svform of delinear
 fvto delineate
 svform of delinear
@@ -1689,8 +1689,8 @@ fndisintegration
 fvform of déliter
 fvfeminine plural of délité
 fvform of déliter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of déliter
+fvform of déliter
 fvform of délivrer
 fvform of déloger
 fvform of déloger
@@ -1722,7 +1722,7 @@ svform of demarrar
 svto sprint
 fvform of démarrer¦svform of demarrar
 fvform of démarrer
-svthird-person plural present subjunctive
+svform of demarrar
 snplural of demasía
 fnunmasting, demasting, dismasting
 fvform of démâter
@@ -1731,15 +1731,15 @@ fvpresent participle of démâter
 fvfeminine plural of démâté
 fvform of démâter
 fvform of démâter
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of démâter
+fvform of démâter
 svform of demediar
 svform of demediar
 svto halve (reduce to half the original amount)
 svform of demediar
-svthird-person plural present subjunctive
 svform of demediar
-fvsecond-person plural imperfect indicative
+svform of demediar
+fvform of démêler
 fvform of démèner
 svform of dementar
 svform of dementar
@@ -1759,14 +1759,14 @@ fahalfdead or almost dead
 fnplural of demi-mot
 fvform of déminer
 fvfeminine plural of déminé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of déminer
+fvform of déminer
 fvform of déminuer
 fvform of déminuer
 fvform of déminuer
 fvfeminine singular of déminué
 fvmasculine plural of déminué
-fvsecond-person plural present indicative
+fvform of déminuer
 fnhalf-plane
 fvform of démettre
 fnwarmblood (referring to horses)
@@ -1779,14 +1779,14 @@ fnplural of demi-vie
 fvform of démoder
 fvform of démoder
 fvpresent participle of démoder
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
-svthird-person singular present indicative
+fvform of démoder
+fvform of démoder
+svform of demodular
 svform of demodular
 svform of demoler
 svform of demoler
 svform of demoler
-dvthird-person singular present
+dvform of demoliren
 sndevil
 fvform of démoniser
 fvform of démonter
@@ -1801,7 +1801,7 @@ fvform of démouler
 fvform of démouler
 fvform of démouler
 fvform of démouler
-fvsecond-person plural present indicative
+fvform of démouler
 svform of demudar
 svfeminine singular of demudado
 svform of demudar
@@ -1818,11 +1818,11 @@ fvform of dénatter
 fvfeminine singular of dénatté
 fvto disentangle; to remove knots
 fvform of dénatter
-fvsecond-person plural present indicative
+fvform of dénatter
 fafeminine plural of denché
 svform of denegar
 fvform of déneiger
-fvsecond-person plural present indicative
+fvform of déneiger
 safeminine plural of dengoso
 samasculine plural of dengoso
 fvform of déniaiser
@@ -1836,7 +1836,7 @@ fvform of dénier
 svform of denigrar
 fvform of dénigrer
 fvform of dénigrer
-fvfirst-person plural imperfect indicative
+fvform of dénier
 fvform of déniveler
 svonly used in se denodaba, third-person singular…
 svonly used in os denodáis, second-person plural…
@@ -1861,18 +1861,18 @@ svform of denostar
 fvform of dénoter¦svform of denotar
 svform of denotar
 svform of denotar
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dénoter
+fvform of dénoter
 fvform of dénouer
 fvpresent participle of dénouer
-fvsecond-person plural imperfect indicative
+fvform of dénouer
 fndraining, drainage, dewatering
 fvform of dénoyer
 fvform of dénoyer
 fvpresent participle of dénoyer
 fvfeminine plural of dénoyé
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dénoyer
+fvform of dénoyer
 svfeminine plural of densado
 svmasculine plural of densado
 fvform of densifier
@@ -1880,7 +1880,7 @@ svform of dentar
 svform of dentar
 svsecond-person singular voseo imperative of…
 daform of dental
-dastrong/mixed nominative masculine singular
+daform of dental
 svform of dentar
 svform of dentar
 svform of dentar
@@ -1897,7 +1897,7 @@ svinfinitive of dentar combined with te
 svform of dentar
 svform of dentar
 svform of dentar
-svfirst-person plural present subjunctive
+svform of dentar
 snplural of dentera
 snplural of dentina
 safeminine plural of dentón
@@ -1918,15 +1918,15 @@ fvform of dénuder¦svform of denudar
 svform of denudar
 svform of denudar
 svform of denudar
-fvsecond-person plural imperfect indicative
+fvform of dénuder
 snplural of denuedo
 fvform of dénuer
 fvform of dénuer
 fvform of dénuer
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of denostar
+svform of denostar
 sninsult
-fvfirst-person plural imperfect indicative
+fvform of dénuer
 fnalternative form of dénuement
 safeminine singular of deóntico
 sadeontic
@@ -1944,8 +1944,8 @@ fvform of déparler
 fvform of déparler
 fvform of déparler
 fvfeminine singular of déparlé
-fvfirst-person plural present indicative
-svthird-person plural present subjunctive
+fvform of déparer
+svform of departir
 svform of departir
 svform of departir
 fvform of départir¦svform of departir
@@ -1962,17 +1962,17 @@ fvpresent participle of dépaver
 fvfeminine plural of dépavé
 fvform of dépaver
 fvform of dépaver
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dépaver
+fvform of dépaver
 fvform of dépayser
 fvform of dépayser
 fvform of dépayser
-fvsecond-person plural present indicative
+fvform of dépayser
 fvform of dépêcher
 fvform of dépêcher
 fvform of dépêcher
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dépecer
+fvform of dépecer
 fvform of dépendre
 fvform of dépendre
 fvfeminine singular of dépendu
@@ -1984,18 +1984,18 @@ fvform of dépêtrer
 fvform of dépêtrer
 fvform of dépêtrer
 fvfeminine singular of dépêtré
-fvsecond-person plural present indicative
+fvform of dépêtrer
 fvform of dépeupler
 fvform of déphaser
 fvform of déphaser
 fvform of déphaser
-fvsecond-person plural present indicative
+fvform of déphaser
 fvform of dépiauter
 fvform of dépiler
 fvfeminine plural of dépilé
 fvform of dépiler
 fvform of dépiler
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of dépiler
+fvform of dépiler
 fvto make feel better
 fvform of dépister

@@ -10238,6 +10238,7 @@
 3kabbalah	en
 3magellan	n
 3sisyphus	n
+3philippe	n
 3diogenes	n
 3aquarius	en
 3honduras	sn
@@ -10416,6 +10417,7 @@
 3menelaus	n
 3weinberg	dn
 3windhoek	n
+3bertrand	n
 3atlantic	en
 3labrador	efsn
 3madeline	n
@@ -12400,7 +12402,6 @@
 3bernanke	n
 3bernardo	n
 3bernbach	n
-3bertrand	n
 3bigquery	n
 3bjerknes	n
 3boeotian	en
@@ -12626,7 +12627,6 @@
 3percival	n
 3pergolas	efsn
 3pershing	n
-3philippe	n
 3phillipa	n
 3pickwick	n
 3pinatubo	n
@@ -23121,6 +23121,7 @@
 5taramani	n
 5mcelwain	n
 5lefebvre	n
+5gauthier	n
 5quorthon	n
 5tylopoda	n
 5soulseek	n
@@ -27480,7 +27481,6 @@
 5giussano	n
 5milagres	n
 5nevyansk	n
-5suitland	n
 5machachi	n
 5zirndorf	n
 5owatonna	n
@@ -29156,6 +29156,7 @@
 5adamaoua	n
 5adancata	n
 5adapazar	n
+5adelaida	n
 5adhangau	n
 5adygeysk	n
 5agatsuma	n
@@ -29325,6 +29326,7 @@
 5bradesti	n
 5bradulet	n
 5braeside	en
+5braganza	n
 5brainerd	n
 5branesti	n
 5branisca	n
@@ -41753,6 +41755,7 @@
 6trippant	ef
 6gallitos	es
 6strikter	ed
+6suitland	n
 6erannoli	n
 6terlizzi	n
 6gueznaia	n
@@ -43072,7 +43075,6 @@
 6adalbert	n
 6adaleigh	n
 6addilynn	n
-6adelaida	n
 6adelardo	n
 6adelheid	n
 6adelmuth	n
@@ -43608,7 +43610,6 @@
 6braelynn	n
 6braendoe	n
 6braganey	n
-6braganza	n
 6brailynn	n
 6bralynne	n
 6bramming	n
@@ -44473,7 +44474,6 @@
 6gatcombe	n
 6gauderic	n
 6gaultois	n
-6gauthier	n
 6gavarnie	n
 6gayabois	n
 6gayville	n

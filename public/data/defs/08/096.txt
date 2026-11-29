@@ -3,7 +3,7 @@ svform of intubar
 svfeminine plural of intuido
 svinfinitive of intuir combined with se
 svinfinitive of intuir combined with te
-fvform of invaginer¦svthird-person singular present indicative
+fvform of invaginer¦svform of invaginar
 fvform of inventer
 svform of investir
 svmasculine plural of inviado
@@ -225,7 +225,7 @@ svinfinitive of machar combined with lo
 svinfinitive of machar combined with me
 svinfinitive of machar combined with se
 svform of machar
-svfirst-person plural present subjunctive
+svform of machar
 svform of machetear
 sntap (device)
 svpast participle of madrear
@@ -238,7 +238,7 @@ samasculine plural of maldivo
 samasculine plural of maldoso
 svform of malear
 svinfinitive of malear combined with lo
-svthird-person singular present indicative
+svform of maleducar
 samalleolar
 svform of malherir
 svform of maliciar
@@ -246,10 +246,10 @@ svalternative form of magullar
 samalonic
 svform of malparir
 snflake (“unreliable person”)
-svfirst/third-person singular present subjunctive
+svform of malvender
 svform of malvivir
 svform of malvivir
-svsecond-person singular voseo present indicative
+svform of malvivir
 svform of mamar
 safeminine singular of mameluco
 snplural of mamoneo
@@ -296,12 +296,12 @@ svinfinitive of matear combined with me
 svinfinitive of matear combined with te
 svform of matizar
 svform of matonear
-svthird-person plural present subjunctive
+svform of matonear
 snmarjoram
 svgerund of mear combined with la
 svgerund of mear combined with lo
 svform of mear
-svfirst/third-person singular present subjunctive
+svform of mecanizar
 svform of mecer
 svinfinitive of mecer combined with les
 svform of mechar
@@ -314,7 +314,7 @@ svform of mediar
 samasculine plural of mediato
 svform of medicar
 svform of medicinar
-svfirst-person plural present subjunctive
+svform of mediar
 svform of meditar
 svfirst-person plural imperative of mear combined…
 samephitic
@@ -334,8 +334,8 @@ svform of mentar
 svinfinitive of mentar combined with se
 svinfinitive of mentar combined with te
 svform of menudear
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of mercadear
+svform of mercadear
 svinfinitive of mercar combined with le
 svfeminine singular of meritado
 snplural of merlán
@@ -355,7 +355,7 @@ safeminine singular of metílico
 svsecond-person singular imperative of mezclar…
 svthird-person singular imperative of mezclar…
 svthird-person singular imperative of mezclar…
-svfirst/third-person singular present subjunctive
+svform of mezquinar
 svform of medir
 snplural of mieloma
 snplural of miembra
@@ -386,7 +386,7 @@ svto mix
 svfeminine plural of mochado
 svgerund of mochar
 svform of mochar
-svthird-person plural present subjunctive
+svform of mocionar
 svform of modular
 svinfinitive of mojar combined with les
 svto blag
@@ -402,7 +402,7 @@ svform of monetizar
 fnplural of moniale
 snnunlet
 snmonolayer
-svthird-person singular present indicative
+svform of monologar
 snplural of monomio
 snsingle topic
 svpast participle of moquear
@@ -413,12 +413,12 @@ snplural of morfema
 sna place where one goes to die
 sain heat
 safeminine plural of mosaico
-svthird-person plural present subjunctive
+svform of mosquear
 svgerund of motear
 svpast participle of motejar
 svform of motejar
 snmotocross
-svfirst/third-person singular present subjunctive
+svform of motorizar
 samoving
 svinfinitive of mudar combined with las
 snfurniture (set of furniture)
@@ -474,7 +474,7 @@ snterrain abundant in nopal plants
 svform of noquear
 svfeminine singular of norteado
 samasculine plural of nortino
-svthird-person plural present subjunctive
+svform of notariar
 svto notify; to break the news
 svform of novar
 svform of novelar
@@ -488,16 +488,16 @@ snnuclease
 snplural of nudismo
 svform of nulificar
 svform of numerar
-svfirst-person plural present subjunctive
+svform of nutrir
 sanutritional
 svform of nutrir
 svinfinitive of nutrir combined with os
 svform of objetar
 svform of objetivar
-fvform of oblitérer¦svthird-person singular present indicative
+fvform of oblitérer¦svform of obliterar
 svform of obrar
 svform of obstruir
-svsecond-person singular voseo present indicative
+svform of obstruir
 snbreeder (of plants)
 svform of obturar
 svform of obviar
@@ -517,7 +517,7 @@ svform of ofertar
 svsecond-person singular voseo imperative of…
 svform of oficiar
 svform of oficiar
-svthird-person plural present subjunctive
+svform of ofrendar
 samasculine plural of ohioano
 snCommon rhododendron (Rhododendron ponticum)
 svinfinitive of ojear combined with las
@@ -539,7 +539,7 @@ svinfinitive of ondear combined with lo
 svinfinitive of ondear combined with me
 svinfinitive of ondear combined with se
 svform of ondear
-svfirst-person plural present subjunctive
+svform of ondear
 snonychosis
 saoological
 svform of opacar
@@ -574,12 +574,12 @@ svform of osar
 svfeminine singular of oscilado
 sndarkness; obscurity
 svonly used in se osifican, third-person plural…
-svthird-person plural present subjunctive
+svform of ostentar
 svform of ostentar
 samasculine plural of ostrero
 snplural of otomán
 svsecond-person singular imperative of otorgar…
-svfirst/third-person singular present subjunctive
+svform of ovacionar
 snplural of ovejera
 svfeminine singular of ovillado
 svpast participle of ovillar
@@ -689,13 +689,13 @@ snplural of pastito
 svform of patear
 svform of patinar
 snfemale equivalent of patotero
-svthird-person singular present indicative
+svform of patronear
 svform of patullar
 svto stomp
 svform of pausar
 svinfinitive of pausar combined with me
 svinfinitive of pausar combined with se
-svfirst-person plural present subjunctive
+svform of pausar
 svfeminine singular of pavonado
 svform of payasear
 svform of payasear
@@ -725,9 +725,9 @@ svform of penar
 snaugmentative of pendejo
 svform of pender
 snplural of péndola
-svthird-person singular present indicative
+svform of pendonear
 safeminine plural of péndulo
-svfirst/third-person singular present subjunctive
+svform of peñizcar
 svinfinitive of pensar combined with le
 fvform of penser
 saplural of pensil
@@ -742,7 +742,7 @@ fvform of perdre
 svto postpone, waste time, retard or defer…
 svform of perecer
 svform of perecer
-svthird-person plural present subjunctive
+svform of pergeñar
 snalternative form of pergeño
 safeminine singular of perimido
 saoutdated
@@ -820,7 +820,7 @@ svform of placer
 svinfinitive of placer combined with te
 svinfinitive of plagar combined with se
 svform of plagiar
-svfirst-person plural present subjunctive
+svform of plañir
 svform of plañir
 daplanetary
 svmasculine plural of plañido
@@ -844,11 +844,11 @@ snplural of plumada
 snplural of plutón
 svform of poblar
 safeminine plural of poblano
-svfirst-person plural present subjunctive
+svform of poblar
 svgerund of pochar
 svfeminine singular of pocheado
 snplural of polacra
-svthird-person singular present indicative
+svform of polemizar
 fnpolhode
 safeminine singular of polínico
 snplural of poliol
@@ -875,7 +875,7 @@ sndiminutive of prado
 svform of preciar
 svform of predecir
 svto prearrange
-fvform of préformer¦svthird-person singular present indicative
+fvform of préformer¦svform of preformar
 svgerund of pregar
 snprehnite
 svform of premiar
@@ -893,7 +893,7 @@ svinfinitive of prever combined with la
 svinfinitive of prever combined with me
 svform of primar
 svmasculine plural of primado
-svfirst-person plural present subjunctive
+svform of premir
 svform of primar
 svform of premir
 snfemale equivalent of prior: prioress
@@ -901,13 +901,13 @@ svform of privar
 sapro-weapons
 svform of prodigar
 svform of profanar
-svsecond-person singular voseo present indicative
+svform of proferir
 fvform of professer
 saproficuous
 samasculine plural of profuso
 svform of propalar
 snplural of propano
-svthird-person plural present subjunctive
+svform of propasar
 snsharing; sharing out
 sapro-Russian
 snprothorax
@@ -995,7 +995,7 @@ svinfinitive of rapar combined with los
 svform of rapear
 svfeminine plural of rapeado
 svmasculine plural of rapeado
-svfirst-person plural present subjunctive
+svform of rapear
 svform of rapiñar
 snthief, shoplifter
 snplural of rapista
@@ -1018,19 +1018,19 @@ svform of rayar
 svinfinitive of rayar combined with les
 svinfinitive of rayar combined with los
 svform of reabrir
-fvform of réadapter¦svthird-person singular present indicative
+fvform of réadapter¦svform of readaptar
 svform of readaptar
-svthird-person singular present indicative
+svform of realinear
 fvform of réaliser
 svform of realojar
-svthird-person plural present subjunctive
+svform of realojar
 svform of reaplicar
 svform of rearmar
 svmasculine plural of reatado
 snplural of reatazo
 svform of reavivar
 svform of rebajar
-svthird-person plural present subjunctive
+svform of rebalsar
 svform of rebalsar
 svform of rebanar
 svform of rebatir
@@ -1054,7 +1054,7 @@ svform of recalcar
 svform of recalcar
 svfeminine singular of recamado
 svpast participle of recamar
-svfirst/third-person singular present subjunctive
+svform of recambiar
 svform of recebir
 svpast participle of recelar
 fvform of recentrer
@@ -1063,8 +1063,8 @@ svto surround
 svform of recesar
 svform of recetar
 svform of recetar
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of rechiflar
+svform of rechistar
 svform of rechistar
 safeminine plural of rechulo
 svthird-person singular imperative of recebir…
@@ -1072,7 +1072,7 @@ svthird-person singular imperative of recebir…
 svsecond-person singular imperative of recebir…
 svsecond-person singular voseo imperative of…
 svform of recitar
-svfirst/third-person singular present subjunctive
+svform of recocinar
 svpast participle of recodar
 svform of recodar
 fvform of recopier
@@ -1082,8 +1082,8 @@ svform of recoser
 svfeminine singular of recosido
 svform of recostar
 svto grow, to increase
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of recuadrar
+svform of recontar
 svform of recular
 svsecond-person singular voseo imperative of…
 svform of redecir
@@ -1099,20 +1099,20 @@ svform of reentrar
 svform of reenvasar
 svform of reequipar
 svform of reevaluar
-svthird-person singular present indicative
+svform of reexpedir
 svsecond-person plural imperative of referir…
 svform of refinar
 snfemale equivalent of refinero
-svthird-person singular present indicative
+svform of reflectar
 svform of refluir
-svfirst/third-person singular present subjunctive
+svform of refocilar
 svto reforge
 svform of reformar
 svform of reforzar
 svform of refregar
-svthird-person singular present indicative
+svform of refrendar
 svform of refreír
-svsecond-person singular voseo present indicative
+svform of refulgir
 svform of refundir
 snplural of regadío
 svthird-person singular imperative of regalar…
@@ -1143,7 +1143,7 @@ svfeminine plural of reinado
 svform of reinar
 svinfinitive of reinar combined with se
 fvform of réitérer¦svform of reiterar
-svthird-person plural present subjunctive
+svform of reiterar
 snrealgar
 svform of relamer
 svform of relamer
@@ -1169,15 +1169,15 @@ svonly used in se remansan, third-person plural…
 svform of remarcar
 svform of remarcar
 svform of rembolsar
-svfirst/third-person singular present subjunctive
+svform of rembolsar
 svform of remecer
-svthird-person plural present subjunctive
+svform of remediar
 svform of remezclar
 svform of remirar
 svform of remojar
 svform of remojar
 svform of remolcar
-svthird-person singular present indicative
+svform of remoldear
 svto feel guilty, remorse
 svform of remover
 svform of remunerar
@@ -1199,23 +1199,23 @@ svform of reocupar
 svform of repagar
 svthird-person singular imperative of reparar…
 svto get someone's goat; piss off; to chide
-fvform of repatrier¦svthird-person singular present indicative
-fvpast participle of repatrier¦svfirst/third-person singular present subjunctive
+fvform of repatrier¦svform of repatriar
+fvpast participle of repatrier¦svform of repatriar
 snplural of repecho
 svform of repeler
 svform of repescar
 svsecond-person singular voseo imperative of…
 svfeminine singular of repicado
 svpast participle of repisar
-fvform of replanter¦svthird-person singular present indicative
+fvform of replanter¦svform of replantar
 svform of reponer
 svsecond-person singular imperative of reponer…
-svthird-person singular present indicative
+svform of reportear
 svform of repostear
 snplural of reposte
 svform of represar
 snplural of repudio
-svthird-person plural present subjunctive
+svform of repulsar
 svform of reputar
 svto reburn
 svfeminine singular of resacado
@@ -1242,13 +1242,13 @@ svinfinitive of restar combined with os
 svinfinitive of restar combined with se
 svform of restar
 svform of restar
-svfirst/third-person singular present subjunctive
+svform of resollar
 svform of resurgir
 svto cut up; to cut out
 sndiminutive of retazo
 svform of retallar
 svform of retar
-svthird-person plural present subjunctive
+svform of retardar
 svform of retar
 svinfinitive of retar combined with les
 svform of retocar
@@ -1258,12 +1258,12 @@ svform of retorcer
 svfeminine singular of retozado
 svform of retozar
 snplural of retreta
-svfirst-person singular preterite indicative
+svform of retribuir
 svform of retrucar
 svform of retrucar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
-svthird-person singular present indicative
+svform of retuitear
+svform of retuitear
+svform of retwitear
 svform of retwitear
 svsecond-person singular imperative of reunir…
 svform of reusar
@@ -1277,19 +1277,19 @@ svinfinitive of reusar combined with se
 svform of revalidar
 svform of revalorar
 svform of revaluar
-svthird-person plural present subjunctive
+svform of revaluar
 snravelin
-svthird-person plural present subjunctive
+svform of revender
 safeminine singular of revenido
 svinfinitive of rever combined with los
 svform of reversar
 svform of revertir
 svform of revertir
 svform of revestir
-svsecond-person singular voseo present indicative
+svform of revestir
 svform of rever
 safeminine singular of revirado
-svthird-person plural present subjunctive
+svform of revestir
 svform of revocar
 snlong an monotonous prayer
 snfemale equivalent of rezador
@@ -1340,7 +1340,7 @@ svpast participle of rumbear
 svform of rumbear
 svform of rumbear
 svform of rumiar
-svthird-person plural present subjunctive
+svform of rumorear
 saRussophilic
 svfeminine plural of ruteado
 svform of rutear
@@ -1372,22 +1372,22 @@ saSamoyedic
 svform of samplear
 svform of samplear
 svform of sanar
-svthird-person singular present indicative
+svform of sancochar
 snplural of sándalo
 svform of sanear
 svinfinitive of sanear combined with me
 svinfinitive of sanear combined with se
 sablood, sanguine
-svthird-person singular present indicative
+svform of sanitizar
 svform of sanjar
-svfirst/third-person singular present subjunctive
+svform of santiguar
 snplural of santol
 svform of sapear
 snsaponin
 sncelery-leaved buttercup, Ranunculus sceleratus
 safeminine singular of sartorio
 svform of satanizar
-svfirst/third-person singular present subjunctive
+svform of satirizar
 snAny of various orchids.
 svform of satirizar
 snplural of sátrapa
@@ -1405,7 +1405,7 @@ snsecrecy
 svinfinitive of sedar combined with las
 svinfinitive of segar combined with las
 svinfinitive of segar combined with nos
-fvform of segmenter¦svthird-person singular present indicative
+fvform of segmenter¦svform of segmentar
 svform of segregar
 safeminine singular of segurado
 snsecurity guard
@@ -1431,7 +1431,7 @@ svform of serrar
 svinfinitive of serrar combined with me
 svinfinitive of serrar combined with se
 svform of serrar
-svfirst-person plural present subjunctive
+svform of serrar
 svform of sesear
 svform of sesgar
 svinfinitive of sesgar combined with me
@@ -1485,7 +1485,7 @@ svform of sobrar
 svinfinitive of sobrar combined with le
 svinfinitive of sobrar combined with me
 svform of sobrar
-svfirst/third-person singular present subjunctive
+svform of sobreseer
 snoveruse
 snthe layer of toasted rice at the bottom of a…
 svform of socavar
@@ -1505,7 +1505,7 @@ snplural of solcito
 svform of soldar
 svinfinitive of soldar combined with le
 svinfinitive of soldar combined with os
-svfirst-person plural present subjunctive
+svform of soldar
 svgerund of solear
 svinfinitive of solear combined with te
 svinfinitive of soler combined with nos
@@ -1545,15 +1545,15 @@ safeminine plural of soriano
 svform of sosegar
 svform of sosegar
 snsubfield
-svsecond-person singular voseo present indicative
+svform of subducir
 snplural of subfilo
 snplural of subjeto
 svform of sublevar
 svform of sublevar
 svform of subrayar
-svthird-person plural present subjunctive
+svform of subsanar
 snsublabel
-svfirst-person singular preterite indicative
+svform of subsistir
 svform of subsumir
 snplural of subtono
 svform of subvirar
@@ -1580,17 +1580,17 @@ svform of surfear
 sasurging
 svform of surgir
 svinfinitive of surgir combined with se
-svfirst-person plural present subjunctive
+svform of surgir
 svsecond-person singular imperative of surtir…
 svform of surtir
 svform of surtir
 svinfinitive of surtir combined with le
 svinfinitive of surtir combined with lo
-svthird-person plural present subjunctive
+svform of suscitar
 svform of sustraer
 fafeminine singular of sutural¦svsecond-person singular voseo imperative of…
 snplural of tabilla
-svthird-person singular present indicative
+svform of tabletear
 svform of tabular
 svform of tabular
 svto skimp
@@ -1618,7 +1618,7 @@ svmasculine plural of tangado
 svform of tangar
 sndiminutive of tango
 svform of tañer
-svthird-person plural present subjunctive
+svform of tanquear
 svform of tapar
 snalternative form of tapabocas
 svform of tapar
@@ -1633,7 +1633,7 @@ svform of tapizar
 svform of tapizar
 svform of tapizar
 svform of taponar
-svthird-person plural present subjunctive
+svform of taponear
 snplural of taquero
 snplural of taquete
 svform of tararear
@@ -1742,13 +1742,13 @@ svform of torear
 svinfinitive of tornar combined with le
 svform of tornar
 svform of tornear
-svfirst-person plural present subjunctive
+svform of tornar
 snturnery
 samasculine plural of torpón
 snplural of tortugo
 snflax-leaved daphne (Daphne gnidium)
 snplural of torzal
-svfirst-person plural present subjunctive
+svform of torcer
 snfemale equivalent of tosedor
 svform of toser
 svinfinitive of toser combined with les
@@ -1771,7 +1771,7 @@ snplural of traílla
 svform of traer
 svinfinitive of tramar combined with la
 svinfinitive of tramar combined with se
-svfirst-person plural present subjunctive
+svform of tramar
 svform of tramontar
 svform of trampear
 svform of trampear
@@ -1782,8 +1782,8 @@ svform of tranzar
 svform of tranzar
 svform of trapacear
 fvform of trapper
-svfirst-person singular preterite indicative
-svthird-person singular present indicative
+svform of trasferir
+svform of trasegar
 svform of traslapar
 svform of trastear
 safeminine singular of trastero
@@ -1851,7 +1851,7 @@ svform of trufar
 safeminine plural of truhan
 svform of truncar
 svform of truncar
-svthird-person plural present subjunctive
+svform of truncar
 snfemale equivalent of tucumano
 svsecond-person singular imperative of tostar…
 svsecond-person singular imperative of tostar…
@@ -1904,7 +1904,7 @@ svform of untar
 svform of untar
 samasculine plural of untuoso
 safeminine singular of uraniano
-svthird-person singular present indicative
+svform of urbanizar
 fnplural of uretère¦snplural of uréter
 svform of urgir
 svgerund of usar combined with os
@@ -1930,7 +1930,7 @@ svinfinitive of vallar combined with te
 svform of vallar
 saof, from or relating to Valle, Honduras
 snhurdler
-svfirst/third-person singular present subjunctive
+svform of valorizar
 svform of valsar
 svgerund of valsar
 svgerund of valuar
@@ -1946,7 +1946,7 @@ svform of variar
 svinfinitive of variar combined with te
 svform of variar
 savaricose
-svfirst-person plural present subjunctive
+svform of variar
 fafeminine singular of vaudois
 svform of vegetar
 satwentieth
@@ -1975,7 +1975,7 @@ svgerund of versar
 svform of versar
 svinfinitive of versar combined with lo
 svinfinitive of versar combined with os
-svfirst/third-person singular present subjunctive
+svform of versionar
 svinfinitive of verter combined with le
 snplural of vespino
 svform of vetar
@@ -1990,7 +1990,7 @@ svform of vibrar
 snplural of vibrisa
 svform of viciar
 svinfinitive of viciar combined with me
-fvsecond-person plural present indicative
+fvform of victimer
 svform of victorear
 snvideo artist
 sndiminutive of viejo

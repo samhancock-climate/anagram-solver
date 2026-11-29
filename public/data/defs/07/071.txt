@@ -14,16 +14,16 @@ snholism
 sndepth
 svfeminine singular of hurtado
 svform of idear
-svthird-person plural present subjunctive
+svform of imputar
 saillustrious, famous
-svsecond-person singular voseo present indicative
-svthird-person singular present indicative
+svform of incluir
+svform of increpar
 fvform of injecter
 svform of inmolar
 svform of intimar
 snupsilon; the Greek letter Υ, υ
 sarainbowlike, rainbow-colored
-svthird-person singular present indicative
+svform of ironizar
 snisopod
 svinfinitive of jalar combined with se
 svto check
@@ -31,7 +31,7 @@ snKamaiya
 svform of latir
 svform of latir
 svinfinitive of latir combined with me
-svthird-person singular present indicative
+svform of legislar
 snplural of lenón
 fvform of léser¦snplural of lesera
 svform of levar
@@ -39,13 +39,13 @@ sna very good book
 snlink, connection
 snfemale equivalent of lionés
 sncleverness
-svfirst/third-person singular present subjunctive
+svform of litigar
 safeminine plural of lívido
 snplantain (plant of the genus Plantago)
 svthird-person singular imperative of llenar…
 samasculine plural of lobero
 snLuddite
-svthird-person singular present indicative
+svform of magullar
 samasculine plural of manido
 svto throw up into the air in a blanket
 svform of mear
@@ -65,7 +65,7 @@ svinfinitive of nadar combined with lo
 savile; nefarious
 svform of novar
 svform of nutrir
-svfirst/third-person singular present subjunctive
+svform of obcecar
 svform of obrar
 svfeminine singular of ocluido
 svpast participle of ocluir
@@ -92,7 +92,7 @@ safeminine plural of piloso
 svform of pingar
 samasculine plural of pituco
 svform of plasmar
-svthird-person plural present subjunctive
+svform of placer
 svform of podar
 sndickslap, cockslap
 snporphyry
@@ -108,7 +108,7 @@ svform of pujar
 svform of pulir
 svform of putear
 snplural of putito
-svfirst/third-person singular present subjunctive
+svform of radicar
 snplural of rapiña
 svto drag
 svform of rayar
@@ -119,21 +119,21 @@ svform of rebanar
 saextremely good
 svform of recabar
 svform of recaer
-svthird-person plural present subjunctive
+svform of recetar
 svform of rechinar
-svthird-person plural present subjunctive
-svthird-person singular present indicative
-svthird-person plural present subjunctive
+svform of redimir
+svform of reelegir
+svform of refutar
 svpast participle of reglar
 svform of relanzar
 snnight dew
 snprimness
 svto rejuvenate, make young
 svform of repostar
-svthird-person singular present indicative
+svform of repuntar
 svform of resollar
-svfirst/third-person singular present subjunctive
-svthird-person plural present subjunctive
+svform of resoplar
+svform of resumir
 snplural of retuit
 svsecond-person singular imperative of rendir…
 svform of reñir
@@ -146,7 +146,7 @@ snrose window (circular window)
 svform of rugir
 svform of rumiar
 svform of rumorar
-svfirst/third-person singular present subjunctive
+svform of rumorear
 svinfinitive of saber combined with le
 svto scrounge (beg someone for something)
 svform of sanar
@@ -171,7 +171,7 @@ svform of superar
 svform of suplir
 sntabard
 svform of tachar
-svthird-person plural present subjunctive
+svform of taponar
 svform of tasar
 svform of tatuar
 svinfinitive of tejer combined with te
@@ -190,7 +190,7 @@ svform of toser
 svform of tostar
 svform of tostar
 svform of tostar
-svthird-person singular present indicative
+svform of tripular
 svto troll; to post irrelevant or inflammatory…
 svform of trompear
 saworn out, shabby
@@ -204,7 +204,7 @@ snplural of tueste
 saTwitter, tweeter
 svform of tumbar
 svform of twitear
-svfirst/third-person singular present subjunctive
+svform of twittear
 svinfinitive of unir combined with les
 svform of usar
 fvform of usurper¦svform of usurpar
@@ -213,7 +213,7 @@ svform of vagar
 snthalweg
 svform of validar
 svinfinitive of velar combined with le
-svfirst-person plural present subjunctive
+svform of velar
 safeminine singular of velloso
 sahairy
 svform of versar
@@ -225,13 +225,13 @@ svform of vibrar
 svform of virar
 svform of vestir
 svsecond-person singular imperative of vestir…
-svfirst-person plural present subjunctive
+svform of vivar
 snxylitol
 saplural of yakuto
 svinfinitive of zafar combined with lo
 fvform of abîmer
 fvfeminine singular of abrasé
-fvsecond-person plural present indicative
+fvform of abroger
 fvform of accabler
 fvfeminine singular of accédé
 fvform of acclamer
@@ -242,14 +242,14 @@ fvfeminine plural of agréé
 fvform of agresser
 fnplural of alcali¦snplural of álcali
 fnplural of alezan
-fvsecond-person plural present indicative
+fvform of aliéner
 fvform of aller
 fvfeminine singular of aminci
 fvto soften
 fvform of analyser
 fvform of ancrer
 fnarchaic spelling of Anglais
-fvsecond-person plural imperfect indicative
+fvform of animer
 fvform of appeller
 fvfeminine singular of apposé
 fvform of appuyer
@@ -258,7 +258,7 @@ fvform of arpenter
 fvto arrogate, appropriate; to assume (a position,…
 svform of artillar
 fnascidian
-fvfirst/second-person singular present indicative
+fvform of assagir
 fvform of assommer
 fvform of attirer
 fvpresent participle of aviser
@@ -283,7 +283,7 @@ fvform of brider
 fnplural of bridée
 fvform of broyer
 fvfeminine singular of brouté
-fvsecond-person plural present indicative
+fvform of brouter
 fvform of cadrer
 fncoffee (plant)
 fvform of cafter
@@ -293,27 +293,27 @@ fvform of cerner¦svform of cerner
 fncervid, deer
 fnsleep (in the corner of the eye)
 fnchiasmus
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of choper
+fvform of choyer
 snpantry, larder
 fvform of clamer¦svform of clamar
 fnplural of clarté
 fnflying jib
 fvform of cloner
-fvfirst-person plural present indicative
+fvform of cloner
 fvform of clouer
 fvform of cocher
 fnfemale equivalent of codeur
 faof Franche-Comté
 fvform of confire
-fvsecond-person plural imperfect indicative
+fvform of conter
 falay (not of the clergy)
-fvfirst-person plural present indicative
+fvform of corser
 famasculine plural of côtelé
 fvform of coucher
-fvsecond-person plural imperfect indicative
+fvform of coudre
 fvform of coûter
-svfirst/third-person singular present subjunctive
+svform of crackear
 fvform of cuire
 fvform of cuisiner
 fvform of cuiter
@@ -322,29 +322,29 @@ fvform of damner
 fvform of dandiner
 fvform of darder
 fvfeminine singular of décapé
-fvsecond-person plural present indicative
+fvform of déceler
 fvform of décocher
 fvform of dédier
 fvpast participle of déglacer
-fvpast participle of déglutir¦svfirst-person singular preterite indicative
+fvpast participle of déglutir¦svform of deglutir
 fvform of déguiser
 fvto soak
 fvfeminine plural of délié
 fvto unmast; to dismast
-fvsecond-person plural present indicative
+fvform of dépecer
 fvform of déposer
-fvsecond-person plural present indicative
+fvform of dérider
 fawitty, of wit
-fvfirst/second-person singular present indicative
-fvsecond-person plural present indicative
+fvform of desservir
+fvform of dévaler
 fvpast participle of dézoomer
 fvform of diffuser
-fvsecond-person plural present indicative
+fvform of dilater
 fvfeminine plural of douté
 fafeminine plural of ébahi
 fvform of ébouler
 fvform of échouer
-fvsecond-person plural present indicative
+fvform of écluser
 fvform of écrémer
 fafrothy, foamy
 fafeminine singular of édicté
@@ -356,13 +356,13 @@ fvpresent participle of égayer
 fvfeminine plural of éludé
 fvform of émaner
 fvto initial (a document)
-fvfirst/third-person singular present…
+fvform of embrayer
 fvform of émettre
-fvsecond-person plural present indicative
+fvform of encoder
 fvform of enduire
 fvform of enfanter
 safeminine plural of enteco
-fvfirst-person plural present indicative
+fvform of épicer
 fapunctured, having a point removed
 faeruptive
 fnplural of esquif
@@ -372,15 +372,15 @@ fvform of étendre
 fvform of étirer
 fvto tie together two ropes with a third
 fnplural of évêché
-fvsecond-person plural present indicative
-fvsecond-person plural present indicative
+fvform of éventer
+fvform of exalter
 fvto loathe
-fvsecond-person plural present indicative
+fvform of exhaler
 fvform of exiler
-fvfirst-person plural present indicative
+fvform of exiler
 svform of expectar
 fvpresent participle of expier
-fvsecond-person plural present indicative
+fvform of extuber
 famuddy, miry, filthy
 fvform of farder
 fvform of fayoter
@@ -390,7 +390,7 @@ fnfiasco (wine bottle)
 faof Fiji; Fijian
 fvform of flancher
 fafeminine singular of fluoré
-fvsecond-person plural imperfect indicative
+fvform of foirer
 faspunk; cum
 fvform of frayer
 fvform of frayer
@@ -421,7 +421,7 @@ fvform of huer
 fnoil producer
 fnfemale equivalent of Huron
 fvform of immoler
-fvsecond-person plural imperfect indicative
+fvform of isoler
 fvform of jacter
 fvform of japper
 fnfemale equivalent of jeteur
@@ -429,7 +429,7 @@ fvform of jeûner
 dncustom, decency
 fnowner and trainer of gladiators
 fvfeminine plural of laqué¦svform of laquear
-fvfirst/third-person singular present…
+fvform of larmoyer
 fvform of laurer
 fnballasting
 fvform of lier
@@ -443,18 +443,18 @@ fnmapping
 fvto do wrong; to do something immoral
 fnlack of fitness, being out of shape
 fafeminine singular of miellé
-fvsecond-person plural present indicative
-fvsecond-person plural present indicative
+fvform of modeler
+fvform of moduler
 fafeminine of moghol (“Moghul”)
 fvform of moufter
 fafeminine plural of moult
-fvfirst/third-person singular present…
+fvform of museler
 fvfeminine plural of nanti
 fvform of narrer
 fnproboscis monkey
 fnmedlar (tree)
 fnplural of négoce
-fvsecond-person plural present indicative
+fvform of niaiser
 fvpast participle of nidifier
 fnnoble, nobleman
 fnplural of nudité
@@ -470,16 +470,16 @@ fvform of palper¦svform of palpar
 saof or from Pampas, Peru
 faminted in Paris
 fnpastis
-fvfirst-person plural present indicative
+fvform of peiner
 fvform of peler
 fafeminine singular of penaud
 fvpresent participle of pépier
-fvsecond-person plural imperfect indicative
+fvform of percer
 fafeminine plural of perlé
 fvform of perler
-fvsecond-person plural imperfect indicative
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of piéger
+fvform of piller
+fvform of pisser
 fvform of plucher
 fvfeminine plural of pogné
 fvto dance the pogo
@@ -492,16 +492,16 @@ fvpresent participle of primer
 fvform of priser
 fvform of promener
 fvfeminine plural of puisé
-fvsecond-person plural imperfect indicative
+fvform of puiser
 fnbeggar
 fvform of râler
 fvform of rasseoir
-fvsecond-person plural present indicative
+fvform of ravager
 fvpast participle of rechaper
 fvform of reculer
 snact of reversing or going in reverse
 fvto refreeze; to freeze again
-fvsecond-person plural imperfect indicative
+fvform of régner
 fvform of relever
 fvform of relier
 fvform of reluire
@@ -520,13 +520,13 @@ fvform of rôtir
 fvform of rôtir
 fvform of rouer
 fncart driver
-fvsecond-person plural present indicative
+fvform of rudoyer
 fncontact breaker
 fnvesting of a court with a case
-fvsecond-person plural present indicative
+fvform of saliver
 fnplural of sciure
 fnragwort, groundsel or similar plant of the genus…
-fvsecond-person plural present indicative
+fvform of seriner
 facrazy; mad; nuts
 fvform of skier
 fnsilk trade; silk factory
@@ -542,14 +542,14 @@ fvpresent participle of tabler
 foalternative form of tabarnak
 fafeminine plural of tabou
 fvform of tâcher
-fvsecond-person plural imperfect indicative
-fvsecond-person plural present indicative
+fvform of tarder
+fvform of tatouer
 fvform of tiquer
 fnplural of tirant
 fvpresent participle of toiser
 fvform of tondre
 fvform of tonner
-fvsecond-person plural present indicative
+fvform of tracter
 fvform of traire
 fvfeminine singular of triché
 fvform of troller¦dngenitive singular of Troll
@@ -558,45 +558,45 @@ fvform of trôner
 svform of turbinar
 fvmasculine plural of tutoyé
 fvfeminine singular of ulcéré
-fvsecond-person plural present indicative
+fvform of unifier
 fafeminine singular of valois
 fvform of varier
 saVariscan
 fngreenness
 fvform of vibrer¦svform of vibrar
 fnVolscian (person)
-fvsecond-person plural imperfect indicative
+fvform of zapper
 fvto pronounce "zh" (/ʒ/) as "z" (/z/) and "sh"…
-fvfirst-person plural present indicative
+fvform of zoomer
 svsecond-person singular imperative of abatir…
 svpast participle of abobar
-svfirst/third-person singular present subjunctive
+svform of abotonar
 svform of abreviar
 svform of abuchear
 saabulic
 svform of abusar
-svthird-person plural present subjunctive
-svthird-person plural present subjunctive
+svform of acallar
+svform of aceitar
 svpast participle of acerar
 sasteel-making
 svform of achispar
 snplural of achura
 sabent
-svthird-person singular present indicative
+svform of acolitar
 svform of acordar
 svform of adherir
 safeminine singular of aditivo
-svthird-person singular present indicative
+svform of adolecer
 svform of adorar
 snadductor
 svonly used in te adueñes, second-person singular…
 safeminine singular of afásico
-svthird-person singular present indicative
+svform of afeminar
 saimmune (to certain legal proceedings)
-svthird-person singular present indicative
+svform of agazapar
 snplural of agosto
 svform of agotar
-svthird-person plural present subjunctive
+svform of agravar
 svform of agriar
 svform of ahondar
 svform of ahorcar
@@ -608,7 +608,7 @@ samasculine plural of álgido
 svform of aliar
 svform of alisar
 svform of allanar
-svthird-person plural present subjunctive
+svform of alocar
 svto tuck, to cover with bedclothes
 svform of amar
 svform of amasar
@@ -618,7 +618,7 @@ svform of ameritar
 svpast participle of amigar
 svto cause (people) to be friends
 svform of amoldar
-svthird-person plural present subjunctive
+svform of amoldar
 svform of amotinar
 svform of añadir
 svform of anclar
@@ -651,16 +651,16 @@ snslipper, babouche (low soft shoe that can be…
 snplural of bagaje
 fnplural of baguel
 snboatload
-svfirst/third-person singular present subjunctive
+svform of barnizar
 svinfinitive of basar combined with lo
-svfirst-person plural present subjunctive
+svform of basar
 snplural of batón
 sndilogy
 safeminine plural of bípedo
 svform of blandir
 snpolishing; polish
 sncold sore
-svthird-person plural present subjunctive
+svform of bordear
 svform of borrar
 svthird-person singular imperative of borrar…
 snbravery
@@ -673,9 +673,9 @@ sndiminutive of cajete
 svinfinitive of calar combined with la
 svinfinitive of calar combined with te
 svform of calcetar
-fvform of calciner¦svthird-person singular present indicative
+fvform of calciner¦svform of calcinar
 svsecond-person singular imperative of callar…
-fnsalt heap¦svfirst/third-person singular present subjunctive
+fnsalt heap¦svform of camellar
 sndeep ravine
 snplural of cañar
 svform of canjear
@@ -702,11 +702,11 @@ svinfinitive of ceñir combined with os
 svform of cercar
 svfeminine singular of chafado
 svform of chupar
-fvform of cimenter¦svthird-person singular present indicative
+fvform of cimenter¦svform of cimentar
 snRom, Gypsy
 snplural of cizaña
 snfemale equivalent of clérigo
-fvfeminine singular of cliqué¦svfirst/third-person singular present subjunctive
+fvfeminine singular of cliqué¦svform of cliquear
 svform of cliquear
 svform of clonar
 svform of cocer
@@ -732,11 +732,11 @@ svto curve; to bend; to wind
 fna kind of sweet pie or pastry
 svform of datar
 svform of datar
-svthird-person plural present subjunctive
+svform of debatir
 snplural of decir
 svform of dejar
 svform of demoler
-svthird-person plural present subjunctive
+svform of dentrar
 svform of desmigar
 svform of despenar
 fvform of détoner¦svform of detonar
@@ -746,7 +746,7 @@ svform of difamar
 svobsolete spelling of dijimos
 svonly used in se dignaba, third-person singular…
 fvform of dilater¦svform of dilatar
-svfirst-person singular preterite indicative
+svform of disentir
 svform of doblar
 svsecond-person plural imperative of doblar…
 sndiaper; nappy
@@ -772,17 +772,17 @@ svto dazzle; to stupefy
 svto blunt
 svform of empanar
 svform of empinar
-svthird-person singular present indicative
+svform of emplazar
 svform of empollar
-svthird-person singular present indicative
+svform of enajenar
 svform of enajenar
 svto whitewash (to paint with a lime and water…
 svform of encamar
 svform of encerar
 svto paste, to glue
 svform of endilgar
-svfirst/third-person singular present subjunctive
-svthird-person plural present subjunctive
+svform of enjaular
+svform of ensañar
 svform of envasar
 svform of enviciar
 safeminine singular of epóxico
@@ -795,10 +795,10 @@ svform of errar
 snslalom
 snspelt (a type of wheat, Triticum spelta or…
 svform of espiar
-svthird-person plural present subjunctive
+svform of estibar
 svform of excavar
 svform of excusar
-svthird-person plural present subjunctive
+svform of expedir
 svform of explayar
 svform of explayar
 svform of exponer
@@ -813,7 +813,7 @@ snplural of forofo
 fncaprice
 dnplural of Frater
 snroar
-fvform of fulgurer¦svthird-person singular present indicative
+fvform of fulgurer¦svform of fulgurar
 snplural of fumata
 svform of fundar
 safungal
@@ -827,7 +827,7 @@ safeminine singular of gravoso
 svform of graznar
 sngroup; bunch; batch
 snfemale equivalent of guasón
-svthird-person singular present indicative
+svform of guerrear
 saof, from or relating to Santa María de Guía de…
 svsecond-person singular imperative of hablar…
 svthird-person singular imperative of hablar…
@@ -924,7 +924,7 @@ safeminine plural of nipón
 safeminine singular of nubloso
 sacloudy
 svform of objetar
-svfirst-person singular preterite indicative
+svform of obstruir
 svform of obviar
 snplural of occiso
 svform of ocurrir
@@ -947,7 +947,7 @@ svinfinitive of parir combined with te
 svform of parodiar
 sntoddler, preschooler
 samasculine plural of paseño
-svthird-person singular present indicative
+svform of patentar
 svform of pecar
 snanimal skin, hide
 sna unit of measure equivalent to around 400 m²,…
@@ -958,14 +958,14 @@ snplural of pitufa
 snsmurfing (the practice of making financial…
 svto pixelate
 svform of plegar
-svthird-person singular present indicative
+svform of pleitear
 safeminine singular of plumoso
 svform of podar
 snfrogmouth
 fvform of policer
 svform of postrar
 snpussy, fanny, cunt
-svfirst-person plural present subjunctive
+svform of pulir
 svform of pulsar
 samasculine plural of púnico
 svform of putear
@@ -977,17 +977,17 @@ svinfinitive of rapar combined with lo
 snplural of ratona
 svinfinitive of rayar combined with se
 svform of recitar
-svfirst/third-person singular present subjunctive
-svfirst/third-person singular present subjunctive
+svform of recluir
+svform of redituar
 svform of regar
 svinfinitive of regar combined with me
 svinfinitive of regir combined with te
 svfeminine singular of reglado
 sncircuit board
-fvsecond-person plural present indicative
+fvform of réguler
 svform of rehacer
 svform of reinar
-svthird-person plural present subjunctive¦dvto relate
+svform of relatar¦dvto relate
 safeminine singular of relindo
 saextremely pretty
 svform of remar
@@ -998,7 +998,7 @@ svto repay
 snplural of repaso
 svform of repeler
 svform of repensar
-svthird-person singular present indicative
+svform of repostar
 svpast participle of reptar
 fvform of résumer¦svform of resumir
 svinfinitive of retar combined with se
@@ -1016,7 +1016,7 @@ snrock
 sna kind of watchtower
 svform of rostizar
 svform of rotar
-svfirst-person plural present subjunctive
+svform of rotar
 dnweevil
 snruthenium
 snchilblain
@@ -1024,7 +1024,7 @@ sasaccular
 svform of salar
 safeminine singular of saltado
 svsecond-person plural imperative of saltar…
-svthird-person plural present subjunctive
+svform of saltear
 svinfinitive of sanar combined with le
 samasculine plural of sandio
 svform of saquear
@@ -1041,14 +1041,14 @@ samasculine plural of sidoso
 sntiler
 svpast participle of sondar
 svform of sopesar
-svthird-person plural present subjunctive
+svform of sopesar
 snsorbet
 samasculine plural of sufijo
-svthird-person singular present indicative
+svform of sulfurar
 svinfinitive of sumar combined with la
 svform of sumir
 svform of surtir
-svthird-person singular present indicative
+svform of sustraer
 svform of taclear
 snplural of talud
 sntandoori
@@ -1073,7 +1073,7 @@ snplural of transa
 svform of tranzar
 svform of trapear
 svthird-person singular imperative of tratar…
-fvform of tricoter¦svthird-person singular present indicative
+fvform of tricoter¦svform of tricotar
 svform of trinar
 snthunderstorm
 svform of trotar
@@ -1106,27 +1106,27 @@ dvform of abfallen
 dvform of abfließen
 dvform of abfahren
 dvform of abheben
-dvsecond/third-person singular dependent present
+dvform of abkürzen
 dvto mow
 dvform of abstechen
 dvform of absterben
-dvsecond-person plural dependent present
+dvform of abstehen
 dngenitive singular of Abteil
-dvfirst-person singular dependent present
-dvfirst-person singular dependent present
+dvform of abwehren
+dvform of abwürgen
 dvform of abwaschen
-dvsecond-person plural dependent present
+dvform of abzapfen
 dvform of abziehen
 dnpunishment
 dvpresent participle of ähneln
 dngenitive singular of Akteur
-dastrong/mixed nominative/accusative feminine…
+daform of akut
 svform of aliar
 snIsmene amancaes, a Peruvian flower.
 daanaerobic
-dvfirst-person singular dependent present
-dvfirst-person singular dependent present
-dvsecond-person plural dependent present
+dvform of andrehen
+dvform of anleiten
+dvform of anlernen
 dvto read the first few pages of something
 dvform of anrufen
 dvform of antragen
@@ -1136,7 +1136,7 @@ famasculine plural of aristé
 daform of arm
 dnform of Ataman
 dnbreathing gas
-svthird-person plural present subjunctive¦dndative plural of Atoll
+svform of atollar¦dndative plural of Atoll
 dnAtreid
 dvform of aufziehen
 dngenitive of Ausbau
@@ -1145,29 +1145,29 @@ dvform of ausweisen
 dngenitive singular of Auszug
 daautogenous
 dndative plural of Axiom
-dastrong/mixed nominative masculine singular
+daform of azurn
 dvto blubber; blabber (talk incoherently)
 dnagglomeration
 dvform of binden
-dvfirst/third-person plural preterite
+dvform of bannen
 dabeardless
 dabasic, alkaline
 dabulbous
-dvstrong/mixed nominative/accusative feminine…
+dvform of bauend
 dnstyle
 dntree species
 dnform of Bausch
 dvform of befehlen
-dvfirst-person singular present
+dvform of begaffen
 dvform of begraben
 dvform of begraben
 dvform of beheben
 dvform of behelfen
-dastrong/mixed nominative/accusative feminine…
+daform of behuft
 dnform of Beirat
 dngenitive singular of Beirat
 daold, elderly
-dvfirst-person singular present
+dvform of bejubeln
 dvpast participle of bekrönen
 dngenitive singular of Beleg
 dvform of belügen
@@ -1190,18 +1190,18 @@ dralternative form of bisschen (“a bit”)
 dvpresent participle of blasen
 dablue-red, purple
 dngalena (or other lead ore)
-dvfirst/third-person plural preterite
+dvform of bleichen
 dvform of bleiben
-dvfirst/third-person singular preterite
-dvfirst/third-person plural preterite
-dvsecond-person plural present
+dvform of bloggen
+dvform of blöken
+dvform of bollern
 dngenitive singular of Bolzen
 dnform of Bonus
-dvfirst/third-person plural preterite
+dvform of boomen
 dnalternative form of Brasse (“carp beam”)
 dnplural of Bratze
 dvform of brausen
-dastrong/mixed nominative/accusative feminine…
+daform of breiig
 dvform of brennen
 svform of brizar
 fvform of brocher
@@ -1213,28 +1213,28 @@ dngenitive singular of Bukett
 dafuckable, bonable, doable
 dvpresent participle of bumsen
 dvto kiss (not in an erotic manner, mostly on the…
-dvfirst/third-person plural preterite
+dvform of büßen
 snSolanum muricatum
 snplural of caleta
-dvfirst/third-person plural preterite
+dvform of campen
 snsmall thistle
 svform of cesar
 svform of charolar
 dnchrism
-dvfirst/third-person plural preterite
+dvform of cremen
 dvform of dableiben
 dngenitive singular of Dackel
 dacrepuscular (in the dim light of coming dusk or…
 dvform of dämpfen
 dvform of dauern
 dragainst it, against that
-dvsecond-person plural present
+dvform of deckeln
 svform of diñar
 dnthe direction of an orchestra or choir
-dvfirst/third-person plural preterite
+dvform of docken
 dnform of Dorsch
 dacomparative degree of dösig
-dastrong/mixed nominative masculine singular
+daform of drall
 daform of drall
 dngenitive singular of Dreck
 dvform of dringen
@@ -1247,11 +1247,11 @@ dacomparative degree of duster
 doher, she
 dndative plural of Edikt
 daform of edel
-dvstrong/mixed nominative/accusative feminine…
+dvform of ehrend
 dngenitive singular of Eigelb
 daform of eilig
 dndugout (kind of canoe)
-dvfirst-person singular dependent present
+dvform of einleben
 dnplural of Einöde
 dvform of einsehen
 dvform of einweisen
@@ -1273,15 +1273,15 @@ dvsingular imperative of erklimmen
 dvinvigorate, refresh
 dvform of erleiden
 dvform of erlösen
-dvsecond/third-person singular present
-dvfirst-person singular present
+dvform of ersitzen
+dvform of erwehren
 dvsingular imperative of erweichen
-dvfirst-person singular present
+dvform of erwidern
 dvform of erweisen
 dnplural of Euro
 daform of exakt
 dnex-king
-dastrong/mixed nominative/accusative feminine…
+daform of fad
 dnfeces
 dngenitive singular of Faktor
 dnprecipitation
@@ -1293,33 +1293,33 @@ samasculine plural of fausto
 safairy
 dacomparative degree of feist
 dnlong-distance train
-dvfirst/third-person plural preterite
+dvform of fetzen
 dndative plural of Feudel
-dastrong genitive masculine/neuter singular
+daform of fidel
 svgerund of filar
 dnfinding (process of trying to find)
 dvto move noisily (in a draft or gust of wind),…
 daform of flink
 dvpresent participle of flöten
-dastrong genitive masculine/neuter singular
-dvfirst/third-person singular preterite
+daform of flügge
+dvform of fluppen
 dvform of fechten
-dastrong genitive masculine/neuter singular
-dvfirst/third-person plural preterite
+daform of fokal
+dvform of foppen
 dnplural of Forst
 daform of fötal
 daform of fötal
 dncandor, frankness
-svthird-person plural present subjunctive
+svform of follar
 doalternative form of fünfzig
-dvsecond-person singular preterite
+dvform of fügen
 doform of fünfte
 dvpresent participle of gaffen
-dvfirst/third-person plural preterite
+dvform of gaffen
 snplural of galeno
 dvform of gelten
 dnform of Gamet
-dvstrong/mixed nominative/accusative feminine…
+dvform of gärend
 dnform of Gebäck
 dngenitive singular of Gebot
 dngrowling, humming
@@ -1330,17 +1330,17 @@ dvpast participle of faulen
 dvperfect participle of feixen
 dvpast participle of grämen
 dvto behave, behave oneself.
-dvstrong/mixed nominative/accusative feminine…
+dvform of gehabt
 dnmitre (joint)
-dvfirst-person singular present
+dvform of geißeln
 dndative plural of Geist
 dvpast participle of koten
 dnyellow shade / tone
 dngenitive of Gelege
 dngenitive singular of Geleit
 dvpast participle of gelieren
-dvfirst/third-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of gellen
+daform of gemäß
 dvpast participle of moppen
 dnGenoese (inhabitant or resident of Genoa of male…
 dngenitive singular of Genüge
@@ -1353,13 +1353,13 @@ dngenitive singular of Gewühl
 dvpast participle of zirpen
 dvpresent participle of gieren
 dngenitive singular of Gleis
-dvsecond/third-person singular present
+dvform of gleißen
 dadark red (in colour)
-dvfirst/third-person plural preterite
+dvform of golfen
 dvform of googeln
-dvfirst-person singular present
+dvform of grabbeln
 dvpresent participle of graben
-dvfirst/third-person plural preterite
+dvform of grämen
 dvform of greifen
 dnGuinean
 daform of gütig
@@ -1368,35 +1368,35 @@ dnform of Hachse
 dnform of Hadith
 dacomparative degree of hager
 dnhalf-elf
-dastrong/mixed nominative/accusative feminine…
+daform of haltig
 dvto jump about
 dna Hanseatic merchant
 dvsingular imperative of hantieren
 dnsomeone who receives Hartz IV benefits (a form…
 dndative plural of Hefter
-dvsecond-person singular preterite
+dvform of hegen
 dndative plural of Heizer
 dngenitive singular of Heizer
 dngenitive singular of Heizöl
 dngenitive singular of Helot
 dndative plural of Henkel
 dvform of hergeben
-dvfirst-person singular dependent present
+dvform of hergehen
 dvsingular imperative of herrschen
 dnace of hearts
 dvpresent participle of herzen
-dvfirst-person singular present
+dvform of heucheln
 dndative plural of Heuler
-dvfirst/third-person singular preterite
-dvfirst-person singular present
+dvform of hicksen
+dvform of himmeln
 dngenitive singular of Hoffen
-dvsecond-person plural preterite
-dnnominative/genitive/accusative plural
+dvform of hoffen
+dnform of Hoftag
 dngenitive singular of Hoftag
 dvpresent participle of höhnen
 dnform of Homo
 dngenitive singular of Hopfen
-dvfirst/third-person plural preterite
+dvform of hopsen
 dvform of horchen
 dnform of Hörsaal
 dnhoofed animal
@@ -1410,75 +1410,75 @@ dnYemeni (A [male or female] person from Yemen or…
 dnplural of Jogurt
 dnplural of Kabale
 dvform of kabeln
-dastrong/mixed nominative/accusative feminine…
+daform of kalkig
 dnalternative spelling of Caprice
 dnace of diamonds
-dvfirst-person singular present
+dvform of kasteien
 dvpast participle of kasteien
 dneunuch (castrated human male)
 dnform of Kasuar
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person plural preterite
-dvfirst-person singular present
-dvthird-person singular present
+daform of kehlig
+dvform of kehren
+dvform of kentern
+dvform of kerkern
 dnculling
 dvto tilt back and forth, to wobble
 daform of klamm
 dvto slap (to smack (lightly))
 dndative plural of Kliff
-dvfirst/third-person plural preterite
+dvform of klonen
 dvto puzzle
 dvto nip, to pluck
 dngenitive singular of Knast
-dvfirst/third-person singular preterite
+dvform of kneten
 dngenitive singular of Knoten
-dvfirst-person singular present
+dvform of knuddeln
 dvto crumple
 dnmold / mould (to make metal ingots)
 dngenitive singular of Kolben
-dvsecond-person plural present
+dvform of kollern
 dngenitive singular of Komtur
 dnplural of Konsul
-dastrong/mixed nominative/accusative feminine…
+daform of konvex
 dnform of Konzil
 dngenitive singular of Korken
-dvfirst-person singular present
-dvsecond-person plural present
+dvform of krächzen
+dvform of krakeln
 dndative plural of Krämer
-dvfirst/third-person plural preterite
+dvform of kramen
 dnplural of Krempe
-dvfirst/third-person plural preterite
+dvform of krönen
 dacomparative degree of kross
 dngenitive singular of Krümel
 daform of krumm
 dvform of kugeln
-dvfirst/third-person singular preterite
+dvform of kugeln
 dncow's milk cheese
-dastrong/mixed nominative/accusative feminine…
-dvfirst/third-person singular preterite
+daform of kühn
+dvform of künden
 dngenitive singular of Kupfer
 dnplural of Kuriosum
-dastrong/mixed nominative/accusative feminine…
+daform of kursiv
 dngenitive singular of Kutter
-dvsecond-person singular preterite
-dvfirst/third-person plural preterite
+dvform of laben
+dvform of lähmen
 dngenitive singular of Lappen
-dastrong/mixed nominative/accusative feminine…
+daform of launig
 dvpresent participle of lauten
-dvfirst/third-person plural preterite
+dvform of leaken
 dngenitive singular of Lecker
 dvpast participle of legieren
 dvpresent participle of lehren
 dndiminutive of Leib
-dastrong/mixed nominative/accusative feminine…
+daform of leinen
 dvpresent participle of leiten
 dngenitive singular of Lenker
 faleporine
 dngenitive singular of Libyer
 dalined, ruled
-dvfirst/third-person plural preterite
-dvfirst-person singular present
-dastrong/mixed nominative/accusative feminine…
+dvform of lochen
+dvform of löffeln
+daform of lösbar
 dasoluble
 dndative plural of Luchs
 dndative plural of Lurch
@@ -1497,19 +1497,19 @@ svfeminine plural of masado
 dnpig which is fattened for meat production
 dngenitive singular of Maurer
 dnmouse pad; mouse mat
-dastrong/mixed nominative/accusative feminine…
+daform of mehlig
 dvpresent participle of meinen
 dnmeasuring wheel
-dvfirst-person singular present
+dvform of meucheln
 dvform of missraten
 fvform of miter
 dncontemporary world
-dvfirst/third-person plural preterite
+dvform of mobben
 svfeminine singular of mochado
 dapertaining to currency, to monetary policy
 fvform of mousser
-dvsecond-person plural present
-dvfirst/third-person singular preterite
+dvform of mümmeln
+dvform of murksen
 daof the fine arts
 dvsingular imperative of nächtigen
 dvto emulate, imitate
@@ -1524,22 +1524,22 @@ dvpresent participle of niesen
 dvpresent participle of nisten
 drzero times
 dngenitive singular of Nutzer
-fvfirst-person plural present indicative
+fvform of obérer
 dnovertone
 dngenitive singular of Ocean
 dasuperlative degree of öd
 dnplural of Ölbaum
 dvpresent participle of opfern
 dnplural of Optik
-dastrong/mixed nominative/accusative feminine…
+daform of pampig
 fna linden leaf
 snplural of papaja
 fvform of paquer
 dnparity, equality
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of passen
+daform of patzig
 dngenitive of Perser
-dvfirst/third-person plural preterite
+dvform of petzen
 dngenitive singular of Pfand
 dngenitive singular of Pfeil
 dvform of pflegen
@@ -1549,48 +1549,48 @@ dnten of spades (playing card)
 dapixelated
 dnpatch, rag of cloth, flat torn-off piece of…
 dndative plural of Planer
-svthird-person plural present subjunctive
-dvfirst/third-person singular preterite
+svform of placar
+dvform of plärren
 daform of platt
 dnalternative spelling of Placebo
-dvfirst-person singular present
+dvform of plumpsen
 dndative plural of Poller
 daunimpressive, quotidian
-dvfirst/third-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of poppen
+daform of postum
 fnpriorate¦dnpriory
 dapromiscuous (having many sexual partners)
 dvform of prüfen
 dnplural of Psyche
 dndative plural of Pulver
 daalternative form of pummelig
-svthird-person plural present subjunctive
+svform of punchar
 dnform of Punsch
 dnpyroxene
-dvsecond-person plural preterite
+dvform of quälen
 dnplural of Quinte
 dvpresent participle of rächen
 dndative plural of Radler
-dastrong/mixed nominative/accusative feminine…
+daform of rallig
 dvform of rennen
 dvpresent participle of rappen
 dngenitive of Räumen
 dvpresent participle of raunen
 dvpresent participle of recken
-dvsecond-person plural preterite
+dvform of reden
 dvpresent participle of reifen
-dvfirst/third-person plural preterite
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of reifen
+dvform of reimen
+dvform of reisen
 dngenitive singular of Rekord
 dngenitive singular of Rektum
-fvfirst-person plural present indicative
+fvform of renter
 dngenitive singular of Rheuma
 fnplural of Ricard
 dvto groove (provide with narrow, parallel channels)
-dastrong genitive masculine/neuter singular
+daform of rigide
 dvto twine, entwine, to curl
-dvsecond-person plural present
+dvform of ringeln
 dncastling (move consisting of the castle (rook)…
 dvpresent participle of rollen
 dnrosacea
@@ -1599,17 +1599,17 @@ dndrastic treatment, kill-or-cure remedy
 dvpresent participle of rosten
 daauburn
 dnred-legged partridge (Alectoris rufa)
-dvfirst/third-person singular preterite
-dvfirst/third-person singular preterite
-dvfirst-person singular present
-dvfirst/third-person plural preterite
-dastrong/mixed nominative/accusative feminine…
+dvform of rümpfen
+dvform of runden
+dvform of runzeln
+dvform of rupfen
+daform of rußig
 fnplural of safran¦dngenitive singular of Safran
 dasecular
-dastrong/mixed nominative masculine singular
+daform of sauer
 dvpresent participle of saufen
 dvpresent participle of säugen
-dvfirst/third-person singular preterite
+dvform of schaben
 dvform of scheiden
 dvform of scheren
 dntench (Tinca tinca)
@@ -1620,19 +1620,19 @@ dntear
 dvsingular imperative of schröpfen
 dnslipcase
 dngenitive singular of Schuh
-dnnominative/genitive/dative/accusative plural
+dnform of Schupo
 dngenitive singular of Schutt
-dvthird-person singular present
-dvfirst-person singular present
+dvform of schwofen
+dvform of sedieren
 dnthe sixth and seventh class of Gymnasium
 dnselenite
 dvform of setzen
-dastrong/mixed nominative/accusative feminine…
+daform of sinnig
 snsirenian
 dnform of Skalar
 dvform of skypen
 dvsingular imperative of sondieren
-dvsecond-person plural preterite
+dvform of sorgen
 dnform of Spagat
 dvpresent participle of spähen
 dngenitive singular of Spatz
@@ -1641,38 +1641,38 @@ dagreasy
 dvto vomit
 dnform of Sphinx
 dvform of spicken
-dvfirst/third-person singular preterite
+dvform of spicken
 dvform of spielen
 dvform of spinnen
 dasynonym of sportlich
-dvfirst/third-person singular preterite
+dvform of stanzen
 dvform of stauben
-dvfirst/third-person plural preterite
+dvform of stauen
 daform of steil
 dvto swirl and fly somewhere (of small particles,…
-dvfirst/third-person singular preterite
+dvform of stieren
 dvform of strafen
-dvsecond-person plural present
+dvform of strullen
 daform of stumm
 dvform of stürmen
-dvfirst/third-person plural preterite
+dvform of surfen
 dnplural of Sylphe
 dnfuel gauge
-dvfirst-person singular present
+dvform of tänzeln
 dntabard (sleeveless garment)
 fvform of tartiner
 dntea glass
-dvsecond-person plural preterite
+dvform of teilen
 danonstandard form of teurem
 dvform of thronen
 dvform of thronen
 fnplural of tic-tac¦snplural of tic-tac
 snfemale equivalent of tirreno
 fafeminine plural of tonal¦saplural of tonal
-dvsecond-person singular preterite
+dvform of tönen
 dvpresent participle of traben
 dnplural of Träber
-dvfirst/third-person plural preterite
+dvform of traben
 dntragedian
 dnplural of Trasse
 dagrapy, grapelike
@@ -1682,33 +1682,33 @@ dngenitive singular of Trieb
 daconvincing, compelling, cogent
 daform of trist
 dvform of trollen
-dvfirst-person singular present
+dvform of tröpfeln
 dngenitive singular of Tross
 dnshako (police or military hat)
 daconfused; (especially) mentally senile
 dngenitive singular of Tümpel
 dndiminutive of Tür
-dvfirst/third-person plural preterite
+dvform of turnen
 dvform of tuschen
 fnfemale equivalent of tyran
 dvsingular imperative of übereilen
-dastrong/mixed nominative masculine singular
+daform of übrig
 dna path alongside a bank or shore; a towpath; a…
 dvform of umarmen
 dvform of umbauen
-dvfirst/third-person singular preterite
+dvform of umbauen
 dvform of umgehen
 dvto have on
 dvform of umkommen
 dvsingular imperative of umstellen
 dndisfavour
 daform of ungut
-dastrong/mixed nominative masculine singular
+daform of ungut
 daunwise
-dastrong/mixed nominative/accusative feminine…
+daform of vakant
 dngenitive singular of Vakuum
 daform of vegan
-dastrong/mixed nominative masculine singular
+daform of venös
 dvsingular imperative of verhöhnen
 dvsingular imperative of verkürzen
 dvsingular imperative of verspüren
@@ -1716,26 +1716,26 @@ dvsingular imperative of verstören
 daform of viral
 dvpresent participle of vögeln
 daform of vorig
-dvfirst-person singular dependent present
+dvform of vorladen
 dvform of vorlesen
 safeminine singular of vulpino
-dvsecond-person plural preterite
-dvsecond-person plural preterite
-dvfirst/third-person plural preterite
-dvsecond-person singular present
-dvfirst/third-person singular preterite
+dvform of wachen
+dvform of wähnen
+dvform of wallen
+dvform of walten
+dvform of walten
 dnwhale oil; oil extracted from the fatty tissue…
 dvpresent participle of wanken
-dvfirst/third-person plural preterite
+dvform of waten
 dvform of weggeben
 dvform of wegtragen
-dastrong/mixed nominative/accusative feminine…
+daform of welsch
 dnplural of Wendel
 dvpresent participle of wenden
 dngenitive singular of Werfer
 dndative plural of Wesir
-dvfirst-person singular present
-dvfirst/third-person plural preterite
+dvform of wettern
+dvform of wetzen
 dvto move in a swift or uncontrolled (but not…
 dndative plural of Widder
 dndiminutive of Wimmer: pimple, pustule
@@ -1744,17 +1744,17 @@ dnconfusion
 dndative plural of Witwer
 dngenitive singular of Witwer
 dralternative form of worauf
-dvsecond-person plural dependent present
+dvform of wohltun
 dvpresent participle of wohnen
 dnpart of speech (the function a word or phrase…
-dvfirst-person singular present
+dvform of wursteln
 dndative plural of Zähler
-dvsecond-person plural preterite
+dvform of zahlen
 dvpresent participle of zapfen
 daalternative form of zappelig
 doform of zehnte
 dngenitive singular of Zeisig
-dvsecond-person singular present
+dvform of zelten
 dngenitive singular of Zement
 dngenitive singular of Zensor
 dndative plural of Zepter
@@ -1764,17 +1764,17 @@ dvform of zetern
 dvpresent participle of zeugen
 dngenitive singular of Ziegel
 dndative plural of Zingel
-dvfirst/third-person plural preterite
+dvform of zirpen
 daform of zivil
 dvto cover an area with new buildings, to fill…
 dvTo hurry towards
 dndrawstring, cord, tieback
-dvfirst-person singular dependent present
+dvform of zukommen
 dvto load (additional) weight or cargo
-dvfirst-person singular dependent present
+dvform of zulaufen
 dvpresent participle of zünden
-dvsecond-person plural preterite
-dvfirst-person singular dependent present
+dvform of zürnen
+dvform of zutreten
 dvform of zuwerfen
 dngenitive singular of Zwang
 fvform of abdiquer
@@ -1783,7 +1783,7 @@ fvform of accuser
 fnplural of acquêt
 faadaptive
 fvform of adjuger
-fvsecond-person plural imperfect indicative
+fvform of agacer
 fnfemale equivalent of ailier
 fvform of aimer
 fafeminine singular of ajouré
@@ -1793,10 +1793,10 @@ fvform of alléger
 faallusive
 fnplural of aloyau
 fnviolist (person who plays the viola)
-fvsecond-person plural present indicative
+fvform of amender
 fnniceness; agreeableness
-fvthird-person singular present indicative
-fvsecond-person plural present indicative
+fvform of amerrir
+fvform of ameuter
 fnA friend.
 fvpresent participle of ancrer
 fnplural of ânesse
@@ -1817,11 +1817,11 @@ fnplural of babtou
 fvpresent participle of bâcler
 fvfeminine plural of bagué
 fvform of baisser
-fvsecond-person plural imperfect indicative
+fvform of bander
 fvform of barber
-fvfirst-person plural present indicative
+fvform of barber
 fvpast participle of bâtonner
-fvsecond-person plural present indicative
+fvform of bécoter
 fvform of bénir
 fnbenzyl (radical)
 fvform of berner
@@ -1829,9 +1829,9 @@ fvform of berner
 fvform of beugler
 fvto asphalt
 fvfeminine plural of bleui
-fvthird-person singular present indicative
+fvform of blondir
 fvfeminine singular of botoxé
-fvsecond-person plural imperfect indicative
+fvform of bouder
 fnalternative form of bourrelet
 fnplural of bovidé
 fvform of brader
@@ -1850,12 +1850,12 @@ fnplural of cardan
 fncarditis
 fna small sack used by hunters to carry game birds
 fothose
-fvsecond-person plural imperfect indicative
+fvform of cerner
 fnplural of cétone
 snChilean abalone
 fvform of charrier
 fvform of chauffer
-fvsecond-person plural present indicative
+fvform of chiquer
 fvform of chômer
 fvpresent participle of choyer
 fvform of chuter¦svform of chutar
@@ -1870,15 +1870,15 @@ fncopying
 fvform of corser
 fvfeminine singular of cotisé
 fvfeminine singular of coursé
-fvfirst-person plural present indicative
+fvform of coudre
 fnhatchery
 svform of craftear
 fvpresent participle of crâner
 fvform of crâner
-fvfirst-person plural imperfect indicative
+fvform of créer
 fncreaming
 fvfeminine singular of crissé
-fvfirst-person plural present indicative
+fvform of cuirer
 fvform of cuiter
 fvform of curer
 fnkyphosis
@@ -1890,8 +1890,8 @@ fvform of défaire
 fvform of défoncer
 fvto degas
 fvform of déjeuner
-fvsecond-person plural present indicative
-fvsecond-person plural present indicative
+fvform of déjouer
+fvform of déloger
 fvform of dénicher
 fafeminine singular of dépoli
 fvfeminine singular of dérapé
@@ -1913,10 +1913,10 @@ fvform of écrier
 fvform of éditer¦svform of editar
 fvpast participle of effoirer
 fvform of égarer
-fvfirst-person plural present indicative
+fvform of égayer
 fnplural of égérie
 fnhaddock
-fvsecond-person plural present indicative
+fvform of élancer
 fvform of élire
 fvform of éluder¦svform of eludir
 faElysian
@@ -1941,20 +1941,20 @@ fafeminine singular of espacé
 fvform of essayer
 fvform of étendre
 fnstretching
-fvfirst-person plural present indicative
-fvsecond-person plural present indicative
-fvsecond-person plural imperfect indicative
+fvform of étirer
+fvform of étriper
+fvform of évader
 fvform of exécrer¦svform of execrar
-fvsecond-person plural present indicative
+fvform of exulter
 fvfeminine singular of fédéré
 fnshoeing (of a horse)
 fniron fitting (often ornamental)
-fvsecond-person plural imperfect indicative
-fvsecond-person plural present indicative
+fvform of fesser
+fvform of ficeler
 fvpresent participle of figer
-fafeminine singular of fileté¦svfirst/third-person singular present subjunctive
+fafeminine singular of fileté¦svform of filetear
 fvform of finir
-fvfirst-person plural present indicative
+fvform of flâner
 fngun
 fvpast participle of focusser
 fvform of fondre
@@ -1965,7 +1965,7 @@ fvfeminine plural of frôlé
 fvfeminine singular of froncé
 fvpresent participle of fuguer
 fvform of fuguer
-fvsecond-person plural present indicative
+fvform of fureter
 fagallium
 fvform of garer
 fvpast participle of gazonner

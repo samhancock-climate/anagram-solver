@@ -13,15 +13,15 @@ svpast participle of recomisionar
 svform of recompensar
 snrecompilation
 svform of recomponer
-svfirst-person plural present subjunctive
+svform of recomponer
 svform of recomponer
 svform of reconcentrado
-svfirst-person plural present subjunctive
+svform of reconducir
 svform of reconfigurar
 svmasculine plural of reconfirmado
 svinfinitive of reconfirmar combined with lo
 svform of reconfirmar
-svfirst-person plural present subjunctive
+svform of reconfirmar
 svform of reconfortar
 svform of reconfortar
 svinfinitive of reconfortar combined with os
@@ -29,12 +29,12 @@ svinfinitive of reconocer combined with indirect…
 svform of reconocer
 svform of reconquistar
 svform of reconsagrar
-svthird-person plural present subjunctive
+svform of reconstituir
 svform of reconstituir
 svform of reconstruir
 svform of recontratar
 svinfinitive of recontratar combined with le
-svfirst-person plural present subjunctive
+svform of reconvenir
 svinfinitive of reconvertir combined with le
 svinfinitive of reconvertir combined with lo
 svinfinitive of reconvertir combined with te
@@ -54,7 +54,7 @@ svinfinitive of recriminar combined with nos
 svgerund of recrudecer
 svinfinitive of rectificar combined with las
 svinfinitive of rectificar combined with nos
-svfirst-person plural present subjunctive
+svform of rectificar
 svgerund of recuperar combined with le
 svgerund of recuperar combined with os
 safeminine plural of recuperativo
@@ -65,12 +65,12 @@ svform of redactar
 svform of redecorar
 svgerund of redecorar combined with la
 svform of redecorar
-svfirst-person plural present subjunctive
+svform of redescubrir
 svinfinitive of redescubrir combined with la
 svform of redescubrir
 svform of redibujar
 svform of redireccionar
-svthird-person plural present subjunctive
+svform of redireccionar
 svform of rediseñar
 svform of redistribuir
 svgerund of redondear combined with me
@@ -84,7 +84,7 @@ svinfinitive of reembolsar combined with los
 svform of reempaquetar
 svform of reemplazar
 svform of reemplazar
-svfirst-person plural present subjunctive
+svform of reemprender
 svform of reemprender
 svinfinitive of reemprender combined with la
 svform of reemprender
@@ -99,7 +99,7 @@ svform of reenfocar
 svmasculine plural of reenganchado
 svgerund of reenganchar
 svinfinitive of reenganchar combined with os
-svfirst-person plural present subjunctive
+svform of reenganchar
 svmasculine plural of reensamblado
 svform of reensamblar
 svgerund of reensamblar
@@ -119,7 +119,7 @@ svinfinitive of referenciar combined with lo
 svform of refinanciar
 svinfinitive of refinanciar combined with lo
 svform of refinanciar
-svfirst-person plural present subjunctive
+svform of refinanciar
 svfeminine plural of reflexionado
 svform of reflexionar
 svform of reflexionar
@@ -151,14 +151,14 @@ svfirst-person plural imperative of registrar…
 salaw-abiding
 svform of regocijar
 svgerund of regocijar combined with te
-svfirst-person plural present subjunctive
+svform of regularizar
 svmasculine plural of regularizado
 svform of regularizar
 svinfinitive of regularizar combined with se
 svinfinitive of regularizar combined with te
 svform of rehabilitar
 svform of rehabilitar
-svfirst-person plural present subjunctive
+svform of rehabilitar
 svgerund of rehacer combined with nos
 svform of rehidratar
 dnAny of several public monopoly institutions in…
@@ -166,7 +166,7 @@ svfeminine plural of reimplantado
 svform of reimplantar
 svinfinitive of reimplantar combined with la
 svform of reimplantar
-svfirst-person plural present subjunctive
+svform of reimplantar
 svgerund of reimprimir
 svform of reimprimir
 svinfinitive of reimprimir combined with las
@@ -286,7 +286,7 @@ svgerund of reservar combined with nos
 svform of reservar
 svinfinitive of residenciar combined with te
 svgerund of resignar combined with nos
-svgerund
+svgerund of resentirse
 svform of resintonizar
 svgerund of resolver combined with la
 svgerund of resolver combined with me
@@ -331,7 +331,7 @@ svgerund of retrotraer
 svgerund of reubicar combined with los
 svgerund of reubicar combined with nos
 sarheumatological
-svfirst-person plural present subjunctive
+svform of reunificar
 svmasculine plural of reurbanizado
 svform of revalorizar
 fnsynonym of réveil (“alarm clock”)
@@ -354,7 +354,7 @@ svgerund of revolear combined with nos
 svform of revolear
 svform of revolucionar
 svgerund of revolver combined with os
-svfirst-person plural present subjunctive
+svform of ridiculizar
 samasculine plural of ritualístico
 svform of robustecer
 samasculine plural of rocambolesco
@@ -374,7 +374,7 @@ svform of sancionar
 svform of santificar
 svform of santificar
 svinfinitive of santificar combined with nos
-svfirst-person plural present subjunctive
+svform of santificar
 svgerund of santiguar combined with se
 svmasculine plural of saponificado
 snsarcocystosis
@@ -435,7 +435,7 @@ svinfinitive of sintetizar combined with los
 svform of sintonizar
 svinfinitive of sintonizar combined with las
 svgerund of sobornar combined with nos
-svfirst-person plural present subjunctive
+svform of sobreactuar
 svform of sobrealimentar
 svform of sobrealimentar
 svform of sobrecargar
@@ -444,7 +444,7 @@ svinfinitive of sobrecargar combined with le
 svgerund of sobrecoger
 svform of sobrecoger
 svto understand (something not implicitly stated)
-svfirst/third-person singular present subjunctive
+svform of sobreentender
 svform of sobreexponer
 samasculine plural of sobreimpreso
 svfeminine plural of sobrellenado
@@ -458,7 +458,7 @@ svgerund of sobrepoblar
 svinfinitive of sobreponer combined with los
 svform of sobreponer
 svform of sobresalir
-svfirst-person plural present subjunctive
+svform of sobresalir
 svform of sobresalir
 svform of sobresalir
 svform of sobresalir
@@ -535,7 +535,7 @@ svform of subscribir
 svform of subsidiar
 svform of subsistir
 safeminine plural of substancioso
-svfirst-person plural present subjunctive
+svform of substituir
 svform of substituir
 safeminine plural of subutilizado
 samasculine plural of subutilizado
@@ -566,8 +566,8 @@ svpast participle of superimponer
 safaster-than-light
 snplural of supermáquina
 svgerund of superpoblar
-svfirst-person plural present subjunctive
-svfirst-person plural present subjunctive
+svform of superpoblar
+svform of superponer
 snplural of supervillana
 svform of supervisar
 svgerund of supervivir
@@ -616,13 +616,13 @@ svgerund of terciarizar
 svform of terciarizar
 svform of tergiversar
 svform of tergiversar
-svfirst-person plural present subjunctive
+svform of tergiversar
 svgerund of terminar combined with las
 svgerund of terminar combined with nos
 saform of termoplástico
 svfeminine plural of terraformado
 svinfinitive of terraformar combined with la
-svfirst-person plural present subjunctive
+svform of terraformar
 sasuperlative degree of terrible
 svform of testificar
 svform of testimoniar
@@ -657,7 +657,7 @@ svform of transferir
 svform of transferir
 svform of transferir
 svform of transferir
-svfirst-person plural present subjunctive
+svform of transfundir
 svmasculine plural of transfundido
 svform of transfundir
 svinfinitive of transfundir combined with la
@@ -691,7 +691,7 @@ svform of trasladar
 svform of traspalar
 svfeminine plural of traspapelado
 svform of traspapelar
-svfirst-person plural present subjunctive
+svform of traspapelar
 svgerund of traspasar combined with la
 svgerund of traspasar combined with me
 svgerund of traspasar combined with te
@@ -701,7 +701,7 @@ svform of trasplantar
 svinfinitive of trasplantar combined with le
 svinfinitive of trasplantar combined with me
 svinfinitive of trasplantar combined with te
-svfirst-person plural present subjunctive
+svform of trasplantar
 svinfinitive of trasportar combined with los
 svinfinitive of trasquilar combined with los
 svform of trastabillar
@@ -714,7 +714,7 @@ snplural of treinteañera
 sntrihalomethane
 svgerund of triturar combined with las
 svgerund of triturar combined with nos
-svfirst-person plural present subjunctive
+svform of trivializar
 svform of trivializar
 svinfinitive of trivializar combined with te
 svgerund of truquear combined with nos
@@ -741,7 +741,7 @@ saplural of utilitarista
 snvacuolization
 svform of vagabundear
 svform of vagabundear
-svfirst-person plural present subjunctive
+svform of vagabundear
 samasculine plural of valerosísimo
 saof, from or relating to the city of Valladolid,…
 svfeminine plural of vanagloriado
@@ -793,18 +793,18 @@ svgerund of zarandear combined with se
 dnplural of Aachenerin
 daform of aalglatt
 dasuperlative degree of aalglatt
-dastrong/mixed nominative masculine singular…
+daform of aalglatt
 daform of aalglatt
 dnplural of Aargauerin
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of aargauisch
+daform of aargauisch
 daform of aasfressend
-dastrong/mixed nominative masculine singular
+daform of aasfressend
 daform of aasfressend
 svonly used in nos ababillábamos, first-person…
 svform of ababillarse
 svform of ababillarse
-svgerund
+svgerund of ababillarse
 svform of ababillarse
 svonly used in nos ababilláramos, first-person…
 svonly used in nos ababilláremos, first-person…
@@ -852,8 +852,8 @@ fvform of abaisser
 fna tongue depressor
 snundersigned, signatory
 daform of abakteriell
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abakteriell
+daform of abakteriell
 daform of abakteriell
 svfirst-person plural imperative of abalanzar…
 svfirst-person plural imperative of abalanzar…
@@ -894,8 +894,8 @@ fvform of abaliéner
 fvform of abaliéner
 dvform of abalienieren
 dvform of abalienieren
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of abalienieren
+dvform of abalienieren
 fvform of abaloger
 fvform of abaloger
 fvform of abaloger
@@ -928,7 +928,7 @@ svform of abanderar
 svthird-person singular imperative of abanderizar…
 svthird-person singular imperative of abanderizar…
 svthird-person singular imperative of abanderizar…
-svfirst-person plural present subjunctive
+svform of abanderizar
 svthird-person plural imperative of abanderizar…
 svthird-person plural imperative of abanderizar…
 svthird-person plural imperative of abanderizar…
@@ -966,8 +966,8 @@ svform of abanderizar
 svform of abanderizar
 svform of abanderizar
 daform of abänderlich
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abänderlich
+daform of abänderlich
 daform of abänderlich
 svfirst-person plural imperative of abandonar…
 svfirst-person plural imperative of abandonar…
@@ -977,7 +977,7 @@ faWhich gives up something
 dvto abandon
 dvform of abandonnieren
 dvform of abandonnieren
-dvfirst/third-person singular preterite
+dvform of abandonnieren
 faplural of abandonnique
 fvform of abandouner
 fvform of abandouner
@@ -998,7 +998,7 @@ svgerund of abaratar combined with les
 svgerund of abaratar combined with los
 svgerund of abaratar combined with nos
 svform of abaratar
-dvsecond-person singular dependent preterite
+dvform of abarbeiten
 svform of abarbetar
 svform of abarbetar
 svform of abarbetar
@@ -1043,7 +1043,7 @@ svform of abarquillar
 svthird-person singular imperative of abarquillar…
 svthird-person singular imperative of abarquillar…
 svthird-person singular imperative of abarquillar…
-svfirst-person plural present subjunctive
+svform of abarquillar
 svthird-person plural imperative of abarquillar…
 svthird-person plural imperative of abarquillar…
 svthird-person plural imperative of abarquillar…
@@ -1075,7 +1075,7 @@ fvform of abasourdir
 fvform of abasourdir
 fvform of abasourdir
 fvform of abasourdir
-fvsecond-person plural present indicative
+fvform of abasourdir
 snplural of abastamiento
 svform of abastardar
 svform of abastardar
@@ -1099,9 +1099,9 @@ svform of abastionar
 svform of abatanar
 fvform of abâtardir
 fvform of abâtardir
-fvthird-person plural present indicative/subjunctive
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of abâtardir
+fvform of abâtardir
+fvform of abâtardir
 svgerund of abatatar combined with las
 svgerund of abatatar combined with les
 svgerund of abatatar combined with los
@@ -1111,20 +1111,20 @@ snplural of abatización
 svform of abatojar
 dnplural of Abbaggerung
 daform of abbasidisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abbasidisch
+daform of abbasidisch
 daform of abbasidisch
 dnform of Abbauprodukt
 dnform of Abbauprozess
 daform of abbauwürdig
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abbauwürdig
+daform of abbauwürdig
 daform of abbauwürdig
 faform of abbecourtois
 dndispatching, removal
 dnform of Abbeizmittel
 dnfemale equivalent of Abbesteller
-dvsecond-person singular dependent preterite
+dvform of abbestellen
 fafeminine singular of abbevillien
 fafeminine plural of abbevillois
 dnplural of Abbezahlung
@@ -1132,7 +1132,7 @@ dnrelief valve
 daform of abblätternd
 daform of abblätternd
 daform of abblätternd
-dvsecond-person singular dependent preterite
+dvform of abblättern
 dnform of Abblendlicht
 dnplural of Abbreviatur
 dnform of Abbruchhaus
@@ -1140,12 +1140,12 @@ dngenitive singular of Abbruchhaus
 daform of abbruchreif
 daform of abbruchreif
 fna radiography of an abscess
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abchasisch
+daform of abchasisch
 daNBC-weapons-free
 dnevaporating dish
 daform of abderitisch
-dastrong genitive masculine/neuter singular
+daform of abderitisch
 daform of abderitisch
 daform of abderitisch
 dvform of abdestillieren
@@ -1167,8 +1167,8 @@ fvform of abeilardiser
 fvfeminine plural of abeilardisé
 fvform of abeilardiser
 fvform of abeilardiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of abeilardiser
+fvform of abeilardiser
 svform of abejonear
 svform of abejonear
 svform of abejonear
@@ -1187,7 +1187,7 @@ fvform of abélianiser
 fvform of abélianiser
 fvform of abélianiser
 fvform of abélianiser
-fvfirst-person plural imperfect indicative
+fvform of abélianiser
 fvform of abéliser
 fvform of abéliser
 svform of abemolar
@@ -1202,19 +1202,19 @@ daform of abergläubig
 daform of abergläubig
 daform of aberrant
 dasuperlative degree of aberrant
-dastrong/mixed nominative masculine singular…
+daform of aberrant
 daform of aberrant
 snplural of abertzalismo
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of aberwitzig
+daform of aberwitzig
 daform of abessinisch
-dastrong/mixed nominative masculine singular
+daform of abessinisch
 daform of abessinisch
 fnplural of abêtissement
 svform of abetunar
 fvform of abeurver
 fvform of abeurver
-dastrong/mixed nominative/accusative feminine…
+daform of abfahrbereit
 dnplural of Abfahrthalle
 dnsailing list
 dndeparture display departure board
@@ -1222,79 +1222,79 @@ dnplural of Abfasserin
 dngenitive singular of Abflussrohr
 dvto finish
 daform of abgabenfrei
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abgabenfrei
+daform of abgabenfrei
 daform of abgabenfrei
 dngenitive of Abgasstrahl
 dnplural of Abgasturbine
 daform of abgebrüht
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abgebrüht
+daform of abgebrüht
 daform of abgebrüht
 daform of abgedichtet
-dastrong/mixed nominative masculine singular
+daform of abgedichtet
 daform of abgedichtet
 daform of abgefeimt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abgefeimt
+daform of abgefeimt
 daform of abgefeimt
 dncunning, wiliness
-dastrong/mixed nominative/accusative feminine…
+daform of abgeflacht
 daform of abgefuckt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abgefuckt
+daform of abgefuckt
 daform of abgefuckt
 daform of abgehackt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abgehackt
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abgehackt
+daform of abgehackt
+daform of abgehackt
+daform of abgehärtet
+daform of abgehärtet
+daform of abgekämpft
 daform of abgeklärt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abgeklärt
-dastrong/mixed nominative/accusative feminine…
+daform of abgeklärt
+daform of abgeklärt
+daform of abgeklärt
 daform of abgelegen
-dastrong/mixed nominative masculine singular…
 daform of abgelegen
-dastrong/mixed nominative masculine singular…
+daform of abgelegen
+daform of abgelegen
 daform of abgelegen
 dvform of abgemildert
 daform of abgeneigt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abgeneigt
-dastrong/mixed nominative/accusative feminine…
+daform of abgeneigt
+daform of abgeneigt
+daform of abgeneigt
 daform of abgenutzt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of abgenutzt
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abgenutzt
+daform of abgenutzt
+daform of abgenutzt
+daform of abgerissen
+daform of abgerissen
+daform of abgeschnallt
 daform of abgeschöpft
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abgeschöpft
+daform of abgeschöpft
 daform of abgeschöpft
 daform of abgeschrägt
 daform of abgeschrägt
 daform of abgesichert
-dastrong/mixed nominative/accusative feminine…
+daform of abgespannt
 daform of abgestrahlt
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of abgestrahlt
+daform of abgestrahlt
 daform of abgestrahlt
 daform of abgestumpft
 dnbalance
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abgöttisch
+daform of abgöttisch
 daform of abgründig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abgründig
+daform of abgründig
 daform of abgründig
 daform of abgründig
 dasuperlative degree of abgründig
@@ -1302,12 +1302,12 @@ daform of abgründig
 daform of abgrundtief
 daform of abgrundtief
 daform of abgünstig
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abgünstig
+daform of abgünstig
 daform of abgünstig
 daform of abgünstig
 dasuperlative degree of abgünstig
-dastrong/mixed nominative masculine singular…
+daform of abgünstig
 daform of abgünstig
 fvform of abhorrer
 fvform of abhorrer
@@ -1335,10 +1335,10 @@ svform of abisagrar
 svform of abisagrar
 dnplural of Abkapselung
 dnplural of Abklärerin
-dvsecond-person singular dependent preterite
+dvform of abklatschen
 dnplural of Abklingzeit
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abkömmlich
+daform of abkömmlich
 svform of ablacionar
 svform of ablacionar
 svform of ablacionar
@@ -1352,16 +1352,16 @@ svform of ablandar
 dnform of Ablasshandel
 dnform of Ablassventil
 daform of ablativisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of ablativisch
+daform of ablativisch
 daform of ablativisch
 daform of ableitbar
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of ableitbar
+daform of ableitbar
 daform of ableitbar
 daform of ableitbar
 dasuperlative degree of ableitbar
-dastrong/mixed nominative masculine singular…
+daform of ableitbar
 daform of ableitbar
 fvform of ablutionner
 fvform of ablutionner
@@ -1369,7 +1369,7 @@ fvform of ablutionner
 fvform of ablutionner
 fvform of ablutionner
 fvform of ablutionner
-fvfirst-person plural imperfect indicative
+fvform of ablutionner
 fvform of abnéguer
 fvform of abnéguer
 dnform of Abnehmerin
@@ -1400,7 +1400,7 @@ svform of abofetear
 fnplural of abolissement
 faalternative form of abolitionniste
 fafeminine plural of abomiffreux
-dastrong/mixed nominative/accusative feminine…
+daform of abominabel
 svform of abominar
 fvform of abominer
 fvform of abominer
@@ -1422,7 +1422,7 @@ svform of aborrecer
 svonly used in nos aborregábamos, first-person…
 svform of aborregarse
 svform of aborregarse
-svgerund
+svgerund of aborregarse
 svform of aborregarse
 svonly used in nos aborregáramos, first-person…
 svonly used in nos aborregaremos, first-person…
@@ -1455,7 +1455,7 @@ daAbrahamic
 srardently
 srabrasively (in an abrasive or rough manner)
 fvform of abréagir
-fvfirst-person plural imperfect indicative
+fvform of abréagir
 fvform of abréger
 fvform of abreuver
 snabbreviation
@@ -1493,7 +1493,7 @@ svinfinitive of abrillantar combined with te
 svform of abrillantar
 svform of abrillantar
 svform of abrillantar
-svfirst-person plural present subjunctive
+svform of abrillantar
 fnrock shelter
 svgerund of abrochar combined with las
 svgerund of abrochar combined with les
@@ -1509,7 +1509,7 @@ svform of abrotoñar
 svform of abrotoñar
 svform of abrotoñar
 fvform of abroutir
-fvfirst-person plural imperfect indicative
+fvform of abroutir
 fafeminine plural of absalonnien
 dnplural of Absättigung
 dnpilcrow, ¶ (a paragraph mark)
@@ -1518,29 +1518,29 @@ svform of absceder
 svform of absceder
 svform of absceder
 dnplural of Abschaffung
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abschätzig
+daform of abschätzig
 dnplural of Abschätzung
 dnplural of Abscheidung
 dnfemale equivalent of Abschießer
 dvform of abschlachten
 dnfemale equivalent of Abschleifer
-dvsecond-person singular dependent preterite
+dvform of abschleppen
 dngenitive of Abschliessen
 dvform of abschließen
 dnfemale equivalent of Abschneider
 dndiminutive of Abschnitt
 dnplural of Abschöpfung
 dnplural of Abschottung
-dvsecond-person singular dependent preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of abschrecken
+daform of abschüssig
+daform of abschüssig
 dnform of Abschußring
 dngenitive singular of Abschußring
 dvform of abschütteln
-dvsecond-person singular dependent preterite
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular dependent preterite
+dvform of abschwächen
+daform of abschweifend
+dvform of abschweifen
 fvform of absconder
 fvform of absconder
 svform of absconder
@@ -1563,7 +1563,7 @@ dnform of Absetzbetrag
 svthird-person singular imperative of absolutizar…
 svthird-person singular imperative of absolutizar…
 svthird-person singular imperative of absolutizar…
-svfirst-person plural present subjunctive
+svform of absolutizar
 svthird-person plural imperative of absolutizar…
 svthird-person plural imperative of absolutizar…
 svthird-person plural imperative of absolutizar…
@@ -1613,22 +1613,22 @@ svgerund of absolver combined with os
 svgerund of absolver combined with se
 svform of absolver
 svform of absolver
-dvsecond-person singular preterite
+dvform of absolvieren
 svform of absolver
 fnabsorbability
 fvform of absorber
 svgerund of absorber combined with os
 svform of absorber
 svform of absorber
-dvsecond-person singular preterite
+dvform of absorbieren
 svform of absorber
 fnplural of absorptivité
 dndative plural of Absperrhahn
 dngenitive singular of Absperrhahn
 dnform of Abspielgerät
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dnnominative/genitive/accusative plural
+daform of absteigend
+daform of absteigend
+dnform of Abstellgleis
 dngenitive of Abstellraum
 svonly used in nos abstendríamos, first-person…
 svform of abstenerse
@@ -1639,13 +1639,13 @@ svform of absterger
 svform of absterger
 svform of absterger
 fvform of abstenir
-dastrong/mixed nominative/accusative feminine…
+daform of abstoßend
 fnplural of abstracteuse
 svform of abstraer
 dvform of abstrahieren
 dngenitive of Abstrahieren
 dvform of abstrahieren
-dvsecond-person plural preterite
+dvform of abstrahieren
 dnplural of Abstrahlung
 svfirst-person plural imperative of abstraer…
 svthird-person plural imperative of abstraer…
@@ -1659,7 +1659,7 @@ svform of abstraer
 svform of abstraer
 daform of abstrakt
 dasuperlative degree of abstrakt
-dastrong/mixed nominative masculine singular…
+daform of abstrakt
 daform of abstrakt
 fvform of abstraire
 fvform of abstraire
@@ -1669,21 +1669,21 @@ svgerund of abstraer combined with lo
 svgerund of abstraer combined with os
 svgerund of abstraer combined with te
 daform of abstreitbar
-dastrong/mixed nominative masculine singular
+daform of abstreitbar
 daform of abstreitbar
 dnplural of Abstumpfung
 svonly used in nos abstuviéremos, first-person…
 dnplural of Absucherin
 daform of abtörnend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abtörnend
+daform of abtörnend
 daform of abtörnend
 daform of abtörnend
 dasuperlative degree of abtörnend
-dastrong/mixed nominative masculine singular…
 daform of abtörnend
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of abtörnend
+daform of abträglich
+daform of abträglich
 dndative plural of Abtransport
 dndative plural of Abtropfsieb
 dngenitive singular of Abtropfsieb
@@ -1706,7 +1706,7 @@ snplural of abundamiento
 saplural of abundancial
 daform of abundant
 dasuperlative degree of abundant
-dastrong/mixed nominative masculine singular…
+daform of abundant
 daform of abundant
 saform of abundantísimo
 sasuperlative degree of abundante
@@ -1726,21 +1726,21 @@ svgerund of aburrir combined with las
 svgerund of aburrir combined with les
 svform of aburujar
 daform of abwechselnd
-dastrong/mixed nominative masculine singular
+daform of abwechselnd
 dnplural of Abwechslung
-dastrong/mixed nominative/accusative feminine…
+daform of abwehrbereit
 dngenitive singular of Abwehrspiel
 dngenitive singular of Abwehrstoff
 daform of abwertend
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of abwertend
+daform of abwertend
 daform of abwertend
 daform of abwertend
 dasuperlative degree of abwertend
-dastrong/mixed nominative masculine singular…
+daform of abwertend
 daform of abwertend
 fafeminine plural of abyssinien
-dvsecond-person singular dependent preterite
+dvform of abzeichnen
 svform of acaballar
 svform of acaballar
 svform of acaballar
@@ -1898,7 +1898,7 @@ svinfinitive of acardenalar combined with te
 svform of acardenalar
 svform of acardenalar
 svform of acardenalar
-svfirst-person plural present subjunctive
+svform of acardenalar
 svform of acariciar
 svform of acariciar
 faplural of acarologique
@@ -1956,7 +1956,7 @@ svform of acaudillar
 saplural of acaulescente
 fvform of accabler
 fvform of accalmir
-fvfirst-person plural imperfect indicative
+fvform of accalmir
 fvform of accaparer
 fvform of accaparer
 fnplural of accaparement
@@ -1968,7 +1968,7 @@ fvform of accastiller
 fvform of accastiller
 fvform of accastiller
 fvform of accastiller
-fvfirst-person plural imperfect indicative
+fvform of accastiller
 svgerund of acceder combined with las
 svgerund of acceder combined with les
 svgerund of acceder combined with los
@@ -1983,7 +1983,7 @@ fvform of accepter
 fvform of accessoiriser
 fvform of accessoiriser
 fvform of accessoiriser
-fvsecond-person plural present indicative
+fvform of accessoiriser
 svform of accidentar
 faplural of accidentable
 fvform of accidenter

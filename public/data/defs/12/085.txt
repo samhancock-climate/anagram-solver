@@ -14,7 +14,7 @@ fvform of enraciner
 svform of enrafar
 fvform of enrager
 fvform of enrager
-dastrong/mixed nominative/accusative feminine…
+daform of enragiert
 fvform of enrayer
 svform of enraizar
 svgerund of enraizar combined with la
@@ -49,7 +49,7 @@ svform of enrarecer
 svform of enrarecer
 svform of enrarecer
 svform of enrarecer
-svfirst-person plural present subjunctive
+svform of enrarecer
 svgerund of enrasar combined with las
 svgerund of enrasar combined with les
 svgerund of enrasar combined with los
@@ -65,7 +65,7 @@ fvform of enrégimenter
 fvform of enrégimenter
 fvfeminine singular of enrégimenté
 fvto enlist
-fvsecond-person plural present indicative
+fvform of enrégimenter
 svform of enrejar
 fvform of enrêner
 fvform of enrêner
@@ -143,7 +143,7 @@ svform of enrojecer
 svform of enrojecer
 svform of enrojecer
 svform of enrojecer
-svfirst-person plural present subjunctive
+svform of enrojecer
 svgerund of enrolar combined with las
 svgerund of enrolar combined with les
 svgerund of enrolar combined with nos
@@ -159,7 +159,7 @@ svform of enronquecer
 svform of enronquecer
 svform of enronquecido
 svpast participle of enronquecer
-svthird-person plural present subjunctive
+svform of enronquecer
 svform of enronquecer
 svform of enroscar
 svgerund of enroscar combined with la
@@ -190,7 +190,7 @@ fvform of enrouiller
 fvform of enrouiller
 fvform of enrouiller
 fvform of enrouiller
-fvfirst-person plural imperfect indicative
+fvform of enrouiller
 fvform of enrouler
 fvform of enrouler
 fnplural of enroulement
@@ -201,7 +201,7 @@ fvform of enrubanner
 fvform of enrubanner
 fvform of enrubanner
 fvform of enrubanner
-fvfirst-person plural imperfect indicative
+fvform of enrubanner
 svform of enrubiar
 svgerund of enrubiar combined with la
 svgerund of enrubiar combined with le
@@ -255,7 +255,7 @@ fvform of ensaisiner
 fvform of ensaisiner
 fvform of ensaisiner
 fvform of ensaisiner
-fvfirst-person plural imperfect indicative
+fvform of ensaisiner
 snplural of ensaladilla
 svfirst-person plural imperative of ensalzar…
 svform of ensalivar
@@ -296,12 +296,12 @@ svform of ensanchar
 fvform of ensanglanter
 fvform of ensanglanter
 fvform of ensanglanter
-fvsecond-person plural present indicative
+fvform of ensanglanter
 svform of ensangrentar
 svform of ensangrentar
 svform of ensangrentar
-svthird-person singular present indicative
-svfirst/third-person singular present subjunctive
+svform of ensangrentar
+svform of ensangrentar
 svform of ensangrentar
 svform of ensartar
 svgerund of ensartar combined with la
@@ -345,7 +345,7 @@ fvform of ensemencer
 fvform of ensemencer
 fvform of ensemencer
 fvform of ensemencer
-fvfirst-person plural imperfect indicative
+fvform of ensemencer
 saplural of ensenadense
 svfirst-person plural imperative of enseñar…
 svfirst-person plural imperative of enseñar…
@@ -369,7 +369,7 @@ svinfinitive of enseñorear combined with te
 svform of enseñorear
 svform of enseñorear
 svform of enseñorear
-svfirst-person plural present subjunctive
+svform of enseñorear
 svthird-person plural imperative of enseñorear…
 svform of enserenar
 svform of enserenar
@@ -425,7 +425,7 @@ svto cause to be haughty
 svform of ensoberbecer
 svform of ensoberbecer
 svform of ensoberbecer
-svfirst/third-person singular present subjunctive
+svform of ensoberbecer
 svform of ensoberbecer
 svform of ensobrar
 svgerund of ensobrar combined with la
@@ -447,8 +447,8 @@ svgerund of ensogar combined with nos
 svform of ensogar
 fvform of ensoleiller
 fvform of ensoleiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of ensoleiller
+fvform of ensoleiller
 svform of ensombrecer
 svform of ensombrecer
 sahatted; wearing a hat
@@ -466,7 +466,7 @@ fvform of ensorceler
 fvform of ensorceler
 fvform of ensorceler
 fvform of ensorceler
-fvfirst-person plural imperfect indicative
+fvform of ensorceler
 svform of ensordecer
 svform of ensordecer
 svinfinitive of ensordecer combined with la
@@ -497,7 +497,7 @@ svform of ensortijar
 svform of ensortijar
 svform of ensortijar
 svform of ensortijar
-svfirst-person plural present subjunctive
+svform of ensortijar
 fvform of ensoufrer
 fvform of ensoufrer
 fvform of ensoufrer
@@ -520,7 +520,7 @@ fvform of ensoutaner
 fvform of ensoutaner
 fvform of ensoutaner
 fvform of ensoutaner
-fvfirst-person plural imperfect indicative
+fvform of ensoutaner
 fvform of enspermer
 fvform of enspermer
 fvform of enspermer
@@ -561,8 +561,8 @@ fvform of entailler
 fvform of entailler
 fvform of entailler
 daform of entaktogen
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of entaktogen
+daform of entaktogen
 daform of entaktogen
 svform of entallar
 snplural of entalladora
@@ -595,12 +595,12 @@ fvform of entarter
 fnplural of entartement
 fvform of entarter
 daform of entartet
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
+daform of entartet
+daform of entartet
 daform of entartet
 daform of entartet
 dasuperlative degree of entartet
-dastrong/mixed nominative masculine singular…
+daform of entartet
 daform of entartet
 fvform of entartrer
 fvform of entartrer
@@ -613,14 +613,14 @@ fvform of entartrer
 fvform of entasser
 fvform of entasser
 fvform of entasser
-dvsecond-person singular preterite
+dvform of entblößen
 dvform of entbrennen
 dvform of entbrennen
 svform of entecarse
 svonly used in nos entecaríamos, first-person…
 svform of entelar
 daform of entenartig
-dastrong genitive masculine/neuter singular
+daform of entenartig
 dacomparative degree of entenartig
 daform of entenartig
 dngenitive of Entenbraten
@@ -633,7 +633,7 @@ svform of entenebrecer
 svto darken
 svform of entenebrecer
 svform of entenebrecer
-svfirst/third-person singular present subjunctive
+svform of entenebrecer
 svform of entenebrecer
 dnduckface, moue (facial expression)
 dndative plural of Ententeich
@@ -643,7 +643,7 @@ samasculine plural of enteogénico
 svgerund of enterar combined with las
 svgerund of enterar combined with les
 svonly used in nos entercábamos, first-person…
-svgerund
+svgerund of entercarse
 svonly used in nos entercáramos, first-person…
 svonly used in nos entercáremos, first-person…
 svonly used in os entercaríais, second-person…
@@ -683,33 +683,33 @@ fvform of enterrer
 svform of entesar
 fvform of entêter
 fvform of entêter
-dvsecond-person singular preterite
+dvform of entfalten
 daform of entfernt
-dastrong/mixed nominative masculine singular…
+daform of entfernt
 dvform of entfesseln
-dvsecond-person plural preterite
+dvform of entfesseln
 dvform of entfeuchten
-dvfirst/third-person singular preterite
+dvform of entfeuchten
 dvpresent participle of entfließen
-dvsecond-person plural preterite
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+dvform of entfremden
+dvform of entfrosten
+dvform of entfrosten
+daform of entgeistert
+daform of entgeltlich
+dvform of entgiften
+dvform of entgleisen
 dnplural of Enthaarung
 dnplural of Enthaftung
 daform of enthaltend
 daform of enthaltend
 daform of enthaltsam
-dvsecond-person singular preterite
+dvform of enthärten
 dnplural of Enthärtung
-dvsecond-person plural preterite
+dvform of enthaupten
 dvform of entheiligen
 dvform of entheiligen
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of entheiligen
+dvform of entheiligen
 dnplural of Enthusiasmus
 fnsynonym of enthymème
 snplural of entibación
@@ -753,39 +753,39 @@ svform of entintar
 svform of entintar
 svform of entintar
 svform of entintar
-dvfirst-person singular present
+dvform of entionisieren
 dvpast participle of entionisieren
 dvform of entjungfern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dvsecond-person plural preterite
+dvform of entjungfern
+dvform of entjungfern
+dvform of entkleiden
 dnplural of Entkohlung
 daform of entkoppelt
-dastrong/mixed nominative masculine singular
+daform of entkoppelt
 daform of entkoppelt
 daform of entkräftet
-dvsecond-person plural preterite
+dvform of entkräften
 dvto decrucify
-dvsecond-person plural dependent preterite
-dvsecond-person singular preterite
+dvform of entlanggehen
+dvform of entlasten
 dnplural of Entlaubung
 daform of entlegen
-dastrong/mixed nominative masculine singular…
 daform of entlegen
 daform of entlegen
-dastrong/mixed nominative masculine singular…
+daform of entlegen
+daform of entlegen
 daform of entlegen
 dnplural of Entlehnung
-dvsecond-person plural preterite
+dvform of entmachten
 dnplural of Entmannung
-dvsecond-person singular preterite
+dvform of entmischen
 dvform of entmündigen
-dvsecond-person singular preterite
+dvform of entmutigen
 daform of entnervt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of entnervt
-dastrong/mixed nominative/accusative feminine…
+daform of entnervt
+daform of entnervt
+daform of entnervt
 fvform of entoiler
 fvform of entoiler
 fvform of entoiler
@@ -902,11 +902,11 @@ svinfinitive of entortijar combined with te
 svform of entortijar
 svform of entortijar
 svform of entortijar
-svfirst-person plural present subjunctive
+svform of entortijar
 fvform of entortiller
 fvform of entortiller
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entortiller
+fvform of entortiller
 fvform of entourer
 fvform of entourer
 fvform of entourer
@@ -939,21 +939,21 @@ fvform of entraccorder
 fvform of entraccorder
 fvto agree with one another; to mutually agree
 fvform of entraccorder
-fvsecond-person plural present indicative
+fvform of entraccorder
 fvform of entraccuser
 fvform of entraccuser
 fvform of entraccuser
 fvform of entraccuser
 fvform of entraccuser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entraccuser
+fvform of entraccuser
 fvform of entradmirer
 fvform of entradmirer
 fvform of entradmirer
 fvform of entradmirer
 fvform of entradmirer
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entradmirer
+fvform of entradmirer
 fvform of entraider
 fvform of entraider
 fvform of entraider
@@ -995,11 +995,11 @@ svform of entrañar
 svform of entrañar
 fafeminine plural of entraperçu
 dvform of enträtseln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
+dvform of enträtseln
+dvform of enträtseln
 fvform of entraver
 fvform of entraver
-svfirst-person plural present subjunctive
+svform of entreabrir
 svform of entreabrir
 svform of entreabrir
 svform of entreabrir
@@ -1020,7 +1020,7 @@ fvform of entrebâiller
 fvform of entrebâiller
 fvform of entrebâiller
 fvmasculine plural of entrebâillé
-fvsecond-person plural present indicative
+fvform of entrebâiller
 svform of entrecerrar
 svform of entrecerrar
 svform of entrecerrar
@@ -1033,10 +1033,10 @@ svform of entrechocar
 fvform of entrechoquer
 fvform of entrechoquer
 fvform of entrechoquer
-svthird-person plural present subjunctive
-svthird-person singular present indicative
+svform of entrechocar
 svform of entrecomillar
 svform of entrecomillar
+svform of entrecomillar
 svform of entrecortar
 svform of entrecortar
 svform of entrecortar
@@ -1046,8 +1046,8 @@ fvform of entrecouper
 fvform of entrecouper
 fvform of entrecouper
 fvform of entrecouper
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entrecouper
+fvform of entrecouper
 fvform of entrecroiser
 fvform of entrecroiser
 fvform of entrecroiser
@@ -1064,8 +1064,8 @@ fvform of entre-dévorer
 fvform of entre-dévorer
 fvform of entre-dévorer
 fvform of entre-dévorer
-fvsecond-person plural present indicative
-svfirst-person plural present subjunctive
+fvform of entre-dévorer
+svform of entredecir
 svform of entredecir
 svform of entredecir
 svform of entredecir
@@ -1083,7 +1083,7 @@ fvform of entre-frapper
 fvform of entre-frapper
 fvto hit each other
 fvform of entre-frapper
-fvsecond-person plural present indicative
+fvform of entre-frapper
 snplural of entregadora
 svinfinitive of entregar combined with indirect…
 snplural of entreguismo
@@ -1093,7 +1093,7 @@ fvform of entre-heurter
 fvform of entre-heurter
 fvto hit one another
 fvform of entre-heurter
-fvsecond-person plural present indicative
+fvform of entre-heurter
 snplural of entrehierro
 dnSwitzerland and Liechtenstein standard spelling…
 fvform of entrelacer
@@ -1107,8 +1107,8 @@ fvform of entrelarder
 fvform of entrelarder
 fvform of entrelarder
 fvform of entrelarder
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entrelarder
+fvform of entrelarder
 svform of entrelazar
 svform of entrelazar
 svform of entrelazar
@@ -1125,7 +1125,7 @@ fvform of entre-louer
 fvform of entre-louer
 fvform of entre-louer
 fvform of entre-louer
-fvfirst-person plural imperfect indicative
+fvform of entre-louer
 fvform of entremêler
 fvform of entremêler
 fvform of entremêler
@@ -1147,10 +1147,10 @@ svonly used in nos entremetimos, first-person…
 svonly used in te entremetiste, second-person…
 svform of entremezclar
 svform of entremezclar
-svthird-person plural present subjunctive
+svform of entremezclar
 samasculine plural of entremiliao
 svform of entrenar
-svfirst-person plural present subjunctive
+svform of entreoír
 svform of entreoír
 svform of entreoír
 svform of entreoír
@@ -1197,8 +1197,8 @@ fvform of entretailler
 fvform of entretailler
 fvto knock knees, to have one's legs hit each…
 fvform of entretailler
-fvsecond-person plural present indicative
-svfirst-person plural present subjunctive
+fvform of entretailler
+svform of entretejer
 svform of entretejer
 svform of entretejer
 svform of entretejer
@@ -1223,8 +1223,8 @@ fvform of entretoiser
 fvform of entretoiser
 fvform of entretoiser
 fvform of entretoiser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of entretoiser
+fvform of entretoiser
 fvform of entretuer
 fvform of entretuer
 svform of entretener
@@ -1272,7 +1272,7 @@ svform of entrevenir
 fvform of entrevoir
 fvform of entrevoir
 svsecond-person plural imperative of entrevistar…
-dvsecond-person plural preterite
+dvform of entrichten
 svform of entripar
 svgerund of entripar combined with la
 svgerund of entripar combined with le
@@ -1335,9 +1335,9 @@ svinfinitive of entronizar combined with te
 svform of entronizar
 svform of entronizar
 svform of entronizar
-svfirst-person plural present subjunctive
+svform of entroncar
 svthird-person plural imperative of entroncar…
-svfirst-person plural present subjunctive
+svform of entropezar
 svform of entropezar
 svform of entropezar
 svfeminine plural of entropezado
@@ -1355,7 +1355,7 @@ svform of entropezar
 svform of entropezar
 daform of entropisch
 fvform of entrouvrir
-fvfirst-person plural imperfect indicative
+fvform of entrouvrir
 fvform of entrouvrir
 fvform of entrouvrir
 fvform of entrouvrir
@@ -1369,23 +1369,23 @@ svform of entrujar
 svform of entrujar
 svform of entrujar
 dvform of entrümpeln
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+dvform of entrümpeln
+dvform of entrümpeln
+daform of entrüstet
+daform of entrüstet
 dnplural of Entrüstung
-dvsecond-person singular preterite
+dvform of entsaften
 dnform of Entsatzheer
 dngenitive singular of Entsatzheer
 dvform of entschädigen
 dvform of entschärfen
 dvform of entschärfen
-dastrong/mixed nominative masculine singular
 daform of entschärft
-dvsecond-person plural preterite
+daform of entschärft
+dvform of entschärfen
 dvform of entschlafen
 dvform of entschlafen
-dvfirst-person singular present
+dvform of entschleiern
 dvform of entschleiern
 dvform of entschleunigen
 dvform of entschlafen
@@ -1395,28 +1395,28 @@ dvform of entschlüpfen
 dvform of entschwinden
 dvform of entschwinden
 dvpast participle of entschwefeln - desulfurized
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+dvform of entsenden
+dvform of entspannen
 dvform of entspiegeln
-dvfirst/third-person singular preterite
+dvform of entspiegeln
 dvform of entsprechen
 dvform of entspringen
 dvform of entsprechen
 dvform of entspringen
 dvform of entspringen
-dvsecond-person singular preterite
+dvform of entstammen
 daform of entstanden
-dvsecond-person singular preterite
+dvform of entstauben
 daform of entstehend
 daform of entstehend
 dnplural of Entstehung
-dvsecond-person singular preterite
-dvsecond-person singular preterite
+dvform of entsteinen
+dvform of entstellen
 dnplural of Enttarnung
 dvform of enttäuschen
 daform of enttäuscht
-dvsecond-person plural preterite
-dvsecond-person singular preterite
+dvform of enttäuschen
+dvform of entthronen
 svgerund of entubar combined with las
 svgerund of entubar combined with les
 svgerund of entubar combined with los
@@ -1434,14 +1434,14 @@ svform of entumecer
 svform of entumecer
 svform of entumecer
 svform of entumecer
-svfirst-person plural present subjunctive
+svform of entumecer
 svform of entunicar
 svform of entunicar
 svform of entunicar
 svform of entunicar
 svform of entunicar
 svform of entunicar
-svfirst-person plural present subjunctive
+svform of entunicar
 svform of enturbiar
 svform of enturbiar
 svform of enturbiar
@@ -1458,32 +1458,32 @@ svform of entutelar
 svform of entutelar
 svform of entutelar
 dvform of entvölkern
-dvfirst/third-person plural preterite
-dvsecond-person plural preterite
-dvsecond-person plural preterite
+dvform of entvölkern
+dvform of entvölkern
+dvform of entwaffnen
 dnplural of Entwaldung
 dnplural of Entwarnung
 dvform of entwässern
-dastrong/mixed nominative/accusative feminine…
-dvsecond-person plural preterite
-dvsecond-person singular preterite
+daform of entwässernd
+dvform of entwässern
+dvform of entwenden
 dvform of entwickeln
-dvsecond-person plural preterite
+dvform of entwickeln
 dvform of entwürdigen
-dvsecond-person plural preterite
+dvform of entwürdigen
 daform of entziehend
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of entziehend
+daform of entziehend
 daform of entziehend
 dvform of entziffern
-dvsecond-person plural preterite
+dvform of entziffern
 daform of entzückt
-dastrong genitive masculine/neuter singular…
-dastrong/mixed nominative masculine singular…
 daform of entzückt
-dastrong/mixed nominative/accusative feminine…
+daform of entzückt
+daform of entzückt
+daform of entzückt
 dnplural of Entzückung
-dvsecond-person singular preterite
+dvform of entzünden
 dvto break
 fvform of énucléer
 fvform of énucléer
@@ -1537,7 +1537,7 @@ svto take it back
 svform of envainar
 svform of envainar
 svform of envalentonar
-svthird-person plural present subjunctive
+svform of envalentonar
 svform of envanecer
 svform of envanecer
 svform of envanecer
@@ -1552,7 +1552,7 @@ svform of envanecer
 svform of envanecer
 svform of envanecer
 svform of envanecer
-svfirst-person plural present subjunctive
+svform of envanecer
 svgerund of envarar combined with las
 svgerund of envarar combined with les
 svgerund of envarar combined with los
@@ -1616,7 +1616,7 @@ svform of envergonzar
 svform of envergonzar
 svform of envergonzar
 svform of envergonzar
-svthird-person plural present subjunctive
+svform of envergonzar
 svform of envergonzar
 svform of envergonzar
 svform of envergonzar
@@ -1675,7 +1675,7 @@ svform of envilecer
 svform of envilecer
 svform of envilecer
 svform of envilecer
-svfirst-person plural present subjunctive
+svform of envilecer
 svform of envinar
 fvform of environner
 fvform of environner
@@ -1683,7 +1683,7 @@ fvform of environner
 fvform of environner
 fvform of environner
 fvform of environner
-fvfirst-person plural imperfect indicative
+fvform of environner
 fvform of envisager
 fvform of envisager
 fvform of envisager
@@ -1760,8 +1760,8 @@ svform of enzarzar
 svform of enzarzar
 svform of enzarzar
 daform of enzootisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of enzootisch
+daform of enzootisch
 daform of enzootisch
 fvform of enzymer
 fvform of enzymer
@@ -1771,8 +1771,8 @@ snplural of eosinofilia
 saeosinophilic
 fvform of épaissir
 fvform of épaissir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of épaissir
+fvform of épaissir
 fnepanadiplosis
 fvform of épancher
 fvform of épancher
@@ -1784,7 +1784,7 @@ fvform of éparpiller
 fvform of éparpiller
 fvform of éparpiller
 fvform of éparpiller
-fvfirst-person plural imperfect indicative
+fvform of éparpiller
 fvform of épauler
 fvform of épauler
 fvform of épeler
@@ -1803,8 +1803,8 @@ fvform of éperonner
 fvform of éperonner
 fvform of éperonner
 fvform of éperonner
-dastrong/mixed nominative/accusative feminine…
-dastrong/mixed nominative/accusative feminine…
+daform of ephebisch
+daform of ephebisch
 snschadenfreude
 fnepicatechin
 saplural of epicentral
@@ -1815,11 +1815,11 @@ snplural of epicureísmo
 fafeminine plural of épicurien
 fnplural of épicycloïde
 daform of epidemisch
-dastrong/mixed nominative masculine singular
+daform of epidemisch
 faepididymal
 daform of epifaszial
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of epifaszial
+daform of epifaszial
 daform of epifaszial
 safeminine plural of epigástrico
 samasculine plural of epigástrico
@@ -1829,8 +1829,8 @@ snepigenetics
 faepigenomic
 fafeminine plural of épiglottal
 daform of epigonisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of epigonisch
+daform of epigonisch
 daform of epigonisch
 snplural of epigrafista
 saform of epigramático
@@ -1870,14 +1870,14 @@ faepirogenic
 daform of episodisch
 daform of episodisch
 faplural of épistatique
-dastrong/mixed nominative/accusative feminine…
+daform of epistemisch
 snfemale equivalent of epistemólogo
 snepistemologist
 fnplural of épistilbite
 snplural of epistolario
 fnplural of épistolière
 fnplural of épistrophée
-dastrong/mixed nominative/accusative feminine…
+daform of epitaktisch
 safeminine plural of epitalámico
 samasculine plural of epitalámico
 fvform of épitaxier
@@ -1891,7 +1891,7 @@ fvform of épitaxier
 saplural of epitelioide
 dnepithelial cell
 faepithermal
-dastrong/mixed nominative/accusative feminine…
+daform of epithetisch
 svform of epitomar
 svform of epitomar
 svform of epitomar
@@ -1913,8 +1913,8 @@ fvform of épointer
 fvform of éponger
 fvform of éponger
 daform of eponymisch
-dastrong genitive masculine/neuter singular
-dastrong/mixed nominative masculine singular
+daform of eponymisch
+daform of eponymisch
 daform of eponymisch
 fvform of épouiller
 fvform of épouiller
@@ -1934,7 +1934,7 @@ fnplural of époussetage
 fvform of épousseter
 fvform of épousseter
 fvform of épousseter
-fvfirst-person plural imperfect indicative
+fvform of épousseter
 fvform of épousseter
 fvform of époustoufler
 fvform of époustoufler
@@ -1945,7 +1945,7 @@ fvform of épouvanter
 fvform of épouvanter
 fvform of épouvanter
 fvform of épouvanter
-fvfirst-person plural imperfect indicative
+fvform of épouvanter
 dngenitive singular of Eppelheimer
 fvform of éprendre
 frdemandingly, challengingly
@@ -1958,15 +1958,15 @@ fvform of epsiloniser
 fvfeminine plural of epsilonisé
 fvform of epsiloniser
 fvform of epsiloniser
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of epsiloniser
+fvform of epsiloniser
 fvform of épuiser
 fvform of équarrir
 fvform of équarrir
 fvform of équarrir
 fvpresent participle of équarrir
-fvsecond-person plural imperfect indicative
-fvfirst-person plural present indicative
+fvform of équarrir
+fvform of équarrir
 fvform of équerrer
 fvform of équerrer
 fvform of équerrer
@@ -1988,7 +1988,7 @@ svform of equidistar
 svform of equidistar
 svform of equidistar
 svform of equidistar
-svfirst-person plural present subjunctive
+svform of equidistar
 svform of equilibrar
 fnplural of équilibrage
 fvform of équilibrer
