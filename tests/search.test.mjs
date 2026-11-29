@@ -102,4 +102,44 @@ console.log("search ok");
   assert.deepEqual(p.matchPattern(five, pat("?????"), { cats: only("d") }).items.map((x) => x.w), ["patio"]); // patio is also German
   assert.equal(p.matchPattern(five, pat("t????"), { cats: only("e", "n", "f", "s", "d") }).items[0].w, "tears");
 }
+// counts: common (everyday English, tiers 1-2) / name (proper noun only) / other (rarer English, foreign)
+{
+  const p = await import("../public/pattern.js");
+  assert.equal(p.kindOf(1, ""), "common");
+  assert.equal(p.kindOf(2, "ef"), "common");
+  assert.equal(p.kindOf(3, ""), "other"); // tier 3+ is what the lists label "rare"
+  assert.equal(p.kindOf(1, "n"), "name");
+  assert.equal(p.kindOf(5, "n"), "name");
+  assert.equal(p.kindOf(1, "en"), "common"); // an everyday word that is also a name is just a word
+  assert.equal(p.kindOf(6, "sd"), "other");
+  const idx = s.addWords(s.buildIndex("", ""), ["1store", "2stare", "3stire\tn", "4stove", "6stira\tfs", "7stora\tn"].join("\n"));
+  const r = p.matchPattern(idx.byLen.get(5), ["s", "t", "", "r", "e"]);
+  assert.deepEqual(r.counts, { common: 2, name: 1, other: 0 }); // store+stare / stire (stove, stira and stora don't fit st?re)
+  assert.equal(r.counts.common + r.counts.name + r.counts.other, r.total);
+  assert.deepEqual(r.items.map((x) => x.i), [0, 1, 2]); // each result knows its line number in the list (for its definition)
+  const names = p.matchPattern(idx.byLen.get(5), ["s", "t", "", "", ""], { cats: new Set(["n"]) });
+  assert.deepEqual(names.counts, { common: 0, name: 2, other: 0 }); // counts follow the filters
+}
+// definitions
+{
+  const d = await import("../public/defs.js");
+  assert.deepEqual(d.parseSenses("enA large dog¦fnchat¦spmal"), [
+    { lang: "e", pos: "noun", text: "A large dog" }, { lang: "f", pos: "noun", text: "chat" }, { lang: "s", pos: "name", text: "mal" }]);
+  assert.deepEqual(d.parseSenses(""), []);
+  assert.deepEqual(d.parseSenses(undefined), []);
+  assert.deepEqual(d.parseSenses("eo"), []); // a sense with no text is ignored
+  assert.equal(d.parseSenses("eoof")[0].pos, ""); // "other" parts of speech get no label
+  assert.equal(s.blockHash(["a", "b"]), s.blockHash(["a", "b"]));
+  assert.notEqual(s.blockHash(["a", "b"]), s.blockHash(["b", "a"]));
+  assert.notEqual(s.blockHash(["ab"]), s.blockHash(["a", "b"])); // word boundaries count
+  assert.equal(s.DEFS_BLOCK, 2000);
+  // the word list's line numbers: per length, counting from 0, restarting when a length is reloaded
+  const idx = s.addWords(s.buildIndex("", ""), ["1the", "1and", "1cat", "1on"].join("\n"));
+  assert.deepEqual(idx.byLen.get(3).map((e) => e.i), [0, 1, 2]);
+  assert.equal(idx.byLen.get(3).length, 3);
+  s.dropWords(idx, 3);
+  s.addWords(idx, "1the\n1and");
+  assert.deepEqual(idx.byLen.get(3).map((e) => e.i), [0, 1]);
+  assert.deepEqual(s.solve(idx, { letters: "the", groups: null, locks: [] }).words.map((x) => x.i), [0]);
+}
 console.log("pattern ok");

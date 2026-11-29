@@ -77,8 +77,8 @@ node "$ROOT/tools/check-data.mjs"
 echo "== what changed"
 node "$ROOT/tools/diff-data.mjs" "$WORK/prev" "$ROOT/public/data"
 
-echo "== bumping the service worker cache version"
-node "$ROOT/tools/bump-cache.mjs"
+echo "== bumping the data cache version in the service worker"
+node "$ROOT/tools/bump-cache.mjs" data
 
 echo
 echo "Done. Review the diff above, run 'npm test && npm run test:e2e', then commit."

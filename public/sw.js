@@ -1,9 +1,12 @@
 // Bump CACHE when any file changes so installed copies pick up the update.
-const CACHE = "anagram-wheel-v19";
+const CACHE = "anagram-wheel-v20";
+// The word lists and definitions live in their own cache, so a code update does not make everyone download ~40 MB again.
+// tools/bump-cache.mjs data bumps this when public/data changes.
+const DATA_CACHE = "xword-data-v2";
 // Note: "privacy" (not privacy.html): Cloudflare redirects *.html to the clean URL, and a service worker must never
 // answer a page navigation with a redirected response.
 const FILES = [
-  "./", "index.html", "style.css", "app.js", "core.js", "search.js", "pattern.js", "pattern-tab.js", "worker.js", "manifest.webmanifest",
+  "./", "index.html", "style.css", "app.js", "core.js", "search.js", "pattern.js", "pattern-tab.js", "defs.js", "offline-defs.js", "worker.js", "manifest.webmanifest",
   "privacy", "doc.css", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
 // The big word lists (data/) are NOT fetched here, so installing never competes with the first load.
@@ -22,7 +25,7 @@ self.addEventListener("message", (e) => {
 self.addEventListener("activate", (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== DATA_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -38,7 +41,7 @@ self.addEventListener("fetch", (e) => {
         // Save same-origin data files on first use so they work offline afterwards.
         if (res.ok && new URL(e.request.url).pathname.includes("/data/")) {
           const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
+          caches.open(DATA_CACHE).then((c) => c.put(e.request, copy));
         }
         return res;
       });

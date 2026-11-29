@@ -3,10 +3,10 @@
 An offline anagram helper for cryptic crosswords, built as a static PWA: no backend, no dependencies, no build step.
 
 - Letter wheel with answer boxes you can tap to choose where the next letter goes, on one line when they fit and wrapping by word when they would get small; locks, shuffle, place/return.
-- **Pattern** tab: choose 3-15 letters, tap a box and type the letters you know (space or `?` skips one), and see every word that fits, most common first. Includes obscure words, names (rivers, counties, states, famous people and places) and French / Spanish / German words, which you can switch off.
+- **Pattern** tab: choose 3-15 letters, tap a box and type the letters you know (space or `?` skips one), and see every word that fits, most common first. Includes obscure words, names (rivers, counties, states, famous people and places) and French / Spanish / German words, which you can switch off. Shows how many words fit as you type (common / names / other), and a definition under each.
 - Word lengths like `3,5` or `3-3,5` (hyphens are shown).
 - History of every anagram you've tried, saved on your device.
-- **Cheat**: offline search for phrases/names, single words (including obscure words, well-known names, and French / Spanish / German words, labelled and ranked last) and word combinations that fit your letters, word lengths and locked letters.
+- **Cheat**: offline search for phrases/names, single words (with definitions, including obscure words, well-known names, and French / Spanish / German words, labelled and ranked last) and word combinations that fit your letters, word lengths and locked letters.
 - Works fully offline once loaded (service worker); install it from Safari with Share -> Add to Home Screen.
 
 ## Layout

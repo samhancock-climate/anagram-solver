@@ -4,6 +4,8 @@ import {
 } from "./core.js";
 import { enumOf, describeWord, MAX_WORD_LEN } from "./search.js";
 import { initPatternTab } from "./pattern-tab.js";
+import { fillDefinitions, toggleDefinition } from "./defs.js";
+import { initOfflineDefs } from "./offline-defs.js";
 
 const KEY_HIST = "aw.history.v1";
 const KEY_CUR = "aw.current.v1";
@@ -409,9 +411,21 @@ function renderCheat({ result, error }) {
   cheatBody.textContent = "";
   if (error) { cheatBody.textContent = error; return; }
   const { phrases, words, combos, truncated } = result;
+  const wanted = []; // words to look definitions up for
   resultSection("Phrases & names", phrases, (p) => resultButton(p.text, "(" + p.enum + ")", false, () => chooseAnswer(p.text, p.enum)));
-  resultSection("Words", words, (w) => resultButton(w.w.toUpperCase(), describeWord(w), w.tier >= 3, () => chooseAnswer(w.w, "")));
+  resultSection("Words", words, (w) => {
+    const wrap = document.createElement("div");
+    wrap.className = "result-wrap";
+    const def = document.createElement("div");
+    def.className = "def";
+    def.hidden = true; // filled in a moment, if there is a definition. Tapping it shows more; tapping the word chooses it.
+    def.addEventListener("click", () => toggleDefinition(def));
+    wrap.append(resultButton(w.w.toUpperCase(), describeWord(w), w.tier >= 3, () => chooseAnswer(w.w, "")), def);
+    wanted.push({ w: w.w, i: w.i, box: def });
+    return wrap;
+  });
   resultSection("Word combinations", combos, (c) => resultButton(c.text, "", false, () => chooseAnswer(c.text, enumOf(c.text))));
+  fillDefinitions(ask, wanted);
   if (!phrases.length && !words.length && !combos.length) {
     const hasEnum = cheatQuery().groups;
     cheatBody.textContent = hasEnum || cur.letters.length < 4
@@ -436,6 +450,7 @@ loadEntry(cur);
 showTab(store.get(KEY_TAB, "anagram"));
 navigator.storage?.persist?.().catch(() => {});
 setupServiceWorker();
+initOfflineDefs({ store });
 
 // ---------- offline + updates ----------
 function setupServiceWorker() {

@@ -14,11 +14,15 @@
 //                "<tier><word>" or "<tier><word>\t<flags>". Tier: 1-4 English by commonness (SCOWL), 5 less common
 //                English / well-known names, 6 rare English / common foreign / lesser names, 7 everything else.
 //                Flags: e f s d = English / French / Spanish / German word (e alone is left out), n = proper noun.
+//   defs/NN/BBB.txt  definitions for the words of lex/NN.txt, in blocks of DEFS_BLOCK words, line for line.
+//                First line "#<fingerprint of the block's words>"; then one line per word: its senses joined by "¦",
+//                each sense = <language letter e/f/s/d><part of speech n/v/a/r/p/o><text>. Blank = nothing known.
 //   phrases.txt  multi-word phrases and names (one display string per line, best first)
 //   meta.json
 import fs from "node:fs";
 import zlib from "node:zlib";
 import readline from "node:readline";
+import { blockHash, DEFS_BLOCK } from "../public/search.js";
 
 const [, , IN, OUT] = process.argv;
 if (!IN || !OUT) throw new Error("usage: build-data.mjs <input-dir> <output-dir>");
@@ -36,7 +40,7 @@ const E = 1, F = 2, S = 4, D = 8; // which languages have it as an ordinary word
 const NAME = 16, FAMOUS = 32, GIVEN = 64, SURNAME = 128, PLACE = 256;
 const LANG_BIT = { en: E, fr: F, es: S, de: D };
 const lex = new Map(); // key -> { scowl, bits, fame, ppmEn, ppmFor }
-const rec = (k) => lex.get(k) || lex.set(k, { scowl: 0, bits: 0, fame: 0, ppmEn: 0, ppmFor: 0 }).get(k);
+const rec = (k) => lex.get(k) || lex.set(k, { scowl: 0, bits: 0, fame: 0, ppmEn: 0, ppmFor: 0, defs: null, geo: "" }).get(k);
 
 // ---------- 1. English: SCOWL tiers 1 (very common) .. 4 (obscure), sizes 35/50/60/70 ----------
 const info = new Map(); // lower -> { lowerTier, anyTier }
@@ -65,17 +69,49 @@ console.log("SCOWL words:", info.size);
 
 // ---------- 2. Wiktionary (English, French, Spanish, German): obscure words, foreign words, names ----------
 const FAMOUS_CAT = /\b(rivers?|count(y|ies)|states of|countries|capitals?|cities in|islands|lakes|mountains|seas|oceans|provinces|constellations|planets|deities)\b/i;
+const POS_LETTER = { noun: "n", verb: "v", adj: "a", adv: "r", name: "p" }; // anything else is "o"
+const LANG_LETTER = { en: "e", fr: "f", es: "s", de: "d" };
+const clip = (t, max) => (t.length <= max ? t : t.slice(0, max - 1).replace(/\s+\S*$/, "") + "…").replace(/[\t\n¦]/g, " ");
+const FORM_WORDS = /person|singular|plural|tense|participle|subjunctive|indicative|imperative|infinitive|gerund|feminine|masculine|neuter|inflection|genitive|dative|accusative|nominative|comparative|superlative|diminutive|conditional|preterite|present|past|future/i;
+/** "second-person singular imperfect subjunctive of embestir" is long and says little: keep just "form of embestir". */
+function shortForm(gloss, keepUpTo) {
+  const m = /^[^,;:]+ of ([\p{L}'\-]+)$/u.exec(gloss);
+  return m && gloss.length > keepUpTo && FORM_WORDS.test(gloss) ? `form of ${m[1]}` : gloss;
+}
+/** Keeps up to 2 English senses (3 in all) per word, but only one very short one per foreign language. */
+function addDefinition(r, lang, pos, gloss) {
+  const letter = LANG_LETTER[lang];
+  const p = POS_LETTER[pos] || "o";
+  const glosses = gloss.split(" ; ").filter(Boolean).map((g) => shortForm(g, lang === "en" ? 60 : 32));
+  if (!glosses.length) return;
+  r.defs ||= [];
+  if (r.defs.length >= 3) return;
+  const mine = r.defs.filter((d) => d[0] === letter);
+  const dup = (t) => r.defs.some((d) => d.slice(2) === t);
+  if (lang === "en") {
+    if (mine.length >= 2) return;
+    const first = clip(glosses[0], mine.length ? 80 : 110);
+    if (!dup(first)) r.defs.push(letter + p + first);
+    if (!mine.length && glosses[1] && r.defs.length < 3 && pos !== "name") { // a second sense of the same part of speech
+      const second = clip(glosses[1], 80);
+      if (!dup(second)) r.defs.push(letter + p + second);
+    }
+  } else if (!mine.length) {
+    r.defs.push(letter + p + clip(glosses[0], 50));
+  }
+}
 let wiktEntries = 0;
 for (const lang of ["en", "fr", "es", "de"]) {
   const file = `${IN}/kaikki/${lang}.tsv`;
   if (!fs.existsSync(file)) throw new Error(`missing ${file} (run tools/fetch-kaikki.sh)`);
   for (const line of fs.readFileSync(file, "utf8").split("\n")) {
     if (!line) continue;
-    const [, word, pos, , cats = ""] = line.split("\t");
+    const [, word, pos, gloss = "", cats = ""] = line.split("\t");
     const k = keyOf(word);
     if (k.length < MIN_LEN_EXTRA || k.length > MAX_LEN) continue;
     const r = rec(k);
     wiktEntries++;
+    addDefinition(r, lang, pos, gloss);
     if (pos !== "name") { r.bits |= LANG_BIT[lang]; continue; }
     r.bits |= NAME;
     if (/surnames?\b/i.test(cats)) r.bits |= SURNAME;
@@ -114,7 +150,7 @@ const WIKT_MAX_TIER = 3; // idioms must be made of reasonably common words (SCOW
 const phrases = new Map(); // key -> { display, score, wikt }
 const lettersOf = (s) => s.replace(/[^A-Za-z]/g, "");
 /** A one-word name (Wikipedia title, city ...). Ordinary English words are left alone ("Table" is the furniture). */
-function addName(display, fame, bits = 0) {
+function addName(display, fame, bits = 0, geo = "") {
   const k = keyOf(display);
   if (k.length < MIN_LEN_EXTRA || k.length > MAX_LEN) return;
   const r = lex.get(k);
@@ -122,6 +158,7 @@ function addName(display, fame, bits = 0) {
   const x = rec(k);
   x.bits |= NAME | bits;
   x.fame += fame;
+  if (geo && !x.geo) x.geo = geo; // a plain description of where it is, used if Wiktionary has none
 }
 function add(display, score, { wikt = false } = {}) {
   display = strip(display).replace(/\s+/g, " ").trim();
@@ -140,14 +177,22 @@ function add(display, score, { wikt = false } = {}) {
 }
 
 // GeoNames: countries, states / provinces, counties and districts (names that are a single word)
+const countryName = new Map(); // ISO code -> country name
 {
   const rows = (f) => fs.readFileSync(`${IN}/${f}`, "utf8").split("\n").filter((l) => l && !l.startsWith("#")).map((l) => l.split("\t"));
-  for (const c of rows("countryInfo.txt")) if (c[4] && !/\s/.test(c[4].trim())) addName(strip(c[4]), 0, FAMOUS | PLACE);
-  for (const c of rows("admin1CodesASCII.txt")) if (c[2] && !/\s/.test(c[2].trim())) addName(c[2], 0, FAMOUS | PLACE);
+  const CONTINENT = { AF: "Africa", AS: "Asia", EU: "Europe", NA: "North America", SA: "South America", OC: "Oceania", AN: "Antarctica" };
+  for (const c of rows("countryInfo.txt")) {
+    countryName.set(c[0], c[4]);
+    if (c[4] && !/\s/.test(c[4].trim())) addName(strip(c[4]), 0, FAMOUS | PLACE, `country in ${CONTINENT[c[8]] || "the world"}`);
+  }
+  const of = (code) => countryName.get(code.split(".")[0]) || "";
+  for (const c of rows("admin1CodesASCII.txt")) {
+    if (c[2] && !/\s/.test(c[2].trim())) addName(c[2], 0, FAMOUS | PLACE, `state or region of ${of(c[0])}`.replace(/ of $/, ""));
+  }
   const GENERIC = /\s+(County|District|Province|Region|Municipality|Borough|Parish|Department|Prefecture|Governorate|Canton|Oblast|Raion)$/i;
   for (const c of rows("admin2Codes.txt")) {
     const name = (c[2] || c[1] || "").replace(GENERIC, "").replace(/^(County|City|Borough) of /i, "").trim();
-    if (name && !/\s/.test(name)) addName(name, 0, /^(GB|IE)\./.test(c[0]) ? FAMOUS | PLACE : PLACE);
+    if (name && !/\s/.test(name)) addName(name, 0, /^(GB|IE)\./.test(c[0]) ? FAMOUS | PLACE : PLACE, `county or district in ${of(c[0])}`.replace(/ in $/, ""));
   }
 }
 
@@ -156,6 +201,7 @@ const viewsDays = fs.readdirSync(IN).filter((f) => /^views-\d+\.txt$/.test(f)).s
 {
   if (!viewsDays.length) throw new Error(`no views-<date>.txt files in ${IN}`);
   const views = new Map();
+  const parens = new Map(); // "Title\ttype" -> views, e.g. "Titanic\t1997 film"
   const SKIP = /^(List|Lists|Index|Outline|Timeline|Deaths|Wikipedia|Main_Page|Portal|Template|Special|Help)(_|$)/;
   for (const file of viewsDays) {
     const rl = readline.createInterface({ input: fs.createReadStream(`${IN}/${file}`) });
@@ -164,8 +210,11 @@ const viewsDays = fs.readdirSync(IN).filter((f) => /^views-\d+\.txt$/.test(f)).s
       let t = line.slice(0, sp);
       if (t.includes(":") || SKIP.test(t) || /[0-9]/.test(t)) continue;
       try { t = decodeURIComponent(t); } catch { continue; }
+      const count = Number(line.slice(sp + 1));
+      const m = /_\((.*)\)$/.exec(t);
       t = t.replace(/_\(.*\)$/, "").replace(/_/g, " ");
-      views.set(t, (views.get(t) || 0) + Number(line.slice(sp + 1)));
+      if (m && !/[\s\-]/.test(t)) parens.set(`${t}\t${m[1].replace(/_/g, " ")}`, (parens.get(`${t}\t${m[1].replace(/_/g, " ")}`) || 0) + count);
+      views.set(t, (views.get(t) || 0) + count);
     }
   }
   const top = [...views].sort((a, b) => b[1] - a[1]).slice(0, WIKI_MAX);
@@ -180,6 +229,10 @@ const viewsDays = fs.readdirSync(IN).filter((f) => /^views-\d+\.txt$/.test(f)).s
       if (g && s && g.bits & GIVEN && s.bits & SURNAME) { s.fame += daily; surnames++; }
     }
   }
+  // "Titanic (1997 film)" tells us what a well-known name is: keep the most-viewed type for each one-word title.
+  const best = new Map();
+  for (const [kt, v] of parens) { const [t, type] = kt.split("\t"); if (!best.has(t) || v > best.get(t)[1]) best.set(t, [type, v]); }
+  for (const [t, [type]] of best) { const r = lex.get(keyOf(t)); if (r && r.bits & NAME) r.paren ||= type; }
   console.log(`wikipedia titles kept: ${top.length} (from ${viewsDays.length} days) | lowest avg daily views: ${Math.round(top.at(-1)[1] / viewsDays.length)} | famous-person surname credits: ${surnames}`);
 }
 
@@ -259,14 +312,45 @@ for (const [k, r] of lex) {
   (byLen.get(k.length) || byLen.set(k.length, []).get(k.length)).push({ k, tier, score, flags: flags === "e" ? "" : flags });
 }
 let total = 0;
+let defCount = 0, defBytes = 0, defFiles = 0;
+const blocks = {}; // length -> number of definition blocks
+fs.rmSync(`${OUT}/defs`, { recursive: true, force: true });
 for (let len = 1; len <= MAX_LEN; len++) {
   const arr = (byLen.get(len) || []).sort((a, b) => a.tier - b.tier || b.score - a.score || (a.k < b.k ? -1 : 1));
   total += arr.length;
   fs.writeFileSync(`${OUT}/lex/${String(len).padStart(2, "0")}.txt`, arr.map((x) => x.tier + x.k + (x.flags ? "\t" + x.flags : "")).join("\n") + (arr.length ? "\n" : ""));
+
+  // definitions, line for line with the word list, in blocks
+  const lines = arr.map((x) => {
+    const r = lex.get(x.k);
+    let defs = r.defs ? r.defs.slice() : [];
+    // Rare words (tiers 6-7) get one short sense per language: there are a million of them and they are looked at least.
+    if (x.tier >= 6) defs = defs.filter((d, i) => defs.findIndex((e) => e[0] === d[0]) === i);
+    // What a well-known name is: a Wikipedia type ("1997 film") if it's famous or Wiktionary has nothing, else where it is.
+    if (r.paren && defs.length < 3 && !defs.some((d) => d[1] === "p") && (!defs.length || r.fame >= 200)) defs.push("ep" + clip(r.paren, 60));
+    if (!defs.length && r.geo) defs.push("ep" + clip(r.geo, 60));
+    // "perro" is a Spanish word before it is someone's surname: ordinary meanings first, unless the name is famous.
+    if (r.fame < 200) defs.sort((a, b) => (a[1] === "p") - (b[1] === "p"));
+    if (defs.length) defCount++;
+    return defs.join("¦");
+  });
+  if (!arr.length) continue;
+  fs.mkdirSync(`${OUT}/defs/${String(len).padStart(2, "0")}`, { recursive: true });
+  let nb = 0;
+  for (let b = 0; b * DEFS_BLOCK < arr.length; b++, nb++) {
+    const from = b * DEFS_BLOCK;
+    const text = `#${blockHash(arr.slice(from, from + DEFS_BLOCK).map((x) => x.k))}\n` + lines.slice(from, from + DEFS_BLOCK).join("\n") + "\n";
+    fs.writeFileSync(`${OUT}/defs/${String(len).padStart(2, "0")}/${String(b).padStart(3, "0")}.txt`, text);
+    defBytes += zlib.brotliCompressSync(Buffer.from(text), { params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 5 } }).length;
+    defFiles++;
+  }
+  blocks[len] = nb;
 }
 console.log("words:", total, "| by tier:", tierCounts.slice(1).map((n, i) => `${i + 1}:${n}`).join(" "));
+console.log(`definitions: ${defCount} words have one | ${defFiles} block files | ~${(defBytes / 1048576).toFixed(1)} MB compressed`);
 fs.writeFileSync(`${OUT}/meta.json`, JSON.stringify({
   built: new Date().toISOString().slice(0, 10), viewsDays: viewsDays.map((f) => f.slice(6, -4)),
   words: total, phrases: ranked.length,
+  defs: { block: DEFS_BLOCK, words: defCount, files: defFiles, compressedBytes: defBytes, blocks },
 }, null, 2) + "\n");
 console.log("top 15 phrases:", ranked.slice(0, 15).map((p) => p.display).join(" | "));

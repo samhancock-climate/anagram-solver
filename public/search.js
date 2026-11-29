@@ -35,6 +35,19 @@ export function enumOf(display) {
   return out;
 }
 
+/** Definitions are stored in blocks of this many words, in the same order as the word-list file of that length. */
+export const DEFS_BLOCK = 2000;
+
+/** A short fingerprint of the words in one block, so definitions are only used with the word list they were built with. */
+export function blockHash(words) {
+  let h = 0x811c9dc5;
+  for (const w of words) {
+    for (let i = 0; i < w.length; i++) h = Math.imul(h ^ w.charCodeAt(i), 0x01000193);
+    h = Math.imul(h ^ 10, 0x01000193);
+  }
+  return (h >>> 0).toString(36);
+}
+
 /** Longest word the app deals with (see MAX_LETTERS in core.js); there is one word-list file per length up to this. */
 export const MAX_WORD_LEN = 30;
 
@@ -45,7 +58,9 @@ export function addWords(index, text) {
     if (line.length < 2) continue;
     const tab = line.indexOf("\t");
     const w = tab === -1 ? line.slice(1) : line.slice(1, tab);
-    const entry = { w, t: line.charCodeAt(0) - 48, f: tab === -1 ? "" : line.slice(tab + 1), i: index.seq++ }; // i = rank in its file
+    const at = index.counts.get(w.length) || 0;
+    index.counts.set(w.length, at + 1);
+    const entry = { w, t: line.charCodeAt(0) - 48, f: tab === -1 ? "" : line.slice(tab + 1), i: at }; // i = line number in its file (its rank)
     (index.byLen.get(w.length) || index.byLen.set(w.length, []).get(w.length)).push(entry);
     lengths.add(w.length);
   }
@@ -57,6 +72,7 @@ export function addWords(index, text) {
 export function dropWords(index, len) {
   index.byLen.delete(len);
   index.sigs.delete(len);
+  index.counts.delete(len);
 }
 
 /** sorted letters -> entries, for words of one length. Built the first time it's needed. */
@@ -86,7 +102,7 @@ export function addPhrases(index, text) {
 }
 
 export function buildIndex(wordsText, phrasesText) {
-  const index = { byLen: new Map(), sigs: new Map(), seq: 0, phraseBySig: new Map() };
+  const index = { byLen: new Map(), sigs: new Map(), counts: new Map(), phraseBySig: new Map() };
   addWords(index, wordsText || "");
   return addPhrases(index, phrasesText || "");
 }
@@ -137,7 +153,7 @@ export function solve(index, query, { maxCombos = 150, maxPhrases = 100, maxWord
   if (!groups || groups.length === 1) {
     const hits = (sigMap(index, n).get(sig) || []).filter((e) => matchesLocks(e.w, locks));
     hits.sort((a, b) => a.t - b.t || a.i - b.i); // tier, then the order the word list gives (most common first)
-    out.words = hits.slice(0, maxWords).map((e) => ({ w: e.w, tier: e.t, flags: e.f }));
+    out.words = hits.slice(0, maxWords).map((e) => ({ w: e.w, tier: e.t, flags: e.f, i: e.i }));
     if (hits.length > maxWords) out.truncated = true;
   }
 

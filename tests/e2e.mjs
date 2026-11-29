@@ -130,7 +130,7 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
 
   await ev(`localStorage.removeItem('aw.pattern.v1')`);
   let [x, y] = await center("#tabBtn-pattern"); await tap(x, y); await sleep(200);
-  check("pattern: starts with 5 empty cells and a hint", (await cellText()) === "_____" && (await ev(`document.getElementById('pLen').textContent`)) === "5" && !(await ev(`document.getElementById('pHint').hidden`)));
+  check("pattern: starts with 5 empty cells and a hint", (await cellText()) === "_____" && (await ev(`document.getElementById('pLenSel').value`)) === "5" && !(await ev(`document.getElementById('pHint').hidden`)));
   await tapCell(0);
   check("pattern: tapping a cell selects it and focuses the keyboard input", (await selectedCell()) === "0" && (await ev(`document.activeElement.id`)) === "pInput");
   await typeText("st?re");
@@ -139,6 +139,18 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   check("pattern: words that fit are listed, best first", w.includes("STARE") && w.includes("STORE") && w.indexOf("STARE") < w.indexOf("STIRE") + 1e9 && w.every((x) => /^ST.RE$/.test(x)), w.slice(0, 8).join(","));
   check("pattern: the letters you gave are picked out in each answer", await ev(`document.querySelectorAll('#pResults .word')[0].querySelectorAll('.known').length === 4`));
   check("pattern: count line", /^\d[\d,]* words?/.test(await countText()), await countText());
+  { const t = await countText(); const nums = [...t.matchAll(/([\d,]+) (words?|common|names|other)/g)].map((m) => [Number(m[1].replace(/,/g, "")), m[2]]);
+    check("pattern: counts split into common / names / other that add up", nums.length >= 2 && nums.slice(1).reduce((a, [n]) => a + n, 0) === nums[0][0], t); }
+  let defsReady = false; for (let k = 0; k < 40 && !defsReady; k++) { await sleep(150); defsReady = await ev(`document.querySelectorAll('#pResults .def:not([hidden])').length > 0`); }
+  check("pattern: definitions appear under the words", defsReady && await ev(`[...document.querySelectorAll('#pResults .def')].every(d => d.hidden || d.textContent.length > 3)`));
+  check("pattern: a word with several senses can be opened", await (async () => {
+    const idx = await ev(`[...document.querySelectorAll('#pResults .def')].findIndex(d => !d.hidden && d.classList.contains('multi'))`);
+    if (idx < 0) return false;
+    const shown = () => ev(`[...document.querySelectorAll('#pResults .def')[${idx}].querySelectorAll('.sense')].filter(s => getComputedStyle(s).display !== 'none').length`);
+    const before = await shown();
+    await ev(`document.querySelectorAll('#pResults .result')[${idx}].click()`); await sleep(100);
+    return before === 1 && (await ev(`document.querySelectorAll('#pResults .def')[${idx}].classList.contains('open')`)) && (await shown()) > 1;
+  })());
   await key("Backspace");
   check("pattern: Backspace clears the letter", (await cellText()) === "ST_R_", await cellText());
   await key("Backspace");
@@ -149,7 +161,10 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   check("pattern: ... both ways", (await selectedCell()) === "2");
   // stepper
   await ev(`document.getElementById('pPlus').click()`); await sleep(150);
-  check("pattern: + adds a cell and keeps the letters", (await cellText()) === "ST____" && (await ev(`document.getElementById('pLen').textContent`)) === "6", await cellText());
+  check("pattern: + adds a cell and keeps the letters", (await cellText()) === "ST____" && (await ev(`document.getElementById('pLenSel').value`)) === "6", await cellText());
+  await ev(`(()=>{const s=document.getElementById('pLenSel');s.value='9';s.dispatchEvent(new Event('change',{bubbles:true}))})()`); await sleep(150);
+  check("pattern: the dropdown sets the length too", (await cellText()) === "ST_______" && (await ev(`document.getElementById('pLenSel').value`)) === "9", await cellText());
+  check("pattern: the dropdown offers 3 to 15", await ev(`[...document.getElementById('pLenSel').options].map(o => o.value).join(',') === '3,4,5,6,7,8,9,10,11,12,13,14,15'`));
   for (let k = 0; k < 6; k++) await ev(`document.getElementById('pMinus').click()`);
   await sleep(150);
   check("pattern: stops at 3 letters", (await cellText()) === "ST_" && await ev(`document.getElementById('pMinus').disabled`), await cellText());
@@ -168,6 +183,9 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   await tapCell(0); await typeText("perro");
   w = await words();
   check("pattern: a Spanish word is found and labelled", w[0] === "PERRO" && (await ev(`document.querySelector('#pResults small').textContent`)) === "Spanish", w.join(","));
+  { let ok = false; for (let k = 0; k < 40 && !ok; k++) { await sleep(150); ok = await ev(`!document.querySelector('#pResults .def').hidden`); }
+    const t = await ev(`document.querySelector('#pResults .def').textContent`);
+    check("pattern: a Spanish word's definition says what it is", ok && /Spanish/i.test(t) && /dog/i.test(t), t); }
   await chip("s");
   check("pattern: hiding Spanish hides it", /No words fit/.test(await countText()) && (await words()).length === 0, await countText());
   await chip("s");
@@ -192,6 +210,11 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   [x, y] = await center("#tabBtn-anagram"); await tap(x, y); await sleep(200);
   check("pattern: leaving the tab drops the keyboard", (await ev(`document.activeElement.id`)) !== "pInput");
   await ev(`document.getElementById('pClear').click()`);
+  // saving every definition for offline use
+  check("offline: the save button is offered, with a size", !(await ev(`document.getElementById('offlineBtn').hidden`)) && /\d+ MB/.test(await ev(`document.getElementById('offlineText').textContent`)), await ev(`document.getElementById('offlineText').textContent`));
+  await ev(`document.getElementById('offlineBtn').click()`);
+  let saved = false; for (let k = 0; k < 240 && !saved; k++) { await sleep(500); saved = !!(await ev(`localStorage.getItem('aw.defs.saved')`)); }
+  check("offline: all definitions can be saved", saved && /All definitions are saved/.test(await ev(`document.getElementById('offlineText').textContent`)) && await ev(`document.getElementById('offlineBtn').hidden`), await ev(`document.getElementById('offlineText').textContent`));
 }
 
 await ev(`document.getElementById('placeBtn').click()`);
@@ -329,6 +352,10 @@ for (let k = 0; k < 40; k++) { await sleep(250); cheatText = await ev(`document.
   const at = (w) => rows.findIndex((r) => r.startsWith(w + " ") || r === w);
   check("cheat: everyday words first, then rare, then foreign", at("TEARS") !== -1 && at("TEARS") < at("STARE") && at("STARE") > -1 && at("STARE") < at("RESAT") && at("RESAT") < at("ESTAR"), rows.slice(0, 12).join(" | "));
   check("cheat: foreign and rare words are labelled", rows.some((r) => /^ESTAR Spanish$/.test(r)) && rows.some((r) => /^RESAT rare$/.test(r)), rows.slice(8, 16).join(" | "));
+  let cd = false; for (let k = 0; k < 40 && !cd; k++) { await sleep(150); cd = await ev(`document.querySelectorAll('#cheatBody .result-wrap .def:not([hidden])').length > 0`); }
+  check("cheat: words have definitions under them (not inside the word button)", cd && await ev(`!document.querySelector('#cheatBody .result-wrap .def:not([hidden])').closest('button')`));
+  await ev(`document.querySelector('#cheatBody .result-wrap .def:not([hidden])').click()`); await sleep(100);
+  check("cheat: tapping a definition opens it without choosing the word", !(await ev(`document.getElementById('cheat').hidden`)) && await ev(`!!document.querySelector('#cheatBody .def.open')`));
 }
 await ev(`document.getElementById('closeCheatBtn').click()`);
 await submit("tears"); await sleep(100);
@@ -383,6 +410,8 @@ await ev(`document.getElementById('cheatBtn').click()`);
 let offText = "";
 for (let k = 0; k < 40; k++) { await sleep(250); offText = await ev(`document.getElementById('cheatBody').innerText`); if (!/Searching/.test(offText) && offText) break; }
 check("cheat works offline", /Words/i.test(offText) && !/aren't available/.test(offText), offText.slice(0, 60).replace(/\n/g, " | "));
+{ let off = false; for (let k = 0; k < 40 && !off; k++) { await sleep(150); off = await ev(`document.querySelectorAll('#cheatBody .def:not([hidden]):not(.missing)').length > 0`); }
+  check("definitions work offline once saved", off, await ev(`document.querySelector('#cheatBody .def')?.textContent`)); }
 await send("Page.navigate", { url: URL }); await sleep(1200);
 await ev(`document.querySelector('.hint a').click()`); await sleep(1200);
 check("privacy page opens offline", await ev(`document.querySelector('h1')?.textContent === 'Privacy & credits'`), await ev(`location.pathname`));

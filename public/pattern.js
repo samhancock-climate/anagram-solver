@@ -19,13 +19,24 @@ export function categoriesOf(flags) {
 }
 
 /**
+ * How a word is counted in the totals: "name" (a proper noun that isn't also an ordinary word), "common" (an everyday
+ * English word: tiers 1-2, the ones the lists don't mark "rare") or "other" (rarer English, and French / Spanish / German).
+ */
+export function kindOf(tier, flags) {
+  const c = categoriesOf(flags);
+  if (c.length === 1 && c[0] === "n") return "name";
+  return tier <= 2 && c.includes("e") ? "common" : "other";
+}
+
+/**
  * entries: the word list entries of one length ({w, t, f, i}); pattern: one item per cell, a lower-case letter or "".
- * cats: optional Set of enabled kinds (see categoriesOf). Returns { total, items } where items are the first `limit` matches.
+ * cats: optional Set of enabled kinds (see categoriesOf). Returns { total, counts: {common, name, other}, items } where items are the first `limit` matches.
  */
 export function matchPattern(entries, pattern, { cats = null, limit = 100 } = {}) {
   const fixed = [];
   pattern.forEach((c, i) => { if (c) fixed.push([i, c]); });
   const items = [];
+  const counts = { common: 0, name: 0, other: 0 };
   let total = 0;
   for (const e of entries) {
     const w = e.w;
@@ -34,7 +45,8 @@ export function matchPattern(entries, pattern, { cats = null, limit = 100 } = {}
     if (!ok) continue;
     if (cats && !categoriesOf(e.f).some((c) => cats.has(c))) continue;
     total++;
-    if (items.length < limit) items.push({ w, tier: e.t, flags: e.f });
+    counts[kindOf(e.t, e.f)]++;
+    if (items.length < limit) items.push({ w, tier: e.t, flags: e.f, i: e.i });
   }
-  return { total, items };
+  return { total, counts, items };
 }

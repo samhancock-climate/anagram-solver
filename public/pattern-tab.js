@@ -3,6 +3,7 @@
 // chosen cell and moves on, Backspace steps back, arrow keys move around. The search itself runs in worker.js.
 import { layoutBoxes, normalise } from "./core.js";
 import { describeWord } from "./search.js";
+import { fillDefinitions, toggleDefinition } from "./defs.js";
 
 const KEY = "aw.pattern.v1";
 const MIN_N = 3;
@@ -24,6 +25,8 @@ export function initPatternTab({ store, ask }) {
   let limit = PAGE;
   let seq = 0;
   const inp = $("pInput");
+  const lenSel = $("pLenSel");
+  for (let k = MIN_N; k <= MAX_N; k++) lenSel.appendChild(new Option(String(k), String(k)));
 
   const persist = () => store.set(KEY, { n, cells, kinds: [...kinds] });
   const visible = () => !$("tab-pattern").hidden;
@@ -51,24 +54,34 @@ export function initPatternTab({ store, ask }) {
 
   function render() {
     if (!visible()) return; // sizes can only be measured while the tab is showing
-    $("pLen").textContent = n;
+    lenSel.value = String(n);
     $("pMinus").disabled = n <= MIN_N;
     $("pPlus").disabled = n >= MAX_N;
     document.querySelectorAll("#pFilters [data-kind]").forEach((b) => b.setAttribute("aria-pressed", String(kinds.has(b.dataset.kind))));
     drawCells();
   }
 
-  function drawResults({ total, items }, known) {
+  function drawResults({ total, counts, items }, known) {
     const list = $("pResults");
     list.textContent = "";
     $("pHint").hidden = true;
-    $("pCount").textContent = total === 0
-      ? "No words fit. Check the letters, or turn on more of the filters above."
-      : total.toLocaleString() + (total === 1 ? " word" : " words") + (items.length < total ? ", best first" : "");
+    const count = $("pCount");
+    count.textContent = "";
+    if (total === 0) count.textContent = "No words fit. Check the letters, or turn on more of the filters above.";
+    else {
+      const strong = document.createElement("strong");
+      strong.textContent = total.toLocaleString();
+      count.append(strong, total === 1 ? " word" : " words");
+      const parts = [["common", counts.common], ["names", counts.name], ["other", counts.other]].filter(([, c]) => c > 0);
+      if (parts.length > 1) count.append(" \u00b7 " + parts.map(([label, c]) => `${c.toLocaleString()} ${label}`).join(" \u00b7 "));
+    }
+    const wanted = [];
     items.forEach((it) => {
       const li = document.createElement("li");
       const row = document.createElement("div");
       row.className = "result static" + (it.tier >= 3 ? " rare" : "");
+      const top = document.createElement("div");
+      top.className = "rtop";
       const word = document.createElement("span");
       word.className = "word";
       [...it.w.toUpperCase()].forEach((ch, i) => {
@@ -77,13 +90,20 @@ export function initPatternTab({ store, ask }) {
         s.textContent = ch;
         word.appendChild(s);
       });
-      row.appendChild(word);
+      top.appendChild(word);
       const note = describeWord(it);
-      if (note) { const s = document.createElement("small"); s.textContent = note; row.appendChild(s); }
+      if (note) { const s = document.createElement("small"); s.textContent = note; top.appendChild(s); }
+      const def = document.createElement("div");
+      def.className = "def";
+      def.hidden = true; // filled in a moment, if there is a definition
+      row.append(top, def);
+      row.addEventListener("click", () => toggleDefinition(def));
       li.appendChild(row);
       list.appendChild(li);
+      wanted.push({ w: it.w, i: it.i, box: def });
     });
     $("pMore").hidden = items.length >= total;
+    fillDefinitions(ask, wanted);
   }
 
   async function search() {
@@ -172,6 +192,7 @@ export function initPatternTab({ store, ask }) {
     sel = Math.min(sel, n - 1);
     changed();
   }
+  lenSel.addEventListener("change", () => setLength(Number(lenSel.value)));
   $("pMinus").addEventListener("click", () => setLength(n - 1));
   $("pPlus").addEventListener("click", () => setLength(n + 1));
   $("pClear").addEventListener("click", () => { cells = cells.map(() => ""); sel = 0; changed(); });

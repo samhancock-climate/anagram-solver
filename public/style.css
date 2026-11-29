@@ -120,7 +120,10 @@ h2 { font-size: 1.05rem; margin: 0; flex: 1; }
 }
 .len-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
 .len-label { color: var(--muted); font-size: 0.95rem; }
-.len-num { min-width: 2ch; text-align: center; font-size: 1.4rem; font-weight: 700; }
+.len-select {
+  height: 40px; padding: 0 10px; border-radius: 12px; border: 1px solid var(--ring); background: var(--card); color: var(--text);
+  font-size: 1.2rem; font-weight: 700; text-align: center; text-align-last: center; cursor: pointer;
+}
 .icon-btn.sm { width: 40px; height: 40px; font-size: 1.4rem; line-height: 1; }
 .icon-btn:disabled { opacity: 0.35; cursor: default; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
@@ -131,7 +134,23 @@ h2 { font-size: 1.05rem; margin: 0; flex: 1; }
 .chip[aria-pressed="true"] { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--card)); }
 .count-line { text-align: center; color: var(--muted); font-size: 0.85rem; min-height: 1.2em; }
 .count-line:empty { display: none; }
-.result.static { cursor: default; }
+.result.static { flex-direction: column; align-items: stretch; gap: 4px; cursor: default; }
+.rtop { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.count-line strong { color: var(--text); font-size: 1.05rem; }
+.result-wrap { display: flex; flex-direction: column; gap: 3px; }
+.def { color: var(--muted); font-size: 0.85rem; line-height: 1.35; cursor: pointer; }
+.def[hidden] { display: none; }
+.result-wrap .def { padding: 0 12px 6px; }
+.def .sense + .sense { margin-top: 3px; }
+.def .tag { font-style: italic; margin-right: 6px; color: var(--text); opacity: 0.7; }
+.def:not(.open) .sense:first-child { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.def.multi:not(.open) .sense:nth-child(n + 2) { display: none; }
+.def.multi:not(.open) .sense:first-child::after { content: " \25BE"; opacity: 0.6; }
+.def.missing { font-style: italic; cursor: default; }
+.offline { color: var(--muted); font-size: 0.85rem; text-align: center; }
+.offline summary { cursor: pointer; }
+.offline progress { width: 100%; height: 8px; margin: 6px 0; accent-color: var(--accent); }
+.offline .pill { margin-top: 6px; }
 .word { font-weight: 700; letter-spacing: 0.12em; }
 .word .known { color: var(--accent); }
 #pMore { align-self: center; }

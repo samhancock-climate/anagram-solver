@@ -5,6 +5,7 @@
 | File | What | Used by |
 |---|---|---|
 | `lex/01.txt` ... `lex/30.txt` | The **shared word list**, one file per word length. Each line is `<tier><word>` or `<tier><word><TAB><flags>`, best first. Tier 1-4: English, very common to obscure (SCOWL). Tier 5: less common English and well-known names. Tier 6: rare English, everyday French / Spanish / German words, lesser names. Tier 7: everything else (obscure foreign words, surnames nobody has heard of). Flags: `e f s d` = English / French / Spanish / German word (a lone `e` is left out), `n` = proper noun. | both tabs |
+| `defs/NN/BBB.txt` | **Definitions** for the words of `lex/NN.txt`, in blocks of 2,000 words, line for line. The first line is `#<fingerprint of the block's words>` (the app ignores a block that doesn't match its word list). Then one line per word: senses joined by `¦`, each `<language e/f/s/d><part of speech n/v/a/r/p/o><text>`. English words get up to 2 senses, foreign ones one short sense, names a Wikipedia type ("1997 film") or place description when Wiktionary has none. | both tabs |
 | `phrases.txt` | Multi-word phrases and names, best known first | Anagram tab |
 | `meta.json` | Build date, pageview days, counts | |
 
@@ -39,7 +40,7 @@ Put these in a scratch folder (e.g. `/tmp/aw-data`), not inside the app, then
 - Several days of Wikipedia pageviews (~700 MB each, streamed, not kept): for each day
   `curl -L https://dumps.wikimedia.org/other/pageview_complete/<year>/<year-month>/pageviews-<yyyymmdd>-user.bz2 | bzcat | grep -a '^en\.wikipedia ' | node tools/aggregate-views.mjs > views-<yyyymmdd>.txt`
 
-After changing data or code, bump `CACHE` in `public/sw.js` so installed copies update (`node tools/bump-cache.mjs`).
+After changing code, bump `CACHE` in `public/sw.js` (`node tools/bump-cache.mjs`). After changing `public/data`, bump the separate `DATA_CACHE` (`node tools/bump-cache.mjs data`; `refresh-data.sh` does this), so a code update never makes everyone download the ~40 MB of data again.
 
 ## How ranking works
 

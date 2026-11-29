@@ -69,7 +69,7 @@
       <div class="len-row">
         <span class="len-label">Letters</span>
         <button id="pMinus" class="icon-btn sm" type="button" aria-label="Fewer letters">&minus;</button>
-        <output id="pLen" class="len-num" aria-live="polite">5</output>
+        <select id="pLenSel" class="len-select" aria-label="Number of letters"></select>
         <button id="pPlus" class="icon-btn sm" type="button" aria-label="More letters">+</button>
         <button id="pClear" class="pill small" type="button">Clear</button>
       </div>
@@ -90,6 +90,13 @@
       <ul id="pResults" class="results"></ul>
       <button id="pMore" class="pill" type="button" hidden>Show more</button>
     </div>
+
+    <details id="offline" class="offline">
+      <summary>Offline definitions</summary>
+      <p id="offlineText" class="hint"></p>
+      <progress id="offlineBar" max="1" value="0" hidden></progress>
+      <button id="offlineBtn" class="pill" type="button">Save definitions for offline use</button>
+    </details>
 
     <p class="hint"><a href="privacy">Privacy &amp; credits</a></p>
   </main>
@@ -114,7 +121,7 @@
     <details class="credits">
       <summary>Data sources</summary>
       <p>Word list: SCOWL / ESDB (British -ise spelling), &copy; 2000&ndash;2026 Kevin Atkinson, used under its permissive licence (https://wordlist.aspell.net).</p>
-      <p>Obscure words and French, Spanish and German words: English Wiktionary (CC BY-SA 4.0) via kaikki.org / wiktextract. How common a word is: FrequencyWords by Hermit Dave (CC BY-SA 4.0).</p>
+      <p>Obscure words, French, Spanish and German words, and definitions: English Wiktionary (CC BY-SA 4.0) via kaikki.org / wiktextract. How common a word is: FrequencyWords by Hermit Dave (CC BY-SA 4.0).</p>
       <p>Phrases and names: Wikipedia article titles ranked by page views (Wikimedia, CC BY-SA 4.0), Wiktionary entry titles (CC BY-SA 4.0), and GeoNames cities, countries, states and counties (CC BY 4.0, https://www.geonames.org).</p>
     </details>
   </aside>
