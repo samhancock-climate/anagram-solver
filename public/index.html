@@ -66,7 +66,29 @@
     </div>
 
     <div id="tab-pattern" class="tabpanel" role="tabpanel" aria-labelledby="tabBtn-pattern" hidden>
-      <p class="hint">Pattern search is coming soon: pick a length, type the letters you know, and see every word that fits.</p>
+      <div class="len-row">
+        <span class="len-label">Letters</span>
+        <button id="pMinus" class="icon-btn sm" type="button" aria-label="Fewer letters">&minus;</button>
+        <output id="pLen" class="len-num" aria-live="polite">5</output>
+        <button id="pPlus" class="icon-btn sm" type="button" aria-label="More letters">+</button>
+        <button id="pClear" class="pill small" type="button">Clear</button>
+      </div>
+      <section class="boxes-wrap">
+        <div id="pCells" class="boxes" aria-label="Letters you know. Tap a box, then type."></div>
+        <input id="pInput" class="kbd-input" type="text" inputmode="text" enterkeyhint="done"
+               autocapitalize="characters" autocorrect="off" autocomplete="off" spellcheck="false" aria-label="Type the letters" />
+      </section>
+      <div id="pFilters" class="chips" role="group" aria-label="Kinds of word to show">
+        <button type="button" class="chip" data-kind="e" aria-pressed="true">English</button>
+        <button type="button" class="chip" data-kind="n" aria-pressed="true">Names</button>
+        <button type="button" class="chip" data-kind="f" aria-pressed="true">French</button>
+        <button type="button" class="chip" data-kind="s" aria-pressed="true">Spanish</button>
+        <button type="button" class="chip" data-kind="d" aria-pressed="true">German</button>
+      </div>
+      <p id="pHint" class="hint">Tap a box and type the letters you know. Space or ? skips a letter. Words that fit appear here, most common first.</p>
+      <div id="pCount" class="count-line" aria-live="polite"></div>
+      <ul id="pResults" class="results"></ul>
+      <button id="pMore" class="pill" type="button" hidden>Show more</button>
     </div>
 
     <p class="hint"><a href="privacy">Privacy &amp; credits</a></p>

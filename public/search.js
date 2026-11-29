@@ -73,18 +73,22 @@ function sigMap(index, len) {
   return m;
 }
 
+/** Adds the phrase list (one display string per line, best first) to the index. Returns the index. */
+export function addPhrases(index, text) {
+  for (const display of text.split("\n")) {
+    if (!display) continue;
+    const letters = lettersOnly(display);
+    const p = { text: display, letters, groups: groupsOf(display) };
+    const sig = sortLetters(letters);
+    (index.phraseBySig.get(sig) || index.phraseBySig.set(sig, []).get(sig)).push(p); // file order = best first
+  }
+  return index;
+}
+
 export function buildIndex(wordsText, phrasesText) {
   const index = { byLen: new Map(), sigs: new Map(), seq: 0, phraseBySig: new Map() };
   addWords(index, wordsText || "");
-  const { phraseBySig } = index; // sorted letters -> [{text, letters, groups}]
-  for (const text of phrasesText.split("\n")) {
-    if (!text) continue;
-    const letters = lettersOnly(text);
-    const p = { text, letters, groups: groupsOf(text) };
-    const sig = sortLetters(letters);
-    (phraseBySig.get(sig) || phraseBySig.set(sig, []).get(sig)).push(p); // file order = best first
-  }
-  return index;
+  return addPhrases(index, phrasesText || "");
 }
 
 /** Which word lengths solve() will look at for this query, so the caller can load just those files. */

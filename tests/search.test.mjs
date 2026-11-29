@@ -73,3 +73,33 @@ const dup = c.makeEntry("ICECREAM");
 assert.ok(c.fillAnswer(dup, "ice cream"));
 assert.equal(c.arrangement(dup), "ICECREAM");
 console.log("search ok");
+
+// ---- pattern search ----
+{
+  const p = await import("../public/pattern.js");
+  assert.deepEqual(p.categoriesOf(""), ["e"]);
+  assert.deepEqual(p.categoriesOf("efsdn"), ["e", "f", "s", "d"]); // a word that is also a name counts as the word
+  assert.deepEqual(p.categoriesOf("n"), ["n"]);
+  assert.deepEqual(p.categoriesOf("sd"), ["s", "d"]);
+  const lex = ["1store", "1stare", "3stire\tn", "4stove", "6stira\tfs", "7stora\tn", "1tears", "1patio\tefsd"].join("\n");
+  const idx = s.addWords(s.buildIndex("", ""), lex);
+  const five = idx.byLen.get(5);
+  const pat = (str) => [...str].map((c) => (c === "?" ? "" : c));
+  let r = p.matchPattern(five, pat("st?re"));
+  assert.deepEqual(r.items.map((x) => x.w), ["store", "stare", "stire"]); // in the word list's own (best-first) order
+  assert.equal(r.total, 3);
+  r = p.matchPattern(five, pat("st?re"), { limit: 2 });
+  assert.deepEqual([r.items.length, r.total], [2, 3]); // total counts everything, items are capped
+  r = p.matchPattern(five, pat("?????"));
+  assert.equal(r.total, five.length); // no letters known: everything fits
+  assert.equal(p.matchPattern(five, pat("zzzzz")).total, 0);
+  assert.equal(p.matchPattern(five, pat("st?r?")).total, 5);
+  assert.equal(p.matchPattern(idx.byLen.get(4) || [], pat("st??")).total, 0); // nothing of that length loaded
+  const only = (...c) => new Set(c);
+  assert.deepEqual(p.matchPattern(five, pat("st???"), { cats: only("e") }).items.map((x) => x.w), ["store", "stare", "stove"]);
+  assert.deepEqual(p.matchPattern(five, pat("st???"), { cats: only("n") }).items.map((x) => x.w), ["stire", "stora"]); // names only
+  assert.deepEqual(p.matchPattern(five, pat("st???"), { cats: only("f") }).items.map((x) => x.w), ["stira"]);
+  assert.deepEqual(p.matchPattern(five, pat("?????"), { cats: only("d") }).items.map((x) => x.w), ["patio"]); // patio is also German
+  assert.equal(p.matchPattern(five, pat("t????"), { cats: only("e", "n", "f", "s", "d") }).items[0].w, "tears");
+}
+console.log("pattern ok");

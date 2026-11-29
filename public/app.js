@@ -3,6 +3,7 @@ import {
   placeTile, tapWheelTile, nextFreeBox, tapBox, toggleLock, clearUnlocked, placeAll, shuffleBoxes, fillAnswer, arrangement,
 } from "./core.js";
 import { enumOf, describeWord, MAX_WORD_LEN } from "./search.js";
+import { initPatternTab } from "./pattern-tab.js";
 
 const KEY_HIST = "aw.history.v1";
 const KEY_CUR = "aw.current.v1";
@@ -22,6 +23,24 @@ const store = {
   get(k, fallback) { try { const v = localStorage.getItem(k); return v === null ? fallback : JSON.parse(v); } catch { return fallback; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* ignore */ } },
 };
+
+// ---------- the search worker (worker.js): shared by the anagram cheat and the Pattern tab ----------
+let worker = null;
+let reqId = 0;
+/** Sends one query to the worker; resolves with its reply ({result} or {error}). */
+function ask(query) {
+  worker ||= new Worker("worker.js", { type: "module" });
+  const id = ++reqId;
+  return new Promise((resolve) => {
+    const onMsg = (ev) => {
+      if (ev.data.id !== id) return;
+      worker.removeEventListener("message", onMsg);
+      resolve(ev.data);
+    };
+    worker.addEventListener("message", onMsg);
+    worker.postMessage({ id, query });
+  });
+}
 
 // Saved data is untrusted (old, corrupted or hand-edited): validate it so a bad value can never stop the app starting.
 let history = sanitizeHistory(store.get(KEY_HIST, []), MAX_HISTORY);
@@ -267,6 +286,7 @@ applyTheme(store.get(KEY_THEME, "dark") === "light" ? "light" : "dark"); // dark
 
 // ---------- tabs ----------
 const TABS = ["anagram", "pattern"];
+const pattern = initPatternTab({ store, ask });
 function showTab(name, { focus = false } = {}) {
   const tab = TABS.includes(name) ? name : "anagram";
   document.querySelectorAll("[data-tab]").forEach((b) => {
@@ -279,6 +299,7 @@ function showTab(name, { focus = false } = {}) {
   $("historyBtn").hidden = tab !== "anagram"; // history belongs to the anagram tab
   openDrawer(false);
   store.set(KEY_TAB, tab);
+  if (tab === "pattern") pattern.show(); else pattern.hide();
   render();
 }
 document.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
@@ -334,9 +355,8 @@ function renderHistory() {
 }
 
 // ---------- cheat: offline word / phrase / combination finder (runs in worker.js) ----------
-let worker = null;
-let reqId = 0;
 const cheatBody = $("cheatBody");
+let cheatSeq = 0; // only the newest cheat search may fill the panel
 
 function cheatQuery() {
   const n = cur.letters.length;
@@ -352,15 +372,8 @@ function runCheat() {
   const lockText = q.locks.length ? " · locked: " + q.locks.map((l) => l.ch.toUpperCase() + "@" + (l.pos + 1)).join(" ") : "";
   $("cheatInfo").textContent = cur.letters + (q.groups ? " (" + formatEnum({ groups: q.groups, seps: parseEnum(els.enum.value, cur.letters.length).seps }) + ")" : "") + lockText;
   cheatBody.textContent = "Searching…";
-  worker ||= new Worker("worker.js", { type: "module" });
-  const id = ++reqId;
-  const onMsg = (ev) => {
-    if (ev.data.id !== id) return;
-    worker.removeEventListener("message", onMsg);
-    renderCheat(ev.data);
-  };
-  worker.addEventListener("message", onMsg);
-  worker.postMessage({ id, query: q });
+  const mine = ++cheatSeq;
+  ask(q).then((reply) => { if (mine === cheatSeq) renderCheat(reply); });
 }
 
 function resultSection(title, items, toNode) {
@@ -418,7 +431,7 @@ $("rareToggle").addEventListener("change", runCheat);
 
 // ---------- boot ----------
 let raf = 0;
-window.addEventListener("resize", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(render); });
+window.addEventListener("resize", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); pattern.render(); }); });
 loadEntry(cur);
 showTab(store.get(KEY_TAB, "anagram"));
 navigator.storage?.persist?.().catch(() => {});

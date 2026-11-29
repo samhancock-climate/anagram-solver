@@ -1,9 +1,9 @@
 // Bump CACHE when any file changes so installed copies pick up the update.
-const CACHE = "anagram-wheel-v18";
+const CACHE = "anagram-wheel-v19";
 // Note: "privacy" (not privacy.html): Cloudflare redirects *.html to the clean URL, and a service worker must never
 // answer a page navigation with a redirected response.
 const FILES = [
-  "./", "index.html", "style.css", "app.js", "core.js", "search.js", "worker.js", "manifest.webmanifest",
+  "./", "index.html", "style.css", "app.js", "core.js", "search.js", "pattern.js", "pattern-tab.js", "worker.js", "manifest.webmanifest",
   "privacy", "doc.css", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
 // The big word lists (data/) are NOT fetched here, so installing never competes with the first load.

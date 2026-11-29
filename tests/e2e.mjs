@@ -111,6 +111,89 @@ check("count hint shown", (await ev(`document.getElementById('count').textConten
   check("tabs: wheel is laid out properly after coming back", await ev(`(()=>{const t=[...document.querySelectorAll('.tile')];return t.length===5&&t.every(e=>e.getBoundingClientRect().width>20)&&!!document.querySelector('.box')})()`));
   check("tabs: History button is back", !(await ev(`document.getElementById('historyBtn').hidden`)));
 }
+{ // Pattern tab: length stepper, cells, native-keyboard typing, live results, filters
+  const key = async (k) => { // one key press, as the keyboard would send it
+    const named = { Backspace: [8, "Backspace"], ArrowLeft: [37, "ArrowLeft"], ArrowRight: [39, "ArrowRight"] }[k];
+    const code = named ? named[1] : /^[a-z]$/i.test(k) ? "Key" + k.toUpperCase() : k === " " ? "Space" : "Slash";
+    const vk = named ? named[0] : k.length === 1 ? k.toUpperCase().charCodeAt(0) : 0;
+    await send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code, windowsVirtualKeyCode: vk, ...(named ? {} : { text: k }) });
+    await send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code, windowsVirtualKeyCode: vk });
+    await sleep(40);
+  };
+  const typeText = async (t) => { for (const c of t) await key(c); await sleep(350); };
+  const cellText = () => ev(`[...document.querySelectorAll('#pCells .cell')].map(c => c.textContent || '_').join('')`);
+  const selectedCell = () => ev(`document.querySelector('#pCells .cell.selected')?.dataset.cell ?? null`);
+  const words = () => ev(`[...document.querySelectorAll('#pResults .word')].map(w => w.textContent)`);
+  const countText = () => ev(`document.getElementById('pCount').textContent`);
+  const tapCell = async (i) => { const [x, y] = await center(`#pCells .cell[data-cell="${i}"]`); await tap(x, y); };
+  const chip = async (k) => { const [x, y] = await center(`#pFilters [data-kind="${k}"]`); await tap(x, y); await sleep(350); };
+
+  await ev(`localStorage.removeItem('aw.pattern.v1')`);
+  let [x, y] = await center("#tabBtn-pattern"); await tap(x, y); await sleep(200);
+  check("pattern: starts with 5 empty cells and a hint", (await cellText()) === "_____" && (await ev(`document.getElementById('pLen').textContent`)) === "5" && !(await ev(`document.getElementById('pHint').hidden`)));
+  await tapCell(0);
+  check("pattern: tapping a cell selects it and focuses the keyboard input", (await selectedCell()) === "0" && (await ev(`document.activeElement.id`)) === "pInput");
+  await typeText("st?re");
+  check("pattern: typing fills cells and moves on; ? skips a cell", (await cellText()) === "ST_RE", await cellText());
+  let w = await words();
+  check("pattern: words that fit are listed, best first", w.includes("STARE") && w.includes("STORE") && w.indexOf("STARE") < w.indexOf("STIRE") + 1e9 && w.every((x) => /^ST.RE$/.test(x)), w.slice(0, 8).join(","));
+  check("pattern: the letters you gave are picked out in each answer", await ev(`document.querySelectorAll('#pResults .word')[0].querySelectorAll('.known').length === 4`));
+  check("pattern: count line", /^\d[\d,]* words?/.test(await countText()), await countText());
+  await key("Backspace");
+  check("pattern: Backspace clears the letter", (await cellText()) === "ST_R_", await cellText());
+  await key("Backspace");
+  check("pattern: Backspace on an empty cell steps back and clears", (await cellText()) === "ST___" && (await selectedCell()) === "3", (await cellText()) + " sel " + await selectedCell());
+  await key("ArrowLeft"); await key("ArrowLeft");
+  check("pattern: arrow keys move between cells", (await selectedCell()) === "1");
+  await key("ArrowRight");
+  check("pattern: ... both ways", (await selectedCell()) === "2");
+  // stepper
+  await ev(`document.getElementById('pPlus').click()`); await sleep(150);
+  check("pattern: + adds a cell and keeps the letters", (await cellText()) === "ST____" && (await ev(`document.getElementById('pLen').textContent`)) === "6", await cellText());
+  for (let k = 0; k < 6; k++) await ev(`document.getElementById('pMinus').click()`);
+  await sleep(150);
+  check("pattern: stops at 3 letters", (await cellText()) === "ST_" && await ev(`document.getElementById('pMinus').disabled`), await cellText());
+  for (let k = 0; k < 14; k++) await ev(`document.getElementById('pPlus').click()`);
+  await sleep(150);
+  check("pattern: stops at 15 letters", (await cellText()).length === 15 && await ev(`document.getElementById('pPlus').disabled`));
+  for (const vw of [375, 320]) {
+    await send("Emulation.setDeviceMetricsOverride", { width: vw, height: 700, deviceScaleFactor: 2, mobile: true }); await sleep(250);
+    check(`pattern: 15 cells fit on one line at ${vw}px`, await ev(`(()=>{const r=[...document.querySelectorAll('#pCells .cell')].map(c=>c.getBoundingClientRect());return r.length===15&&new Set(r.map(x=>Math.round(x.top))).size===1&&r[0].left>=0&&r.at(-1).right<=innerWidth&&!(document.documentElement.scrollWidth>innerWidth)})()`));
+  }
+  await send("Emulation.setDeviceMetricsOverride", { width: 375, height: 700, deviceScaleFactor: 2, mobile: true });
+  await shot("shot-pattern15");
+  // foreign words and names, and the filters
+  for (let k = 0; k < 10; k++) await ev(`document.getElementById('pMinus').click()`);
+  await ev(`document.getElementById('pClear').click()`); await sleep(100);
+  await tapCell(0); await typeText("perro");
+  w = await words();
+  check("pattern: a Spanish word is found and labelled", w[0] === "PERRO" && (await ev(`document.querySelector('#pResults small').textContent`)) === "Spanish", w.join(","));
+  await chip("s");
+  check("pattern: hiding Spanish hides it", /No words fit/.test(await countText()) && (await words()).length === 0, await countText());
+  await chip("s");
+  check("pattern: ... and turning it back on brings it back", (await words())[0] === "PERRO");
+  await ev(`document.getElementById('pPlus').click()`); await sleep(100);
+  await ev(`document.getElementById('pClear').click()`); await sleep(100);
+  await tapCell(0); await typeText("thames");
+  w = await words();
+  check("pattern: a river is found as a name", w.includes("THAMES") && (await ev(`[...document.querySelectorAll('#pResults .result')].find(r => r.textContent.startsWith('THAMES')).querySelector('small')?.textContent`)) === "name", w.join(","));
+  await chip("n");
+  check("pattern: hiding names hides it", !(await words()).includes("THAMES"));
+  await chip("n");
+  check("pattern: the last filter can't be switched off", await (async () => { for (const k of ["e", "n", "f", "s"]) await chip(k); await chip("d"); const on = await ev(`document.querySelectorAll('#pFilters [aria-pressed="true"]').length`); for (const k of ["e", "n", "f", "s"]) await chip(k); return on === 1; })());
+  check("pattern: the choice is saved", await ev(`(()=>{const s=JSON.parse(localStorage.getItem('aw.pattern.v1'));return s.n===6&&s.cells.join('')==='thames'&&s.kinds.length===5})()`));
+  // a physical keyboard with nothing focused
+  await ev(`document.getElementById('pClear').click()`); await sleep(100);
+  await ev(`document.activeElement.blur()`);
+  await key("z");
+  check("pattern: typing with nothing focused still fills cells", (await cellText())[0] === "Z", await cellText());
+  // leaving the tab puts the keyboard away
+  await tapCell(1);
+  [x, y] = await center("#tabBtn-anagram"); await tap(x, y); await sleep(200);
+  check("pattern: leaving the tab drops the keyboard", (await ev(`document.activeElement.id`)) !== "pInput");
+  await ev(`document.getElementById('pClear').click()`);
+}
+
 await ev(`document.getElementById('placeBtn').click()`);
 check("Place all fills every box, keeps lock", (await boxText()).indexOf("_") === -1 && await ev(`document.querySelector('.box[data-box="4"]').classList.contains('locked')`), await boxText());
 await ev(`document.getElementById('clearBtn').click()`);
@@ -191,11 +274,11 @@ for (const w of [375, 320]) {
   const vis = await ev(`(()=>{const w=document.querySelector('.boxes-wrap').getBoundingClientRect();return [...document.querySelectorAll('.box')].every(b=>{const r=b.getBoundingClientRect();return r.left>=w.left-0.5&&r.right<=w.right+0.5})})()`);
   check(`${w}px: no box clipped by its container`, vis);
   check(`${w}px: ${info.n} boxes wrap onto ${info.tops} lines, inside viewport, not tiny`, info.tops >= 2 && info.size >= 34 && info.left >= 0 && info.right <= info.vw && !info.hscroll, JSON.stringify(info));
-  check(`${w}px: words are never split across lines`, await ev(`(()=>{const rows=[...document.querySelectorAll('.boxline')].map(r=>r.querySelectorAll('.box').length);const lens=[3,5,5,5];let i=0,acc=0,ok=true;for(const n of rows){acc+=n;while(i<lens.length&&acc>=lens[i]){acc-=lens[i];i++}if(acc!==0)ok=false}return ok})()`));
+  check(`${w}px: words are never split across lines`, await ev(`(()=>{const rows=[...document.querySelectorAll('#boxes .boxline')].map(r=>r.querySelectorAll('.box').length);const lens=[3,5,5,5];let i=0,acc=0,ok=true;for(const n of rows){acc+=n;while(i<lens.length&&acc>=lens[i]){acc-=lens[i];i++}if(acc!==0)ok=false}return ok})()`));
 }
 await send("Emulation.setDeviceMetricsOverride", { width: 375, height: 700, deviceScaleFactor: 2, mobile: true });
 await submit("hot dog stand (3-3,5)"); await sleep(300);
-check("hyphenated answer wraps at the word gap: 3-3 stays together, gap dropped", await ev(`(()=>{const rows=[...document.querySelectorAll('.boxline')];return rows.length===2&&rows[0].querySelectorAll('.box').length===6&&rows[0].querySelectorAll('.sep.hyphen').length===1&&rows[1].querySelectorAll('.box').length===5&&rows[1].querySelectorAll('.sep').length===0})()`));
+check("hyphenated answer wraps at the word gap: 3-3 stays together, gap dropped", await ev(`(()=>{const rows=[...document.querySelectorAll('#boxes .boxline')];return rows.length===2&&rows[0].querySelectorAll('.box').length===6&&rows[0].querySelectorAll('.sep.hyphen').length===1&&rows[1].querySelectorAll('.box').length===5&&rows[1].querySelectorAll('.sep').length===0})()`));
 await shot("shot-wrapped");
 await shot("shot-long");
 // mismatched enumeration

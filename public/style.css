@@ -92,18 +92,18 @@ h2 { font-size: 1.05rem; margin: 0; flex: 1; }
 
 /* Box size, gap and line breaks are worked out in JS (layoutBoxes): one line while the boxes stay a good size,
    otherwise whole words wrap onto further lines. */
-.boxes-wrap { width: calc(100% + 12px); margin: 0 -6px; overflow: hidden; } /* use a little of the page gutter */
+.boxes-wrap { position: relative; width: calc(100% + 12px); margin: 0 -6px; overflow: hidden; } /* use a little of the page gutter */
 .boxes { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 6px 0; }
 .boxline { display: flex; flex-wrap: nowrap; justify-content: center; gap: var(--gap, 4px); }
-.box {
+.box, .cell {
   flex: 0 0 auto; width: var(--box, 44px); height: calc(var(--box, 44px) * 1.15);
   display: grid; place-items: center; border-radius: 8px; border: 2px solid var(--ring);
   background: var(--card); font-weight: 700; font-size: calc(var(--box, 44px) * 0.6);
   touch-action: none; position: relative;
 }
-.box.filled { border-color: var(--tile-border); }
+.box.filled, .cell.filled { border-color: var(--tile-border); }
 .box.locked { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--card)); }
-.box.selected { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--card)); box-shadow: inset 0 0 0 1px var(--accent); }
+.box.selected, .cell.selected { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--card)); box-shadow: inset 0 0 0 1px var(--accent); }
 .box.locked::after {
   content: ""; position: absolute; bottom: 3px; left: 25%; right: 25%; height: 3px;
   border-radius: 2px; background: var(--accent);
@@ -113,6 +113,28 @@ h2 { font-size: 1.05rem; margin: 0; flex: 1; }
   color: var(--text); font-weight: 700; font-size: max(16px, calc(var(--box, 44px) * 0.6));
 }
 .sep.hyphen::before { content: "-"; }
+.cell { cursor: pointer; touch-action: manipulation; }
+.kbd-input { /* receives the typing for the Pattern cells; invisible, but real so phones show their keyboard */
+  position: absolute; left: 0; top: 0; width: 1px; height: 1px; padding: 0; border: 0; opacity: 0;
+  font-size: 16px; caret-color: transparent; pointer-events: none;
+}
+.len-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.len-label { color: var(--muted); font-size: 0.95rem; }
+.len-num { min-width: 2ch; text-align: center; font-size: 1.4rem; font-weight: 700; }
+.icon-btn.sm { width: 40px; height: 40px; font-size: 1.4rem; line-height: 1; }
+.icon-btn:disabled { opacity: 0.35; cursor: default; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.chip {
+  height: 34px; padding: 0 13px; border-radius: 17px; border: 1px solid var(--ring);
+  background: var(--card); color: var(--muted); font-size: 0.85rem; cursor: pointer;
+}
+.chip[aria-pressed="true"] { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--card)); }
+.count-line { text-align: center; color: var(--muted); font-size: 0.85rem; min-height: 1.2em; }
+.count-line:empty { display: none; }
+.result.static { cursor: default; }
+.word { font-weight: 700; letter-spacing: 0.12em; }
+.word .known { color: var(--accent); }
+#pMore { align-self: center; }
 .box.hover { border-color: var(--accent); transform: scale(1.06); }
 
 .actions { display: flex; justify-content: center; gap: 8px; }
