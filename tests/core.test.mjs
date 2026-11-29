@@ -88,6 +88,12 @@ const AVAIL = 355; // roughly an iPhone's usable width
   assert.deepEqual(hy.lines[0], [0, 1, 2, "-", 3, 4, 5]);
   assert.deepEqual(hy.lines[1], [6, 7, 8, 9, 10]); // the word gap at the wrap point is dropped
   assert.ok(hy.size >= 34);
+  // A single word is never split, however small it gets; a hyphenated compound may break after its hyphen.
+  const hyphenated = lay("10", 10, AVAIL);
+  assert.equal(hyphenated.lines.length, 1);
+  assert.deepEqual(hyphenated.lines[0], [...Array(10).keys()]);
+  const bloody = lay("6-5", 11, AVAIL);
+  assert.deepEqual(bloody.lines, [[0, 1, 2, 3, 4, 5, "-"], [6, 7, 8, 9, 10]]);
   const four = lay("3,5,6,3", 17, AVAIL);
   assert.ok(four.lines.length >= 2 && four.size >= 34);
   assert.deepEqual(flat(four).filter((x) => typeof x === "number"), [...Array(17).keys()]); // every box exactly once, in order
